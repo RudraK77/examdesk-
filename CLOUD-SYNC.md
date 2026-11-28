@@ -1,6 +1,8 @@
 # Django + PostgreSQL progress synchronization
 
-Version 1.10.0 build 23 adds bookmarks, revision flags and saved plans to a Firebase-authenticated Django sync API. **No public backend has been deployed.** The supplied APK keeps data on the phone until an HTTPS API origin is configured in a new signed build. Firebase registration and optional Analytics continue to work independently.
+Version **1.10.1 build 24** connects the Android app to **https://examdesk-sync.onrender.com**. Django runs on Render Free in Singapore and PostgreSQL 17 runs on Neon Free in Singapore. Firebase registration and optional Analytics continue independently. The earlier build 23 preview remains local-only; students need build 24 for hosted synchronization.
+
+The library remains available offline after the initial Firebase sign-in. Bookmarks, revision flags and saved plans are written to encrypted phone storage first and synchronized when connected. Original PDFs remain optional downloads. See `PERFORMANCE.md` for measured results and limitations.
 
 ## Runtime
 
@@ -48,14 +50,18 @@ docker compose logs api
 
 The API runs as a non-root container user. PostgreSQL stays on the private container network, with a persistent volume; the application database role has no superuser/create-role/create-database privileges. The sample API port binds only to localhost. A public deployment needs an HTTPS reverse proxy or platform TLS, an allowed public hostname, and correctly managed proxy headers. Use `PGSSLMODE=verify-full` and the provider's CA configuration for external managed PostgreSQL. A certificate verification failure must be fixed, not bypassed.
 
-For a platform-managed database, supply the PG environment variables directly to the API container; the Compose database is optional. No hosting provider account, billing service or public network exposure was created by this change. The container configuration is provided for setup; a local Docker build has not been claimed unless recorded in TEST-REPORT.md.
+For a platform-managed database, supply `DATABASE_URL`; the Compose database is optional. PostgreSQL URL credentials are decoded using libpq, public connections require verified TLS with the CA bundle, and persistent connections include health checks. Server-side cursors are disabled for pooled URLs. The hosted runtime uses a limited read/write `examdesk_app` role without superuser/create-database/create-role privileges. `MIGRATION_DATABASE_URL` uses the owner connection only during startup migrations and is removed from the Gunicorn environment afterward. Keep both URLs in the hosting provider's secret environment settings.
+
+The public service was created on the free Render plan with automatic deploys off. `render.yaml` records the intended settings; code is on the separate `deploy/api-20261128` branch of the existing repository. `RENDER_EXTERNAL_HOSTNAME` supplies the allowed hostname. The Render service built and ran the Docker image; no local Docker installation is required for that deployed check. No paid plan or billing upgrade was enabled.
+
+Render Free can sleep after 15 minutes without inbound traffic. The first sync after a sleep may take about a minute; the app keeps edits on the phone and retries. This free pilot is not an always-on service or an uptime guarantee. See https://render.com/docs/free for current provider limits. Monitor Neon and Render usage in the owner's dashboards.
 
 ## Connect the community APK
 
 After the backend is online and `/health/` reports `postgresql`, build with the existing private distribution signing configuration:
 
 ```sh
-python build_share_apk.py --signing-config /secure/path/signing.json --sync-url https://your-api-host.example --build-number 24 --output build/Exam-Desk-WhatsApp.apk
+python build_share_apk.py --signing-config /secure/path/signing.json --sync-url https://examdesk-sync.onrender.com --build-number 24 --output build/Exam-Desk-WhatsApp.apk
 ```
 
 Public builds accept HTTPS origins. Loopback HTTP builds require the explicit `--allow-local-sync` test option. The server address is configured by the maintainer and does not appear as an extra student sign-in field. Before publishing, verify token authentication, an update from the previous APK, an offline/reconnect cycle and another device's progress. The local-only build must not be described as deployed cross-device sync.
@@ -64,7 +70,7 @@ Public builds accept HTTPS origins. Loopback HTTP builds require the explicit `-
 
 Back up PostgreSQL regularly using `pg_dump -Fc`, keep backups private and test restoration. Server revision history and operation receipts must be restored together. Do not purge receipts or tombstones while old devices may retry them. Restoring a backup older than a device's cursor triggers a safe 409 rather than silently overwriting progress; a controlled reconciliation procedure is needed in that situation. An account deletion must delete its sync rows as well as the Firebase identity; Firebase does not automatically remove this separate PostgreSQL data.
 
-Monitor API errors and latency, database storage, and readiness. No student-count, uptime, latency or retention benchmark is claimed by the implementation. Analytics continues to count opted-in activity separately from registrations and sync account rows.
+Monitor API errors and latency, database storage, and readiness. `PERFORMANCE.md` separates hosted HTTPS tests from local measurements. Synthetic load clients are not student counts or Analytics users. Analytics continues to count opted-in activity separately from registrations and sync account rows. Expired rate-limit records can be removed with `python manage.py clear_auth_attempts`; retain retry receipts and deletion tombstones.
 
 ## Verification
 
