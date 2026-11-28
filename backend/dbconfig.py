@@ -15,6 +15,9 @@ def postgres_config(environ, production):
             raise ImproperlyConfigured('DATABASE_URL is not a valid PostgreSQL connection URL.') from None
         if not all(parsed.get(key) for key in ('host', 'user', 'dbname')):
             raise ImproperlyConfigured('DATABASE_URL must include a host, user and database.')
+        port = parsed.get('port', '5432')
+        if not port.isascii() or not port.isdigit() or not 1 <= int(port) <= 65535:
+            raise ImproperlyConfigured('DATABASE_URL must include a valid PostgreSQL port.')
         sslmode = environ.get('PGSSLMODE', parsed.get('sslmode', 'verify-full' if production else 'prefer'))
         if production:
             if sslmode in ('require', 'prefer', 'allow'):
