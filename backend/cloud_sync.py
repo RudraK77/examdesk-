@@ -156,22 +156,36 @@ def sync(request):
         pending = [item for item in data["operations"] if item["sequence"] > device.last_sequence]
         if any(item["sequence"] != device.last_sequence + index + 1 for index, item in enumerate(pending)):
             return JsonResponse({"error": "A queued operation is missing. Keep your local progress and retry."}, status=409)
+        # The account lock protects the whole batch. Load each record once and
+        # persist its final state together, retaining a receipt for every edit.
+        question_ids = {item["question"] for item in pending if item["kind"] == "progress"}
+        plan_ids = {uuid(item["id"]) for item in pending if item["kind"] != "progress"}
+        progress_rows = {row.question: row for row in CloudProgress.objects.filter(account=account, question__in=question_ids)}
+        plan_rows = {row.plan_id: row for row in SavedPlan.objects.filter(account=account, plan_id__in=plan_ids)}
         new_receipts = []
         for item in pending:
             account.revision += 1
             if item["kind"] == "progress":
-                row, _ = CloudProgress.objects.get_or_create(account=account, question=item["question"], defaults={"revision": account.revision})
+                row = progress_rows.get(item["question"])
+                if row is None:
+                    row = progress_rows[item["question"]] = CloudProgress(account=account, question=item["question"])
                 setattr(row, item["field"], item["value"])
                 row.revision = account.revision
-                row.save(update_fields=[item["field"], "revision"])
             else:
-                row, _ = SavedPlan.objects.get_or_create(account=account, plan_id=uuid(item["id"]), defaults={"revision": account.revision})
+                plan_id = uuid(item["id"])
+                row = plan_rows.get(plan_id)
+                if row is None:
+                    row = plan_rows[plan_id] = SavedPlan(account=account, plan_id=plan_id)
                 row.deleted = item["kind"] == "plan_delete"
                 row.payload = {} if row.deleted else item["plan"]
                 row.revision = account.revision
-                row.save(update_fields=["deleted", "payload", "revision"])
             new_receipts.append(SyncOperation(device=device, sequence=item["sequence"], digest=operation_digest(item)))
             device.last_sequence = item["sequence"]
+        for model, rows, fields in ((CloudProgress, progress_rows.values(), ["bookmark", "revised", "revision"]),
+                                    (SavedPlan, plan_rows.values(), ["deleted", "payload", "revision"])):
+            existing = [row for row in rows if row.pk is not None]
+            model.objects.bulk_create([row for row in rows if row.pk is None])
+            model.objects.bulk_update(existing, fields)
         SyncOperation.objects.bulk_create(new_receipts)
         device.save(update_fields=["last_sequence"])
         if pending:

@@ -11,6 +11,7 @@ from cryptography.hazmat.primitives.asymmetric import rsa
 from cryptography.x509.oid import NameOID
 from django.db import close_old_connections, connection
 from django.test import Client, TestCase, TransactionTestCase, override_settings
+from django.test.utils import CaptureQueriesContext
 from google.auth import crypt, exceptions, jwt
 
 from .cloud_sync import catalog
@@ -97,6 +98,47 @@ class CloudSyncTests(SignedTokens, TestCase):
         self.assertEqual(response.status_code, 409)
         self.assertFalse(CloudProgress.objects.exists())
         self.assertFalse(SyncOperation.objects.exists())
+
+    def test_large_batch_uses_bounded_queries_and_retains_each_receipt(self):
+        keys = list(catalog()[0])[:50]
+        operations = [self.progress(index + 1, question=key) for index, key in enumerate(keys)]
+        with CaptureQueriesContext(connection) as queries:
+            response = self.send(operations)
+        self.assertEqual(response.status_code, 200)
+        self.assertLessEqual(len(queries), 35)
+        self.assertEqual(CloudProgress.objects.count(), 50)
+        self.assertEqual(SyncOperation.objects.count(), 50)
+        self.assertEqual(response.json()["acknowledged"], 50)
+        operations = [self.progress(index + 51, question=key, value=False, field="revised") for index, key in enumerate(keys)]
+        with CaptureQueriesContext(connection) as queries:
+            self.assertEqual(self.send(operations).status_code, 200)
+        self.assertLessEqual(len(queries), 35)
+        self.assertTrue(all(row.bookmark and not row.revised for row in CloudProgress.objects.all()))
+
+    def test_repeated_records_in_one_batch_keep_order_and_final_tombstones(self):
+        plan_id = str(uuid4())
+        operations = [self.progress(), self.progress(2, field="revised"), self.progress(3, value=False),
+                      {"sequence": 4, "kind": "plan_save", "id": plan_id, "plan": self.plan()},
+                      {"sequence": 5, "kind": "plan_delete", "id": plan_id}]
+        self.assertEqual(self.send(operations).status_code, 200)
+        row = CloudProgress.objects.get()
+        self.assertFalse(row.bookmark); self.assertTrue(row.revised)
+        self.assertEqual(row.revision, 3)
+        plan = SavedPlan.objects.get()
+        self.assertTrue(plan.deleted); self.assertEqual(plan.payload, {}); self.assertEqual(plan.revision, 5)
+        self.assertEqual(self.send(operations).status_code, 200)
+        self.assertEqual(SyncOperation.objects.count(), 5)
+
+    def test_database_failure_rolls_back_progress_receipts_and_cursor(self):
+        from django.db import IntegrityError
+        self.send()
+        with patch.object(SyncOperation.objects, "bulk_create", side_effect=IntegrityError("test write failure")):
+            with self.assertRaises(IntegrityError):
+                self.send([self.progress()])
+        self.assertFalse(CloudProgress.objects.exists())
+        self.assertFalse(SyncOperation.objects.exists())
+        self.assertEqual(SyncAccount.objects.get().revision, 0)
+        self.assertEqual(SyncDevice.objects.get().last_sequence, 0)
 
     def test_invalid_second_operation_does_not_apply_first(self):
         response = self.send([self.progress(), self.progress(2, question="not-in-catalog")])
