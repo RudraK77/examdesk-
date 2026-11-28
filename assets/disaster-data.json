@@ -1,0 +1,837 @@
+{
+  "version": "2.0",
+  "subject": "Disaster Management",
+  "course": "CEOEC1020",
+  "academicYear": 2,
+  "uploadCount": 2,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, sem4endsem (1).pdf.",
+  "papers": [
+    {
+      "id": "disaster-s4-26ct1",
+      "name": "CT1 · 2026-03-07",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CEOEC1020",
+      "semester": 4,
+      "date": "2026-03-07",
+      "year": 2026,
+      "marks": null,
+      "sourcePages": [
+        6
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "disaster/s4-ct1-06.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 6. The maximum and individual marks columns are cut off. Both printed instructions are shown.",
+      "instructions": "The general note says “Attempt all questions”; Q1 prints “Attempt any three.”"
+    },
+    {
+      "id": "disaster-s4-26end",
+      "name": "End Semester · 2026-06-01",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CEOEC1020",
+      "semester": 4,
+      "date": "2026-06-01",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        5,
+        6
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "disaster/s4-end-05.jpg",
+        "disaster/s4-end-06.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, pages 5–6.",
+      "instructions": "Attempt any two options in each of Q1–Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "disaster-s4-26ct1-q1a",
+      "paper": "disaster-s4-26ct1",
+      "ref": "Q1(A)",
+      "marks": null,
+      "topic": "Disaster risk management",
+      "title": "Explain earthquake occurrence and types based on geological origin.",
+      "original": "Explain earthquake occurrence and types based on geological origin.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26ct1-q1a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26ct1-q1b",
+      "paper": "disaster-s4-26ct1",
+      "ref": "Q1(B)",
+      "marks": null,
+      "topic": "Disaster risk management",
+      "title": "Explain lightning and thunder and their effects.",
+      "original": "Explain lightning and thunder and their effects.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26ct1-q1b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26ct1-q1c",
+      "paper": "disaster-s4-26ct1",
+      "ref": "Q1(C)",
+      "marks": null,
+      "topic": "Disaster risk management",
+      "title": "Define disaster and compare natural and human-caused disasters using three differences and two examples each.",
+      "original": "Define disaster and compare natural and human-caused disasters using three differences and two examples each.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26ct1-q1c-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26ct1-q1d",
+      "paper": "disaster-s4-26ct1",
+      "ref": "Q1(D)",
+      "marks": null,
+      "topic": "Disaster risk management",
+      "title": "Explain conditions for cyclone formation and links to flash and coastal floods.",
+      "original": "Explain conditions for cyclone formation and links to flash and coastal floods.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26ct1-q1d-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q1a",
+      "paper": "disaster-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Classify disasters and explain disaster management.",
+      "original": "Classify disasters and explain disaster management.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q1a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q1b",
+      "paper": "disaster-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain causes, effects and mitigation for floods and cyclones.",
+      "original": "Explain causes, effects and mitigation for floods and cyclones.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q1b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q1c",
+      "paper": "disaster-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Describe types of earthquakes with sketches and relate shaking to cracks in buildings.",
+      "original": "Describe types of earthquakes with sketches and relate shaking to cracks in buildings.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q1c-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q2a",
+      "paper": "disaster-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain and evaluate the disaster management cycle.",
+      "original": "Explain and evaluate the disaster management cycle.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q2a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q2b",
+      "paper": "disaster-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain why early warning systems reduce disaster risk.",
+      "original": "Explain why early warning systems reduce disaster risk.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q2b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q2c",
+      "paper": "disaster-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Discuss government and NGO responsibilities during a major flood.",
+      "original": "Discuss government and NGO responsibilities during a major flood.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q2c-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q3a",
+      "paper": "disaster-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain the Disaster Management Act, 2005 and its importance in India.",
+      "original": "Explain the Disaster Management Act, 2005 and its importance in India.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q3a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q3b",
+      "paper": "disaster-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain roles of media, NGOs and local administration.",
+      "original": "Explain roles of media, NGOs and local administration.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q3b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q3c",
+      "paper": "disaster-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Evaluate water, shelter, sanitation and health in disaster relief.",
+      "original": "Evaluate water, shelter, sanitation and health in disaster relief.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q3c-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q4a",
+      "paper": "disaster-s4-26end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain pre-disaster and post-disaster planning in a seismic district.",
+      "original": "Explain pre-disaster and post-disaster planning in a seismic district.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q4a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q4b",
+      "paper": "disaster-s4-26end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain earthquake-resistant construction and retrofitting.",
+      "original": "Explain earthquake-resistant construction and retrofitting.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q4b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q4c",
+      "paper": "disaster-s4-26end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain causes of structural failure with reference to Kutch (2001) and Latur–Killari (1993).",
+      "original": "Explain causes of structural failure with reference to Kutch (2001) and Latur–Killari (1993).",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q4c-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q5a",
+      "paper": "disaster-s4-26end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain GIS and remote sensing applications during a flood and across disaster phases.",
+      "original": "Explain GIS and remote sensing applications during a flood and across disaster phases.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q5a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q5b",
+      "paper": "disaster-s4-26end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Explain the role and limits of drones and AI in disaster response.",
+      "original": "Explain the role and limits of drones and AI in disaster response.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q5b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "disaster-s4-26end-q5c",
+      "paper": "disaster-s4-26end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Disaster risk management",
+      "title": "Assess future technologies in disaster management.",
+      "original": "Assess future technologies in disaster management.",
+      "wordingNormalized": true,
+      "answers": [
+        "disaster-s4-26end-q5c-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "disaster-s4-26ct1-q1a-answer": {
+      "title": "Explain earthquake occurrence and types based on geological origin.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Stress builds as rock bodies move or are deformed. When friction can no longer hold a fault, the rock slips and releases energy as seismic waves. The focus is where rupture starts. The epicentre is directly above it.",
+            "Tectonic earthquakes result from fault motion. Volcanic earthquakes can accompany magma or fluid movements. Local collapse events can occur in cavities or mines. Induced seismicity can also result from human activities such as fluid injection."
+          ]
+        }
+      ],
+      "text": "Stress builds as rock bodies move or are deformed. When friction can no longer hold a fault, the rock slips and releases energy as seismic waves. The focus is where rupture starts. The epicentre is directly above it. Tectonic earthquakes result from fault motion. Volcanic earthquakes can accompany magma or fluid movements. Local collapse events can occur in cavities or mines. Induced seismicity can also result from human activities such as fluid injection.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26ct1-q1b-answer": {
+      "title": "Explain lightning and thunder and their effects.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Charge separates in a storm cloud. A strong electric field produces a sudden discharge called lightning, within a cloud or between cloud and ground. Rapid heating expands air and produces thunder.",
+            "Lightning can injure people, start fires and damage electrical systems and trees. It also contributes to atmospheric nitrogen fixation. Thunder is the sound, while the discharge is the main strike hazard."
+          ]
+        }
+      ],
+      "text": "Charge separates in a storm cloud. A strong electric field produces a sudden discharge called lightning, within a cloud or between cloud and ground. Rapid heating expands air and produces thunder. Lightning can injure people, start fires and damage electrical systems and trees. It also contributes to atmospheric nitrogen fixation. Thunder is the sound, while the discharge is the main strike hazard.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26ct1-q1c-answer": {
+      "title": "Define disaster and compare natural and human-caused disasters using three differences and two examples each.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A disaster is a serious disruption with losses beyond a community’s ability to cope using its own resources.",
+            "Origin: natural hazards include earth movement or weather. Human-caused hazards arise from accidents, failures or harmful activities. Prevention: natural events often cannot be stopped, but exposure can be reduced. Human-caused events can often be prevented with design, training and oversight. Warning: weather and geological monitoring may help for natural events; inspections, sensors and reporting help for industrial risks.",
+            "Natural examples are earthquakes and tropical cyclones. Human-caused examples are chemical leaks and industrial fires."
+          ]
+        }
+      ],
+      "text": "A disaster is a serious disruption with losses beyond a community’s ability to cope using its own resources. Origin: natural hazards include earth movement or weather. Human-caused hazards arise from accidents, failures or harmful activities. Prevention: natural events often cannot be stopped, but exposure can be reduced. Human-caused events can often be prevented with design, training and oversight. Warning: weather and geological monitoring may help for natural events; inspections, sensors and reporting help for industrial risks. Natural examples are earthquakes and tropical cyclones. Human-caused examples are chemical leaks and industrial fires.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26ct1-q1d-answer": {
+      "title": "Explain conditions for cyclone formation and links to flash and coastal floods.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Tropical cyclones develop over warm ocean water with moist air, a pre-existing disturbance, weak vertical wind shear and sufficient Coriolis force away from the equator. Rising moist air condenses and releases heat, sustaining the storm.",
+            "Intense rain can quickly flood rivers and urban areas. Wind pushes seawater onto land as storm surge, which can combine with high tide, waves and runoff."
+          ]
+        }
+      ],
+      "text": "Tropical cyclones develop over warm ocean water with moist air, a pre-existing disturbance, weak vertical wind shear and sufficient Coriolis force away from the equator. Rising moist air condenses and releases heat, sustaining the storm. Intense rain can quickly flood rivers and urban areas. Wind pushes seawater onto land as storm surge, which can combine with high tide, waves and runoff.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q1a-answer": {
+      "title": "Classify disasters and explain disaster management.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Disaster management is organised action to reduce risk, prepare, respond and recover. A hazard becomes a disaster when exposure and vulnerability produce severe losses.",
+            "Natural-hazard examples include floods, cyclones and earthquakes. Human-caused examples include a chemical leak or major transport accident. Events can cascade, as when a flood disables a chemical plant.",
+            "Reduce vulnerability before the event, protect life during it, and restore services while reducing future risk."
+          ]
+        }
+      ],
+      "text": "Disaster management is organised action to reduce risk, prepare, respond and recover. A hazard becomes a disaster when exposure and vulnerability produce severe losses. Natural-hazard examples include floods, cyclones and earthquakes. Human-caused examples include a chemical leak or major transport accident. Events can cascade, as when a flood disables a chemical plant. Reduce vulnerability before the event, protect life during it, and restore services while reducing future risk.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q1b-answer": {
+      "title": "Explain causes, effects and mitigation for floods and cyclones.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Tropical cyclones develop over warm ocean water with moist air, a pre-existing disturbance, weak vertical wind shear and sufficient Coriolis force away from the equator. Rising moist air condenses and releases heat, sustaining the storm.",
+            "Intense rain can quickly flood rivers and urban areas. Wind pushes seawater onto land as storm surge, which can combine with high tide, waves and runoff.",
+            "Flooding also results from river overflow, drainage obstruction or dam failure. Both hazards harm people, infrastructure and crops. Use drainage and land-use controls, cyclone-resilient buildings, forecast-based evacuation, shelters and coastal ecosystem protection."
+          ]
+        }
+      ],
+      "text": "Tropical cyclones develop over warm ocean water with moist air, a pre-existing disturbance, weak vertical wind shear and sufficient Coriolis force away from the equator. Rising moist air condenses and releases heat, sustaining the storm. Intense rain can quickly flood rivers and urban areas. Wind pushes seawater onto land as storm surge, which can combine with high tide, waves and runoff. Flooding also results from river overflow, drainage obstruction or dam failure. Both hazards harm people, infrastructure and crops. Use drainage and land-use controls, cyclone-resilient buildings, forecast-based evacuation, shelters and coastal ecosystem protection.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q1c-answer": {
+      "title": "Describe types of earthquakes with sketches and relate shaking to cracks in buildings.",
+      "sections": [
+        {
+          "title": "Origin and effects",
+          "paragraphs": [],
+          "bullets": [
+            "Stress builds as rock bodies move or are deformed. When friction can no longer hold a fault, the rock slips and releases energy as seismic waves. The focus is where rupture starts. The epicentre is directly above it.",
+            "Tectonic earthquakes result from fault motion. Volcanic earthquakes can accompany magma or fluid movements. Local collapse events can occur in cavities or mines. Induced seismicity can also result from human activities such as fluid injection.",
+            "Moderate shaking can crack weak walls or poorly detailed joints. Damage depends on construction, soil and shaking, as well as magnitude."
+          ],
+          "diagram": "s4-fault"
+        },
+        {
+          "title": "Fault movement",
+          "paragraphs": [],
+          "bullets": [
+            "Normal fault: the hanging wall moves down under extension. Reverse fault: it moves up under compression. Strike-slip fault: the sides move horizontally."
+          ]
+        }
+      ],
+      "text": "Stress builds as rock bodies move or are deformed. When friction can no longer hold a fault, the rock slips and releases energy as seismic waves. The focus is where rupture starts. The epicentre is directly above it. Tectonic earthquakes result from fault motion. Volcanic earthquakes can accompany magma or fluid movements. Local collapse events can occur in cavities or mines. Induced seismicity can also result from human activities such as fluid injection. Moderate shaking can crack weak walls or poorly detailed joints. Damage depends on construction, soil and shaking, as well as magnitude. Normal fault: the hanging wall moves down under extension. Reverse fault: it moves up under compression. Strike-slip fault: the sides move horizontally.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q2a-answer": {
+      "title": "Explain and evaluate the disaster management cycle.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Mitigation reduces future losses, for example through safer land use and building upgrades. Preparedness builds plans, supplies, training and warnings. Response protects life through evacuation, rescue and urgent relief. Recovery restores services and livelihoods and rebuilds with lower risk.",
+            "The phases overlap. After-action reviews and recovery data should improve the next risk assessment and preparedness plan."
+          ]
+        }
+      ],
+      "text": "Mitigation reduces future losses, for example through safer land use and building upgrades. Preparedness builds plans, supplies, training and warnings. Response protects life through evacuation, rescue and urgent relief. Recovery restores services and livelihoods and rebuilds with lower risk. The phases overlap. After-action reviews and recovery data should improve the next risk assessment and preparedness plan.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q2b-answer": {
+      "title": "Explain why early warning systems reduce disaster risk.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An effective system combines risk knowledge, hazard monitoring, clear communication and response capacity. Forecasts and sensors can trigger alerts, but warnings need to reach people in time and tell them what action to take.",
+            "Use multiple accessible channels, verify delivery, test with drills and support people who need transport or assistance. A cyclone warning can enable evacuation before roads flood."
+          ]
+        }
+      ],
+      "text": "An effective system combines risk knowledge, hazard monitoring, clear communication and response capacity. Forecasts and sensors can trigger alerts, but warnings need to reach people in time and tell them what action to take. Use multiple accessible channels, verify delivery, test with drills and support people who need transport or assistance. A cyclone warning can enable evacuation before roads flood.",
+      "externalReferences": [
+        {
+          "title": "WMO · Early Warnings for All action plan",
+          "url": "https://wmo.int/resources/wmo-bulletin/wmo-bulletin-vol-72-1-2023/overview-of-early-warnings-all-executive-action-plan-2023-2027"
+        },
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        }
+      ]
+    },
+    "disaster-s4-26end-q2c-answer": {
+      "title": "Discuss government and NGO responsibilities during a major flood.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Government coordinates incident command, public alerts, evacuation, search and rescue, relief centres and infrastructure restoration. It can assign resources and maintain an official picture of the event.",
+            "NGOs can support outreach, supplies, volunteers, protection, and local needs assessment. Agree on roles, refer gaps through a common coordination point, share verified information and avoid duplicate distributions."
+          ]
+        }
+      ],
+      "text": "Government coordinates incident command, public alerts, evacuation, search and rescue, relief centres and infrastructure restoration. It can assign resources and maintain an official picture of the event. NGOs can support outreach, supplies, volunteers, protection, and local needs assessment. Agree on roles, refer gaps through a common coordination point, share verified information and avoid duplicate distributions.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q3a-answer": {
+      "title": "Explain the Disaster Management Act, 2005 and its importance in India.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The Act gives India a statutory framework for preparing for and managing disasters. It provides for authorities and coordination at national, state and district levels, and a statutory framework for plans and response capacity.",
+            "The NDMA sets policy and guidelines. State and district bodies plan and coordinate implementation within their areas. The Act also provides for the National Disaster Response Force.",
+            "Its importance is to assign responsibilities and support preparedness, mitigation, response and recovery across departments."
+          ]
+        }
+      ],
+      "text": "The Act gives India a statutory framework for preparing for and managing disasters. It provides for authorities and coordination at national, state and district levels, and a statutory framework for plans and response capacity. The NDMA sets policy and guidelines. State and district bodies plan and coordinate implementation within their areas. The Act also provides for the National Disaster Response Force. Its importance is to assign responsibilities and support preparedness, mitigation, response and recovery across departments.",
+      "externalReferences": [
+        {
+          "title": "India Code · Disaster Management Act, 2005",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/18558?view_type=browse"
+        },
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        }
+      ]
+    },
+    "disaster-s4-26end-q3b-answer": {
+      "title": "Explain roles of media, NGOs and local administration.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Media relay verified warnings, explain safe actions and correct rumours. NGOs can reach vulnerable groups and organise volunteers, supplies and long-term support. Local administration manages evacuation, shelters, relief lists and service restoration.",
+            "A common briefing and verified updates help the three groups coordinate. Protect the privacy and dignity of affected people."
+          ]
+        }
+      ],
+      "text": "Media relay verified warnings, explain safe actions and correct rumours. NGOs can reach vulnerable groups and organise volunteers, supplies and long-term support. Local administration manages evacuation, shelters, relief lists and service restoration. A common briefing and verified updates help the three groups coordinate. Protect the privacy and dignity of affected people.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q3c-answer": {
+      "title": "Evaluate water, shelter, sanitation and health in disaster relief.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Provide safe drinking water and monitor its quality and distribution. Locate shelters on safe ground, with ventilation, accessibility, privacy and protection.",
+            "Provide functioning toilets, handwashing and controlled waste disposal to reduce disease. Provide first aid, referral, continuity of medicines, disease surveillance and psychosocial support.",
+            "Check gaps by location and population group and act on feedback."
+          ]
+        }
+      ],
+      "text": "Provide safe drinking water and monitor its quality and distribution. Locate shelters on safe ground, with ventilation, accessibility, privacy and protection. Provide functioning toilets, handwashing and controlled waste disposal to reduce disease. Provide first aid, referral, continuity of medicines, disease surveillance and psychosocial support. Check gaps by location and population group and act on feedback.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q4a-answer": {
+      "title": "Explain pre-disaster and post-disaster planning in a seismic district.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Before an earthquake, map exposure, identify vulnerable buildings, assign duties, plan evacuation or assembly, conduct drills and protect vital facilities. Retrofit priority structures and prepare relief resources.",
+            "After shaking, activate emergency coordination, assess damage, search and rescue, inspect buildings, restore lifelines and arrange shelter. Plan reconstruction with better design and community participation."
+          ]
+        }
+      ],
+      "text": "Before an earthquake, map exposure, identify vulnerable buildings, assign duties, plan evacuation or assembly, conduct drills and protect vital facilities. Retrofit priority structures and prepare relief resources. After shaking, activate emergency coordination, assess damage, search and rescue, inspect buildings, restore lifelines and arrange shelter. Plan reconstruction with better design and community participation.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q4b-answer": {
+      "title": "Explain earthquake-resistant construction and retrofitting.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Use a regular configuration and continuous load path. Ductile reinforcement, properly confined joints, shear walls or bracing, and well-connected masonry bands help resist lateral loads. Secure nonstructural components.",
+            "For existing buildings, engineers may add bracing or walls, jacket weak columns, anchor walls to floors and address weak storeys or foundations. Choose the retrofit after surveying the building, soil and expected loads."
+          ]
+        }
+      ],
+      "text": "Use a regular configuration and continuous load path. Ductile reinforcement, properly confined joints, shear walls or bracing, and well-connected masonry bands help resist lateral loads. Secure nonstructural components. For existing buildings, engineers may add bracing or walls, jacket weak columns, anchor walls to floors and address weak storeys or foundations. Choose the retrofit after surveying the building, soil and expected loads.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q4c-answer": {
+      "title": "Explain causes of structural failure with reference to Kutch (2001) and Latur–Killari (1993).",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The 2001 Kutch earthquake showed severe damage in vulnerable masonry and some reinforced-concrete buildings. Weak detailing, soft storeys and poor load paths can amplify failure. Local soil conditions may increase shaking or trigger liquefaction.",
+            "In the Latur–Killari region, many vulnerable stone masonry homes had weak mortar, poor connections and heavy roofs. Walls could separate and collapse under lateral motion.",
+            "Both events illustrate the need for reliable wall and roof connections, ductile detailing, good workmanship and site-aware design."
+          ]
+        }
+      ],
+      "text": "The 2001 Kutch earthquake showed severe damage in vulnerable masonry and some reinforced-concrete buildings. Weak detailing, soft storeys and poor load paths can amplify failure. Local soil conditions may increase shaking or trigger liquefaction. In the Latur–Killari region, many vulnerable stone masonry homes had weak mortar, poor connections and heavy roofs. Walls could separate and collapse under lateral motion. Both events illustrate the need for reliable wall and roof connections, ductile detailing, good workmanship and site-aware design.",
+      "externalReferences": [
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        },
+        {
+          "title": "USGS · The science of earthquakes",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+        }
+      ]
+    },
+    "disaster-s4-26end-q5a-answer": {
+      "title": "Explain GIS and remote sensing applications during a flood and across disaster phases.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Remote sensing collects information without contact, for example satellite or aerial images. GIS stores and combines location layers such as rivers, roads, shelters and population.",
+            "Map flood extent from images and overlay settlements and roads to prioritise rescue. Repeat imaging to track change and assess damage. Before events, combine elevation and historical flooding for planning. Validate maps with local reports and ground observations."
+          ]
+        }
+      ],
+      "text": "Remote sensing collects information without contact, for example satellite or aerial images. GIS stores and combines location layers such as rivers, roads, shelters and population. Map flood extent from images and overlay settlements and roads to prioritise rescue. Repeat imaging to track change and assess damage. Before events, combine elevation and historical flooding for planning. Validate maps with local reports and ground observations.",
+      "externalReferences": [
+        {
+          "title": "UN-SPIDER · Space-based information for disasters",
+          "url": "https://un-spider.org/"
+        },
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        }
+      ]
+    },
+    "disaster-s4-26end-q5b-answer": {
+      "title": "Explain the role and limits of drones and AI in disaster response.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Drones can collect high-resolution images of damaged roads or structures and help map inaccessible areas. AI can triage imagery, highlight likely flood extent or damage and help prioritise review.",
+            "Responders must validate outputs. Weather, battery life, airspace restrictions, blocked views, model bias and privacy all matter. Use humans to confirm high-stakes decisions."
+          ]
+        }
+      ],
+      "text": "Drones can collect high-resolution images of damaged roads or structures and help map inaccessible areas. AI can triage imagery, highlight likely flood extent or damage and help prioritise review. Responders must validate outputs. Weather, battery life, airspace restrictions, blocked views, model bias and privacy all matter. Use humans to confirm high-stakes decisions.",
+      "externalReferences": [
+        {
+          "title": "UN-SPIDER · Space-based information for disasters",
+          "url": "https://un-spider.org/"
+        },
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        }
+      ]
+    },
+    "disaster-s4-26end-q5c-answer": {
+      "title": "Assess future technologies in disaster management.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Satellite revisit and radar can improve situational awareness. Sensor networks and weather models can improve warnings. AI-assisted analysis and drones can speed damage mapping. Resilient communication networks and interoperable maps can improve coordination.",
+            "Evaluate each by lead time, accuracy, coverage, cost and reliability during outages. Keep fallback procedures and human oversight."
+          ]
+        }
+      ],
+      "text": "Satellite revisit and radar can improve situational awareness. Sensor networks and weather models can improve warnings. AI-assisted analysis and drones can speed damage mapping. Resilient communication networks and interoperable maps can improve coordination. Evaluate each by lead time, accuracy, coverage, cost and reliability during outages. Keep fallback procedures and human oversight.",
+      "externalReferences": [
+        {
+          "title": "UN-SPIDER · Space-based information for disasters",
+          "url": "https://un-spider.org/"
+        },
+        {
+          "title": "NDMA · National Disaster Alert Portal",
+          "url": "https://sachet.ndma.gov.in/"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "s4-fault": {
+      "caption": "Normal, reverse and strike-slip motion shown with paired arrows",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 162\" role=\"img\" aria-label=\"Normal, reverse and strike-slip motion shown with paired arrows\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<path d=\"M25 46h160v70H25z M95 46l48 70 M245 46h160v70H245z M315 46l48 70 M465 46h160v70H465z M545 46v70\"/>\n<g stroke=\"#287ba0\" stroke-width=\"3\"><path d=\"M70 96V62m-5 6 5-6 5 6M145 63v32m-5-6 5 6 5-6M289 62v34m-5-6 5 6 5-6M367 96V62m-5 6 5-6 5 6M481 71h49m-7-5 7 5-7 5M611 92h-49m7-5-7 5 7 5\"/></g>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"15\" text-anchor=\"middle\"><text x=\"105\" y=\"144\">Normal (section)</text><text x=\"325\" y=\"144\">Reverse (section)</text><text x=\"545\" y=\"144\">Strike-slip (plan)</text></g></g></svg>"
+    }
+  }
+}

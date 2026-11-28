@@ -1,0 +1,935 @@
+{
+  "version": "2.0",
+  "subject": "Advanced Computer Vision (Honours)",
+  "course": "CSHNC0020",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "acv-s6-ct1",
+      "name": "Class Test I · 2026-03-12",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSHNC0020",
+      "semester": 6,
+      "date": "2026-03-12",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        1
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "acv/s6-adobe-01.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 1.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "acv-s6-ct2",
+      "name": "Class Test II · 2026-04-17",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSHNC0020",
+      "semester": 6,
+      "date": "2026-04-17",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        13
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "acv/s6-adobe-13.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 13. The heading mentions March but the exact date field reads April.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "acv-s6-end",
+      "name": "End Semester · 2026-06-06",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSHNC0020",
+      "semester": 6,
+      "date": "2026-06-06",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        15
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "acv/s6-adobe-15.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 15.",
+      "instructions": "Attempt any two each from Q1, Q2 and Q3. Attempt all in Q4 and Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "acv-s6-ct1-q1",
+      "paper": "acv-s6-ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Vision foundations",
+      "title": "Explain computer vision, its issues and challenges, with a suitable example.",
+      "original": "Explain computer vision, its issues and challenges, with a suitable example.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q1-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-ct1-q2",
+      "paper": "acv-s6-ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Human vision",
+      "title": "Explain the human visual system, eye structure and colour vision.",
+      "original": "Explain the human visual system, eye structure and colour vision.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q2-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct1-q2"
+    },
+    {
+      "id": "acv-s6-ct1-q3",
+      "paper": "acv-s6-ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Image formation",
+      "title": "Explain the geometric camera model and weak perspective.",
+      "original": "Explain the geometric camera model and weak perspective.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q3-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-ct1-q4",
+      "paper": "acv-s6-ct1",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Segmentation",
+      "title": "Explain image segmentation, why it is needed and its types.",
+      "original": "Explain image segmentation, why it is needed and its types.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q4-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-ct1-q5",
+      "paper": "acv-s6-ct1",
+      "ref": "Q5",
+      "marks": 5,
+      "topic": "Features",
+      "title": "Discuss feature extraction methods in image segmentation.",
+      "original": "Discuss feature extraction methods in image segmentation.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q5-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct1-q5"
+    },
+    {
+      "id": "acv-s6-ct2-q1",
+      "paper": "acv-s6-ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Neural networks",
+      "title": "Explain how a neural-network model works and describe the loss function.",
+      "original": "Explain how a neural-network model works and describe the loss function.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct2-q1-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-ct2-q2",
+      "paper": "acv-s6-ct2",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Object detection",
+      "title": "Explain region selection and demonstrate a traditional object-detection pipeline.",
+      "original": "Explain region selection and demonstrate a traditional object-detection pipeline.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct2-q2-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-ct2-q3",
+      "paper": "acv-s6-ct2",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Features",
+      "title": "Explain SIFT feature extraction and discuss challenges in image recognition.",
+      "original": "Explain SIFT feature extraction and discuss challenges in image recognition.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct2-q3-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct2-q3"
+    },
+    {
+      "id": "acv-s6-ct2-q4",
+      "paper": "acv-s6-ct2",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Features",
+      "title": "Explain HOG feature extraction in detail and list its challenges.",
+      "original": "Explain HOG feature extraction in detail and list its challenges.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct2-q4-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q1a",
+      "paper": "acv-s6-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Human vision",
+      "title": "Explain human eye structure and colour vision.",
+      "original": "Explain human eye structure and colour vision.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q2-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct1-q2"
+    },
+    {
+      "id": "acv-s6-end-q1b",
+      "paper": "acv-s6-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Image formation",
+      "title": "Explain photometric image formation and the BRDF.",
+      "original": "Explain photometric image formation and the BRDF.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q1b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q1c",
+      "paper": "acv-s6-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Digital images",
+      "title": "Explain quantization of sampled values fₛ(jΔx,kΔy) after digitization.",
+      "original": "Explain quantization of sampled values fₛ(jΔx,kΔy) after digitization.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q1c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q2a",
+      "paper": "acv-s6-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Features",
+      "title": "Explain feature extraction methods used for image segmentation.",
+      "original": "Explain feature extraction methods used for image segmentation.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct1-q5-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct1-q5"
+    },
+    {
+      "id": "acv-s6-end-q2b",
+      "paper": "acv-s6-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Segmentation",
+      "title": "Explain edge detection and approaches to edges and contours.",
+      "original": "Explain edge detection and approaches to edges and contours.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q2b-answer"
+      ],
+      "page": 15,
+      "note": "The scan prints “edges and counters”; the image-analysis term is interpreted as contours.",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q2c",
+      "paper": "acv-s6-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Multiple views",
+      "title": "Explain geometric relationships between multiple images of the same 3D scene.",
+      "original": "Explain geometric relationships between multiple images of the same 3D scene.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q2c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q3a",
+      "paper": "acv-s6-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Object detection",
+      "title": "Explain traditional object detection using a sliding window for region selection.",
+      "original": "Explain traditional object detection using a sliding window for region selection.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q3a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q3b",
+      "paper": "acv-s6-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Features",
+      "title": "Explain the SIFT workflow and problems it can face in image recognition.",
+      "original": "Explain the SIFT workflow and problems it can face in image recognition.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-ct2-q3-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "family": "acv-s6-ct2-q3"
+    },
+    {
+      "id": "acv-s6-end-q3c",
+      "paper": "acv-s6-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Features",
+      "title": "Explain texture features and problems in using them.",
+      "original": "Explain texture features and problems in using them.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q3c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q4a",
+      "paper": "acv-s6-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Neural networks",
+      "title": "Explain neural networks, deep learning and their layers.",
+      "original": "Explain neural networks, deep learning and their layers.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q4a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q4b",
+      "paper": "acv-s6-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Object detection",
+      "title": "Compare image classification and object detection and explain single-label and multi-label classification.",
+      "original": "Compare image classification and object detection and explain single-label and multi-label classification.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q4b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q5a",
+      "paper": "acv-s6-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Transformers",
+      "title": "Explain the Vision Transformer (ViT) model in detail.",
+      "original": "Explain the Vision Transformer (ViT) model in detail.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q5a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "acv-s6-end-q5b",
+      "paper": "acv-s6-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Neural networks",
+      "title": "Explain a fully connected neural network with a worked example.",
+      "original": "Explain a fully connected neural network with a worked example.",
+      "wordingNormalized": true,
+      "answers": [
+        "acv-s6-end-q5b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "acv-s6-ct1-q1-answer": {
+      "title": "Explain computer vision, its issues and challenges, with a suitable example.",
+      "text": "Computer vision extracts information from images or video, for example identifying an object, estimating its position or measuring depth. One workflow captures images, extracts suitable features, makes a prediction and checks the result. A roadside camera detects cars and counts those crossing a line. Poor light and shadows change appearance. Motion blur, low resolution and partial occlusion hide detail. Cars also vary in size and viewing angle. Test on several viewpoints and times of day to check whether the system generalizes.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Computer vision extracts information from images or video, for example identifying an object, estimating its position or measuring depth. One workflow captures images, extracts suitable features, makes a prediction and checks the result."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and challenges",
+          "paragraphs": [
+            "A roadside camera detects cars and counts those crossing a line. Poor light and shadows change appearance. Motion blur, low resolution and partial occlusion hide detail. Cars also vary in size and viewing angle. Test on several viewpoints and times of day to check whether the system generalizes."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct1-q2-answer": {
+      "title": "Explain the human visual system, eye structure and colour vision.",
+      "text": "Main path from light entering the eye to visual processing. Rods are highly sensitive and mainly support low-light vision with little colour. S, M and L cones respond most strongly to different wavelength ranges. The relative responses support colour discrimination. Cones are concentrated near the fovea, where vision is sharp. Visual circuits also compare cone responses in opponent channels, such as red–green and blue–yellow.",
+      "sections": [
+        {
+          "title": "Light and signal path",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "acv-s6-ct1-q2-diagram-1"
+        },
+        {
+          "title": "Colour and low light",
+          "paragraphs": [],
+          "bullets": [
+            "Rods are highly sensitive and mainly support low-light vision with little colour.",
+            "S, M and L cones respond most strongly to different wavelength ranges. The relative responses support colour discrimination.",
+            "Cones are concentrated near the fovea, where vision is sharp. Visual circuits also compare cone responses in opponent channels, such as red–green and blue–yellow."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct1-q3-answer": {
+      "title": "Explain the geometric camera model and weak perspective.",
+      "text": "First transform a 3D world point into camera coordinates (Xc,Yc,Zc) using rotation and translation. In a pinhole model, u=fx·Xc/Zc+cx and v=fy·Yc/Zc+cy. The focal scales and principal point are camera intrinsics. Depth in the denominator makes farther objects appear smaller. When the object’s depth variation is small relative to its mean distance Z̄, replace every Zc by Z̄. This gives scaled orthographic projection with constant scale f/Z̄ for equal focal scales. A distant car is a suitable approximation. A close object extending far in depth needs full perspective.",
+      "sections": [
+        {
+          "title": "Perspective model",
+          "paragraphs": [
+            "First transform a 3D world point into camera coordinates (Xc,Yc,Zc) using rotation and translation. In a pinhole model, u=fx·Xc/Zc+cx and v=fy·Yc/Zc+cy. The focal scales and principal point are camera intrinsics. Depth in the denominator makes farther objects appear smaller."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Weak perspective",
+          "paragraphs": [
+            "When the object’s depth variation is small relative to its mean distance Z̄, replace every Zc by Z̄. This gives scaled orthographic projection with constant scale f/Z̄ for equal focal scales. A distant car is a suitable approximation. A close object extending far in depth needs full perspective."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "OpenCV · Camera geometry and calibration",
+          "url": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html"
+        }
+      ]
+    },
+    "acv-s6-ct1-q4-answer": {
+      "title": "Explain image segmentation, why it is needed and its types.",
+      "text": "Segmentation divides an image into meaningful pixel groups. It lets a system measure objects or focus later processing on selected areas. For example, a medical scan can isolate an organ before calculating area. Thresholding separates pixels by intensity or colour value. Edge-based approaches find boundaries and connect them into regions. Region-based approaches grow similar neighbours or split and merge regions. Clustering groups pixels by features, such as colour and position. Semantic segmentation assigns a class to each pixel. Instance segmentation also separates individual objects of the same class.",
+      "sections": [
+        {
+          "title": "Meaning and use",
+          "paragraphs": [
+            "Segmentation divides an image into meaningful pixel groups. It lets a system measure objects or focus later processing on selected areas. For example, a medical scan can isolate an organ before calculating area."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Types",
+          "paragraphs": [],
+          "bullets": [
+            "Thresholding separates pixels by intensity or colour value.",
+            "Edge-based approaches find boundaries and connect them into regions.",
+            "Region-based approaches grow similar neighbours or split and merge regions.",
+            "Clustering groups pixels by features, such as colour and position.",
+            "Semantic segmentation assigns a class to each pixel. Instance segmentation also separates individual objects of the same class."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct1-q5-answer": {
+      "title": "Discuss feature extraction methods in image segmentation.",
+      "text": "Intensity and colour features separate regions with different brightness or colour distributions. Texture descriptors such as local binary patterns or co-occurrence statistics separate regions with similar colour but different patterns. Gradients and edges locate abrupt changes and can guide boundary detection. Position and shape features preserve locality or distinguish likely object regions. Learned CNN features combine local appearance with wider context and can feed a segmentation decoder. To segment road from grass, colour alone may fail in shadow. Combining colour with texture and local edges can separate the regions more reliably.",
+      "sections": [
+        {
+          "title": "Features used for segmentation",
+          "paragraphs": [],
+          "bullets": [
+            "Intensity and colour features separate regions with different brightness or colour distributions.",
+            "Texture descriptors such as local binary patterns or co-occurrence statistics separate regions with similar colour but different patterns.",
+            "Gradients and edges locate abrupt changes and can guide boundary detection.",
+            "Position and shape features preserve locality or distinguish likely object regions.",
+            "Learned CNN features combine local appearance with wider context and can feed a segmentation decoder."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "To segment road from grass, colour alone may fail in shadow. Combining colour with texture and local edges can separate the regions more reliably."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct2-q1-answer": {
+      "title": "Explain how a neural-network model works and describe the loss function.",
+      "text": "A neuron computes a weighted sum plus bias and applies an activation. A forward pass moves input through layers to a prediction. A loss compares the prediction with the target. Backpropagation computes gradients, and an optimizer updates weights to reduce loss on training examples. For regression, mean squared error averages squared prediction errors. For classification with softmax, cross-entropy for the true class is −ln(p_true). Probability 0.8 for the correct class gives loss about 0.223, while 0.2 gives about 1.609. Measure validation loss on separate data to detect overfitting and tune the model.",
+      "sections": [
+        {
+          "title": "Model and training",
+          "paragraphs": [
+            "A neuron computes a weighted sum plus bias and applies an activation. A forward pass moves input through layers to a prediction. A loss compares the prediction with the target. Backpropagation computes gradients, and an optimizer updates weights to reduce loss on training examples."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Loss examples",
+          "paragraphs": [],
+          "bullets": [
+            "For regression, mean squared error averages squared prediction errors.",
+            "For classification with softmax, cross-entropy for the true class is −ln(p_true). Probability 0.8 for the correct class gives loss about 0.223, while 0.2 gives about 1.609.",
+            "Measure validation loss on separate data to detect overfitting and tune the model."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct2-q2-answer": {
+      "title": "Explain region selection and demonstrate a traditional object-detection pipeline.",
+      "text": "Traditional region-based object detection. Region choice limits computation and supplies candidate location and size. Sliding windows scan locations and scales systematically but create many boxes. Region proposals can use colour, texture and boundaries to reduce candidates. Non-maximum suppression keeps a strong box and discards weaker boxes with excessive overlap.",
+      "sections": [
+        {
+          "title": "Pipeline",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "acv-s6-ct2-q2-diagram-1"
+        },
+        {
+          "title": "Why select regions?",
+          "paragraphs": [
+            "Region choice limits computation and supplies candidate location and size. Sliding windows scan locations and scales systematically but create many boxes. Region proposals can use colour, texture and boundaries to reduce candidates. Non-maximum suppression keeps a strong box and discards weaker boxes with excessive overlap."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-ct2-q3-answer": {
+      "title": "Explain SIFT feature extraction and discuss challenges in image recognition.",
+      "text": "Build a Gaussian scale space. Find local extrema in the Difference of Gaussians across position and scale. Refine keypoints and discard low-contrast or unstable edge responses. Assign a consistent local orientation using gradients. Describe nearby gradients in 4×4 spatial cells with 8 orientation bins per cell, giving 128 values. Normalize the descriptor. Compare descriptors between images and reject ambiguous matches, for example with a nearest-to-second-nearest distance ratio. Scale and rotation robustness help correspondence. Low texture, repeated patterns, blur, severe viewpoint change and computational cost can make matching difficult.",
+      "sections": [
+        {
+          "title": "SIFT workflow",
+          "paragraphs": [],
+          "bullets": [
+            "Build a Gaussian scale space. Find local extrema in the Difference of Gaussians across position and scale.",
+            "Refine keypoints and discard low-contrast or unstable edge responses.",
+            "Assign a consistent local orientation using gradients.",
+            "Describe nearby gradients in 4×4 spatial cells with 8 orientation bins per cell, giving 128 values. Normalize the descriptor."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Matching and limits",
+          "paragraphs": [
+            "Compare descriptors between images and reject ambiguous matches, for example with a nearest-to-second-nearest distance ratio. Scale and rotation robustness help correspondence. Low texture, repeated patterns, blur, severe viewpoint change and computational cost can make matching difficult."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "David Lowe · SIFT keypoint detector",
+          "url": "https://www.cs.ubc.ca/~lowe/keypoints/"
+        }
+      ]
+    },
+    "acv-s6-ct2-q4-answer": {
+      "title": "Explain HOG feature extraction in detail and list its challenges.",
+      "text": "Compute horizontal and vertical image gradients to obtain magnitude and orientation. Divide the region into cells and let each pixel vote into orientation bins, weighted by gradient magnitude. Group neighbouring cells into blocks and normalize their combined histograms. Concatenate normalized blocks into a descriptor and classify, for example using a linear SVM for pedestrian detection. HOG captures outlines and some local contrast changes. Large pose, rotation, scale changes and occlusion can reduce accuracy. Multi-scale scanning is computationally costly. Cell and block sizes affect how much detail is preserved.",
+      "sections": [
+        {
+          "title": "HOG procedure",
+          "paragraphs": [],
+          "bullets": [
+            "Compute horizontal and vertical image gradients to obtain magnitude and orientation.",
+            "Divide the region into cells and let each pixel vote into orientation bins, weighted by gradient magnitude.",
+            "Group neighbouring cells into blocks and normalize their combined histograms.",
+            "Concatenate normalized blocks into a descriptor and classify, for example using a linear SVM for pedestrian detection."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Challenges",
+          "paragraphs": [
+            "HOG captures outlines and some local contrast changes. Large pose, rotation, scale changes and occlusion can reduce accuracy. Multi-scale scanning is computationally costly. Cell and block sizes affect how much detail is preserved."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Dalal and Triggs · HOG for human detection",
+          "url": "https://sites.cc.gatech.edu/computing/classes/AY2016/cs4476_fall/proj5/papers/dalal_triggs_cvpr_2005.pdf"
+        }
+      ]
+    },
+    "acv-s6-end-q1b-answer": {
+      "title": "Explain photometric image formation and the BRDF.",
+      "text": "Pixel brightness depends on incident lighting, surface orientation, material reflectance, viewpoint, exposure and sensor response. A geometric projection gives the pixel location. Photometry explains the intensity it records. The bidirectional reflectance distribution function fᵣ(ωᵢ,ωₒ) relates reflected radiance in direction ωₒ to incident irradiance from direction ωᵢ. In the reflection integral, incident radiance is weighted by fᵣ and cosθᵢ over the visible hemisphere, with θᵢ measured from the surface normal. A Lambertian diffuse surface uses fᵣ=ρ/π, independent of viewing direction. A glossy material reflects more strongly around the mirror direction, so changing the viewpoint moves highlights.",
+      "sections": [
+        {
+          "title": "Photometric formation",
+          "paragraphs": [
+            "Pixel brightness depends on incident lighting, surface orientation, material reflectance, viewpoint, exposure and sensor response. A geometric projection gives the pixel location. Photometry explains the intensity it records."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "BRDF",
+          "paragraphs": [
+            "The bidirectional reflectance distribution function fᵣ(ωᵢ,ωₒ) relates reflected radiance in direction ωₒ to incident irradiance from direction ωᵢ. In the reflection integral, incident radiance is weighted by fᵣ and cosθᵢ over the visible hemisphere, with θᵢ measured from the surface normal."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A Lambertian diffuse surface uses fᵣ=ρ/π, independent of viewing direction. A glossy material reflects more strongly around the mirror direction, so changing the viewpoint moves highlights."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q1c-answer": {
+      "title": "Explain quantization of sampled values fₛ(jΔx,kΔy) after digitization.",
+      "text": "Sampling evaluates the continuous image at coordinates x=jΔx and y=kΔy for integer grid indices j and k. The sampled measurement fₛ(jΔx,kΔy) may still be continuous-valued. Quantize it to store I[j,k]=Q(fₛ(jΔx,kΔy)). With n bits there are 2ⁿ levels. For uniform nearest-level rounding on [0,1] with 8 bits, level index q=round(255·fₛ). A sample of 0.40 gives q=102. Reconstruction is q/255. Inside the non-clipped range, error is at most half a step. Fewer levels can cause visible banding.",
+      "sections": [
+        {
+          "title": "Sampling and quantization",
+          "paragraphs": [
+            "Sampling evaluates the continuous image at coordinates x=jΔx and y=kΔy for integer grid indices j and k. The sampled measurement fₛ(jΔx,kΔy) may still be continuous-valued. Quantize it to store I[j,k]=Q(fₛ(jΔx,kΔy))."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and error",
+          "paragraphs": [
+            "With n bits there are 2ⁿ levels. For uniform nearest-level rounding on [0,1] with 8 bits, level index q=round(255·fₛ). A sample of 0.40 gives q=102. Reconstruction is q/255. Inside the non-clipped range, error is at most half a step. Fewer levels can cause visible banding."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q2b-answer": {
+      "title": "Explain edge detection and approaches to edges and contours.",
+      "text": "An edge is a sharp local change. A contour is a connected curve representing a region boundary. Thresholded edges can be used to form contours through linking, or contours can be traced directly along a binary region. Sobel estimates horizontal and vertical first derivatives using small kernels. Compute gradient magnitude and threshold it. It is simple but can leave thick edges. Canny smooths with a Gaussian, estimates gradients, applies non-maximum suppression for thin edges, and uses two thresholds with hysteresis to link weak edges to strong ones. Threshold a bright coin, trace the connected foreground boundary and compute its perimeter. For an edge image, filling small gaps and linking adjacent pixels can help produce a closed contour.",
+      "sections": [
+        {
+          "title": "Edges and contours",
+          "paragraphs": [
+            "An edge is a sharp local change. A contour is a connected curve representing a region boundary. Thresholded edges can be used to form contours through linking, or contours can be traced directly along a binary region."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Two edge detectors",
+          "paragraphs": [],
+          "bullets": [
+            "Sobel estimates horizontal and vertical first derivatives using small kernels. Compute gradient magnitude and threshold it. It is simple but can leave thick edges.",
+            "Canny smooths with a Gaussian, estimates gradients, applies non-maximum suppression for thin edges, and uses two thresholds with hysteresis to link weak edges to strong ones."
+          ]
+        },
+        {
+          "title": "Contour example",
+          "paragraphs": [
+            "Threshold a bright coin, trace the connected foreground boundary and compute its perimeter. For an edge image, filling small gaps and linking adjacent pixels can help produce a closed contour."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q2c-answer": {
+      "title": "Explain geometric relationships between multiple images of the same 3D scene.",
+      "text": "A 3D point and the two camera centres define an epipolar plane. Its intersection with the second image is an epipolar line, so the match for x should lie on l′=Fx. The fundamental matrix satisfies x′ᵀFx=0. If intrinsics are known, normalized coordinates use the essential matrix E=[t]×R. Estimate geometry from reliable matches, rectify views to simplify correspondence, and triangulate points using calibrated camera poses. A homography can map a planar surface between views. An arbitrary 3D scene generally has depth changes, so one planar homography cannot align every point.",
+      "sections": [
+        {
+          "title": "Epipolar relationship",
+          "paragraphs": [
+            "A 3D point and the two camera centres define an epipolar plane. Its intersection with the second image is an epipolar line, so the match for x should lie on l′=Fx. The fundamental matrix satisfies x′ᵀFx=0. If intrinsics are known, normalized coordinates use the essential matrix E=[t]×R."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Uses",
+          "paragraphs": [
+            "Estimate geometry from reliable matches, rectify views to simplify correspondence, and triangulate points using calibrated camera poses. A homography can map a planar surface between views. An arbitrary 3D scene generally has depth changes, so one planar homography cannot align every point."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q3a-answer": {
+      "title": "Explain traditional object detection using a sliding window for region selection.",
+      "text": "Build an image pyramid or vary the window size to search for different object scales. Move each window on a grid. A small stride improves coverage but adds computation. Extract a descriptor such as HOG and score each window with a trained classifier. Apply a score threshold, map boxes back to original coordinates and suppress duplicate overlapping windows. A pedestrian detector scores rectangular windows at each pyramid level. Adjacent detections may cover the same person, so non-maximum suppression retains a high-scoring representative window.",
+      "sections": [
+        {
+          "title": "Steps",
+          "paragraphs": [],
+          "bullets": [
+            "Build an image pyramid or vary the window size to search for different object scales.",
+            "Move each window on a grid. A small stride improves coverage but adds computation.",
+            "Extract a descriptor such as HOG and score each window with a trained classifier.",
+            "Apply a score threshold, map boxes back to original coordinates and suppress duplicate overlapping windows."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A pedestrian detector scores rectangular windows at each pyramid level. Adjacent detections may cover the same person, so non-maximum suppression retains a high-scoring representative window."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q3c-answer": {
+      "title": "Explain texture features and problems in using them.",
+      "text": "A gray-level co-occurrence matrix counts intensity pairs at a chosen offset. Extract contrast, homogeneity or energy from its normalized values. Local binary patterns compare neighbours with the centre and describe local patterns using a histogram. Gabor responses capture oriented structures at different scales and frequencies. Texture changes with rotation, scale, lighting, blur and viewing angle. Small regions may give unstable statistics. Smooth parts of different objects can look alike. A defect detector can compare fabric texture at several orientations and scales to reduce sensitivity to alignment.",
+      "sections": [
+        {
+          "title": "Texture descriptors",
+          "paragraphs": [],
+          "bullets": [
+            "A gray-level co-occurrence matrix counts intensity pairs at a chosen offset. Extract contrast, homogeneity or energy from its normalized values.",
+            "Local binary patterns compare neighbours with the centre and describe local patterns using a histogram.",
+            "Gabor responses capture oriented structures at different scales and frequencies."
+          ]
+        },
+        {
+          "title": "Problems and example",
+          "paragraphs": [
+            "Texture changes with rotation, scale, lighting, blur and viewing angle. Small regions may give unstable statistics. Smooth parts of different objects can look alike. A defect detector can compare fabric texture at several orientations and scales to reduce sensitivity to alignment."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q4a-answer": {
+      "title": "Explain neural networks, deep learning and their layers.",
+      "text": "Input layer receives features or pixels. Hidden layers transform values using weights, biases and activations. In images, convolution layers can detect local features and pooling or strides reduce resolution. Later hidden layers can combine early responses into more complex patterns. Output layer supplies task outputs, such as class scores with softmax or a continuous value for regression. Deep learning uses multiple learned representation layers. Train with a forward pass, loss, backpropagation and optimizer updates. For an image classifier, early features can be edges and later features can represent object parts.",
+      "sections": [
+        {
+          "title": "Layers",
+          "paragraphs": [],
+          "bullets": [
+            "Input layer receives features or pixels.",
+            "Hidden layers transform values using weights, biases and activations. In images, convolution layers can detect local features and pooling or strides reduce resolution.",
+            "Later hidden layers can combine early responses into more complex patterns.",
+            "Output layer supplies task outputs, such as class scores with softmax or a continuous value for regression."
+          ]
+        },
+        {
+          "title": "Learning",
+          "paragraphs": [
+            "Deep learning uses multiple learned representation layers. Train with a forward pass, loss, backpropagation and optimizer updates. For an image classifier, early features can be edges and later features can represent object parts."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q4b-answer": {
+      "title": "Compare image classification and object detection and explain single-label and multi-label classification.",
+      "text": "Single-label classification One class for the whole image, often softmax Cat or dog Multi-label classification Several independent class presences, often sigmoid per class Image contains cat and dog Object detection Class and confidence for each located region, often with a bounding box Two dog boxes and one person box Classification asks what labels are present. Detection adds where and how many. For detection, overlap between a predicted box and ground-truth box is measured by intersection over union. Average precision can summarize detection quality at chosen overlap thresholds.",
+      "sections": [
+        {
+          "title": "Tasks and outputs",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Task",
+              "Output",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Single-label classification",
+                "One class for the whole image, often softmax",
+                "Cat or dog"
+              ],
+              [
+                "Multi-label classification",
+                "Several independent class presences, often sigmoid per class",
+                "Image contains cat and dog"
+              ],
+              [
+                "Object detection",
+                "Class and confidence for each located region, often with a bounding box",
+                "Two dog boxes and one person box"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Evaluation",
+          "paragraphs": [
+            "Classification asks what labels are present. Detection adds where and how many. For detection, overlap between a predicted box and ground-truth box is measured by intersection over union. Average precision can summarize detection quality at chosen overlap thresholds."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "acv-s6-end-q5a-answer": {
+      "title": "Explain the Vision Transformer (ViT) model in detail.",
+      "text": "Standard ViT image-classification workflow. A 224×224 image with 16×16 patches has 14×14=196 patch tokens, plus the class token in the original design. Encoder blocks use self-attention, MLPs, residual connections and normalization. Attention learns relationships across patches. Full attention cost grows quadratically with the number of tokens. Pretraining and augmentation can improve performance when labelled data are limited.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "acv-s6-end-q5a-diagram-1"
+        },
+        {
+          "title": "How it works",
+          "paragraphs": [
+            "A 224×224 image with 16×16 patches has 14×14=196 patch tokens, plus the class token in the original design. Encoder blocks use self-attention, MLPs, residual connections and normalization. Attention learns relationships across patches. Full attention cost grows quadratically with the number of tokens. Pretraining and augmentation can improve performance when labelled data are limited."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Dosovitskiy et al. · Vision Transformer",
+          "url": "https://arxiv.org/abs/2010.11929"
+        }
+      ]
+    },
+    "acv-s6-end-q5b-answer": {
+      "title": "Explain a fully connected neural network with a worked example.",
+      "text": "Every neuron in a dense layer can receive values from every neuron in the preceding layer. The layer computes z=Wx+b and applies an activation. A fully connected network stacks such layers. Input x=(2,1). Two hidden ReLU units use h₁=max(0,1·2+2·1−1)=3 and h₂=max(0,−1·2+1·1)=0. An output logit 2h₁−h₂=6 gives sigmoid(6)≈0.9975 for a binary prediction. Backpropagation adjusts weights based on the output loss. A dense layer with n inputs and m outputs has nm weights plus m biases. Flattening large images into one dense input can be costly and discards the explicit local spatial structure.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "Every neuron in a dense layer can receive values from every neuron in the preceding layer. The layer computes z=Wx+b and applies an activation. A fully connected network stacks such layers."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Input x=(2,1). Two hidden ReLU units use h₁=max(0,1·2+2·1−1)=3 and h₂=max(0,−1·2+1·1)=0. An output logit 2h₁−h₂=6 gives sigmoid(6)≈0.9975 for a binary prediction. Backpropagation adjusts weights based on the output loss."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Practical point",
+          "paragraphs": [
+            "A dense layer with n inputs and m outputs has nm weights plus m biases. Flattening large images into one dense input can be costly and discards the explicit local spatial structure."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "acv-s6-ct1-q2-diagram-1": {
+      "caption": "Main path from light entering the eye to visual processing.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 330\" role=\"img\" aria-label=\"Main path from light entering the eye to visual processing.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Cornea begins focusing incoming light</text><path d=\"M197.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Iris controls pupil opening</text><path d=\"M197.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Lens focuses image on retina</text><path d=\"M197.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Rods and cones convert light into signals</text><path d=\"M197.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Retinal circuits and optic nerve relay signals</text><path d=\"M197.0 266v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"283\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Visual areas of brain process the scene</text></g></svg>"
+    },
+    "acv-s6-ct2-q2-diagram-1": {
+      "caption": "Traditional region-based object detection.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 362 274\" role=\"img\" aria-label=\"Traditional region-based object detection.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"358\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"181.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Scan windows or generate candidate regions</text><path d=\"M181.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"358\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"181.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Extract features such as HOG</text><path d=\"M181.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"358\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"181.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Classify and score each candidate</text><path d=\"M181.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"358\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"181.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Filter weak detections</text><path d=\"M181.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"358\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"181.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Suppress overlapping duplicates</text></g></svg>"
+    },
+    "acv-s6-end-q5a-diagram-1": {
+      "caption": "Standard ViT image-classification workflow.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 274\" role=\"img\" aria-label=\"Standard ViT image-classification workflow.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Split image into fixed-size patches</text><path d=\"M189.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Flatten and linearly embed each patch</text><path d=\"M189.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Add position vectors and a class token</text><path d=\"M189.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Process tokens through a Transformer encoder</text><path d=\"M189.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Map final class token to class scores</text></g></svg>"
+    }
+  }
+}

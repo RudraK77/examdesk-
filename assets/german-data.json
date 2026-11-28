@@ -1,0 +1,3006 @@
+{
+  "version": "2.0",
+  "subject": "Foreign Language (German)",
+  "course": "ETOEC0010",
+  "academicYear": 2,
+  "papers": [
+    {
+      "id": "german-2024-10-16",
+      "name": "CT1 · 2024-10-16",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "year": 2024,
+      "date": "2024-10-16",
+      "marks": 15,
+      "files": [
+        "german/2024-10-16-1.jpg"
+      ],
+      "instructions": "Choose one part in each of Q1, Q2 and Q3. Complete Q4(a–b) or Q5(a–b).",
+      "note": "3rd sem.pdf, page 12.",
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "id": "german-2024-10-23",
+      "name": "CT2 · 2024-10-23",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "year": 2024,
+      "date": "2024-10-23",
+      "marks": 15,
+      "files": [
+        "german/2024-10-23-1.jpg"
+      ],
+      "instructions": "Choose one part in each of Q1, Q2 and Q3. Complete Q4(a–b) or translate any four sentences in Q5.",
+      "note": "3rd sem.pdf, page 13.",
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "id": "german-2024-12-05",
+      "name": "End Semester · 2024-12-05",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2024,
+      "date": "2024-12-05",
+      "marks": 60,
+      "files": [
+        "german/2024-12-05-1.jpg",
+        "german/2024-12-05-2.jpg",
+        "german/2024-12-05-3.jpg",
+        "german/2024-12-05-4.jpg"
+      ],
+      "instructions": "All questions are compulsory. In Q3(B), write any ten entries. Write the essay in 20–25 lines.",
+      "note": "3rd sem.pdf, pages 14–17.",
+      "sourcePages": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "german-s4-25ct1",
+      "name": "CT1 · 2025-02-20",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "ETOEC1020",
+      "semester": 4,
+      "date": "2025-02-20",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        7
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "german/s4-mix-07.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 7.",
+      "instructions": "Choose one in Q1 and Q3. Answer both in Q2. Complete Q4 or Q5."
+    },
+    {
+      "id": "german-s4-25ct2",
+      "name": "CT2 · 2025-04-05",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "printedCourse": "ETOEC1020",
+      "semester": 4,
+      "date": "2025-04-05",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        8
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "german/s4-mix-08.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 8.",
+      "instructions": "Choose one in Q1 and Q3. Answer both in Q2. Complete Q4 or Q5."
+    },
+    {
+      "id": "german-s4-25end",
+      "name": "End Semester · 2025-05-23",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "ETOEC1020",
+      "semester": 4,
+      "date": "2025-05-23",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        19,
+        20
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "german/s4-mix-19.jpg",
+        "german/s4-mix-20.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, pages 19–20.",
+      "instructions": "Follow the printed choices in each section."
+    },
+    {
+      "id": "german-s4-26end",
+      "name": "End Semester · 2026-06-01",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "ETOEC1020",
+      "semester": 4,
+      "date": "2026-06-01",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        1,
+        2
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "german/s4-end-01.jpg",
+        "german/s4-end-02.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, pages 1–2.",
+      "instructions": "All questions are compulsory. Write complete sentences where requested."
+    }
+  ],
+  "questions": [
+    {
+      "id": "german-2024-10-16-q1a",
+      "paper": "german-2024-10-16",
+      "ref": "Q1(a)",
+      "marks": 4,
+      "title": "Write vierhundertfünfundachtzig in figures.",
+      "original": "Write vierhundertfünfundachtzig in figures.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-10-16-q1a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q1a"
+    },
+    {
+      "id": "german-2024-10-16-q1b",
+      "paper": "german-2024-10-16",
+      "ref": "Q1(b)",
+      "marks": 4,
+      "title": "Write dreitausenddreihundertsiebzehn in figures.",
+      "original": "Write dreitausenddreihundertsiebzehn in figures.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-10-16-q1b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q1b"
+    },
+    {
+      "id": "german-2024-10-16-q2a",
+      "paper": "german-2024-10-16",
+      "ref": "Q2(a)",
+      "marks": 4,
+      "title": "Write 2013 in German words.",
+      "original": "Write 2013 in German words.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-10-16-q2a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q2a"
+    },
+    {
+      "id": "german-2024-10-16-q2b",
+      "paper": "german-2024-10-16",
+      "ref": "Q2(b)",
+      "marks": 4,
+      "title": "Write 2918 in German words.",
+      "original": "Write 2918 in German words.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-10-16-q2b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q2b"
+    },
+    {
+      "id": "german-2024-10-16-q3a",
+      "paper": "german-2024-10-16",
+      "ref": "Q3(a)",
+      "marks": 3,
+      "title": "Write dark blue, white and brown in German.",
+      "original": "Write dark blue, white and brown in German.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-16-q3a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q3a"
+    },
+    {
+      "id": "german-2024-10-16-q3b",
+      "paper": "german-2024-10-16",
+      "ref": "Q3(b)",
+      "marks": 3,
+      "title": "Write red, pink and rainbow in German. Include the article for rainbow.",
+      "original": "Write red, pink and rainbow in German. Include the article for rainbow.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-16-q3b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q3b"
+    },
+    {
+      "id": "german-2024-10-16-q4a",
+      "paper": "german-2024-10-16",
+      "ref": "Q4(a)",
+      "marks": 2,
+      "title": "Complete the sentences about Priya using lernen and hören.",
+      "original": "Complete the sentences about Priya using lernen and hören.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-16-q4a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q4a"
+    },
+    {
+      "id": "german-2024-10-16-q4b",
+      "paper": "german-2024-10-16",
+      "ref": "Q4(b)",
+      "marks": 2,
+      "title": "Complete the sentences about Johan using trinken and fahren.",
+      "original": "Complete the sentences about Johan using trinken and fahren.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-16-q4b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q4b"
+    },
+    {
+      "id": "german-2024-10-16-q5a",
+      "paper": "german-2024-10-16",
+      "ref": "Q5(a)",
+      "marks": 2,
+      "title": "Translate any four of the five greetings and expressions.",
+      "original": "Translate any four of the five greetings and expressions.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-16-q5a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q5a"
+    },
+    {
+      "id": "german-2024-10-16-q5b",
+      "paper": "german-2024-10-16",
+      "ref": "Q5(b)",
+      "marks": 2,
+      "title": "Give any four of January, March, June, October and December with their articles.",
+      "original": "Give any four of January, March, June, October and December with their articles.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-16-q5b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-16-q5b"
+    },
+    {
+      "id": "german-2024-10-23-q1a",
+      "paper": "german-2024-10-23",
+      "ref": "Q1(a)",
+      "marks": 4,
+      "title": "Complete Irina’s sentences using wohnen and sein.",
+      "original": "Complete Irina’s sentences using wohnen and sein.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-23-q1a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q1a"
+    },
+    {
+      "id": "german-2024-10-23-q1b",
+      "paper": "german-2024-10-23",
+      "ref": "Q1(b)",
+      "marks": 4,
+      "title": "Complete Sachin’s sentences using kochen and trinken.",
+      "original": "Complete Sachin’s sentences using kochen and trinken.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-23-q1b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q1b"
+    },
+    {
+      "id": "german-2024-10-23-q2a",
+      "paper": "german-2024-10-23",
+      "ref": "Q2(a)",
+      "marks": 4,
+      "title": "Give the German words for bottle, bag, table, eraser and notebook.",
+      "original": "Give the German words for bottle, bag, table, eraser and notebook.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-23-q2a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q2a"
+    },
+    {
+      "id": "german-2024-10-23-q2b",
+      "paper": "german-2024-10-23",
+      "ref": "Q2(b)",
+      "marks": 4,
+      "title": "Give the German words for door, window, pen, pencil and book.",
+      "original": "Give the German words for door, window, pen, pencil and book.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-10-23-q2b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q2b"
+    },
+    {
+      "id": "german-2024-10-23-q3a",
+      "paper": "german-2024-10-23",
+      "ref": "Q3(a)",
+      "marks": 3,
+      "title": "Select the correct verb forms for Priyanka Chopra’s residence and age.",
+      "original": "Select the correct verb forms for Priyanka Chopra’s residence and age.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-23-q3a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q3a"
+    },
+    {
+      "id": "german-2024-10-23-q3b",
+      "paper": "german-2024-10-23",
+      "ref": "Q3(b)",
+      "marks": 3,
+      "title": "Select the correct forms of kommen and lernen with wir.",
+      "original": "Select the correct forms of kommen and lernen with wir.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-23-q3b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q3b"
+    },
+    {
+      "id": "german-2024-10-23-q4a",
+      "paper": "german-2024-10-23",
+      "ref": "Q4(a)",
+      "marks": 2,
+      "title": "Complete the sentences about Prachi and Jakob using arbeiten and finden.",
+      "original": "Complete the sentences about Prachi and Jakob using arbeiten and finden.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-10-23-q4a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q4a"
+    },
+    {
+      "id": "german-2024-10-23-q4b",
+      "paper": "german-2024-10-23",
+      "ref": "Q4(b)",
+      "marks": 2,
+      "title": "Choose the correct forms of mein with Schwester and Vater.",
+      "original": "Choose the correct forms of mein with Schwester and Vater.",
+      "topic": "Possessives",
+      "answers": [
+        "german-2024-10-23-q4b-answer"
+      ],
+      "page": 13,
+      "note": "The scan’s final phrase on the second sentence is faint. The model uses the standard location phrase “in Berlin”.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q4b"
+    },
+    {
+      "id": "german-2024-10-23-q5",
+      "paper": "german-2024-10-23",
+      "ref": "Q5",
+      "marks": 4,
+      "title": "Translate at least four sentences introducing Ritu Sharma.",
+      "original": "Translate at least four sentences introducing Ritu Sharma.",
+      "topic": "Introductions and translation",
+      "answers": [
+        "german-2024-10-23-q5-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-10-23-q5"
+    },
+    {
+      "id": "german-2024-12-05-q115",
+      "paper": "german-2024-12-05",
+      "ref": "Q1(1–5)",
+      "marks": 5,
+      "title": "Choose the answers for 314, 44, 7804, 704 and the day before yesterday.",
+      "original": "Choose the answers for 314, 44, 7804, 704 and the day before yesterday.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-12-05-q115-answer"
+      ],
+      "page": 14,
+      "note": "One mark per item is inferred from ten items for ten marks.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q115"
+    },
+    {
+      "id": "german-2024-12-05-q1610",
+      "paper": "german-2024-12-05",
+      "ref": "Q1(6–10)",
+      "marks": 5,
+      "title": "Choose the answers for yesterday, living in Delhi, speaking German, the subject of lesen, and “weekday”.",
+      "original": "Choose the answers for yesterday, living in Delhi, speaking German, the subject of lesen, and “weekday”.",
+      "topic": "Everyday vocabulary",
+      "answers": [
+        "german-2024-12-05-q1610-answer"
+      ],
+      "page": 15,
+      "note": "One mark per item is inferred. The letter labels for Q1(6) appear to contain a duplicate, so use the word Donnerstag.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q1610"
+    },
+    {
+      "id": "german-2024-12-05-q2",
+      "paper": "german-2024-12-05",
+      "ref": "Q2",
+      "marks": 10,
+      "title": "Choose the correct verb or possessive and rewrite all ten sentences.",
+      "original": "Choose the correct verb or possessive and rewrite all ten sentences.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-12-05-q2-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q2"
+    },
+    {
+      "id": "german-2024-12-05-q3a",
+      "paper": "german-2024-12-05",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Conjugate können, müssen and möchten in the five sentences.",
+      "original": "Conjugate können, müssen and möchten in the five sentences.",
+      "topic": "Present tense",
+      "answers": [
+        "german-2024-12-05-q3a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q3a"
+    },
+    {
+      "id": "german-2024-12-05-q3b",
+      "paper": "german-2024-12-05",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Give any ten of the German months, colours and official times shown.",
+      "original": "Give any ten of the German months, colours and official times shown.",
+      "topic": "Numbers and time",
+      "answers": [
+        "german-2024-12-05-q3b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q3b"
+    },
+    {
+      "id": "german-2024-12-05-q4",
+      "paper": "german-2024-12-05",
+      "ref": "Q4",
+      "marks": 10,
+      "title": "Complete the five verb forms and five possessive forms. Rewrite the complete sentences.",
+      "original": "Complete the five verb forms and five possessive forms. Rewrite the complete sentences.",
+      "topic": "Possessives",
+      "answers": [
+        "german-2024-12-05-q4-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q4"
+    },
+    {
+      "id": "german-2024-12-05-q5a",
+      "paper": "german-2024-12-05",
+      "ref": "Q5(A)",
+      "marks": 5,
+      "title": "Translate the five questions and statements about days of the week.",
+      "original": "Translate the five questions and statements about days of the week.",
+      "topic": "Introductions and translation",
+      "answers": [
+        "german-2024-12-05-q5a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q5a"
+    },
+    {
+      "id": "german-2024-12-05-q5b",
+      "paper": "german-2024-12-05",
+      "ref": "Q5(B)",
+      "marks": 5,
+      "title": "Answer five personal questions in full German sentences using the cues.",
+      "original": "Answer five personal questions in full German sentences using the cues.",
+      "topic": "Introductions and translation",
+      "answers": [
+        "german-2024-12-05-q5b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q5b"
+    },
+    {
+      "id": "german-2024-12-05-q6",
+      "paper": "german-2024-12-05",
+      "ref": "Q6",
+      "marks": 10,
+      "title": "Write a 20–25 line essay about yourself and your family. Give names, ages, occupations and relationships.",
+      "original": "Write a 20–25 line essay about yourself and your family. Give names, ages, occupations and relationships.",
+      "topic": "Introductions and translation",
+      "answers": [
+        "german-2024-12-05-q6-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "german-2024-12-05-q6"
+    },
+    {
+      "id": "german-s4-25ct1-q1a",
+      "paper": "german-s4-25ct1",
+      "ref": "Q1(A)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Complete the sentence about going to Pune at six.",
+      "original": "Complete the sentence about going to Pune at six.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q1a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q1b",
+      "paper": "german-s4-25ct1",
+      "ref": "Q1(B)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Complete the question about which day you are coming.",
+      "original": "Complete the question about which day you are coming.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q1b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q2a",
+      "paper": "german-s4-25ct1",
+      "ref": "Q2(A)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Write 8:15 p.m. as informal German time.",
+      "original": "Write 8:15 p.m. as informal German time.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q2a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q2b",
+      "paper": "german-s4-25ct1",
+      "ref": "Q2(B)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Write 4:50 p.m. as informal German time.",
+      "original": "Write 4:50 p.m. as informal German time.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q2b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q3a",
+      "paper": "german-s4-25ct1",
+      "ref": "Q3(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Arrange müssen / jeden Tag / wir / lernen.",
+      "original": "Arrange müssen / jeden Tag / wir / lernen.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q3a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q3b",
+      "paper": "german-s4-25ct1",
+      "ref": "Q3(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Arrange dürfen / ich / singen / ?.",
+      "original": "Arrange dürfen / ich / singen / ?.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q3b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q4a",
+      "paper": "german-s4-25ct1",
+      "ref": "Q4(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Complete the questions and answers about Markus using the simple past.",
+      "original": "Complete the questions and answers about Markus using the simple past.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q4a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q4b",
+      "paper": "german-s4-25ct1",
+      "ref": "Q4(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Complete the exchange about the weather.",
+      "original": "Complete the exchange about the weather.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q4b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q5a",
+      "paper": "german-s4-25ct1",
+      "ref": "Q5(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Complete the exchange about the museum and being at home.",
+      "original": "Complete the exchange about the museum and being at home.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q5a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct1-q5b",
+      "paper": "german-s4-25ct1",
+      "ref": "Q5(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Complete the exchange about yesterday in the park.",
+      "original": "Complete the exchange about yesterday in the park.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct1-q5b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q1a",
+      "paper": "german-s4-25ct2",
+      "ref": "Q1(A)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Choose the correct form of möchten.",
+      "original": "Choose the correct form of möchten.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q1a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q1b",
+      "paper": "german-s4-25ct2",
+      "ref": "Q1(B)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Choose the correct form of können.",
+      "original": "Choose the correct form of können.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q1b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q2a",
+      "paper": "german-s4-25ct2",
+      "ref": "Q2(A)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Express a birthday on 8 March.",
+      "original": "Express a birthday on 8 March.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q2a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q2b",
+      "paper": "german-s4-25ct2",
+      "ref": "Q2(B)",
+      "marks": 2,
+      "topic": "German grammar and writing",
+      "title": "Express a birthday on 13 July.",
+      "original": "Express a birthday on 13 July.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q2b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q3a",
+      "paper": "german-s4-25ct2",
+      "ref": "Q3(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Give today’s date as 9 June.",
+      "original": "Give today’s date as 9 June.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q3a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q3b",
+      "paper": "german-s4-25ct2",
+      "ref": "Q3(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Give today’s date as 12 February.",
+      "original": "Give today’s date as 12 February.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q3b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q4a",
+      "paper": "german-s4-25ct2",
+      "ref": "Q4(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Use indefinite articles with Brille, Buch and Autos.",
+      "original": "Use indefinite articles with Brille, Buch and Autos.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q4a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q4b",
+      "paper": "german-s4-25ct2",
+      "ref": "Q4(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Use indefinite articles with Tasche, Heft and Bücher.",
+      "original": "Use indefinite articles with Tasche, Heft and Bücher.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q4b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q5a",
+      "paper": "german-s4-25ct2",
+      "ref": "Q5(A)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Negate Kursbuch, Flasche and Autos.",
+      "original": "Negate Kursbuch, Flasche and Autos.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q5a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25ct2-q5b",
+      "paper": "german-s4-25ct2",
+      "ref": "Q5(B)",
+      "marks": 3,
+      "topic": "German grammar and writing",
+      "title": "Negate Kind, Tafel and Tisch.",
+      "original": "Negate Kind, Tafel and Tisch.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25ct2-q5b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q1136",
+      "paper": "german-s4-25end",
+      "ref": "Q1(1,3–6)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Decide true or false for the clearly supported “daily routine” statements.",
+      "original": "Decide true or false for the clearly supported “daily routine” statements.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q1136-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q12",
+      "paper": "german-s4-25end",
+      "ref": "Q1(2)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Ich trinke Kaffee jeden Tag. Richtig oder falsch?",
+      "original": "Ich trinke Kaffee jeden Tag. Richtig oder falsch?",
+      "wordingNormalized": true,
+      "answers": [],
+      "page": 19,
+      "note": "",
+      "pending": "The passage says the speaker makes coffee every day. It does not explicitly say that the speaker drinks it. The intended key needs confirmation."
+    },
+    {
+      "id": "german-s4-25end-q2",
+      "paper": "german-s4-25end",
+      "ref": "Q2",
+      "marks": 6,
+      "topic": "German grammar and writing",
+      "title": "Choose six correct possessives or verb forms and rewrite the sentences.",
+      "original": "Choose six correct possessives or verb forms and rewrite the sentences.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q2-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q3a",
+      "paper": "german-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 12,
+      "topic": "German grammar and writing",
+      "title": "Choose two profiles and complete the present tense and possessives.",
+      "original": "Choose two profiles and complete the present tense and possessives.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q3a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q3b",
+      "paper": "german-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "German grammar and writing",
+      "title": "Complete six of the separable-verb sentences.",
+      "original": "Complete six of the separable-verb sentences.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q3b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q4",
+      "paper": "german-s4-25end",
+      "ref": "Q4",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Complete the nine sentences using the simple past of sein and haben.",
+      "original": "Complete the nine sentences using the simple past of sein and haben.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q4-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q5a",
+      "paper": "german-s4-25end",
+      "ref": "Q5(A)",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Correct Irina’s party invitation.",
+      "original": "Correct Irina’s party invitation.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q5a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-25end-q5b",
+      "paper": "german-s4-25end",
+      "ref": "Q5(B)",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Give the opposites of the ten German words.",
+      "original": "Give the opposites of the ten German words.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-25end-q5b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q119",
+      "paper": "german-s4-26end",
+      "ref": "Q1(1–9)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Answer the first nine reading questions about Anna in full sentences.",
+      "original": "Answer the first nine reading questions about Anna in full sentences.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q119-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q110",
+      "paper": "german-s4-26end",
+      "ref": "Q1(10)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Hat sie Musik gehört oder Sport gemacht?",
+      "original": "Hat sie Musik gehört oder Sport gemacht?",
+      "wordingNormalized": true,
+      "answers": [],
+      "page": 1,
+      "note": "",
+      "pending": "The passage says Anna sometimes listens to music. It does not specify that she listened to music or did sport on the particular evening."
+    },
+    {
+      "id": "german-s4-26end-q216",
+      "paper": "german-s4-26end",
+      "ref": "Q2(1–6)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Complete the first six Perfekt sentences.",
+      "original": "Complete the first six Perfekt sentences.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q216-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q2712151720",
+      "paper": "german-s4-26end",
+      "ref": "Q2(7–12,15,17–20)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Complete the separable verbs, unambiguous possessives, place question and participles.",
+      "original": "Complete the separable verbs, unambiguous possessives, place question and participles.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q2712151720-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q2131416",
+      "paper": "german-s4-26end",
+      "ref": "Q2(13,14,16)",
+      "marks": null,
+      "topic": "German grammar and writing",
+      "title": "Complete the two possessives without a stated owner and the open W-question.",
+      "original": "13. Ich finde ___ Hund sehr freundlich. 14. Das ist Neha. Sie ist ___ Schwester. 16. ___ stehst du auf?",
+      "wordingNormalized": false,
+      "answers": [],
+      "page": 2,
+      "note": "",
+      "pending": "Q2(13) and Q2(14) do not identify whose dog or sister is meant. Q2(16) gives no reply or cue to distinguish questions such as Wann or Warum. Please confirm the intended answers."
+    },
+    {
+      "id": "german-s4-26end-q3a",
+      "paper": "german-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Correct the passage “Meine Hobbys”.",
+      "original": "Correct the passage “Meine Hobbys”.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q3a-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q4",
+      "paper": "german-s4-26end",
+      "ref": "Q4",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Write 20–25 sentences on “Meine Wohnung”.",
+      "original": "Write 20–25 sentences on “Meine Wohnung”.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q4-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "german-s4-26end-q5",
+      "paper": "german-s4-26end",
+      "ref": "Q5",
+      "marks": 10,
+      "topic": "German grammar and writing",
+      "title": "Translate the ten sentences from English into German.",
+      "original": "Translate the ten sentences from English into German.",
+      "wordingNormalized": true,
+      "answers": [
+        "german-s4-26end-q5-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "german-2024-10-16-q1a-answer": {
+      "title": "Write vierhundertfünfundachtzig in figures.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [
+            "vierhundertfünfundachtzig → 485."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Answer vierhundertfünfundachtzig → 485.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q1b-answer": {
+      "title": "Write dreitausenddreihundertsiebzehn in figures.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [
+            "dreitausenddreihundertsiebzehn → 3,317."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Answer dreitausenddreihundertsiebzehn → 3,317.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q2a-answer": {
+      "title": "Write 2013 in German words.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "2013 → zweitausenddreizehn.",
+            "Write the number as one word."
+          ]
+        }
+      ],
+      "text": "Answer 2013 → zweitausenddreizehn. Write the number as one word.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q2b-answer": {
+      "title": "Write 2918 in German words.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "2918 → zweitausendneunhundertachtzehn.",
+            "Write the number as one word."
+          ]
+        }
+      ],
+      "text": "Answer 2918 → zweitausendneunhundertachtzehn. Write the number as one word.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q3a-answer": {
+      "title": "Write dark blue, white and brown in German.",
+      "sections": [
+        {
+          "title": "Colours",
+          "paragraphs": [],
+          "bullets": [
+            "dark blue → dunkelblau",
+            "white → weiß",
+            "brown → braun"
+          ]
+        }
+      ],
+      "text": "Colours dark blue → dunkelblau white → weiß brown → braun",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q3b-answer": {
+      "title": "Write red, pink and rainbow in German. Include the article for rainbow.",
+      "sections": [
+        {
+          "title": "Vocabulary",
+          "paragraphs": [],
+          "bullets": [
+            "red → rot",
+            "pink → rosa",
+            "rainbow → der Regenbogen"
+          ]
+        }
+      ],
+      "text": "Vocabulary red → rot pink → rosa rainbow → der Regenbogen",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q4a-answer": {
+      "title": "Complete the sentences about Priya using lernen and hören.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Priya. Sie lernt Deutsch. Sie hört Musik.",
+            "Use -t with sie when it means “she”."
+          ]
+        }
+      ],
+      "text": "Full sentences Das ist Priya. Sie lernt Deutsch. Sie hört Musik. Use -t with sie when it means “she”.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q4b-answer": {
+      "title": "Complete the sentences about Johan using trinken and fahren.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Johan. Er trinkt Tee. Er fährt nach Pune.",
+            "The stem vowel changes from a to ä in er fährt."
+          ]
+        }
+      ],
+      "text": "Full sentences Das ist Johan. Er trinkt Tee. Er fährt nach Pune. The stem vowel changes from a to ä in er fährt.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q5a-answer": {
+      "title": "Translate any four of the five greetings and expressions.",
+      "sections": [
+        {
+          "title": "Model translations",
+          "paragraphs": [],
+          "bullets": [
+            "Good morning → Guten Morgen!",
+            "Good night → Gute Nacht!",
+            "Thank you very much → Vielen Dank!",
+            "Excuse me → Entschuldigen Sie bitte.",
+            "Happy birthday → Alles Gute zum Geburtstag!"
+          ]
+        }
+      ],
+      "text": "Model translations Good morning → Guten Morgen! Good night → Gute Nacht! Thank you very much → Vielen Dank! Excuse me → Entschuldigen Sie bitte. Happy birthday → Alles Gute zum Geburtstag!",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-16-q5b-answer": {
+      "title": "Give any four of January, March, June, October and December with their articles.",
+      "sections": [
+        {
+          "title": "Months",
+          "paragraphs": [],
+          "bullets": [
+            "der Januar",
+            "der März",
+            "der Juni",
+            "der Oktober",
+            "der Dezember"
+          ]
+        }
+      ],
+      "text": "Months der Januar der März der Juni der Oktober der Dezember",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q1a-answer": {
+      "title": "Complete Irina’s sentences using wohnen and sein.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Irina. Sie wohnt in Berlin. Sie ist 25 Jahre alt.",
+            "The third-person singular of sein is ist."
+          ]
+        }
+      ],
+      "text": "Full sentences Das ist Irina. Sie wohnt in Berlin. Sie ist 25 Jahre alt. The third-person singular of sein is ist.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q1b-answer": {
+      "title": "Complete Sachin’s sentences using kochen and trinken.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Ich bin Sachin. Ich koche Nudeln. Ich trinke Cola.",
+            "With ich, the regular present-tense ending is -e."
+          ]
+        }
+      ],
+      "text": "Full sentences Ich bin Sachin. Ich koche Nudeln. Ich trinke Cola. With ich, the regular present-tense ending is -e.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q2a-answer": {
+      "title": "Give the German words for bottle, bag, table, eraser and notebook.",
+      "sections": [
+        {
+          "title": "Vocabulary",
+          "paragraphs": [],
+          "bullets": [
+            "die Flasche",
+            "die Tasche",
+            "der Tisch",
+            "der Radiergummi",
+            "das Heft"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Vocabulary die Flasche die Tasche der Tisch der Radiergummi das Heft",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q2b-answer": {
+      "title": "Give the German words for door, window, pen, pencil and book.",
+      "sections": [
+        {
+          "title": "Vocabulary",
+          "paragraphs": [],
+          "bullets": [
+            "die Tür",
+            "das Fenster",
+            "der Kugelschreiber",
+            "der Bleistift",
+            "das Buch"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Vocabulary die Tür das Fenster der Kugelschreiber der Bleistift das Buch",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q3a-answer": {
+      "title": "Select the correct verb forms for Priyanka Chopra’s residence and age.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Priyanka Chopra. Sie wohnt in Kalifornien. Sie ist 42 Jahre alt."
+          ]
+        }
+      ],
+      "text": "Full sentences Das ist Priyanka Chopra. Sie wohnt in Kalifornien. Sie ist 42 Jahre alt.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q3b-answer": {
+      "title": "Select the correct forms of kommen and lernen with wir.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Wir kommen aus Japan. Wir lernen Englisch."
+          ]
+        }
+      ],
+      "text": "Full sentences Wir kommen aus Japan. Wir lernen Englisch.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q4a-answer": {
+      "title": "Complete the sentences about Prachi and Jakob using arbeiten and finden.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Ich bin Prachi. Ich arbeite jeden Tag.",
+            "Das ist Jakob. Er findet eine Brille."
+          ]
+        }
+      ],
+      "text": "Full sentences Ich bin Prachi. Ich arbeite jeden Tag. Das ist Jakob. Er findet eine Brille.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q4b-answer": {
+      "title": "Choose the correct forms of mein with Schwester and Vater.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Meine Schwester ist 28 Jahre alt.",
+            "Mein Vater ist Pilot in Berlin.",
+            "Meine agrees with the feminine noun Schwester. Mein agrees with the masculine noun Vater."
+          ]
+        }
+      ],
+      "text": "Full sentences Meine Schwester ist 28 Jahre alt. Mein Vater ist Pilot in Berlin. Meine agrees with the feminine noun Schwester. Mein agrees with the masculine noun Vater.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-10-23-q5-answer": {
+      "title": "Translate at least four sentences introducing Ritu Sharma.",
+      "sections": [
+        {
+          "title": "Model translations",
+          "paragraphs": [],
+          "bullets": [
+            "Ich bin Ritu Sharma.",
+            "Ich komme aus Indien.",
+            "Ich wohne in Pune.",
+            "Ich bin Studentin.",
+            "Ich bin 21 Jahre alt.",
+            "Ich spreche Deutsch, Englisch und ein bisschen Hindi."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Model translations Ich bin Ritu Sharma. Ich komme aus Indien. Ich wohne in Pune. Ich bin Studentin. Ich bin 21 Jahre alt. Ich spreche Deutsch, Englisch und ein bisschen Hindi.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q115-answer": {
+      "title": "Choose the answers for 314, 44, 7804, 704 and the day before yesterday.",
+      "sections": [
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [
+            "A — dreihundertvierzehn.",
+            "B — vierundvierzig.",
+            "C — 7804 (siebentausendachthundertvier).",
+            "B — 704 (siebenhundertvier).",
+            "B — Mittwoch, because today is Freitag."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Answers A — dreihundertvierzehn. B — vierundvierzig. C — 7804 (siebentausendachthundertvier). B — 704 (siebenhundertvier). B — Mittwoch, because today is Freitag.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q1610-answer": {
+      "title": "Choose the answers for yesterday, living in Delhi, speaking German, the subject of lesen, and “weekday”.",
+      "sections": [
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [
+            "6. Donnerstag — yesterday relative to Friday.",
+            "7. Ich wohne in Delhi.",
+            "8. Ich spreche Deutsch.",
+            "9. Wir lesen jeden Tag Bücher.",
+            "10. der Wochentag — the singular word for “weekday”."
+          ]
+        }
+      ],
+      "text": "Answers 6. Donnerstag — yesterday relative to Friday. 7. Ich wohne in Delhi. 8. Ich spreche Deutsch. 9. Wir lesen jeden Tag Bücher. 10. der Wochentag — the singular word for “weekday”.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q2-answer": {
+      "title": "Choose the correct verb or possessive and rewrite all ten sentences.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Ich kann Deutsch sprechen.",
+            "Mein Name ist Sameera Khanna.",
+            "Wo arbeitest du?",
+            "Wir trinken jeden Tag Kaffee.",
+            "Mein Onkel spielt gern Volleyball.",
+            "Wir spielen gern Tennis.",
+            "Er isst Pizza.",
+            "Sie trinkt gern Kaffee.",
+            "Meine Hobbys sind Schwimmen und Kochen.",
+            "Wir sprechen Englisch und Deutsch."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Useful check",
+          "paragraphs": [
+            "In sentence 10, Sie sprechen is also grammatical if Sie means “they” or formal “you”. With no other context, Wir is a valid model choice."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Full sentences Ich kann Deutsch sprechen. Mein Name ist Sameera Khanna. Wo arbeitest du? Wir trinken jeden Tag Kaffee. Mein Onkel spielt gern Volleyball. Wir spielen gern Tennis. Er isst Pizza. Sie trinkt gern Kaffee. Meine Hobbys sind Schwimmen und Kochen. Wir sprechen Englisch und Deutsch. Useful check In sentence 10, Sie sprechen is also grammatical if Sie means “they” or formal “you”. With no other context, Wir is a valid model choice.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q3a-answer": {
+      "title": "Conjugate können, müssen and möchten in the five sentences.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Er kann nicht gut singen.",
+            "Das ist Marija. Sie muss jeden Tag studieren.",
+            "Ich kann nicht gut laufen.",
+            "Kannst du Bücher lesen?",
+            "Möchtest du Tee trinken?"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Full sentences Er kann nicht gut singen. Das ist Marija. Sie muss jeden Tag studieren. Ich kann nicht gut laufen. Kannst du Bücher lesen? Möchtest du Tee trinken?",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q3b-answer": {
+      "title": "Give any ten of the German months, colours and official times shown.",
+      "sections": [
+        {
+          "title": "Months and colours",
+          "paragraphs": [],
+          "bullets": [
+            "März, Mai, rot, blau, grau."
+          ]
+        },
+        {
+          "title": "Official 24-hour time",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Time",
+              "German"
+            ],
+            "rows": [
+              [
+                "12:40",
+                "zwölf Uhr vierzig"
+              ],
+              [
+                "05:03",
+                "fünf Uhr drei"
+              ],
+              [
+                "06:45",
+                "sechs Uhr fünfundvierzig"
+              ],
+              [
+                "16:17",
+                "sechzehn Uhr siebzehn"
+              ],
+              [
+                "14:25",
+                "vierzehn Uhr fünfundzwanzig"
+              ],
+              [
+                "21:15",
+                "einundzwanzig Uhr fünfzehn"
+              ],
+              [
+                "15:15",
+                "fünfzehn Uhr fünfzehn"
+              ],
+              [
+                "09:15",
+                "neun Uhr fünfzehn"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Months and colours März, Mai, rot, blau, grau. Official 24-hour time 12:40 zwölf Uhr vierzig 05:03 fünf Uhr drei 06:45 sechs Uhr fünfundvierzig 16:17 sechzehn Uhr siebzehn 14:25 vierzehn Uhr fünfundzwanzig 21:15 einundzwanzig Uhr fünfzehn 15:15 fünfzehn Uhr fünfzehn 09:15 neun Uhr fünfzehn",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        },
+        {
+          "title": "Duden · Writing times",
+          "url": "https://www.duden.de/sprachwissen/sprachratgeber/Uhrzeitangaben"
+        }
+      ]
+    },
+    "german-2024-12-05-q4-answer": {
+      "title": "Complete the five verb forms and five possessive forms. Rewrite the complete sentences.",
+      "sections": [
+        {
+          "title": "Verb forms",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Amruta. Sie ist meine Schwester. Sie kocht Milch.",
+            "Prachi ist meine Schwester. Sie liest jeden Tag ein Buch.",
+            "Wohin fährst du, Sameer?",
+            "Was machst du jeden Abend?",
+            "Was spielst du jeden Sonntag, Sayali?"
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Possessive forms",
+          "paragraphs": [],
+          "bullets": [
+            "6. Das ist Frau Marija Nelson und ihr Sohn Peter.",
+            "7. Das ist Mihir und seine Mutter Vidya.",
+            "8. Hallo, Rakhi. Sind das deine Bücher?",
+            "9. Wo ist meine Flasche?",
+            "10. Das ist Neha und ihr Bruder Dipak."
+          ]
+        }
+      ],
+      "text": "Verb forms Das ist Amruta. Sie ist meine Schwester. Sie kocht Milch. Prachi ist meine Schwester. Sie liest jeden Tag ein Buch. Wohin fährst du, Sameer? Was machst du jeden Abend? Was spielst du jeden Sonntag, Sayali? Possessive forms 6. Das ist Frau Marija Nelson und ihr Sohn Peter. 7. Das ist Mihir und seine Mutter Vidya. 8. Hallo, Rakhi. Sind das deine Bücher? 9. Wo ist meine Flasche? 10. Das ist Neha und ihr Bruder Dipak.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q5a-answer": {
+      "title": "Translate the five questions and statements about days of the week.",
+      "sections": [
+        {
+          "title": "Translations",
+          "paragraphs": [],
+          "bullets": [
+            "Heute ist Freitag. Welcher Tag war gestern?",
+            "Morgen ist Sonntag. Welcher Tag ist heute?",
+            "Vorgestern war Montag. Welcher Tag ist heute?",
+            "Gestern war Samstag. Welcher Tag ist heute?",
+            "Übermorgen ist Dienstag. Welcher Tag ist morgen?"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Translations Heute ist Freitag. Welcher Tag war gestern? Morgen ist Sonntag. Welcher Tag ist heute? Vorgestern war Montag. Welcher Tag ist heute? Gestern war Samstag. Welcher Tag ist heute? Übermorgen ist Dienstag. Welcher Tag ist morgen?",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q5b-answer": {
+      "title": "Answer five personal questions in full German sentences using the cues.",
+      "sections": [
+        {
+          "title": "Full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "Ich höre Hollywood-Musik.",
+            "Ich komme aus Deutschland.",
+            "Ich esse gern Pav Bhaji.",
+            "Ich trinke jeden Morgen Tee.",
+            "Ich bin 17 Jahre alt. Ich bin Student."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Full sentences Ich höre Hollywood-Musik. Ich komme aus Deutschland. Ich esse gern Pav Bhaji. Ich trinke jeden Morgen Tee. Ich bin 17 Jahre alt. Ich bin Student.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-2024-12-05-q6-answer": {
+      "title": "Write a 20–25 line essay about yourself and your family. Give names, ages, occupations and relationships.",
+      "sections": [
+        {
+          "title": "Model essay",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "Meine Familie und ich\nIch heiße Aarav Patil.\nIch bin 19 Jahre alt.\nIch komme aus Indien.\nIch wohne in Chhatrapati Sambhajinagar.\nIch bin Student.\nIch studiere Informatik.\nMein Vater heißt Rajesh.\nEr ist 47 Jahre alt.\nEr ist Ingenieur.\nMeine Mutter heißt Meera.\nSie ist 44 Jahre alt.\nSie ist Lehrerin.\nMeine Schwester heißt Anaya.\nSie ist 16 Jahre alt.\nSie ist Schülerin.\nMein Großvater heißt Suresh.\nEr ist 72 Jahre alt und Rentner.\nMeine Großmutter heißt Lata.\nSie ist 68 Jahre alt und Rentnerin.\nAm Sonntag essen wir zusammen.\nIch spiele gern Schach mit meiner Schwester.\nIch habe meine Familie sehr lieb."
+        },
+        {
+          "title": "Check before writing",
+          "paragraphs": [
+            "Use your own family details. Capitalise nouns such as Familie, Lehrerin and Schach."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Model essay Meine Familie und ich\nIch heiße Aarav Patil.\nIch bin 19 Jahre alt.\nIch komme aus Indien.\nIch wohne in Chhatrapati Sambhajinagar.\nIch bin Student.\nIch studiere Informatik.\nMein Vater heißt Rajesh.\nEr ist 47 Jahre alt.\nEr ist Ingenieur.\nMeine Mutter heißt Meera.\nSie ist 44 Jahre alt.\nSie ist Lehrerin.\nMeine Schwester heißt Anaya.\nSie ist 16 Jahre alt.\nSie ist Schülerin.\nMein Großvater heißt Suresh.\nEr ist 72 Jahre alt und Rentner.\nMeine Großmutter heißt Lata.\nSie ist 68 Jahre alt und Rentnerin.\nAm Sonntag essen wir zusammen.\nIch spiele gern Schach mit meiner Schwester.\nIch habe meine Familie sehr lieb. Check before writing Use your own family details. Capitalise nouns such as Familie, Lehrerin and Schach.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · A1 vocabulary",
+          "url": "https://www.goethe.de/pro/relaunch/prf/da/A1_SD1_Wortliste_02.pdf"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        },
+        {
+          "title": "University of Texas · Deutsch im Blick",
+          "url": "https://www.coerll.utexas.edu/dib/pdfs/DeutschImBlick-textbook.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q1a-answer": {
+      "title": "Complete the sentence about going to Pune at six.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wir fahren um 6 Uhr nach Pune."
+          ]
+        }
+      ],
+      "text": "Wir fahren um 6 Uhr nach Pune.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q1b-answer": {
+      "title": "Complete the question about which day you are coming.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wann kommst du? Am Montag oder am Dienstag?"
+          ]
+        }
+      ],
+      "text": "Wann kommst du? Am Montag oder am Dienstag?",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q2a-answer": {
+      "title": "Write 8:15 p.m. as informal German time.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Es ist Viertel nach acht."
+          ]
+        }
+      ],
+      "text": "Es ist Viertel nach acht.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q2b-answer": {
+      "title": "Write 4:50 p.m. as informal German time.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Es ist zehn vor fünf."
+          ]
+        }
+      ],
+      "text": "Es ist zehn vor fünf.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q3a-answer": {
+      "title": "Arrange müssen / jeden Tag / wir / lernen.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wir müssen jeden Tag lernen."
+          ]
+        }
+      ],
+      "text": "Wir müssen jeden Tag lernen.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q3b-answer": {
+      "title": "Arrange dürfen / ich / singen / ?.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Darf ich singen?"
+          ]
+        }
+      ],
+      "text": "Darf ich singen?",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q4a-answer": {
+      "title": "Complete the questions and answers about Markus using the simple past.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wo warst du gestern? Ich war bei Markus. Er hatte Geburtstag."
+          ]
+        }
+      ],
+      "text": "Wo warst du gestern? Ich war bei Markus. Er hatte Geburtstag.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q4b-answer": {
+      "title": "Complete the exchange about the weather.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wie war das Wetter? Schön. Es war sehr warm."
+          ]
+        }
+      ],
+      "text": "Wie war das Wetter? Schön. Es war sehr warm.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q5a-answer": {
+      "title": "Complete the exchange about the museum and being at home.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wir waren am Sonntag im Museum. Und dir? Wir waren zu Hause. Alex war krank."
+          ]
+        },
+        {
+          "title": "Language note",
+          "paragraphs": [
+            "The scan’s printed wording is retained. The requested verb forms are waren, waren and war."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Wir waren am Sonntag im Museum. Und dir? Wir waren zu Hause. Alex war krank. The scan’s printed wording is retained. The requested verb forms are waren, waren and war.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct1-q5b-answer": {
+      "title": "Complete the exchange about yesterday in the park.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wie lange wart ihr gestern im Park? Bis abends. Wir hatten viel Spaß. Es war super."
+          ]
+        }
+      ],
+      "text": "Wie lange wart ihr gestern im Park? Bis abends. Wir hatten viel Spaß. Es war super.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q1a-answer": {
+      "title": "Choose the correct form of möchten.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Wir möchten Tee trinken."
+          ]
+        }
+      ],
+      "text": "Wir möchten Tee trinken.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q1b-answer": {
+      "title": "Choose the correct form of können.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Kannst du Deutsch sprechen?"
+          ]
+        }
+      ],
+      "text": "Kannst du Deutsch sprechen?",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q2a-answer": {
+      "title": "Express a birthday on 8 March.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Mein Geburtstag ist am achten März."
+          ]
+        }
+      ],
+      "text": "Mein Geburtstag ist am achten März.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q2b-answer": {
+      "title": "Express a birthday on 13 July.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Mein Geburtstag ist am dreizehnten Juli."
+          ]
+        }
+      ],
+      "text": "Mein Geburtstag ist am dreizehnten Juli.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q3a-answer": {
+      "title": "Give today’s date as 9 June.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Heute ist der neunte Juni."
+          ]
+        }
+      ],
+      "text": "Heute ist der neunte Juni.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q3b-answer": {
+      "title": "Give today’s date as 12 February.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Heute ist der zwölfte Februar."
+          ]
+        }
+      ],
+      "text": "Heute ist der zwölfte Februar.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q4a-answer": {
+      "title": "Use indefinite articles with Brille, Buch and Autos.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist eine Brille. Das ist ein Buch. Das sind Autos."
+          ]
+        },
+        {
+          "title": "Language note",
+          "paragraphs": [
+            "German has no plural indefinite article."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Das ist eine Brille. Das ist ein Buch. Das sind Autos. German has no plural indefinite article.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q4b-answer": {
+      "title": "Use indefinite articles with Tasche, Heft and Bücher.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist eine Tasche. Das ist ein Heft. Das sind Bücher."
+          ]
+        }
+      ],
+      "text": "Das ist eine Tasche. Das ist ein Heft. Das sind Bücher.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q5a-answer": {
+      "title": "Negate Kursbuch, Flasche and Autos.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist kein Kursbuch. Das ist keine Flasche. Das sind keine Autos."
+          ]
+        }
+      ],
+      "text": "Das ist kein Kursbuch. Das ist keine Flasche. Das sind keine Autos.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25ct2-q5b-answer": {
+      "title": "Negate Kind, Tafel and Tisch.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist kein Kind. Das ist keine Tafel. Das ist kein Tisch."
+          ]
+        }
+      ],
+      "text": "Das ist kein Kind. Das ist keine Tafel. Das ist kein Tisch.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q1136-answer": {
+      "title": "Decide true or false for the clearly supported “daily routine” statements.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "1. Falsch. Die Person steht jeden Tag um halb sechs auf.",
+            "3. Falsch. Die Person arbeitet als Englischlehrer.",
+            "4. Richtig. Der Kurs beginnt um acht Uhr. (Alternativ: Der Kurs fängt um acht Uhr an.)",
+            "5. Falsch. Die Person geht nachmittags einkaufen und dann nach Hause.",
+            "6. Falsch. Die Person kocht abends zusammen mit Sara."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "1. Falsch. Die Person steht jeden Tag um halb sechs auf. 3. Falsch. Die Person arbeitet als Englischlehrer. 4. Richtig. Der Kurs beginnt um acht Uhr. (Alternativ: Der Kurs fängt um acht Uhr an.) 5. Falsch. Die Person geht nachmittags einkaufen und dann nach Hause. 6. Falsch. Die Person kocht abends zusammen mit Sara.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q2-answer": {
+      "title": "Choose six correct possessives or verb forms and rewrite the sentences.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Meine Familie ist sehr groß.",
+            "Er muss bis 20 Uhr arbeiten.",
+            "Wo wohnst du?",
+            "Amit ist mein Bruder.",
+            "Das ist unser Auto.",
+            "Wir laufen jeden Tag.",
+            "Er trinkt gern Kaffee."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Meine Familie ist sehr groß. Er muss bis 20 Uhr arbeiten. Wo wohnst du? Amit ist mein Bruder. Das ist unser Auto. Wir laufen jeden Tag. Er trinkt gern Kaffee.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q3a-answer": {
+      "title": "Choose two profiles and complete the present tense and possessives.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Mein Name ist Priya Joshi. Ich arbeite als Pilotin. Mein Vater ist auch Pilot von Beruf. Unsere Familie ist klein. Ich kann nicht kochen. Ich muss am Wochenende arbeiten.",
+            "Mein Name ist Amit Singh. Ich arbeite als Arzt. Meine Mutter ist Hausfrau von Beruf. Mein Bruder ist Student. Er kann sehr gut tanzen. Er mag Gitarre spielen.",
+            "Mein Name ist Meera Reddy. Ich arbeite nicht. Meine Mutter ist 58 Jahre alt. Mein Bruder ist Student. Er kann sehr gut kochen. Er mag Fußball spielen."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Mein Name ist Priya Joshi. Ich arbeite als Pilotin. Mein Vater ist auch Pilot von Beruf. Unsere Familie ist klein. Ich kann nicht kochen. Ich muss am Wochenende arbeiten. Mein Name ist Amit Singh. Ich arbeite als Arzt. Meine Mutter ist Hausfrau von Beruf. Mein Bruder ist Student. Er kann sehr gut tanzen. Er mag Gitarre spielen. Mein Name ist Meera Reddy. Ich arbeite nicht. Meine Mutter ist 58 Jahre alt. Mein Bruder ist Student. Er kann sehr gut kochen. Er mag Fußball spielen.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q3b-answer": {
+      "title": "Complete six of the separable-verb sentences.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ich stehe um 6 Uhr auf.",
+            "Ich gehe ins Kino. Kommst du mit?",
+            "Kannst du etwas mitbringen?",
+            "Priya, kannst du bitte Aarti abholen?",
+            "Ich kaufe am Sonntag ein.",
+            "Wann fängt der Film an?",
+            "Rufst du mich an?"
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Language note",
+          "paragraphs": [
+            "The cue for mitbringen does not give an object. “Etwas” is an example object for a complete practice sentence, not printed text."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Ich stehe um 6 Uhr auf. Ich gehe ins Kino. Kommst du mit? Kannst du etwas mitbringen? Priya, kannst du bitte Aarti abholen? Ich kaufe am Sonntag ein. Wann fängt der Film an? Rufst du mich an? The cue for mitbringen does not give an object. “Etwas” is an example object for a complete practice sentence, not printed text.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q4-answer": {
+      "title": "Complete the nine sentences using the simple past of sein and haben.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Priya. Sie war eine Freundin von mir.",
+            "Rahul, wo warst du gestern?",
+            "Ich hatte einen Hund.",
+            "Vorgestern hatte ich Fieber.",
+            "Der Film war sehr interessant.",
+            "Das ist Mahira und sie hatte 10.000 Rupien.",
+            "Wir waren in Mumbai und wir hatten viel Spaß.",
+            "Hallo, Rakesh. Warst du gestern krank?",
+            "Gestern hatten wir kein Geld."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Das ist Priya. Sie war eine Freundin von mir. Rahul, wo warst du gestern? Ich hatte einen Hund. Vorgestern hatte ich Fieber. Der Film war sehr interessant. Das ist Mahira und sie hatte 10.000 Rupien. Wir waren in Mumbai und wir hatten viel Spaß. Hallo, Rakesh. Warst du gestern krank? Gestern hatten wir kein Geld.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q5a-answer": {
+      "title": "Correct Irina’s party invitation.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Hallo Peter,",
+            "wir haben am Samstag eine Party. Kannst du zur Party kommen? Marija hat Geburtstag. Wir treffen uns alle um 6 Uhr. Kannst du ein Geschenk für Marija kaufen? Wir warten auf dich. Tschüss!",
+            "Viele Grüße",
+            "Irina"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Hallo Peter, wir haben am Samstag eine Party. Kannst du zur Party kommen? Marija hat Geburtstag. Wir treffen uns alle um 6 Uhr. Kannst du ein Geschenk für Marija kaufen? Wir warten auf dich. Tschüss! Viele Grüße Irina",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-25end-q5b-answer": {
+      "title": "Give the opposites of the ten German words.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "leise → laut",
+            "kurz → lang",
+            "alt → jung (age) or neu (things)",
+            "klein → groß",
+            "dunkel → hell",
+            "interessant → langweilig",
+            "teuer → billig / günstig",
+            "ja → nein",
+            "krank → gesund",
+            "falsch → richtig"
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "leise → laut kurz → lang alt → jung (age) or neu (things) klein → groß dunkel → hell interessant → langweilig teuer → billig / günstig ja → nein krank → gesund falsch → richtig",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q119-answer": {
+      "title": "Answer the first nine reading questions about Anna in full sentences.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Unter der Woche steht Anna meistens um sechs Uhr auf.",
+            "Zum Frühstück trinkt sie oft Tee.",
+            "Sie isst oft Brot mit Butter und Marmelade.",
+            "Sie arbeitet in einer Sprachschule und unterrichtet Deutsch.",
+            "Nach der Arbeit geht sie manchmal einkaufen oder trifft Freunde im Café.",
+            "Sie ist am Sonntag spazieren gegangen, weil das Wetter schön war.",
+            "Am Samstag hat sie ihre Großeltern besucht und mit ihnen gekocht. Am Abend hat sie einen Film gesehen.",
+            "Sie hat ihre Großeltern besucht.",
+            "Ja, sie hat am Abend einen Film gesehen."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Unter der Woche steht Anna meistens um sechs Uhr auf. Zum Frühstück trinkt sie oft Tee. Sie isst oft Brot mit Butter und Marmelade. Sie arbeitet in einer Sprachschule und unterrichtet Deutsch. Nach der Arbeit geht sie manchmal einkaufen oder trifft Freunde im Café. Sie ist am Sonntag spazieren gegangen, weil das Wetter schön war. Am Samstag hat sie ihre Großeltern besucht und mit ihnen gekocht. Am Abend hat sie einen Film gesehen. Sie hat ihre Großeltern besucht. Ja, sie hat am Abend einen Film gesehen.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q216-answer": {
+      "title": "Complete the first six Perfekt sentences.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ich bin am Sonntag nach Mumbai gefahren.",
+            "Ich habe mit meiner Freundin gesprochen.",
+            "Mein Bruder hat lange geschlafen.",
+            "Wann bist du nach Hause gekommen?",
+            "Ich habe meine Freunde besucht.",
+            "Maria hat einen Film gesehen."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Ich bin am Sonntag nach Mumbai gefahren. Ich habe mit meiner Freundin gesprochen. Mein Bruder hat lange geschlafen. Wann bist du nach Hause gekommen? Ich habe meine Freunde besucht. Maria hat einen Film gesehen.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q2712151720-answer": {
+      "title": "Complete the separable verbs, unambiguous possessives, place question and participles.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "7. Wir laden heute Abend unsere Freunde ein.",
+            "8. Der Zug fährt um 8 Uhr ab.",
+            "9. Ich rufe meine Großeltern heute an.",
+            "10. Kannst du Marija um 7 Uhr abholen?",
+            "11. Das ist Amit Singh. Seine Mutter arbeitet im Büro.",
+            "12. Ich wohne mit meiner Familie. Wir lieben unsere Familie.",
+            "15. Meine Katze ist schwarz.",
+            "17. Wo lernst du jeden Tag? Ich lerne jeden Tag in meinem Zimmer.",
+            "18. Wir haben unsere Freunde getroffen.",
+            "19. Was hast du gestern gemacht?",
+            "20. Wir haben Fußball gespielt."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "7. Wir laden heute Abend unsere Freunde ein. 8. Der Zug fährt um 8 Uhr ab. 9. Ich rufe meine Großeltern heute an. 10. Kannst du Marija um 7 Uhr abholen? 11. Das ist Amit Singh. Seine Mutter arbeitet im Büro. 12. Ich wohne mit meiner Familie. Wir lieben unsere Familie. 15. Meine Katze ist schwarz. 17. Wo lernst du jeden Tag? Ich lerne jeden Tag in meinem Zimmer. 18. Wir haben unsere Freunde getroffen. 19. Was hast du gestern gemacht? 20. Wir haben Fußball gespielt.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q3a-answer": {
+      "title": "Correct the passage “Meine Hobbys”.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Hallo! Ich heiße Maria und ich habe viele Hobbys. In meiner Freizeit spiele ich gern Klavier und höre Musik. Am Wochenende gehe ich oft mit meinen Freunden schwimmen. Manchmal lese ich ein Buch oder sehe fern.",
+            "Jeden Montag treffe ich meine Freundin im Café. Wir trinken Kaffee und sprechen über unseren Alltag. Ich fotografiere auch gern, weil ich die Natur sehr schön finde. Im Sommer fahre ich oft mit dem Fahrrad in den Park.",
+            "Letzte Woche habe ich einen neuen Sport angefangen. Jetzt spiele ich jeden Dienstag Volleyball. Mein Bruder spielt auch mit mir und wir haben zusammen viel Spaß.",
+            "Abends koche ich manchmal italienisches Essen oder backe Kuchen für meine Familie. Meine Mutter sagt, dass mein Kuchen sehr lecker ist."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Language note",
+          "paragraphs": [
+            "The original “wir haben viel Spaß zusammen” can also be grammatical. The model puts zusammen earlier as a natural word-order option."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Hallo! Ich heiße Maria und ich habe viele Hobbys. In meiner Freizeit spiele ich gern Klavier und höre Musik. Am Wochenende gehe ich oft mit meinen Freunden schwimmen. Manchmal lese ich ein Buch oder sehe fern. Jeden Montag treffe ich meine Freundin im Café. Wir trinken Kaffee und sprechen über unseren Alltag. Ich fotografiere auch gern, weil ich die Natur sehr schön finde. Im Sommer fahre ich oft mit dem Fahrrad in den Park. Letzte Woche habe ich einen neuen Sport angefangen. Jetzt spiele ich jeden Dienstag Volleyball. Mein Bruder spielt auch mit mir und wir haben zusammen viel Spaß. Abends koche ich manchmal italienisches Essen oder backe Kuchen für meine Familie. Meine Mutter sagt, dass mein Kuchen sehr lecker ist. The original “wir haben viel Spaß zusammen” can also be grammatical. The model puts zusammen earlier as a natural word-order option.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q4-answer": {
+      "title": "Write 20–25 sentences on “Meine Wohnung”.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ich wohne mit meiner Familie in einer Wohnung.",
+            "Unsere Wohnung liegt im zweiten Stock.",
+            "Sie ist klein, aber hell.",
+            "Wir haben ein Wohnzimmer, eine Küche, zwei Schlafzimmer und ein Bad.",
+            "Die Küche liegt neben dem Wohnzimmer.",
+            "In der Küche steht ein runder Tisch.",
+            "Am Tisch frühstücken wir zusammen.",
+            "Im Wohnzimmer gibt es ein Sofa.",
+            "Neben dem Sofa steht eine Lampe.",
+            "An der Wand hängt ein Bild.",
+            "Mein Zimmer ist neben der Küche.",
+            "In meinem Zimmer stehen ein Bett und ein Schreibtisch.",
+            "Der Schreibtisch steht am Fenster.",
+            "Dort mache ich meine Hausaufgaben.",
+            "Unter dem Schreibtisch steht meine Schultasche.",
+            "Auf dem Balkon haben wir zwei Pflanzen.",
+            "Im Sommer sitze ich dort gern.",
+            "Die Bushaltestelle ist nahe bei unserer Wohnung.",
+            "In der Nähe gibt es auch einen kleinen Laden.",
+            "Ich mag meine Wohnung, weil sie gemütlich ist."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Ich wohne mit meiner Familie in einer Wohnung. Unsere Wohnung liegt im zweiten Stock. Sie ist klein, aber hell. Wir haben ein Wohnzimmer, eine Küche, zwei Schlafzimmer und ein Bad. Die Küche liegt neben dem Wohnzimmer. In der Küche steht ein runder Tisch. Am Tisch frühstücken wir zusammen. Im Wohnzimmer gibt es ein Sofa. Neben dem Sofa steht eine Lampe. An der Wand hängt ein Bild. Mein Zimmer ist neben der Küche. In meinem Zimmer stehen ein Bett und ein Schreibtisch. Der Schreibtisch steht am Fenster. Dort mache ich meine Hausaufgaben. Unter dem Schreibtisch steht meine Schultasche. Auf dem Balkon haben wir zwei Pflanzen. Im Sommer sitze ich dort gern. Die Bushaltestelle ist nahe bei unserer Wohnung. In der Nähe gibt es auch einen kleinen Laden. Ich mag meine Wohnung, weil sie gemütlich ist.",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    },
+    "german-s4-26end-q5-answer": {
+      "title": "Translate the ten sentences from English into German.",
+      "sections": [
+        {
+          "title": "Model answer",
+          "paragraphs": [],
+          "bullets": [
+            "Das ist Meera und das ist ihr Bruder Parag.",
+            "Das ist Aashish und das ist sein Hund Bruno.",
+            "Das Bild hängt an der Wand.",
+            "Ich hänge das Bild an die Wand.",
+            "Wir fahren nächste Woche nach Berlin.",
+            "Ich möchte einen Kaffee trinken.",
+            "Kannst du mir bitte helfen?",
+            "Der Zug kommt um acht Uhr an.",
+            "Hast du deine Hausaufgaben fertig gemacht?",
+            "Meine Freunde sind gestern spät gekommen."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Language note",
+          "paragraphs": [
+            "Use dative with an for a location (an der Wand) and accusative for movement toward a target (an die Wand)."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Das ist Meera und das ist ihr Bruder Parag. Das ist Aashish und das ist sein Hund Bruno. Das Bild hängt an der Wand. Ich hänge das Bild an die Wand. Wir fahren nächste Woche nach Berlin. Ich möchte einen Kaffee trinken. Kannst du mir bitte helfen? Der Zug kommt um acht Uhr an. Hast du deine Hausaufgaben fertig gemacht? Meine Freunde sind gestern spät gekommen. Use dative with an for a location (an der Wand) and accusative for movement toward a target (an die Wand).",
+      "externalReferences": [
+        {
+          "title": "Goethe-Institut · German grammar",
+          "url": "https://www.goethe.de/ins/de/de/m/prf/grm.html"
+        },
+        {
+          "title": "Deutsche Welle · Nicos Weg A1 grammar",
+          "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf"
+        }
+      ]
+    }
+  },
+  "diagrams": {},
+  "uploadCount": 3,
+  "sourceNote": "Additional scans: 3rd sem.pdf. Semester 4 German Language (ETOEC1020) is also included. Each paper keeps its printed course code."
+}

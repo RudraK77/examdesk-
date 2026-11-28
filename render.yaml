@@ -1,0 +1,27 @@
+# Free pilot API. Supply a separate Neon database; no expiring Render DB is created.
+services:
+  - type: web
+    name: examdesk-sync
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health/
+    autoDeployTrigger: off
+    envVars:
+      - key: EXAMDESK_ENV
+        value: production
+      - key: EXAMDESK_API_ONLY
+        value: '1'
+      - key: EXAMDESK_FIREBASE_PROJECT
+        value: exam-desk-b63f0
+      - key: EXAMDESK_TRUST_PROXY
+        value: '1'
+      - key: EXAMDESK_SECRET_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: PGSSLMODE
+        value: verify-full
+      - key: WEB_CONCURRENCY
+        value: '2'

@@ -1,0 +1,9 @@
+Django==5.2.19
+asgiref==3.13.0
+sqlparse==0.6.1
+gunicorn==25.3.0
+packaging==26.3
+psycopg[binary]==3.3.9
+typing_extensions==4.16.0
+google-auth[requests]==2.63.1
+cachecontrol==0.14.4

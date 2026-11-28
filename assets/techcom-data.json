@@ -1,0 +1,657 @@
+{
+  "version": "2.0",
+  "subject": "Technical Communication",
+  "course": "EEAEC2010",
+  "academicYear": 2,
+  "uploadCount": 2,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "techcom-s4-26ct1",
+      "name": "CT1 · 2026-03-12",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "EEAEC2010",
+      "semester": 4,
+      "date": "2026-03-12",
+      "year": 2026,
+      "marks": 10,
+      "sourcePages": [
+        1
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "techcom/s4-ct1-01.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 1.",
+      "instructions": "Attempt any two."
+    },
+    {
+      "id": "techcom-s4-25end",
+      "name": "End Semester · 2025-05-27",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "EEAEC2010",
+      "semester": 4,
+      "date": "2025-05-27",
+      "year": 2025,
+      "marks": 30,
+      "sourcePages": [
+        22
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "techcom/s4-mix-22.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 22.",
+      "instructions": "Attempt any two options in each group."
+    }
+  ],
+  "questions": [
+    {
+      "id": "techcom-s4-26ct1-q11",
+      "paper": "techcom-s4-26ct1",
+      "ref": "Q1(1)",
+      "marks": 5,
+      "topic": "Technical writing",
+      "title": "Explain the main dimensions of communication.",
+      "original": "Explain the main dimensions of communication.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-26ct1-q11-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-26ct1-q12",
+      "paper": "techcom-s4-26ct1",
+      "ref": "Q1(2)",
+      "marks": 5,
+      "topic": "Technical writing",
+      "title": "Write a short note on sentence structure and paragraph writing.",
+      "original": "Write a short note on sentence structure and paragraph writing.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-26ct1-q12-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-26ct1-q13",
+      "paper": "techcom-s4-26ct1",
+      "ref": "Q1(3)",
+      "marks": 5,
+      "topic": "Technical writing",
+      "title": "Define flow of communication and explain its types.",
+      "original": "Define flow of communication and explain its types.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-26ct1-q13-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-26ct1-q14",
+      "paper": "techcom-s4-26ct1",
+      "ref": "Q1(4)",
+      "marks": 5,
+      "topic": "Technical writing",
+      "title": "Explain the seven Cs of effective technical writing and their importance.",
+      "original": "Explain the seven Cs of effective technical writing and their importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-26ct1-q14-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-26ct1-q15",
+      "paper": "techcom-s4-26ct1",
+      "ref": "Q1(5)",
+      "marks": 5,
+      "topic": "Technical writing",
+      "title": "Explain thesis or project writing, its structure and importance.",
+      "original": "Explain thesis or project writing, its structure and importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-26ct1-q15-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q1a",
+      "paper": "techcom-s4-25end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Explain language as a tool of communication.",
+      "original": "Explain language as a tool of communication.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q1a-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q1b",
+      "paper": "techcom-s4-25end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Give the structure of thesis or project writing.",
+      "original": "Give the structure of thesis or project writing.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q1b-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q1c",
+      "paper": "techcom-s4-25end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "What is a technical report?",
+      "original": "What is a technical report?",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q1c-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q2a",
+      "paper": "techcom-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Explain methods of public speaking.",
+      "original": "Explain methods of public speaking.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q2a-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q2b",
+      "paper": "techcom-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "How can a speaker overcome stage fear?",
+      "original": "How can a speaker overcome stage fear?",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q2b-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q2c",
+      "paper": "techcom-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "What is a group discussion?",
+      "original": "What is a group discussion?",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q2c-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q3a",
+      "paper": "techcom-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Describe vowel and consonant sounds.",
+      "original": "Describe vowel and consonant sounds.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q3a-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q3b",
+      "paper": "techcom-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Write a note on sociolinguistic competence.",
+      "original": "Write a note on sociolinguistic competence.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q3b-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "techcom-s4-25end-q3c",
+      "paper": "techcom-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Communication skills",
+      "title": "Give solutions to communication problems.",
+      "original": "Give solutions to communication problems.",
+      "wordingNormalized": true,
+      "answers": [
+        "techcom-s4-25end-q3c-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "techcom-s4-26ct1-q11-answer": {
+      "title": "Explain the main dimensions of communication.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Verbal communication uses language, orally or in writing. Nonverbal communication uses posture, facial expression, gestures and tone.",
+            "Communication can be formal or informal. A signed safety report is formal, while a quick conversation with a teammate can be informal.",
+            "It can be interpersonal, group or public. In organisations messages also move upward, downward, horizontally and across departments."
+          ]
+        }
+      ],
+      "text": "Verbal communication uses language, orally or in writing. Nonverbal communication uses posture, facial expression, gestures and tone. Communication can be formal or informal. A signed safety report is formal, while a quick conversation with a teammate can be informal. It can be interpersonal, group or public. In organisations messages also move upward, downward, horizontally and across departments.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        }
+      ]
+    },
+    "techcom-s4-26ct1-q12-answer": {
+      "title": "Write a short note on sentence structure and paragraph writing.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A simple sentence has one independent clause. A compound sentence joins independent clauses. A complex sentence has at least one independent clause and one dependent clause. A compound-complex sentence has at least two independent clauses and one dependent clause.",
+            "A paragraph develops one main idea. Start with a topic sentence, add related details and examples, then connect the ideas clearly.",
+            "Example: The pump overheated. The inlet filter was blocked, so the flow fell. Cleaning the filter restored normal flow."
+          ]
+        }
+      ],
+      "text": "A simple sentence has one independent clause. A compound sentence joins independent clauses. A complex sentence has at least one independent clause and one dependent clause. A compound-complex sentence has at least two independent clauses and one dependent clause. A paragraph develops one main idea. Start with a topic sentence, add related details and examples, then connect the ideas clearly. Example: The pump overheated. The inlet filter was blocked, so the flow fell. Cleaning the filter restored normal flow.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        }
+      ]
+    },
+    "techcom-s4-26ct1-q13-answer": {
+      "title": "Define flow of communication and explain its types.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Communication flow is the direction along which messages move in an organisation.",
+            "Downward flows from higher to lower levels, such as instructions. Upward flows from staff to managers, such as a progress report. Horizontal flows among people at similar levels, such as two team leads coordinating work. Diagonal crosses both levels and departments."
+          ]
+        }
+      ],
+      "text": "Communication flow is the direction along which messages move in an organisation. Downward flows from higher to lower levels, such as instructions. Upward flows from staff to managers, such as a progress report. Horizontal flows among people at similar levels, such as two team leads coordinating work. Diagonal crosses both levels and departments.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        }
+      ]
+    },
+    "techcom-s4-26ct1-q14-answer": {
+      "title": "Explain the seven Cs of effective technical writing and their importance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Clear: use direct wording. Concise: remove filler. Concrete: use specific facts or figures. Correct: verify grammar, facts and units.",
+            "Coherent: organise information in a logical order. Complete: give every detail needed to act. Courteous: use a respectful tone.",
+            "Together these help readers understand and act on the text with fewer errors. Some course texts use consideration in place of coherence."
+          ]
+        }
+      ],
+      "text": "Clear: use direct wording. Concise: remove filler. Concrete: use specific facts or figures. Correct: verify grammar, facts and units. Coherent: organise information in a logical order. Complete: give every detail needed to act. Courteous: use a respectful tone. Together these help readers understand and act on the text with fewer errors. Some course texts use consideration in place of coherence.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        }
+      ]
+    },
+    "techcom-s4-26ct1-q15-answer": {
+      "title": "Explain thesis or project writing, its structure and importance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Start with title page, abstract, contents and, where applicable, acknowledgements. The introduction states the problem, aim and scope.",
+            "The literature review explains what is already known and identifies the gap. The methodology explains how evidence was collected or how the project was built and tested.",
+            "Present results, then discuss what they mean and acknowledge limitations. End with conclusions, references and appendices.",
+            "This structure helps readers follow the evidence, evaluate the method and reproduce or extend the work."
+          ]
+        }
+      ],
+      "text": "Start with title page, abstract, contents and, where applicable, acknowledgements. The introduction states the problem, aim and scope. The literature review explains what is already known and identifies the gap. The methodology explains how evidence was collected or how the project was built and tested. Present results, then discuss what they mean and acknowledge limitations. End with conclusions, references and appendices. This structure helps readers follow the evidence, evaluate the method and reproduce or extend the work.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        }
+      ]
+    },
+    "techcom-s4-25end-q1a-answer": {
+      "title": "Explain language as a tool of communication.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Language is a shared system of spoken, written or signed symbols. It lets us describe facts, express feelings, give instructions and coordinate work.",
+            "A speaker encodes meaning and the receiver interprets it in context. Define unfamiliar terms, use suitable wording, and check understanding through feedback."
+          ]
+        }
+      ],
+      "text": "Language is a shared system of spoken, written or signed symbols. It lets us describe facts, express feelings, give instructions and coordinate work. A speaker encodes meaning and the receiver interprets it in context. Define unfamiliar terms, use suitable wording, and check understanding through feedback.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q1b-answer": {
+      "title": "Give the structure of thesis or project writing.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Start with title page, abstract, contents and, where applicable, acknowledgements. The introduction states the problem, aim and scope.",
+            "The literature review explains what is already known and identifies the gap. The methodology explains how evidence was collected or how the project was built and tested.",
+            "Present results, then discuss what they mean and acknowledge limitations. End with conclusions, references and appendices.",
+            "This structure helps readers follow the evidence, evaluate the method and reproduce or extend the work."
+          ]
+        }
+      ],
+      "text": "Start with title page, abstract, contents and, where applicable, acknowledgements. The introduction states the problem, aim and scope. The literature review explains what is already known and identifies the gap. The methodology explains how evidence was collected or how the project was built and tested. Present results, then discuss what they mean and acknowledge limitations. End with conclusions, references and appendices. This structure helps readers follow the evidence, evaluate the method and reproduce or extend the work.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q1c-answer": {
+      "title": "What is a technical report?",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A technical report presents a technical problem, investigation, procedure or result for a specific audience.",
+            "Typical parts are title, abstract or executive summary, introduction, method, findings, discussion, conclusion and recommendations, references and appendices. Include labelled figures, units and evidence where useful."
+          ]
+        }
+      ],
+      "text": "A technical report presents a technical problem, investigation, procedure or result for a specific audience. Typical parts are title, abstract or executive summary, introduction, method, findings, discussion, conclusion and recommendations, references and appendices. Include labelled figures, units and evidence where useful.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q2a-answer": {
+      "title": "Explain methods of public speaking.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Manuscript delivery reads a prepared text. Memorised delivery presents a learned text. Impromptu delivery is given with minimal preparation. Extemporaneous delivery uses a planned outline with flexible wording.",
+            "Example: a formal policy statement may be read, while a project presentation is often extemporaneous."
+          ]
+        }
+      ],
+      "text": "Manuscript delivery reads a prepared text. Memorised delivery presents a learned text. Impromptu delivery is given with minimal preparation. Extemporaneous delivery uses a planned outline with flexible wording. Example: a formal policy statement may be read, while a project presentation is often extemporaneous.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q2b-answer": {
+      "title": "How can a speaker overcome stage fear?",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Prepare an outline and rehearse aloud. Test the equipment and practise the opening.",
+            "Pause, breathe slowly and begin with a familiar point. Speak to friendly faces and focus on communicating your message. Use repeated short practice sessions to gain confidence."
+          ]
+        }
+      ],
+      "text": "Prepare an outline and rehearse aloud. Test the equipment and practise the opening. Pause, breathe slowly and begin with a familiar point. Speak to friendly faces and focus on communicating your message. Use repeated short practice sessions to gain confidence.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q2c-answer": {
+      "title": "What is a group discussion?",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A group discussion is a structured exchange in which participants explore a topic or reach a decision. State your point briefly, support it, listen, invite quieter members and disagree respectfully. End by summarising views or identifying agreed actions."
+          ]
+        }
+      ],
+      "text": "A group discussion is a structured exchange in which participants explore a topic or reach a decision. State your point briefly, support it, listen, invite quieter members and disagree respectfully. End by summarising views or identifying agreed actions.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q3a-answer": {
+      "title": "Describe vowel and consonant sounds.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Vowels are produced with relatively open airflow, such as /iː/ in see and /æ/ in cat. Diphthongs glide between vowel qualities, such as /aɪ/ in time.",
+            "Consonants use a closure or narrowing. Compare /p/ and /b/ at the lips, /f/ and /v/ with friction, and /m/ with nasal airflow. Sounds and spelling differ by word and accent."
+          ]
+        }
+      ],
+      "text": "Vowels are produced with relatively open airflow, such as /iː/ in see and /æ/ in cat. Diphthongs glide between vowel qualities, such as /aɪ/ in time. Consonants use a closure or narrowing. Compare /p/ and /b/ at the lips, /f/ and /v/ with friction, and /m/ with nasal airflow. Sounds and spelling differ by word and accent.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q3b-answer": {
+      "title": "Write a note on sociolinguistic competence.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Sociolinguistic competence means choosing language that suits the people, purpose and setting. It involves register, politeness, forms of address and cultural expectations.",
+            "“Could you send the drawing by Friday?” suits a project request. Language among close friends may be more informal."
+          ]
+        }
+      ],
+      "text": "Sociolinguistic competence means choosing language that suits the people, purpose and setting. It involves register, politeness, forms of address and cultural expectations. “Could you send the drawing by Friday?” suits a project request. Language among close friends may be more informal.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    },
+    "techcom-s4-25end-q3c-answer": {
+      "title": "Give solutions to communication problems.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ask where the breakdown occurred. For noise, change the channel or setting. For unclear wording, use plain language and define terms. For assumptions or cultural differences, ask for clarification.",
+            "Use active listening and confirmation. After a meeting, send a short summary of decisions, responsibilities and dates."
+          ]
+        }
+      ],
+      "text": "Ask where the breakdown occurred. For noise, change the channel or setting. For unclear wording, use plain language and define terms. For assumptions or cultural differences, ask for clarification. Use active listening and confirmation. After a meeting, send a short summary of decisions, responsibilities and dates.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        },
+        {
+          "title": "Purdue OWL · Research papers",
+          "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/where_do_i_begin.html"
+        },
+        {
+          "title": "Council of Europe · Language competence",
+          "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4"
+        }
+      ]
+    }
+  },
+  "diagrams": {}
+}

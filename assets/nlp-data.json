@@ -1,0 +1,999 @@
+{
+  "version": "2.0",
+  "subject": "Natural Language Processing",
+  "course": "CSPEC3010",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "nlp-s6-march",
+      "name": "Class Test I · 2026-03-11",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPEC3010",
+      "semester": 6,
+      "date": "2026-03-11",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        3
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "nlp/s6-adobe-03.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 3.",
+      "instructions": "Q1 is compulsory. Attempt any two in Q2."
+    },
+    {
+      "id": "nlp-s6-april",
+      "name": "Class Test 1 · 2026-04-16",
+      "type": "CT2",
+      "printedExam": "Class Test 1",
+      "printedCourse": "CSPEC3010",
+      "semester": 6,
+      "date": "2026-04-16",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        8
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "nlp/s6-adobe-08.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 8. The April sheet prints Class Test 1. It is filed with the second test by sequence. Page 11 repeats the same paper and is omitted.",
+      "instructions": "Q1 is compulsory. Attempt any two in Q2."
+    },
+    {
+      "id": "nlp-s6-end",
+      "name": "End Semester · 2026-06-04",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPEC3010",
+      "semester": 6,
+      "date": "2026-06-04",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        16
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "nlp/s6-adobe-16.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 16. The header says Semester II but also says Third Year and gives the same CSPEC3010 code as the two Third Year tests. Filed in Semester 6 with those papers.",
+      "instructions": "Attempt any two questions from each of Q1–Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nlp-s6-march-q1a",
+      "paper": "nlp-s6-march",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Text representation",
+      "title": "Explain bag of words and TF-IDF vectors for text representation.",
+      "original": "Explain bag of words and TF-IDF vectors for text representation.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-march-q1a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-march-q2a",
+      "paper": "nlp-s6-march",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Text preprocessing",
+      "title": "Differentiate stemming and lemmatization with examples.",
+      "original": "Differentiate stemming and lemmatization with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-march-q2a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-march-q2a"
+    },
+    {
+      "id": "nlp-s6-march-q2b",
+      "paper": "nlp-s6-march",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "POS tagging",
+      "title": "Explain part-of-speech tagging and its role in NLP tasks.",
+      "original": "Explain part-of-speech tagging and its role in NLP tasks.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-march-q2b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-march-q2c",
+      "paper": "nlp-s6-march",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Embeddings",
+      "title": "Explain Word2Vec and its two architectures.",
+      "original": "Explain Word2Vec and its two architectures.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-march-q2c-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-april-q1a",
+      "paper": "nlp-s6-april",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Regular expressions",
+      "title": "Explain regular expressions and their role in text processing.",
+      "original": "Explain regular expressions and their role in text processing.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q1a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-april-q1a"
+    },
+    {
+      "id": "nlp-s6-april-q2a",
+      "paper": "nlp-s6-april",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Text classification",
+      "title": "Explain SVM with an example, advantages and limitations.",
+      "original": "Explain SVM with an example, advantages and limitations.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q2a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-april-q2b",
+      "paper": "nlp-s6-april",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Topic modeling",
+      "title": "Describe Latent Dirichlet Allocation for document clustering.",
+      "original": "Describe Latent Dirichlet Allocation for document clustering.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q2b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-april-q2b"
+    },
+    {
+      "id": "nlp-s6-april-q2c",
+      "paper": "nlp-s6-april",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Summarization",
+      "title": "Compare extractive and abstractive summarization with examples.",
+      "original": "Compare extractive and abstractive summarization with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q2c-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q1a",
+      "paper": "nlp-s6-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Linguistics",
+      "title": "Explain syntax, semantics, morphology and phonetics with examples.",
+      "original": "Explain syntax, semantics, morphology and phonetics with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q1a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q1b",
+      "paper": "nlp-s6-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Text preprocessing",
+      "title": "Differentiate stemming and lemmatization with suitable examples.",
+      "original": "Differentiate stemming and lemmatization with suitable examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-march-q2a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-march-q2a"
+    },
+    {
+      "id": "nlp-s6-end-q1c",
+      "paper": "nlp-s6-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Text representation",
+      "title": "Define feature extraction and explain bag of words with an example.",
+      "original": "Define feature extraction and explain bag of words with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q1c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q2a",
+      "paper": "nlp-s6-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "POS tagging",
+      "title": "Differentiate rule-based and stochastic POS tagging.",
+      "original": "Differentiate rule-based and stochastic POS tagging.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q2a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q2b",
+      "paper": "nlp-s6-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Regular expressions",
+      "title": "Explain regular expressions and their role in text processing.",
+      "original": "Explain regular expressions and their role in text processing.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q1a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-april-q1a"
+    },
+    {
+      "id": "nlp-s6-end-q2c",
+      "paper": "nlp-s6-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Language models",
+      "title": "Write short notes on smoothing techniques and parsing in NLP.",
+      "original": "Write short notes on smoothing techniques and parsing in NLP.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q2c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q3a",
+      "paper": "nlp-s6-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Text representation",
+      "title": "Explain TF-IDF with a worked example.",
+      "original": "Explain TF-IDF with a worked example.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q3a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q3b",
+      "paper": "nlp-s6-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Embeddings",
+      "title": "Explain FastText features and advantages.",
+      "original": "Explain FastText features and advantages.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q3b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q3c",
+      "paper": "nlp-s6-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Embeddings",
+      "title": "Define word embeddings and explain their significance.",
+      "original": "Define word embeddings and explain their significance.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q3c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q4a",
+      "paper": "nlp-s6-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Text classification",
+      "title": "Explain text classification with examples.",
+      "original": "Explain text classification with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q4a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q4b",
+      "paper": "nlp-s6-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Topic modeling",
+      "title": "Explain Latent Dirichlet Allocation with suitable examples.",
+      "original": "Explain Latent Dirichlet Allocation with suitable examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-april-q2b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "family": "nlp-s6-april-q2b"
+    },
+    {
+      "id": "nlp-s6-end-q4c",
+      "paper": "nlp-s6-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Summarization",
+      "title": "Describe one method of text summarization.",
+      "original": "Describe one method of text summarization.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q4c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q5a",
+      "paper": "nlp-s6-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Transformers",
+      "title": "Explain BERT and its NLP applications.",
+      "original": "Explain BERT and its NLP applications.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q5a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q5b",
+      "paper": "nlp-s6-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Transformers",
+      "title": "Compare traditional NLP models and transformer-based large language models.",
+      "original": "Compare traditional NLP models and transformer-based large language models.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q5b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "nlp-s6-end-q5c",
+      "paper": "nlp-s6-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Transformers",
+      "title": "Explain the role of Transformer architecture in large language models.",
+      "original": "Explain the role of Transformer architecture in large language models.",
+      "wordingNormalized": true,
+      "answers": [
+        "nlp-s6-end-q5c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "nlp-s6-march-q1a-answer": {
+      "title": "Explain bag of words and TF-IDF vectors for text representation.",
+      "text": "Use a fixed vocabulary and record the number of occurrences of each term. For documents “cat cat sleeps” and “dog sleeps”, vocabulary (cat,dog,sleeps) gives (2,0,1) and (0,1,1). Order is ignored and vectors are usually sparse. Multiply term frequency by inverse document frequency, for example count×ln(N/df) where df is the number of documents containing the term. With these two documents, cat has IDF ln 2 and sleeps has IDF ln 1=0. The first document’s weighted cat entry is 2 ln 2. Implementations may smooth IDF and normalize vectors.",
+      "sections": [
+        {
+          "title": "Bag of words",
+          "paragraphs": [
+            "Use a fixed vocabulary and record the number of occurrences of each term. For documents “cat cat sleeps” and “dog sleeps”, vocabulary (cat,dog,sleeps) gives (2,0,1) and (0,1,1). Order is ignored and vectors are usually sparse."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "TF-IDF",
+          "paragraphs": [
+            "Multiply term frequency by inverse document frequency, for example count×ln(N/df) where df is the number of documents containing the term. With these two documents, cat has IDF ln 2 and sleeps has IDF ln 1=0. The first document’s weighted cat entry is 2 ln 2. Implementations may smooth IDF and normalize vectors."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-march-q2a-answer": {
+      "title": "Differentiate stemming and lemmatization with examples.",
+      "text": "Stemming is useful in fast text matching. Lemmatization is helpful when preserving readable terms or handling irregular forms. Method Applies suffix or word-reduction rules Uses vocabulary or morphology, often with POS Output Can be a non-word stem Dictionary base form where identifiable Example studies can become studi studies → study Irregular forms May leave went unchanged went → go when interpreted as a verb",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Stemming is useful in fast text matching. Lemmatization is helpful when preserving readable terms or handling irregular forms."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Stemming",
+              "Lemmatization"
+            ],
+            "rows": [
+              [
+                "Method",
+                "Applies suffix or word-reduction rules",
+                "Uses vocabulary or morphology, often with POS"
+              ],
+              [
+                "Output",
+                "Can be a non-word stem",
+                "Dictionary base form where identifiable"
+              ],
+              [
+                "Example",
+                "studies can become studi",
+                "studies → study"
+              ],
+              [
+                "Irregular forms",
+                "May leave went unchanged",
+                "went → go when interpreted as a verb"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-march-q2b-answer": {
+      "title": "Explain part-of-speech tagging and its role in NLP tasks.",
+      "text": "Tag each token with its grammatical category in context, such as noun, verb or adjective. In “Book a seat”, Book is a verb. In “read a book”, book is a noun. The surrounding words help resolve ambiguity. Rules exploit dictionaries and context patterns. Statistical systems learn likely tag sequences. Contextual neural models can also tag from surrounding text. Tags support parsing, lemmatization, information extraction and search. Knowing whether saw is a noun or verb helps choose its intended lemma.",
+      "sections": [
+        {
+          "title": "Definition and example",
+          "paragraphs": [
+            "Tag each token with its grammatical category in context, such as noun, verb or adjective. In “Book a seat”, Book is a verb. In “read a book”, book is a noun. The surrounding words help resolve ambiguity."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Approaches and uses",
+          "paragraphs": [],
+          "bullets": [
+            "Rules exploit dictionaries and context patterns. Statistical systems learn likely tag sequences. Contextual neural models can also tag from surrounding text.",
+            "Tags support parsing, lemmatization, information extraction and search. Knowing whether saw is a noun or verb helps choose its intended lemma."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-march-q2c-answer": {
+      "title": "Explain Word2Vec and its two architectures.",
+      "text": "Word2Vec learns dense word vectors from prediction tasks on local context windows. CBOW predicts a center word from nearby context words. For “cats drink milk”, cats and milk help predict drink. Skip-gram starts with the center word and predicts nearby words, so drink helps predict cats and milk. Weight updates make observed pairs more likely than sampled unrelated pairs. Negative sampling avoids scoring the entire vocabulary each time. Vectors for words used in similar contexts tend to be close by cosine similarity. One learned vector per word may mix different meanings.",
+      "sections": [
+        {
+          "title": "Architectures",
+          "paragraphs": [
+            "Word2Vec learns dense word vectors from prediction tasks on local context windows."
+          ],
+          "bullets": [
+            "CBOW predicts a center word from nearby context words. For “cats drink milk”, cats and milk help predict drink.",
+            "Skip-gram starts with the center word and predicts nearby words, so drink helps predict cats and milk."
+          ]
+        },
+        {
+          "title": "Training and use",
+          "paragraphs": [
+            "Weight updates make observed pairs more likely than sampled unrelated pairs. Negative sampling avoids scoring the entire vocabulary each time. Vectors for words used in similar contexts tend to be close by cosine similarity. One learned vector per word may mix different meanings."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-april-q1a-answer": {
+      "title": "Explain regular expressions and their role in text processing.",
+      "text": "A regular expression matches a text pattern. Literals match themselves. Character classes match sets. Quantifiers such as *, +, ? and {m,n} set repetition counts. Groups collect subpatterns and alternation chooses between them. Anchors such as ^ and $ can mark start and end. Patterns help tokenize text, clean repeated spaces, validate formats and extract structured occurrences. A matched shape does not by itself establish meaning. “2026” can be a product code as well as a year. \\b[0-9]{4}\\b    # Find a standalone four-digit sequence\n^[0-9]{6}$     # Validate a field with exactly six digits",
+      "sections": [
+        {
+          "title": "Pattern building",
+          "paragraphs": [
+            "A regular expression matches a text pattern. Literals match themselves. Character classes match sets. Quantifiers such as *, +, ? and {m,n} set repetition counts. Groups collect subpatterns and alternation chooses between them. Anchors such as ^ and $ can mark start and end."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Uses and example",
+          "paragraphs": [
+            "Patterns help tokenize text, clean repeated spaces, validate formats and extract structured occurrences. A matched shape does not by itself establish meaning. “2026” can be a product code as well as a year."
+          ],
+          "bullets": [],
+          "code": "\\b[0-9]{4}\\b    # Find a standalone four-digit sequence\n^[0-9]{6}$     # Validate a field with exactly six digits"
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-april-q2a-answer": {
+      "title": "Explain SVM with an example, advantages and limitations.",
+      "text": "A support vector machine finds a decision boundary with a large margin. The points closest to that boundary, and those violating a soft margin, influence the separating solution. A linear SVM learns w·x+b; the sign predicts the class. Parameter C trades margin width against penalties for training violations. Represent messages as TF-IDF vectors and separate spam from normal mail. Linear SVMs work well for many sparse features. Kernel variants can capture nonlinear boundaries but may be slower on large data. Performance depends on scaling, parameter choice and representative labels. The raw margin is not automatically a calibrated probability.",
+      "sections": [
+        {
+          "title": "Working",
+          "paragraphs": [
+            "A support vector machine finds a decision boundary with a large margin. The points closest to that boundary, and those violating a soft margin, influence the separating solution. A linear SVM learns w·x+b; the sign predicts the class. Parameter C trades margin width against penalties for training violations."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and trade-offs",
+          "paragraphs": [
+            "Represent messages as TF-IDF vectors and separate spam from normal mail. Linear SVMs work well for many sparse features. Kernel variants can capture nonlinear boundaries but may be slower on large data. Performance depends on scaling, parameter choice and representative labels. The raw margin is not automatically a calibrated probability."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-april-q2b-answer": {
+      "title": "Describe Latent Dirichlet Allocation for document clustering.",
+      "text": "LDA learns a topic distribution for each document and a distribution of words for each topic. A document can mix topics. For each word position, the model draws a topic from that document’s mixture and a word from the selected topic. Dirichlet priors regularize the mixtures. A sports article might have topic weights [0.85 sport, 0.15 finance], while an earnings article has [0.10,0.90]. Group document vectors by their strongest topic or cluster the topic-mix vectors. Review top words and allow mixed membership when appropriate. The number of topics is a model choice.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "LDA learns a topic distribution for each document and a distribution of words for each topic. A document can mix topics. For each word position, the model draws a topic from that document’s mixture and a word from the selected topic. Dirichlet priors regularize the mixtures."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Grouping example",
+          "paragraphs": [
+            "A sports article might have topic weights [0.85 sport, 0.15 finance], while an earnings article has [0.10,0.90]. Group document vectors by their strongest topic or cluster the topic-mix vectors. Review top words and allow mixed membership when appropriate. The number of topics is a model choice."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-april-q2c-answer": {
+      "title": "Compare extractive and abstractive summarization with examples.",
+      "text": "Extractive Selects existing sentences or phrases Keeps wording, but passages can retain redundancy or have broken references Abstractive Generates a condensed paraphrase Often more compact, but may introduce unsupported details Input: “The library stayed open until 9 p.m. during exams. Students said it helped them revise.” An extract might keep the first sentence exactly. An abstract might say “Extended exam-week library hours supported revision.”",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Type",
+              "Method",
+              "Strength and limitation"
+            ],
+            "rows": [
+              [
+                "Extractive",
+                "Selects existing sentences or phrases",
+                "Keeps wording, but passages can retain redundancy or have broken references"
+              ],
+              [
+                "Abstractive",
+                "Generates a condensed paraphrase",
+                "Often more compact, but may introduce unsupported details"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Input: “The library stayed open until 9 p.m. during exams. Students said it helped them revise.” An extract might keep the first sentence exactly. An abstract might say “Extended exam-week library hours supported revision.”"
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q1a-answer": {
+      "title": "Explain syntax, semantics, morphology and phonetics with examples.",
+      "text": "Syntax describes how words form phrases and sentences. “The dog chased the cat” has a subject noun phrase followed by a verb phrase. Semantics describes meaning. “Bank” can refer to a financial institution or the side of a river, depending on context. Morphology examines word parts. “Unhelpful” contains un-, help and -ful. In “walked,” -ed marks past tense. Phonetics studies speech sounds, including how they are produced and heard. The consonants /p/ and /b/ differ in voicing. An NLP system can use morphology to relate inflected words, syntax to identify grammatical roles, semantics to resolve meaning, and phonetic information in speech recognition.",
+      "sections": [
+        {
+          "title": "Language levels",
+          "paragraphs": [],
+          "bullets": [
+            "Syntax describes how words form phrases and sentences. “The dog chased the cat” has a subject noun phrase followed by a verb phrase.",
+            "Semantics describes meaning. “Bank” can refer to a financial institution or the side of a river, depending on context.",
+            "Morphology examines word parts. “Unhelpful” contains un-, help and -ful. In “walked,” -ed marks past tense.",
+            "Phonetics studies speech sounds, including how they are produced and heard. The consonants /p/ and /b/ differ in voicing."
+          ]
+        },
+        {
+          "title": "Why they matter",
+          "paragraphs": [
+            "An NLP system can use morphology to relate inflected words, syntax to identify grammatical roles, semantics to resolve meaning, and phonetic information in speech recognition."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q1c-answer": {
+      "title": "Define feature extraction and explain bag of words with an example.",
+      "text": "Convert raw text into measurements a model can use. Typical features include word counts, n-grams and embeddings. Pick features using the training set and apply the same transformation to new documents. For vocabulary (data, mining, helps), “data mining helps” maps to (1,1,1), and “data data helps” to (2,0,1). The vector keeps counts and ignores order. It is simple, sparse and useful in classification, but “dog bites man” and “man bites dog” have the same unigram counts. Bigrams can preserve some local order.",
+      "sections": [
+        {
+          "title": "Feature extraction",
+          "paragraphs": [
+            "Convert raw text into measurements a model can use. Typical features include word counts, n-grams and embeddings. Pick features using the training set and apply the same transformation to new documents."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Bag of words",
+          "paragraphs": [
+            "For vocabulary (data, mining, helps), “data mining helps” maps to (1,1,1), and “data data helps” to (2,0,1). The vector keeps counts and ignores order. It is simple, sparse and useful in classification, but “dog bites man” and “man bites dog” have the same unigram counts. Bigrams can preserve some local order."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q2a-answer": {
+      "title": "Differentiate rule-based and stochastic POS tagging.",
+      "text": "In an HMM, Viterbi finds the tag sequence maximizing the model score. Evidence Lexicon and handcrafted context rules Probabilities learned from tagged examples Choice Applies a rule or exception sequence Selects a high-probability tag sequence Example Tag book as a verb in “to book” An HMM uses transitions between tags and emission probabilities for words Strength Interpretability and easy domain corrections Learns patterns that are expensive to list manually Limitation Rule coverage and maintenance Needs representative data and can struggle with unfamiliar terms",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "In an HMM, Viterbi finds the tag sequence maximizing the model score."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Rule-based",
+              "Stochastic"
+            ],
+            "rows": [
+              [
+                "Evidence",
+                "Lexicon and handcrafted context rules",
+                "Probabilities learned from tagged examples"
+              ],
+              [
+                "Choice",
+                "Applies a rule or exception sequence",
+                "Selects a high-probability tag sequence"
+              ],
+              [
+                "Example",
+                "Tag book as a verb in “to book”",
+                "An HMM uses transitions between tags and emission probabilities for words"
+              ],
+              [
+                "Strength",
+                "Interpretability and easy domain corrections",
+                "Learns patterns that are expensive to list manually"
+              ],
+              [
+                "Limitation",
+                "Rule coverage and maintenance",
+                "Needs representative data and can struggle with unfamiliar terms"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q2c-answer": {
+      "title": "Write short notes on smoothing techniques and parsing in NLP.",
+      "text": "A count-based language model gives a zero estimate to unseen n-grams if raw maximum-likelihood counts are used. Add-k adds a small count to all outcomes. Interpolation combines higher and lower orders. Backoff uses shorter context when evidence is insufficient. Parsing assigns grammatical structure. Constituency parsing groups words into phrases. Dependency parsing links each dependent to its syntactic head. For “Anna reads books”, reads is the main verb and Anna and books are its subject and object. The analysis helps with extraction and interpretation.",
+      "sections": [
+        {
+          "title": "Smoothing",
+          "paragraphs": [
+            "A count-based language model gives a zero estimate to unseen n-grams if raw maximum-likelihood counts are used. Add-k adds a small count to all outcomes. Interpolation combines higher and lower orders. Backoff uses shorter context when evidence is insufficient."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Parsing",
+          "paragraphs": [
+            "Parsing assigns grammatical structure. Constituency parsing groups words into phrases. Dependency parsing links each dependent to its syntactic head. For “Anna reads books”, reads is the main verb and Anna and books are its subject and object. The analysis helps with extraction and interpretation."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q3a-answer": {
+      "title": "Explain TF-IDF with a worked example.",
+      "text": "TF-IDF(t,d)=TF(t,d)×IDF(t). Raw TF can be the count of t in d and IDF can be ln(N/df(t)). Frequent terms in one document receive weight, while terms found in almost every document receive less. In four documents, “compiler” appears in two. If it occurs three times in the first document, its score is 3 ln(4/2)=2.079 using raw counts. A term present in all four has IDF ln 1=0 in this version. Smooth IDF if necessary, and use the training vocabulary and IDF on validation data.",
+      "sections": [
+        {
+          "title": "Formula",
+          "paragraphs": [
+            "TF-IDF(t,d)=TF(t,d)×IDF(t). Raw TF can be the count of t in d and IDF can be ln(N/df(t)). Frequent terms in one document receive weight, while terms found in almost every document receive less."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "In four documents, “compiler” appears in two. If it occurs three times in the first document, its score is 3 ln(4/2)=2.079 using raw counts. A term present in all four has IDF ln 1=0 in this version. Smooth IDF if necessary, and use the training vocabulary and IDF on validation data."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q3b-answer": {
+      "title": "Explain FastText features and advantages.",
+      "text": "In the FastText embedding model, a word vector is formed using learned character n-gram vectors and, for in-vocabulary words, a word-specific vector. “playing” and “played” share subword patterns, so inflected or rare forms can obtain useful representations. Known n-grams can also provide a vector for an unseen spelling. It is useful for morphologically rich languages and sparse vocabularies. FastText also offers a lightweight supervised text classifier. Subword overlap can sometimes group unrelated spellings, and a static embedding does not change by context.",
+      "sections": [
+        {
+          "title": "Subword embeddings",
+          "paragraphs": [
+            "In the FastText embedding model, a word vector is formed using learned character n-gram vectors and, for in-vocabulary words, a word-specific vector. “playing” and “played” share subword patterns, so inflected or rare forms can obtain useful representations. Known n-grams can also provide a vector for an unseen spelling."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Advantages and limits",
+          "paragraphs": [
+            "It is useful for morphologically rich languages and sparse vocabularies. FastText also offers a lightweight supervised text classifier. Subword overlap can sometimes group unrelated spellings, and a static embedding does not change by context."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "fastText · Word vectors",
+          "url": "https://fasttext.cc/docs/en/unsupervised-tutorial.html"
+        }
+      ]
+    },
+    "nlp-s6-end-q3c-answer": {
+      "title": "Define word embeddings and explain their significance.",
+      "text": "A word embedding maps a token to a dense numerical vector. Training methods learn that tokens occurring in similar contexts should often have similar vectors. Cosine similarity can compare directions of vectors. Search can find related terms even when exact words differ. Classifiers and sequence taggers use embeddings as informative features. Contextual embeddings can give different vectors to “river bank” and “bank loan”. Static embeddings use a shared vector per token, which can mix senses. The vectors for train and railway are often closer than train and banana in a transport corpus, depending on training data.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "A word embedding maps a token to a dense numerical vector. Training methods learn that tokens occurring in similar contexts should often have similar vectors. Cosine similarity can compare directions of vectors."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Applications",
+          "paragraphs": [],
+          "bullets": [
+            "Search can find related terms even when exact words differ.",
+            "Classifiers and sequence taggers use embeddings as informative features.",
+            "Contextual embeddings can give different vectors to “river bank” and “bank loan”. Static embeddings use a shared vector per token, which can mix senses."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "The vectors for train and railway are often closer than train and banana in a transport corpus, depending on training data."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q4a-answer": {
+      "title": "Explain text classification with examples.",
+      "text": "Define target labels and collect labelled samples. Split data into training, validation and test sets. Transform documents with TF-IDF or embeddings. Train a classifier such as logistic regression or a transformer, tune on validation and evaluate on test data. Spam detection assigns one of spam or legitimate. A news article can receive multiple tags such as finance and technology. Accuracy is useful when classes and costs are similar. Precision, recall and F1 help assess individual categories for imbalanced tasks.",
+      "sections": [
+        {
+          "title": "Pipeline",
+          "paragraphs": [
+            "Define target labels and collect labelled samples. Split data into training, validation and test sets. Transform documents with TF-IDF or embeddings. Train a classifier such as logistic regression or a transformer, tune on validation and evaluate on test data."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Examples and metrics",
+          "paragraphs": [
+            "Spam detection assigns one of spam or legitimate. A news article can receive multiple tags such as finance and technology. Accuracy is useful when classes and costs are similar. Precision, recall and F1 help assess individual categories for imbalanced tasks."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q4c-answer": {
+      "title": "Describe one method of text summarization.",
+      "text": "Split the document into sentences. Represent each sentence with a vector and calculate similarities. Form a graph with sentences as nodes and similarities as edge weights. Run a PageRank-style update to score sentences linked to important neighbours. Choose high-scoring, nonredundant sentences under a length limit and present them in source order. For a report with several sentences about an exam deadline and one unrelated announcement, representative deadline sentences can rank higher. Coreference and redundancy need checks to keep the extract readable.",
+      "sections": [
+        {
+          "title": "Extractive summarization with TextRank",
+          "paragraphs": [],
+          "bullets": [
+            "Split the document into sentences.",
+            "Represent each sentence with a vector and calculate similarities.",
+            "Form a graph with sentences as nodes and similarities as edge weights.",
+            "Run a PageRank-style update to score sentences linked to important neighbours.",
+            "Choose high-scoring, nonredundant sentences under a length limit and present them in source order."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For a report with several sentences about an exam deadline and one unrelated announcement, representative deadline sentences can rank higher. Coreference and redundancy need checks to keep the extract readable."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q5a-answer": {
+      "title": "Explain BERT and its NLP applications.",
+      "text": "BERT is a Transformer encoder that builds contextual representations using tokens on both sides. Its original pretraining used masked language modeling and a next-sentence prediction objective. Inputs use subword tokens with position information. A classifier can use a pooled representation or the [CLS] token. Token-level heads support named-entity recognition. For extractive question answering, a head predicts start and end positions in a passage. Pretraining can be followed by fine-tuning on the target task.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "BERT is a Transformer encoder that builds contextual representations using tokens on both sides. Its original pretraining used masked language modeling and a next-sentence prediction objective. Inputs use subword tokens with position information."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Applications",
+          "paragraphs": [
+            "A classifier can use a pooled representation or the [CLS] token. Token-level heads support named-entity recognition. For extractive question answering, a head predicts start and end positions in a passage. Pretraining can be followed by fine-tuning on the target task."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Devlin et al. · BERT",
+          "url": "https://aclanthology.org/N19-1423/"
+        }
+      ]
+    },
+    "nlp-s6-end-q5b-answer": {
+      "title": "Compare traditional NLP models and transformer-based large language models.",
+      "text": "Choose based on task, data, running cost and required reliability. Representation Counts, n-grams, hand-designed features or fixed vectors Learned contextual token vectors Context Local patterns or sequential recurrence, depending on method Attention can combine information across the available context Training Often trained per task on modest data Usually large-scale pretraining with prompting or adaptation Resources Often easier to run and inspect Higher memory and compute costs, larger learning capacity Example TF-IDF with logistic regression A pretrained decoder adapted for question answering",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Choose based on task, data, running cost and required reliability."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Traditional examples",
+              "Transformer LLMs"
+            ],
+            "rows": [
+              [
+                "Representation",
+                "Counts, n-grams, hand-designed features or fixed vectors",
+                "Learned contextual token vectors"
+              ],
+              [
+                "Context",
+                "Local patterns or sequential recurrence, depending on method",
+                "Attention can combine information across the available context"
+              ],
+              [
+                "Training",
+                "Often trained per task on modest data",
+                "Usually large-scale pretraining with prompting or adaptation"
+              ],
+              [
+                "Resources",
+                "Often easier to run and inspect",
+                "Higher memory and compute costs, larger learning capacity"
+              ],
+              [
+                "Example",
+                "TF-IDF with logistic regression",
+                "A pretrained decoder adapted for question answering"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "nlp-s6-end-q5c-answer": {
+      "title": "Explain the role of Transformer architecture in large language models.",
+      "text": "Token embeddings and positional information represent the input. Self-attention combines information from allowed token positions using queries, keys and values. Multiple heads learn different relationships. Feed-forward sublayers, residual connections and normalization process these representations across many layers. A decoder-only LLM uses causal attention to block future positions during training. Given earlier tokens, it predicts a distribution over the next token. Generation repeats this operation. Attention can access distant tokens inside the context window. It does not guarantee factual correctness.",
+      "sections": [
+        {
+          "title": "Core components",
+          "paragraphs": [
+            "Token embeddings and positional information represent the input. Self-attention combines information from allowed token positions using queries, keys and values. Multiple heads learn different relationships. Feed-forward sublayers, residual connections and normalization process these representations across many layers."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Language generation",
+          "paragraphs": [
+            "A decoder-only LLM uses causal attention to block future positions during training. Given earlier tokens, it predicts a distribution over the next token. Generation repeats this operation. Attention can access distant tokens inside the context window. It does not guarantee factual correctness."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Vaswani et al. · Attention Is All You Need",
+          "url": "https://papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+        }
+      ]
+    }
+  },
+  "diagrams": {}
+}

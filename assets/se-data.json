@@ -1,0 +1,979 @@
+{
+  "version": "2.0",
+  "subject": "Principles of Software Engineering",
+  "course": "CSPCC3002",
+  "academicYear": 3,
+  "uploadCount": 2,
+  "sourceNote": "Semester 5 scans from 5th sem PYQs.pdf and Sem 5 papers- cc mangeshhhh.pdf (duplicate copies). Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "se-s5-ct1",
+      "name": "Class Test I · 2025-09-02",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3002",
+      "semester": 5,
+      "date": "2025-09-02",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        15
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "se/s5-pyq-15.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 15.",
+      "instructions": "Section 1: any two for 10 marks. Section 2: any one for 5 marks."
+    },
+    {
+      "id": "se-s5-ct2",
+      "name": "Class Test II · 2025-10-06",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSPCC3002",
+      "semester": 5,
+      "date": "2025-10-06",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        16
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "se/s5-pyq-16.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 16.",
+      "instructions": "Section 1: any two for 10 marks. Section 2: any one for 5 marks."
+    },
+    {
+      "id": "se-s5-end",
+      "name": "End Semester · 2025-11-26",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC3002",
+      "semester": 5,
+      "date": "2025-11-26",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        17,
+        18
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "se/s5-pyq-17.jpg",
+        "se/s5-pyq-18.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 17, 18.",
+      "instructions": "Q1 and Q2 are compulsory. Attempt any two each from Q3, Q4 and Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "se-s5-ct1-section1q1",
+      "paper": "se-s5-ct1",
+      "ref": "Section 1 Q1",
+      "marks": 5,
+      "topic": "Process models",
+      "title": "Define the waterfall model and list advantages and disadvantages.",
+      "original": "Define the waterfall model and list advantages and disadvantages.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section1q1-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "se-s5-ct1-section1q2",
+      "paper": "se-s5-ct1",
+      "ref": "Section 1 Q2",
+      "marks": 5,
+      "topic": "Software myths",
+      "title": "What are software myths? Explain.",
+      "original": "What are software myths? Explain.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section1q2-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "se-s5-ct1-section1q3",
+      "paper": "se-s5-ct1",
+      "ref": "Section 1 Q3",
+      "marks": 5,
+      "topic": "Requirements",
+      "title": "Define requirements engineering and state its process.",
+      "original": "Define requirements engineering and state its process.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section1q3-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "se-s5-ct1-section2q1",
+      "paper": "se-s5-ct1",
+      "ref": "Section 2 Q1",
+      "marks": 5,
+      "topic": "Process models",
+      "title": "Explain the spiral model in detail.",
+      "original": "Explain the spiral model in detail.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section2q1-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct1-section2q1"
+    },
+    {
+      "id": "se-s5-ct1-section2q2",
+      "paper": "se-s5-ct1",
+      "ref": "Section 2 Q2",
+      "marks": 5,
+      "topic": "Requirements",
+      "title": "Show how workshops or prototyping can gather software requirements.",
+      "original": "Show how workshops or prototyping can gather software requirements.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section2q2-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-ct2-section1q1",
+      "paper": "se-s5-ct2",
+      "ref": "Section 1 Q1",
+      "marks": 5,
+      "topic": "Architecture",
+      "title": "Explain client-server architecture and data-flow architecture.",
+      "original": "Explain client-server architecture and data-flow architecture.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section1q1-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "se-s5-ct2-section1q2",
+      "paper": "se-s5-ct2",
+      "ref": "Section 1 Q2",
+      "marks": 5,
+      "topic": "UI design",
+      "title": "Explain the golden rules of user interface design.",
+      "original": "Explain the golden rules of user interface design.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section1q2-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "marksInferred": true,
+      "family": "se-s5-ct2-section1q2"
+    },
+    {
+      "id": "se-s5-ct2-section1q3",
+      "paper": "se-s5-ct2",
+      "ref": "Section 1 Q3",
+      "marks": 5,
+      "topic": "Project estimation",
+      "title": "Explain why project estimation is needed and list the estimation steps.",
+      "original": "Explain why project estimation is needed and list the estimation steps.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section1q3-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "marksInferred": true,
+      "family": "se-s5-ct2-section1q3"
+    },
+    {
+      "id": "se-s5-ct2-section2q1",
+      "paper": "se-s5-ct2",
+      "ref": "Section 2 Q1",
+      "marks": 5,
+      "topic": "UI design",
+      "title": "Explain the user interface design process.",
+      "original": "Explain the user interface design process.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section2q1-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct2-section2q1"
+    },
+    {
+      "id": "se-s5-ct2-section2q2",
+      "paper": "se-s5-ct2",
+      "ref": "Section 2 Q2",
+      "marks": 5,
+      "topic": "Architecture",
+      "title": "Define architectural design and explain client-server architecture with a diagram.",
+      "original": "Define architectural design and explain client-server architecture with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section2q2-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q1a",
+      "paper": "se-s5-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Software types",
+      "title": "List and explain the main categories of software.",
+      "original": "List and explain the main categories of software.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q1a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q1b",
+      "paper": "se-s5-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Process models",
+      "title": "Explain the spiral model with its merits and demerits.",
+      "original": "Explain the spiral model with its merits and demerits.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct1-section2q1-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct1-section2q1"
+    },
+    {
+      "id": "se-s5-end-q2a",
+      "paper": "se-s5-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Requirements",
+      "title": "Explain a use case diagram and draw one for a bank management system.",
+      "original": "Explain a use case diagram and draw one for a bank management system.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q2a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q2b",
+      "paper": "se-s5-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Requirements",
+      "title": "Differentiate functional and non-functional requirements.",
+      "original": "Differentiate functional and non-functional requirements.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q2b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q3a",
+      "paper": "se-s5-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Architecture",
+      "title": "Explain the major software architectural styles.",
+      "original": "Explain the major software architectural styles.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q3a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q3b",
+      "paper": "se-s5-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Architecture",
+      "title": "Discuss the repository and layered architecture patterns.",
+      "original": "Discuss the repository and layered architecture patterns.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q3b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q3c",
+      "paper": "se-s5-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Architecture",
+      "title": "Explain the importance of data-flow architecture with a neat diagram.",
+      "original": "Explain the importance of data-flow architecture with a neat diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q3c-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q4a",
+      "paper": "se-s5-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "UI design",
+      "title": "Explain the golden rules of user interface design.",
+      "original": "Explain the golden rules of user interface design.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section1q2-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct2-section1q2"
+    },
+    {
+      "id": "se-s5-end-q4b",
+      "paper": "se-s5-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "UI design",
+      "title": "Discuss the user interface design process.",
+      "original": "Discuss the user interface design process.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section2q1-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct2-section2q1"
+    },
+    {
+      "id": "se-s5-end-q4c",
+      "paper": "se-s5-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Project estimation",
+      "title": "Explain the need for software project estimation and list the steps.",
+      "original": "Explain the need for software project estimation and list the steps.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-ct2-section1q3-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": "",
+      "family": "se-s5-ct2-section1q3"
+    },
+    {
+      "id": "se-s5-end-q5a",
+      "paper": "se-s5-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Quality and testing",
+      "title": "Define software quality and list its factors.",
+      "original": "Define software quality and list its factors.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q5a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q5b",
+      "paper": "se-s5-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Metrics",
+      "title": "Explain software product metrics.",
+      "original": "Explain software product metrics.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q5b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "se-s5-end-q5c",
+      "paper": "se-s5-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Quality and testing",
+      "title": "Define software testing and explain integration testing.",
+      "original": "Define software testing and explain integration testing.",
+      "wordingNormalized": true,
+      "answers": [
+        "se-s5-end-q5c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "se-s5-ct1-section1q1-answer": {
+      "title": "Define the waterfall model and list advantages and disadvantages.",
+      "text": "Waterfall organizes development into planned stages with approved outputs. A typical sequence is requirements, design, coding, testing, deployment and maintenance. Documented outputs and milestones make progress easier to review. Works for stable, well-understood requirements and controlled contracts. Changes late in the project create rework across stages. Working software and real user feedback usually arrive late. Errors in early requirements may be expensive to correct after implementation.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "Waterfall organizes development into planned stages with approved outputs. A typical sequence is requirements, design, coding, testing, deployment and maintenance."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Advantages",
+          "paragraphs": [],
+          "bullets": [
+            "Documented outputs and milestones make progress easier to review.",
+            "Works for stable, well-understood requirements and controlled contracts."
+          ]
+        },
+        {
+          "title": "Disadvantages",
+          "paragraphs": [],
+          "bullets": [
+            "Changes late in the project create rework across stages.",
+            "Working software and real user feedback usually arrive late.",
+            "Errors in early requirements may be expensive to correct after implementation."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct1-section1q2-answer": {
+      "title": "What are software myths? Explain.",
+      "text": "A software myth is a widely accepted assumption that leads to bad development decisions. Management Adding more developers always speeds up a late project Training and coordination can initially make it later Customer A general objective is enough to start programming Ambiguity causes errors and rework unless requirements are clarified Customer Requirement changes are easy because software is flexible Late changes can affect design, code, tests and release dates Practitioner The work is finished once the program runs Testing, release, maintenance and support continue",
+      "sections": [
+        {
+          "title": "Meaning and examples",
+          "paragraphs": [
+            "A software myth is a widely accepted assumption that leads to bad development decisions."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Source",
+              "Myth",
+              "What happens in practice"
+            ],
+            "rows": [
+              [
+                "Management",
+                "Adding more developers always speeds up a late project",
+                "Training and coordination can initially make it later"
+              ],
+              [
+                "Customer",
+                "A general objective is enough to start programming",
+                "Ambiguity causes errors and rework unless requirements are clarified"
+              ],
+              [
+                "Customer",
+                "Requirement changes are easy because software is flexible",
+                "Late changes can affect design, code, tests and release dates"
+              ],
+              [
+                "Practitioner",
+                "The work is finished once the program runs",
+                "Testing, release, maintenance and support continue"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct1-section1q3-answer": {
+      "title": "Define requirements engineering and state its process.",
+      "text": "Requirements engineering identifies, documents, validates and maintains what a system should do and the constraints it must meet. Identify stakeholders and elicit needs through interviews, observation or workshops. Analyze feasibility, resolve conflicts and prioritize requirements. Specify functional and quality requirements with acceptance criteria. Validate the specification with stakeholders using reviews, prototypes or test cases. Manage approved changes and trace requirements to design and tests.",
+      "sections": [
+        {
+          "title": "Definition and process",
+          "paragraphs": [
+            "Requirements engineering identifies, documents, validates and maintains what a system should do and the constraints it must meet."
+          ],
+          "bullets": [
+            "Identify stakeholders and elicit needs through interviews, observation or workshops.",
+            "Analyze feasibility, resolve conflicts and prioritize requirements.",
+            "Specify functional and quality requirements with acceptance criteria.",
+            "Validate the specification with stakeholders using reviews, prototypes or test cases.",
+            "Manage approved changes and trace requirements to design and tests."
+          ],
+          "ordered": true
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct1-section2q1-answer": {
+      "title": "Explain the spiral model in detail.",
+      "text": "Each spiral loop produces a more complete version of the system. The priorities of the next loop depend on what risk remains. Set objectives, options and constraints for the current loop. Assess risks and reduce important ones with a proof of concept, prototype or review. Develop and verify the chosen solution for this iteration. Review the result with stakeholders and plan the next loop. A payment app first prototypes transaction integrity before expanding to a working payment release. Early risk handling and feedback suit large uncertain work. Risk analysis adds cost and requires experience, which can make it expensive for a small routine project.",
+      "sections": [
+        {
+          "title": "Risk-driven development",
+          "paragraphs": [
+            "Each spiral loop produces a more complete version of the system. The priorities of the next loop depend on what risk remains."
+          ],
+          "bullets": [
+            "Set objectives, options and constraints for the current loop.",
+            "Assess risks and reduce important ones with a proof of concept, prototype or review.",
+            "Develop and verify the chosen solution for this iteration.",
+            "Review the result with stakeholders and plan the next loop."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example, merits and limitations",
+          "paragraphs": [
+            "A payment app first prototypes transaction integrity before expanding to a working payment release. Early risk handling and feedback suit large uncertain work. Risk analysis adds cost and requires experience, which can make it expensive for a small routine project."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct1-section2q2-answer": {
+      "title": "Show how workshops or prototyping can gather software requirements.",
+      "text": "Invite representing users, business owners and the delivery team. Define the goal and walk through the current process. Sketch the desired workflow, surface conflicts and prioritize requirements. Document decisions and acceptance criteria. Build a low-cost model of uncertain screens. Observe users performing tasks and ask what is unclear or missing. For a banking app, prototype transfer limits and confirmation screens. Turn feedback into rules and test cases, such as requiring a warning before sending money above the daily limit.",
+      "sections": [
+        {
+          "title": "Workshop",
+          "paragraphs": [],
+          "bullets": [
+            "Invite representing users, business owners and the delivery team. Define the goal and walk through the current process.",
+            "Sketch the desired workflow, surface conflicts and prioritize requirements. Document decisions and acceptance criteria."
+          ]
+        },
+        {
+          "title": "Prototype",
+          "paragraphs": [],
+          "bullets": [
+            "Build a low-cost model of uncertain screens. Observe users performing tasks and ask what is unclear or missing.",
+            "For a banking app, prototype transfer limits and confirmation screens. Turn feedback into rules and test cases, such as requiring a warning before sending money above the daily limit."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct2-section1q1-answer": {
+      "title": "Explain client-server architecture and data-flow architecture.",
+      "text": "Clients request services and a server controls shared resources and returns results. For example, a banking browser requests the statement from a server that checks login and queries the account database. Processing stages transform input data into output. In a pipe-and-filter design, each filter consumes a stream and passes its output to the next filter. Example — read log records → parse → filter errors → summarize results.",
+      "sections": [
+        {
+          "title": "Client-server",
+          "paragraphs": [
+            "Clients request services and a server controls shared resources and returns results. For example, a banking browser requests the statement from a server that checks login and queries the account database."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Data-flow",
+          "paragraphs": [
+            "Processing stages transform input data into output. In a pipe-and-filter design, each filter consumes a stream and passes its output to the next filter. Example — read log records → parse → filter errors → summarize results."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct2-section1q2-answer": {
+      "title": "Explain the golden rules of user interface design.",
+      "text": "Put users in control. Offer clear navigation, meaningful feedback, cancel or undo for reversible actions, and shortcuts for experienced users. Reduce memory load. Use familiar labels, visible options, helpful defaults and examples where users enter data. Keep the interface consistent. Use the same icons and terms for the same actions, and place common controls consistently. A file manager uses a predictable Delete command, shows the selected file name, asks before permanent deletion and offers Undo after a reversible deletion.",
+      "sections": [
+        {
+          "title": "Three rules",
+          "paragraphs": [],
+          "bullets": [
+            "Put users in control. Offer clear navigation, meaningful feedback, cancel or undo for reversible actions, and shortcuts for experienced users.",
+            "Reduce memory load. Use familiar labels, visible options, helpful defaults and examples where users enter data.",
+            "Keep the interface consistent. Use the same icons and terms for the same actions, and place common controls consistently."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A file manager uses a predictable Delete command, shows the selected file name, asks before permanent deletion and offers Undo after a reversible deletion."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct2-section1q3-answer": {
+      "title": "Explain why project estimation is needed and list the estimation steps.",
+      "text": "An estimate informs budget, staffing, deadlines and trade-offs. It also exposes uncertainty before commitments are made. Define scope, deliverables, constraints and acceptance criteria. Break work into tasks and estimate size from historical data, analogous work or expert judgment. Estimate effort, dependencies, schedule, staffing and cost. Add risk allowances, record assumptions and communicate a range. Re-estimate as requirements and actual progress become clearer.",
+      "sections": [
+        {
+          "title": "Purpose",
+          "paragraphs": [
+            "An estimate informs budget, staffing, deadlines and trade-offs. It also exposes uncertainty before commitments are made."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Steps",
+          "paragraphs": [],
+          "bullets": [
+            "Define scope, deliverables, constraints and acceptance criteria.",
+            "Break work into tasks and estimate size from historical data, analogous work or expert judgment.",
+            "Estimate effort, dependencies, schedule, staffing and cost.",
+            "Add risk allowances, record assumptions and communicate a range.",
+            "Re-estimate as requirements and actual progress become clearer."
+          ],
+          "ordered": true
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct2-section2q1-answer": {
+      "title": "Explain the user interface design process.",
+      "text": "Analyze the users, tasks, device constraints and environment of use. Design navigation, page structure, interactions and feedback. Create wireframes and then an interactive prototype. Test with users on realistic tasks and check accessibility and errors. Refine from observed problems and repeat before implementation. For an exam app, ask users to find a past CT2 paper, measure how easily they select the subject and exam, then fix confusing controls.",
+      "sections": [
+        {
+          "title": "Iterative process",
+          "paragraphs": [],
+          "bullets": [
+            "Analyze the users, tasks, device constraints and environment of use.",
+            "Design navigation, page structure, interactions and feedback.",
+            "Create wireframes and then an interactive prototype.",
+            "Test with users on realistic tasks and check accessibility and errors.",
+            "Refine from observed problems and repeat before implementation."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For an exam app, ask users to find a past CT2 paper, measure how easily they select the subject and exam, then fix confusing controls."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-ct2-section2q2-answer": {
+      "title": "Define architectural design and explain client-server architecture with a diagram.",
+      "text": "Architectural design identifies major components, their responsibilities, interfaces and data movement. It addresses quality needs such as scalability, reliability and access control. Many clients can share one service. For example, a library app checks identity at the server before it fetches a record. Centralized management simplifies shared data and policy. Use redundancy and load distribution where an overloaded or failed server would interrupt the service. Three-tier web application request path. Results travel back in the opposite direction.",
+      "sections": [
+        {
+          "title": "Architectural design",
+          "paragraphs": [
+            "Architectural design identifies major components, their responsibilities, interfaces and data movement. It addresses quality needs such as scalability, reliability and access control."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Client-server request path",
+          "paragraphs": [],
+          "bullets": [
+            "Many clients can share one service. For example, a library app checks identity at the server before it fetches a record.",
+            "Centralized management simplifies shared data and policy. Use redundancy and load distribution where an overloaded or failed server would interrupt the service."
+          ],
+          "diagram": "se-s5-ct2-section2q2-diagram-2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q1a-answer": {
+      "title": "List and explain the main categories of software.",
+      "text": "System software manages hardware and supports programs, for example an operating system. Application software solves user problems, for example payroll. Engineering and scientific software supports calculations or simulation, for example a CAD solver. Embedded software runs inside a device, for example a washing-machine controller. Product-line software shares reusable components across related products, for example shop-management tools for several retailers. Web and mobile applications deliver users' workflows through browser or phone interfaces. AI software uses methods such as learned models or search for tasks like classifying documents.",
+      "sections": [
+        {
+          "title": "Categories with examples",
+          "paragraphs": [],
+          "bullets": [
+            "System software manages hardware and supports programs, for example an operating system.",
+            "Application software solves user problems, for example payroll.",
+            "Engineering and scientific software supports calculations or simulation, for example a CAD solver.",
+            "Embedded software runs inside a device, for example a washing-machine controller.",
+            "Product-line software shares reusable components across related products, for example shop-management tools for several retailers.",
+            "Web and mobile applications deliver users' workflows through browser or phone interfaces.",
+            "AI software uses methods such as learned models or search for tasks like classifying documents."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q2a-answer": {
+      "title": "Explain a use case diagram and draw one for a bank management system.",
+      "text": "A UML use case diagram shows who interacts with the system and which goals they accomplish. An actor is outside the system boundary. A use case is shown inside it as an oval. Each line is a participation association. For example, the customer starts a transfer and receives a success or failure result. If every transfer verifies identity, add a dashed «include» arrow from Transfer funds to Verify identity. UML use-case diagram for a bank management system.",
+      "sections": [
+        {
+          "title": "Purpose",
+          "paragraphs": [
+            "A UML use case diagram shows who interacts with the system and which goals they accomplish. An actor is outside the system boundary. A use case is shown inside it as an oval."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Bank management system",
+          "paragraphs": [
+            "Each line is a participation association. For example, the customer starts a transfer and receives a success or failure result. If every transfer verifies identity, add a dashed «include» arrow from Transfer funds to Verify identity."
+          ],
+          "bullets": [],
+          "diagram": "se-s5-end-q2a-diagram-2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q2b-answer": {
+      "title": "Differentiate functional and non-functional requirements.",
+      "text": "Meaning Services or behaviours required Quality levels or constraints Question What should happen? How well, or under what conditions? Example A student must be able to download a receipt 95% of receipt requests must complete within 2 seconds under the agreed load Validation Check workflow and expected outputs Measure performance, reliability, usability or security against criteria One feature can have both kinds. A withdrawal function specifies balance checks and a correct ledger entry. Its quality requirements may specify response time and accessibility.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Functional",
+              "Non-functional"
+            ],
+            "rows": [
+              [
+                "Meaning",
+                "Services or behaviours required",
+                "Quality levels or constraints"
+              ],
+              [
+                "Question",
+                "What should happen?",
+                "How well, or under what conditions?"
+              ],
+              [
+                "Example",
+                "A student must be able to download a receipt",
+                "95% of receipt requests must complete within 2 seconds under the agreed load"
+              ],
+              [
+                "Validation",
+                "Check workflow and expected outputs",
+                "Measure performance, reliability, usability or security against criteria"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Relationship",
+          "paragraphs": [
+            "One feature can have both kinds. A withdrawal function specifies balance checks and a correct ledger entry. Its quality requirements may specify response time and accessibility."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q3a-answer": {
+      "title": "Explain the major software architectural styles.",
+      "text": "Repository — independent components share a central data store, as in an IDE using a project model. Pipe and filter — stages transform stream data, as in a compiler pipeline. Call and return — a main routine coordinates subordinate modules through calls. Layered — a layer uses services below it, as in UI, domain logic and persistence. Client-server — clients request services over an interface, as in browser and web server. Event-driven — producers publish events and listeners react, as in order and stock services. Select a style for the expected change points, data ownership and quality needs. A web app can combine a client-server deployment with internal layers.",
+      "sections": [
+        {
+          "title": "Styles",
+          "paragraphs": [],
+          "bullets": [
+            "Repository — independent components share a central data store, as in an IDE using a project model.",
+            "Pipe and filter — stages transform stream data, as in a compiler pipeline.",
+            "Call and return — a main routine coordinates subordinate modules through calls.",
+            "Layered — a layer uses services below it, as in UI, domain logic and persistence.",
+            "Client-server — clients request services over an interface, as in browser and web server.",
+            "Event-driven — producers publish events and listeners react, as in order and stock services."
+          ]
+        },
+        {
+          "title": "Design choice",
+          "paragraphs": [
+            "Select a style for the expected change points, data ownership and quality needs. A web app can combine a client-server deployment with internal layers."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q3b-answer": {
+      "title": "Discuss the repository and layered architecture patterns.",
+      "text": "Components read or update a common data store. It simplifies data sharing and consistency. Changes to the schema can affect several components, and the store may become a bottleneck. Example — several CASE tools sharing one project repository. Separate responsibilities into layers with defined interfaces. A typical stack is presentation → application → domain → persistence. Clear boundaries help testing and replacement. Passing every request through multiple layers can add overhead.",
+      "sections": [
+        {
+          "title": "Repository pattern",
+          "paragraphs": [
+            "Components read or update a common data store. It simplifies data sharing and consistency. Changes to the schema can affect several components, and the store may become a bottleneck. Example — several CASE tools sharing one project repository."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Layered pattern",
+          "paragraphs": [
+            "Separate responsibilities into layers with defined interfaces. A typical stack is presentation → application → domain → persistence. Clear boundaries help testing and replacement. Passing every request through multiple layers can add overhead."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q3c-answer": {
+      "title": "Explain the importance of data-flow architecture with a neat diagram.",
+      "text": "A pipeline divides a transformation into filters. Each filter reads inputs, produces a well-defined output and passes it through a pipe. Filters can be tested independently and reused in a different pipeline. Streaming allows stages to process records as they arrive and may support parallelism. A fixed format makes integration easier, while format conversions and cross-stage interaction can add costs. Example of pipe-and-filter architecture.",
+      "sections": [
+        {
+          "title": "Pipe-and-filter design",
+          "paragraphs": [
+            "A pipeline divides a transformation into filters. Each filter reads inputs, produces a well-defined output and passes it through a pipe."
+          ],
+          "bullets": [
+            "Filters can be tested independently and reused in a different pipeline.",
+            "Streaming allows stages to process records as they arrive and may support parallelism.",
+            "A fixed format makes integration easier, while format conversions and cross-stage interaction can add costs."
+          ],
+          "diagram": "se-s5-end-q3c-diagram-1"
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q5a-answer": {
+      "title": "Define software quality and list its factors.",
+      "text": "Software quality measures how well the product meets stated requirements and user needs in its operating context. Correctness and reliability — produces expected results and continues to operate dependably. Usability and efficiency — people can use it effectively and resources are used well. Integrity — protects data and operations from unauthorized access. Maintainability, flexibility and testability — changes and verification are manageable. Portability, reusability and interoperability — can move between environments, reuse parts and work with other systems.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Software quality measures how well the product meets stated requirements and user needs in its operating context."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Common quality factors",
+          "paragraphs": [],
+          "bullets": [
+            "Correctness and reliability — produces expected results and continues to operate dependably.",
+            "Usability and efficiency — people can use it effectively and resources are used well.",
+            "Integrity — protects data and operations from unauthorized access.",
+            "Maintainability, flexibility and testability — changes and verification are manageable.",
+            "Portability, reusability and interoperability — can move between environments, reuse parts and work with other systems."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q5b-answer": {
+      "title": "Explain software product metrics.",
+      "text": "A product metric measures a property of the software or its artifacts. Size — lines of code or function points indicate product size. Complexity — cyclomatic complexity counts independent paths through control flow and guides testing. Quality — defect density is defects per unit size. Maintainability — use measures such as code duplication and module coupling. Runtime — response time, throughput and memory consumption show performance under a defined workload. Twenty confirmed defects in 10,000 lines give 2 defects per KLOC. Compare like-for-like measurement periods, counting rules and products.",
+      "sections": [
+        {
+          "title": "Definition and examples",
+          "paragraphs": [
+            "A product metric measures a property of the software or its artifacts."
+          ],
+          "bullets": [
+            "Size — lines of code or function points indicate product size.",
+            "Complexity — cyclomatic complexity counts independent paths through control flow and guides testing.",
+            "Quality — defect density is defects per unit size.",
+            "Maintainability — use measures such as code duplication and module coupling.",
+            "Runtime — response time, throughput and memory consumption show performance under a defined workload."
+          ]
+        },
+        {
+          "title": "Worked example",
+          "paragraphs": [
+            "Twenty confirmed defects in 10,000 lines give 2 defects per KLOC. Compare like-for-like measurement periods, counting rules and products."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "se-s5-end-q5c-answer": {
+      "title": "Define software testing and explain integration testing.",
+      "text": "Software testing evaluates software against expected behaviour. Integration testing combines tested components and checks their interfaces, including formats, timing, error propagation and shared state. Top-down — test higher-level modules first and use stubs for missing lower modules. Bottom-up — test lower-level clusters first and use drivers to call them. Sandwich — integrate from both directions. Big bang — combine all modules together, which can make failures harder to isolate. Integrate checkout, stock and payment services. Check that a refused payment releases stock and that a retried success does not create duplicate orders.",
+      "sections": [
+        {
+          "title": "Testing and integration",
+          "paragraphs": [
+            "Software testing evaluates software against expected behaviour. Integration testing combines tested components and checks their interfaces, including formats, timing, error propagation and shared state."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Approaches",
+          "paragraphs": [],
+          "bullets": [
+            "Top-down — test higher-level modules first and use stubs for missing lower modules.",
+            "Bottom-up — test lower-level clusters first and use drivers to call them.",
+            "Sandwich — integrate from both directions. Big bang — combine all modules together, which can make failures harder to isolate."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Integrate checkout, stock and payment services. Check that a refused payment releases stock and that a retried success does not create duplicate orders."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IEEE Computer Society · SWEBOK",
+          "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "se-s5-ct2-section2q2-diagram-2": {
+      "caption": "Three-tier web application request path. Results travel back in the opposite direction.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"Three-tier web application request path. Results travel back in the opposite direction.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Client UI sends HTTP request</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Application server validates request</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Database reads or updates records</text><path d=\"M170.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Application server returns response</text><path d=\"M170.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Client shows the result</text></g></svg>"
+    },
+    "se-s5-end-q2a-diagram-2": {
+      "caption": "UML use-case diagram for a bank management system.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 272\" role=\"img\" aria-label=\"Bank management use-case diagram\" style=\"background:white\">\n<rect x=\"169\" y=\"12\" width=\"325\" height=\"246\" rx=\"8\" fill=\"#eef6f2\" stroke=\"#224553\" stroke-width=\"2\"/>\n<g fill=\"none\" stroke=\"#224553\" stroke-width=\"2\">\n<path d=\"M106 70H133L220 59M133 70L220 100M106 157H133L220 145M133 157L220 187M106 229H208\"/>\n<ellipse cx=\"330\" cy=\"59\" rx=\"110\" ry=\"17\"/><ellipse cx=\"330\" cy=\"100\" rx=\"110\" ry=\"17\"/>\n<ellipse cx=\"330\" cy=\"145\" rx=\"110\" ry=\"17\"/><ellipse cx=\"330\" cy=\"187\" rx=\"110\" ry=\"17\"/>\n<ellipse cx=\"330\" cy=\"229\" rx=\"122\" ry=\"17\"/>\n<circle cx=\"32\" cy=\"53\" r=\"7\"/><path d=\"M32 60v15m-10-8h20m-10 8-8 11m8-11 8 11\"/>\n<circle cx=\"32\" cy=\"140\" r=\"7\"/><path d=\"M32 147v15m-10-8h20m-10 8-8 11m8-11 8 11\"/>\n<circle cx=\"32\" cy=\"212\" r=\"7\"/><path d=\"M32 219v15m-10-8h20m-10 8-8 11m8-11 8 11\"/>\n</g>\n<g font-family=\"system-ui,sans-serif\" font-size=\"15\" fill=\"#17283c\">\n<text x=\"332\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Bank management system</text>\n<text x=\"49\" y=\"75\">Customer</text><text x=\"49\" y=\"162\">Teller</text><text x=\"49\" y=\"234\">Manager</text>\n<g text-anchor=\"middle\"><text x=\"330\" y=\"64\">Check balance</text><text x=\"330\" y=\"105\">Transfer funds</text>\n<text x=\"330\" y=\"150\">Deposit funds</text><text x=\"330\" y=\"192\">Withdraw funds</text><text x=\"330\" y=\"234\">Approve new account</text></g>\n</g></svg>"
+    },
+    "se-s5-end-q3c-diagram-1": {
+      "caption": "Example of pipe-and-filter architecture.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"Example of pipe-and-filter architecture.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Raw transaction records</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Parse and validate records</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Filter invalid records</text><path d=\"M170.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Aggregate totals</text><path d=\"M170.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Output report</text></g></svg>"
+    }
+  }
+}

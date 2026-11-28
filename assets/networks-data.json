@@ -1,0 +1,1003 @@
+{
+  "version": "2.0",
+  "subject": "Computer Networks",
+  "course": "CSPCC3005",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "networks-s6-ct1",
+      "name": "Class Test I · 2026",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3005",
+      "semester": 6,
+      "date": null,
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        4
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "networks/s6-adobe-04.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 4.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "networks-s6-ct2",
+      "name": "Class Test II · 2026",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSPCC3005",
+      "semester": 6,
+      "date": null,
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        7
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "networks/s6-adobe-07.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 7.",
+      "instructions": "Q1 is compulsory. Attempt any two in Q2."
+    },
+    {
+      "id": "networks-s6-end",
+      "name": "End Semester · 2026-05-28",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC3005",
+      "semester": 6,
+      "date": "2026-05-28",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        14
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "networks/s6-adobe-14.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 14. Q4 also prints “Or Attempt All from two options”. The scan lists three individual options, each carrying 6 marks.",
+      "instructions": "Q1–Q4: attempt any two per section. Q5: attempt all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "networks-s6-ct1-q1a",
+      "paper": "networks-s6-ct1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Network models",
+      "title": "Compare OSI and TCP/IP and describe each layer.",
+      "original": "Compare OSI and TCP/IP and describe each layer.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": "",
+      "family": "networks-s6-ct1-q1a"
+    },
+    {
+      "id": "networks-s6-ct1-q1b",
+      "paper": "networks-s6-ct1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "IPv4",
+      "title": "Identify class, network ID and broadcast for 1.2.3.4, 10.15.20.60, 130.1.2.3, 200.1.10.100 and 300.15.1.10.",
+      "original": "Identify class, network ID and broadcast for 1.2.3.4, 10.15.20.60, 130.1.2.3, 200.1.10.100 and 300.15.1.10.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1b-answer"
+      ],
+      "page": 4,
+      "note": "The scan says “stateful”. The requested address classes indicate classful IPv4.",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-ct1-q1c",
+      "paper": "networks-s6-ct1",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "CRC",
+      "title": "Explain CRC and demonstrate it for message 11001001 with generator x³+1.",
+      "original": "Explain CRC and demonstrate it for message 11001001 with generator x³+1.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": "",
+      "family": "networks-s6-ct1-q1c"
+    },
+    {
+      "id": "networks-s6-ct1-q1d",
+      "paper": "networks-s6-ct1",
+      "ref": "Q1(D)",
+      "marks": 5,
+      "topic": "IPv4",
+      "title": "Draw and explain the IPv4 header fields.",
+      "original": "Draw and explain the IPv4 header fields.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1d-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-ct2-q1",
+      "paper": "networks-s6-ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Reliable delivery",
+      "title": "Differentiate Stop-and-Wait and Go-Back-N with flow diagrams.",
+      "original": "Differentiate Stop-and-Wait and Go-Back-N with flow diagrams.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct2-q1-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-ct2-q2a",
+      "paper": "networks-s6-ct2",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Application protocols",
+      "title": "Write a short note on SNMP.",
+      "original": "Write a short note on SNMP.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct2-q2a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-ct2-q2b",
+      "paper": "networks-s6-ct2",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Application protocols",
+      "title": "Write a short note on DNS.",
+      "original": "Write a short note on DNS.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct2-q2b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-ct2-q2c",
+      "paper": "networks-s6-ct2",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Transport layer",
+      "title": "Describe the services provided by the transport layer.",
+      "original": "Describe the services provided by the transport layer.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct2-q2c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q1a",
+      "paper": "networks-s6-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Network models",
+      "title": "Compare the OSI and TCP/IP reference models.",
+      "original": "Compare the OSI and TCP/IP reference models.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": "",
+      "family": "networks-s6-ct1-q1a"
+    },
+    {
+      "id": "networks-s6-end-q1b",
+      "paper": "networks-s6-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Network models",
+      "title": "List the responsibilities of the network and data-link layers.",
+      "original": "List the responsibilities of the network and data-link layers.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q1b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q1c",
+      "paper": "networks-s6-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "CRC",
+      "title": "Describe CRC for error control.",
+      "original": "Describe CRC for error control.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-ct1-q1c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": "",
+      "family": "networks-s6-ct1-q1c"
+    },
+    {
+      "id": "networks-s6-end-q2a",
+      "paper": "networks-s6-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Network models",
+      "title": "Explain the TCP/IP architecture in detail.",
+      "original": "Explain the TCP/IP architecture in detail.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q2a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q2b",
+      "paper": "networks-s6-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Routing",
+      "title": "Write a short note on BGP.",
+      "original": "Write a short note on BGP.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q2b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q2c",
+      "paper": "networks-s6-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "IPv4",
+      "title": "Explain classful IPv4 addressing.",
+      "original": "Explain classful IPv4 addressing.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q2c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q3a",
+      "paper": "networks-s6-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Reliable delivery",
+      "title": "Explain Go-Back-N in detail.",
+      "original": "Explain Go-Back-N in detail.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q3a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q3b",
+      "paper": "networks-s6-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Reliable delivery",
+      "title": "Illustrate Selective Repeat in reliable transport.",
+      "original": "Illustrate Selective Repeat in reliable transport.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q3b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q3c",
+      "paper": "networks-s6-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "TCP",
+      "title": "Demonstrate TCP connection establishment and termination.",
+      "original": "Demonstrate TCP connection establishment and termination.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q3c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q4a",
+      "paper": "networks-s6-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Network security",
+      "title": "Explain private-key cryptography with an example.",
+      "original": "Explain private-key cryptography with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q4a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q4b",
+      "paper": "networks-s6-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Network security",
+      "title": "Write a short note on PGP.",
+      "original": "Write a short note on PGP.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q4b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q4c",
+      "paper": "networks-s6-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Application protocols",
+      "title": "Explain DNS with a resolution example.",
+      "original": "Explain DNS with a resolution example.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q4c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q5a",
+      "paper": "networks-s6-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Video coding",
+      "title": "Explain the MPEG standard.",
+      "original": "Explain the MPEG standard.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q5a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "networks-s6-end-q5b",
+      "paper": "networks-s6-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Video coding",
+      "title": "Summarize video compression.",
+      "original": "Summarize video compression.",
+      "wordingNormalized": true,
+      "answers": [
+        "networks-s6-end-q5b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "networks-s6-ct1-q1a-answer": {
+      "title": "Compare OSI and TCP/IP and describe each layer.",
+      "text": "OSI is a seven-layer reference model. TCP/IP is a deployed protocol suite and is commonly presented with four layers. Some texts separate physical and data link in its five-layer teaching model. Application Services such as web or name resolution Application Presentation Data representation, coding or transformation Application Session Manages dialogue and session state Application Transport Process-to-process data transfer Transport Network Addressing and routing across networks Internet Data link Local delivery in frames and error detection Link Physical Signals and bits on the medium Link",
+      "sections": [
+        {
+          "title": "Layer mapping",
+          "paragraphs": [
+            "OSI is a seven-layer reference model. TCP/IP is a deployed protocol suite and is commonly presented with four layers. Some texts separate physical and data link in its five-layer teaching model."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "OSI layer",
+              "Main role",
+              "TCP/IP layer"
+            ],
+            "rows": [
+              [
+                "Application",
+                "Services such as web or name resolution",
+                "Application"
+              ],
+              [
+                "Presentation",
+                "Data representation, coding or transformation",
+                "Application"
+              ],
+              [
+                "Session",
+                "Manages dialogue and session state",
+                "Application"
+              ],
+              [
+                "Transport",
+                "Process-to-process data transfer",
+                "Transport"
+              ],
+              [
+                "Network",
+                "Addressing and routing across networks",
+                "Internet"
+              ],
+              [
+                "Data link",
+                "Local delivery in frames and error detection",
+                "Link"
+              ],
+              [
+                "Physical",
+                "Signals and bits on the medium",
+                "Link"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct1-q1b-answer": {
+      "title": "Identify class, network ID and broadcast for 1.2.3.4, 10.15.20.60, 130.1.2.3, 200.1.10.100 and 300.15.1.10.",
+      "text": "For traditional classful addresses apply default masks A /8, B /16 and C /24. Keep network bits and set all host bits to zero for the network ID or one for the broadcast. Every octet must be between 0 and 255. A real network can have a different prefix under CIDR. These results use the default classful prefixes the question requests. 1.2.3.4 A /8 1.0.0.0 1.255.255.255 10.15.20.60 A /8 (private range) 10.0.0.0 10.255.255.255 130.1.2.3 B /16 130.1.0.0 130.1.255.255 200.1.10.100 C /24 200.1.10.0 200.1.10.255 300.15.1.10 Invalid: 300 exceeds 255 — —",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [
+            "For traditional classful addresses apply default masks A /8, B /16 and C /24. Keep network bits and set all host bits to zero for the network ID or one for the broadcast. Every octet must be between 0 and 255.",
+            "A real network can have a different prefix under CIDR. These results use the default classful prefixes the question requests."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Address",
+              "Class and mask",
+              "Network ID",
+              "Broadcast"
+            ],
+            "rows": [
+              [
+                "1.2.3.4",
+                "A /8",
+                "1.0.0.0",
+                "1.255.255.255"
+              ],
+              [
+                "10.15.20.60",
+                "A /8 (private range)",
+                "10.0.0.0",
+                "10.255.255.255"
+              ],
+              [
+                "130.1.2.3",
+                "B /16",
+                "130.1.0.0",
+                "130.1.255.255"
+              ],
+              [
+                "200.1.10.100",
+                "C /24",
+                "200.1.10.0",
+                "200.1.10.255"
+              ],
+              [
+                "300.15.1.10",
+                "Invalid: 300 exceeds 255",
+                "—",
+                "—"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct1-q1c-answer": {
+      "title": "Explain CRC and demonstrate it for message 11001001 with generator x³+1.",
+      "text": "Generator x³+1 is 1001 with degree 3. Append three zeros to obtain 11001001000. Divide by 1001 using XOR in place of subtraction. 11001001000\n01011001000  after XOR at the first 1\n00010001000\n00000011000\n00000001010\n00000000011  remainder 011 Send 11001001011. Dividing this codeword by 1001 gives remainder 000 before transmission errors. A nonzero remainder detects an error. CRC detects errors for the chosen generator; a zero remainder means no error was detected.",
+      "sections": [
+        {
+          "title": "Sender",
+          "paragraphs": [
+            "Generator x³+1 is 1001 with degree 3. Append three zeros to obtain 11001001000. Divide by 1001 using XOR in place of subtraction."
+          ],
+          "bullets": [],
+          "code": "11001001000\n01011001000  after XOR at the first 1\n00010001000\n00000011000\n00000001010\n00000000011  remainder 011"
+        },
+        {
+          "title": "Receiver",
+          "paragraphs": [
+            "Send 11001001011. Dividing this codeword by 1001 gives remainder 000 before transmission errors. A nonzero remainder detects an error. CRC detects errors for the chosen generator; a zero remainder means no error was detected."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct1-q1d-answer": {
+      "title": "Draw and explain the IPv4 header fields.",
+      "text": "IPv4 header fields and their widths in bits. Each row is one 32-bit word. Version is 4. IHL gives header length in 32-bit words, at least 5. Total Length gives bytes including payload. DSCP marks service class. ECN can signal congestion. Identification, flags and offset support fragmentation and reassembly. TTL limits packet lifetime. Protocol identifies the payload, such as TCP. Header checksum covers the IPv4 header. Source and destination are 32-bit addresses. Options are padded to a word boundary.",
+      "sections": [
+        {
+          "title": "Header layout (one 32-bit row per line)",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "networks-s6-ct1-q1d-diagram-1"
+        },
+        {
+          "title": "Fields",
+          "paragraphs": [],
+          "bullets": [
+            "Version is 4. IHL gives header length in 32-bit words, at least 5. Total Length gives bytes including payload.",
+            "DSCP marks service class. ECN can signal congestion.",
+            "Identification, flags and offset support fragmentation and reassembly. TTL limits packet lifetime. Protocol identifies the payload, such as TCP.",
+            "Header checksum covers the IPv4 header. Source and destination are 32-bit addresses. Options are padded to a word boundary."
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IETF · IPv4 header specification",
+          "url": "https://www.rfc-editor.org/rfc/rfc791"
+        }
+      ]
+    },
+    "networks-s6-ct2-q1-answer": {
+      "title": "Differentiate Stop-and-Wait and Go-Back-N with flow diagrams.",
+      "text": "> Stop-and-Wait:  Sender          Receiver\n                frame 0  ──────→\n                ACK 0    ←──────\n                frame 1  ──────→\n                ACK 1    ←──────\nGo-Back-N:      Sender          Receiver\n                frame 0  ──────→  accept; ACK 0\n                frame 1  ────×    lost\n                frame 2  ──────→  discard; ACK 0\n                timeout for 1\n                frames 1 and 2 →  accept in order Stop-and-Wait allows one outstanding frame and is simple but leaves capacity unused on long-delay links. Go-Back-N pipelines up to N outstanding frames and uses cumulative ACKs. After a timeout it resends all outstanding frames from the oldest unacknowledged frame. Its bandwidth use can improve with a suitable window, but loss can waste retransmissions.",
+      "sections": [
+        {
+          "title": "Example flows (ACK names the last in-order frame)",
+          "paragraphs": [
+            ">"
+          ],
+          "bullets": [],
+          "code": "Stop-and-Wait:  Sender          Receiver\n                frame 0  ──────→\n                ACK 0    ←──────\n                frame 1  ──────→\n                ACK 1    ←──────\nGo-Back-N:      Sender          Receiver\n                frame 0  ──────→  accept; ACK 0\n                frame 1  ────×    lost\n                frame 2  ──────→  discard; ACK 0\n                timeout for 1\n                frames 1 and 2 →  accept in order"
+        },
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Stop-and-Wait allows one outstanding frame and is simple but leaves capacity unused on long-delay links. Go-Back-N pipelines up to N outstanding frames and uses cumulative ACKs. After a timeout it resends all outstanding frames from the oldest unacknowledged frame. Its bandwidth use can improve with a suitable window, but loss can waste retransmissions."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct2-q2a-answer": {
+      "title": "Write a short note on SNMP.",
+      "text": "Simple Network Management Protocol manages and monitors network devices. A manager queries agents. A Management Information Base organizes observable values as objects with object identifiers. GET reads values, GETNEXT or GETBULK traverses objects, and SET changes supported writable objects. A trap or inform sends an event such as a link failure to the manager. An inform expects acknowledgment. Common UDP ports are 161 for requests and 162 for notifications. SNMPv3 supports authentication and privacy. Poll interface traffic counters to produce a utilization chart. A link-down notification can trigger immediate investigation.",
+      "sections": [
+        {
+          "title": "Operation",
+          "paragraphs": [
+            "Simple Network Management Protocol manages and monitors network devices. A manager queries agents. A Management Information Base organizes observable values as objects with object identifiers."
+          ],
+          "bullets": [
+            "GET reads values, GETNEXT or GETBULK traverses objects, and SET changes supported writable objects.",
+            "A trap or inform sends an event such as a link failure to the manager. An inform expects acknowledgment.",
+            "Common UDP ports are 161 for requests and 162 for notifications. SNMPv3 supports authentication and privacy."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Poll interface traffic counters to produce a utilization chart. A link-down notification can trigger immediate investigation."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct2-q2b-answer": {
+      "title": "Write a short note on DNS.",
+      "text": "DNS is a distributed, hierarchical naming system. A recursive resolver can query root, top-level domain and authoritative servers, then cache replies until their TTL expires. A and AAAA map a name to IPv4 and IPv6. MX identifies mail exchange servers. CNAME is an alias and NS identifies name servers. For a lookup of www.example.org, an authoritative server for example.org returns the relevant record or alias. DNS commonly uses port 53 and supports UDP and TCP.",
+      "sections": [
+        {
+          "title": "Purpose",
+          "paragraphs": [
+            "DNS is a distributed, hierarchical naming system. A recursive resolver can query root, top-level domain and authoritative servers, then cache replies until their TTL expires."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Records and example",
+          "paragraphs": [
+            "A and AAAA map a name to IPv4 and IPv6. MX identifies mail exchange servers. CNAME is an alias and NS identifies name servers. For a lookup of www.example.org, an authoritative server for example.org returns the relevant record or alias. DNS commonly uses port 53 and supports UDP and TCP."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-ct2-q2c-answer": {
+      "title": "Describe the services provided by the transport layer.",
+      "text": "Provides communication between application processes and multiplexes streams using port numbers. Segments application data and reassembles it for delivery where the protocol provides those services. May offer a connection and reliable, ordered byte delivery. TCP detects loss and retransmits, using sequence numbers and acknowledgments. TCP flow control limits how much the receiver must buffer, and congestion control adjusts sending to network conditions. UDP offers connectionless datagrams with a small header. It supplies ports and an integrity check with protocol-specific rules.",
+      "sections": [
+        {
+          "title": "Services",
+          "paragraphs": [],
+          "bullets": [
+            "Provides communication between application processes and multiplexes streams using port numbers.",
+            "Segments application data and reassembles it for delivery where the protocol provides those services.",
+            "May offer a connection and reliable, ordered byte delivery. TCP detects loss and retransmits, using sequence numbers and acknowledgments.",
+            "TCP flow control limits how much the receiver must buffer, and congestion control adjusts sending to network conditions.",
+            "UDP offers connectionless datagrams with a small header. It supplies ports and an integrity check with protocol-specific rules."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q1b-answer": {
+      "title": "List the responsibilities of the network and data-link layers.",
+      "text": "Provides logical addressing, routing and packet forwarding across multiple links. It selects the next hop and may provide fragmentation or related error reporting according to the protocol. IP is a best-effort example. Transfers frames across a single link. It handles framing, link-local addressing, medium access and error detection, with retransmission on some links. For example, a router forwards an IP packet with a new Ethernet header on the next link.",
+      "sections": [
+        {
+          "title": "Network layer",
+          "paragraphs": [
+            "Provides logical addressing, routing and packet forwarding across multiple links. It selects the next hop and may provide fragmentation or related error reporting according to the protocol. IP is a best-effort example."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Data-link layer",
+          "paragraphs": [
+            "Transfers frames across a single link. It handles framing, link-local addressing, medium access and error detection, with retransmission on some links. For example, a router forwards an IP packet with a new Ethernet header on the next link."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q2a-answer": {
+      "title": "Explain the TCP/IP architecture in detail.",
+      "text": "Application defines interactions such as HTTP requests or DNS lookups. Transport connects processes using ports. TCP gives a reliable byte stream; UDP gives datagrams. Internet adds IP addresses and forwards packets across routers. ICMP can report errors or diagnostics. Link moves each packet across one hop, for example inside an Ethernet or Wi-Fi frame. An HTTP request enters TCP, which adds its segment header. IP encapsulates the segment in a packet. The link encapsulates the packet in a frame. A router replaces the link framing for the next hop; the receiver unwraps layers in reverse order.",
+      "sections": [
+        {
+          "title": "Layers and example",
+          "paragraphs": [],
+          "bullets": [
+            "Application defines interactions such as HTTP requests or DNS lookups.",
+            "Transport connects processes using ports. TCP gives a reliable byte stream; UDP gives datagrams.",
+            "Internet adds IP addresses and forwards packets across routers. ICMP can report errors or diagnostics.",
+            "Link moves each packet across one hop, for example inside an Ethernet or Wi-Fi frame."
+          ]
+        },
+        {
+          "title": "Encapsulation",
+          "paragraphs": [
+            "An HTTP request enters TCP, which adds its segment header. IP encapsulates the segment in a packet. The link encapsulates the packet in a frame. A router replaces the link framing for the next hop; the receiver unwraps layers in reverse order."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q2b-answer": {
+      "title": "Write a short note on BGP.",
+      "text": "Border Gateway Protocol exchanges reachability and policy information between autonomous systems. BGP speakers establish sessions using TCP port 179. eBGP exchanges routes across AS boundaries, while iBGP distributes them within an AS. A route advertises a prefix with attributes such as AS_PATH and NEXT_HOP. Local preference helps express policy. A router can reject a path containing its own AS to avoid a routing loop. Networks choose and export routes according to policy, for example preferring a customer path over a transit provider.",
+      "sections": [
+        {
+          "title": "BGP",
+          "paragraphs": [
+            "Border Gateway Protocol exchanges reachability and policy information between autonomous systems. BGP speakers establish sessions using TCP port 179. eBGP exchanges routes across AS boundaries, while iBGP distributes them within an AS."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Route selection",
+          "paragraphs": [
+            "A route advertises a prefix with attributes such as AS_PATH and NEXT_HOP. Local preference helps express policy. A router can reject a path containing its own AS to avoid a routing loop. Networks choose and export routes according to policy, for example preferring a customer path over a transit provider."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IETF · BGP-4",
+          "url": "https://www.rfc-editor.org/rfc/rfc4271"
+        }
+      ]
+    },
+    "networks-s6-end-q2c-answer": {
+      "title": "Explain classful IPv4 addressing.",
+      "text": "In normal classful unicast use, host bits all zero denote the network and all one denote broadcast. For example, 192.0.2.17 as a class C host gives network 192.0.2.0 and broadcast 192.0.2.255. CIDR uses an explicit, variable prefix length instead of fixed class sizes. A 1–126 (0 and 127 reserved) /8 Large unicast networks B 128–191 /16 Medium unicast networks C 192–223 /24 Smaller unicast networks D 224–239 — Multicast E 240–255 — Reserved or special use",
+      "sections": [
+        {
+          "title": "Address classes",
+          "paragraphs": [
+            "In normal classful unicast use, host bits all zero denote the network and all one denote broadcast. For example, 192.0.2.17 as a class C host gives network 192.0.2.0 and broadcast 192.0.2.255. CIDR uses an explicit, variable prefix length instead of fixed class sizes."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Class",
+              "First octet",
+              "Default prefix",
+              "Purpose"
+            ],
+            "rows": [
+              [
+                "A",
+                "1–126 (0 and 127 reserved)",
+                "/8",
+                "Large unicast networks"
+              ],
+              [
+                "B",
+                "128–191",
+                "/16",
+                "Medium unicast networks"
+              ],
+              [
+                "C",
+                "192–223",
+                "/24",
+                "Smaller unicast networks"
+              ],
+              [
+                "D",
+                "224–239",
+                "—",
+                "Multicast"
+              ],
+              [
+                "E",
+                "240–255",
+                "—",
+                "Reserved or special use"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q3a-answer": {
+      "title": "Explain Go-Back-N in detail.",
+      "text": "Go-Back-N sends several numbered frames before waiting for acknowledgment. A sender window limits outstanding frames. The receiver accepts only the next in-order frame and can acknowledge all contiguous frames cumulatively. If frames 0, 1, 2, 3 are sent and 1 is lost, the receiver accepts 0, discards out-of-order 2 and 3 and repeats the ACK for 0. The timer for the oldest outstanding frame expires and the sender resends 1–3. With k-bit sequence numbers, the usual sender window is at most 2ᵏ−1, and the receiver window is one.",
+      "sections": [
+        {
+          "title": "Protocol",
+          "paragraphs": [
+            "Go-Back-N sends several numbered frames before waiting for acknowledgment. A sender window limits outstanding frames. The receiver accepts only the next in-order frame and can acknowledge all contiguous frames cumulatively."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Loss example and constraints",
+          "paragraphs": [
+            "If frames 0, 1, 2, 3 are sent and 1 is lost, the receiver accepts 0, discards out-of-order 2 and 3 and repeats the ACK for 0. The timer for the oldest outstanding frame expires and the sender resends 1–3. With k-bit sequence numbers, the usual sender window is at most 2ᵏ−1, and the receiver window is one."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q3b-answer": {
+      "title": "Illustrate Selective Repeat in reliable transport.",
+      "text": "The sender has a sliding window and tracks which numbered segments have been acknowledged. The receiver accepts valid in-window segments, buffers those arriving out of order, and releases them in order after gaps are filled. Only lost or unacknowledged segments are retransmitted. Send 0, 1, 2, 3. If 1 is lost, the receiver acknowledges 0, 2 and 3 and buffers 2 and 3. The sender resends 1 alone. The receiver can deliver 1, 2 and 3 once 1 arrives. For equal windows and k-bit cyclic sequence numbers, the maximum usual window size is 2ᵏ⁻¹ to avoid confusing old and new segments.",
+      "sections": [
+        {
+          "title": "Operation",
+          "paragraphs": [
+            "The sender has a sliding window and tracks which numbered segments have been acknowledged. The receiver accepts valid in-window segments, buffers those arriving out of order, and releases them in order after gaps are filled. Only lost or unacknowledged segments are retransmitted."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Trace",
+          "paragraphs": [
+            "Send 0, 1, 2, 3. If 1 is lost, the receiver acknowledges 0, 2 and 3 and buffers 2 and 3. The sender resends 1 alone. The receiver can deliver 1, 2 and 3 once 1 arrives. For equal windows and k-bit cyclic sequence numbers, the maximum usual window size is 2ᵏ⁻¹ to avoid confusing old and new segments."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q3c-answer": {
+      "title": "Demonstrate TCP connection establishment and termination.",
+      "text": "SYN synchronizes initial sequence numbers in each direction and consumes one sequence number. Client ── SYN, seq=x ────────────→ Server\nClient ←─ SYN+ACK, seq=y, ack=x+1 ─ Server\nClient ── ACK, ack=y+1 ──────────→ Server Each FIN closes one sending direction and consumes one sequence number. ACK and FIN may be combined. The final ACK sender typically enters TIME-WAIT so a repeated FIN can be acknowledged. Client ── FIN, seq=u ────────────→ Server\nClient ←─ ACK, ack=u+1 ─────────── Server\nClient ←─ FIN, seq=v ───────────── Server\nClient ── ACK, ack=v+1 ──────────→ Server",
+      "sections": [
+        {
+          "title": "Establishment",
+          "paragraphs": [
+            "SYN synchronizes initial sequence numbers in each direction and consumes one sequence number."
+          ],
+          "bullets": [],
+          "code": "Client ── SYN, seq=x ────────────→ Server\nClient ←─ SYN+ACK, seq=y, ack=x+1 ─ Server\nClient ── ACK, ack=y+1 ──────────→ Server"
+        },
+        {
+          "title": "Graceful close",
+          "paragraphs": [
+            "Each FIN closes one sending direction and consumes one sequence number. ACK and FIN may be combined. The final ACK sender typically enters TIME-WAIT so a repeated FIN can be acknowledged."
+          ],
+          "bullets": [],
+          "code": "Client ── FIN, seq=u ────────────→ Server\nClient ←─ ACK, ack=u+1 ─────────── Server\nClient ←─ FIN, seq=v ───────────── Server\nClient ── ACK, ack=v+1 ──────────→ Server"
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IETF · TCP connection management",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+        }
+      ]
+    },
+    "networks-s6-end-q4a-answer": {
+      "title": "Explain private-key cryptography with an example.",
+      "text": "The sender and receiver share a secret key. The sender encrypts and the receiver decrypts with that key. Secure systems need a key exchange or an existing secure way to distribute it. AES is a widely used symmetric block cipher. Alice and Bob already share a key. Alice encrypts a message using authenticated encryption such as AES-GCM and sends a unique nonce, ciphertext and tag. Bob verifies the tag and decrypts with the same key. The tag helps detect tampering. A unique nonce under a given key matters for this mode.",
+      "sections": [
+        {
+          "title": "Symmetric encryption",
+          "paragraphs": [
+            "The sender and receiver share a secret key. The sender encrypts and the receiver decrypts with that key. Secure systems need a key exchange or an existing secure way to distribute it. AES is a widely used symmetric block cipher."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Alice and Bob already share a key. Alice encrypts a message using authenticated encryption such as AES-GCM and sends a unique nonce, ciphertext and tag. Bob verifies the tag and decrypts with the same key. The tag helps detect tampering. A unique nonce under a given key matters for this mode."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q4b-answer": {
+      "title": "Write a short note on PGP.",
+      "text": "OpenPGP can provide encryption and digital signatures. For confidentiality, the sender creates a fresh symmetric session key to encrypt the message, and protects the session key with the recipient’s public key. The recipient uses the private key to recover that key and decrypt. The sender may sign with a private signing key. The receiver verifies using the sender’s trusted public key. A signature helps detect alteration and establish who signed. Verify key identity before trusting the result. Optional ASCII armor encodes binary material for text transport.",
+      "sections": [
+        {
+          "title": "Hybrid message protection",
+          "paragraphs": [
+            "OpenPGP can provide encryption and digital signatures. For confidentiality, the sender creates a fresh symmetric session key to encrypt the message, and protects the session key with the recipient’s public key. The recipient uses the private key to recover that key and decrypt."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Authentication",
+          "paragraphs": [
+            "The sender may sign with a private signing key. The receiver verifies using the sender’s trusted public key. A signature helps detect alteration and establish who signed. Verify key identity before trusting the result. Optional ASCII armor encodes binary material for text transport."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IETF · OpenPGP message format",
+          "url": "https://www.rfc-editor.org/rfc/rfc9580"
+        }
+      ]
+    },
+    "networks-s6-end-q4c-answer": {
+      "title": "Explain DNS with a resolution example.",
+      "text": "Browser or OS asks a recursive resolver for the address of www.example.org. If it lacks a cached result, the resolver follows referrals from a root server to an .org server, then to the authoritative example.org server. The authoritative reply supplies a record or alias. The resolver returns the result and caches it using the TTL. A maps to IPv4, AAAA to IPv6, CNAME creates an alias, MX lists mail servers and NS identifies authoritative name servers. DNS supports UDP and TCP on port 53 in its classic form.",
+      "sections": [
+        {
+          "title": "Lookup example",
+          "paragraphs": [],
+          "bullets": [
+            "Browser or OS asks a recursive resolver for the address of www.example.org.",
+            "If it lacks a cached result, the resolver follows referrals from a root server to an .org server, then to the authoritative example.org server.",
+            "The authoritative reply supplies a record or alias. The resolver returns the result and caches it using the TTL."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Record types",
+          "paragraphs": [
+            "A maps to IPv4, AAAA to IPv6, CNAME creates an alias, MX lists mail servers and NS identifies authoritative name servers. DNS supports UDP and TCP on port 53 in its classic form."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IETF · DNS concepts and facilities",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034"
+        }
+      ]
+    },
+    "networks-s6-end-q5a-answer": {
+      "title": "Explain the MPEG standard.",
+      "text": "MPEG names a family of standards for coding and carrying digital media. MPEG-1 supported uses such as Video CD. MPEG-2 was used for digital TV and DVD. MPEG-4 covers multiple audio, video and systems specifications, including AVC in Part 10. An encoder exploits spatial similarity within pictures and temporal similarity between pictures. In common MPEG video structures, I pictures are intra-coded, P pictures are predictively coded using references, and B pictures can use prediction from pictures on either side. Motion compensation, transform coding, quantization and entropy coding reduce data. Higher quantization tends to reduce bitrate and lose more detail.",
+      "sections": [
+        {
+          "title": "Meaning and examples",
+          "paragraphs": [
+            "MPEG names a family of standards for coding and carrying digital media. MPEG-1 supported uses such as Video CD. MPEG-2 was used for digital TV and DVD. MPEG-4 covers multiple audio, video and systems specifications, including AVC in Part 10."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Coding idea",
+          "paragraphs": [
+            "An encoder exploits spatial similarity within pictures and temporal similarity between pictures. In common MPEG video structures, I pictures are intra-coded, P pictures are predictively coded using references, and B pictures can use prediction from pictures on either side. Motion compensation, transform coding, quantization and entropy coding reduce data. Higher quantization tends to reduce bitrate and lose more detail."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "networks-s6-end-q5b-answer": {
+      "title": "Summarize video compression.",
+      "text": "Optionally convert colour representation and subsample chroma. Predict a block from nearby pixels or motion-compensated reference frames. Transform the prediction error to concentrate detail into coefficients. Quantize coefficients, losing some precision to save bits. Entropy-code coefficients, motion vectors and syntax. The decoder reverses coding steps and adds the reconstructed error to its prediction. Compression can lower storage and streaming bandwidth. More aggressive settings can cause blocking, blur or motion artifacts. Resolution, frame rate, bitrate, latency and error recovery determine the chosen configuration.",
+      "sections": [
+        {
+          "title": "How it works",
+          "paragraphs": [],
+          "bullets": [
+            "Optionally convert colour representation and subsample chroma.",
+            "Predict a block from nearby pixels or motion-compensated reference frames.",
+            "Transform the prediction error to concentrate detail into coefficients.",
+            "Quantize coefficients, losing some precision to save bits.",
+            "Entropy-code coefficients, motion vectors and syntax. The decoder reverses coding steps and adds the reconstructed error to its prediction."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Practical trade-off",
+          "paragraphs": [
+            "Compression can lower storage and streaming bandwidth. More aggressive settings can cause blocking, blur or motion artifacts. Resolution, frame rate, bitrate, latency and error recovery determine the chosen configuration."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "networks-s6-ct1-q1d-diagram-1": {
+      "caption": "IPv4 header fields and their widths in bits. Each row is one 32-bit word.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 268\" role=\"img\" aria-label=\"IPv4 header showing fields through the optional words\" style=\"background:white\">\n<g transform=\"translate(21 28)\">\n<rect width=\"512\" height=\"224\" fill=\"#eef6f2\" stroke=\"#224553\" stroke-width=\"2\"/>\n<g stroke=\"#224553\" fill=\"none\" stroke-width=\"1.5\">\n<path d=\"M0 32H512M0 64H512M0 96H512M0 128H512M0 160H512M0 192H512M64 0V32M128 0V32M256 0V96M304 32V64M128 64V96\"/>\n</g>\n<g text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"#17283c\">\n<text x=\"256\" y=\"-10\">One row = 32 bits</text>\n<text x=\"32\" y=\"21\">Ver · 4</text><text x=\"96\" y=\"21\">IHL · 4</text><text x=\"192\" y=\"21\">DSCP/ECN · 8</text><text x=\"384\" y=\"21\">Total length · 16</text>\n<text x=\"128\" y=\"53\">Identification · 16</text><text x=\"280\" y=\"53\" font-size=\"11\">Flags · 3</text><text x=\"408\" y=\"53\">Fragment offset · 13</text>\n<text x=\"64\" y=\"85\">TTL · 8</text><text x=\"192\" y=\"85\">Protocol · 8</text><text x=\"384\" y=\"85\">Header checksum · 16</text>\n<text x=\"256\" y=\"117\">Source IPv4 address · 32</text><text x=\"256\" y=\"149\">Destination IPv4 address · 32</text>\n<text x=\"256\" y=\"181\">Options + padding (if present)</text><text x=\"256\" y=\"213\">Payload begins after the indicated header length</text>\n</g></g></svg>"
+    }
+  }
+}

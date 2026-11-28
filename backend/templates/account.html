@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{% if creating %}Create account{% elif reset_request or reset_confirm %}Reset password{% else %}Sign in{% endif %} | Exam Desk{% endblock %}
+{% block body %}
+{% url 'password_reset' as reset_url %}
+<h1>{% if creating %}Create your account{% elif reset_request %}Reset your password{% elif reset_confirm %}Choose a new password{% else %}Sign in to Exam Desk{% endif %}</h1>
+{% if reset_confirm and not validlink %}
+  <p>This reset link has expired or was already used.</p>
+  <a href="{{ reset_url }}">Request a new link</a>
+{% else %}
+  {% if creating %}<p>Use your email to access past papers and keep your study progress.</p>
+  {% elif reset_request %}<p>Enter the email you used for Exam Desk.</p>
+  {% elif not reset_confirm %}<p>Open your semester’s papers, answers and study progress.</p>{% endif %}
+  <form class="account-form" method="post">
+    {% csrf_token %}
+    {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+    {{ form.as_p }}
+    <button type="submit">{% if creating %}Create account{% elif reset_request %}Send reset link{% elif reset_confirm %}Save password{% else %}Sign in{% endif %}</button>
+  </form>
+{% endif %}
+{% if creating or reset_request or reset_confirm %}
+  <p class="account-links"><a href="{% url 'sign-in' %}">Back to sign in</a></p>
+{% else %}
+  <p class="account-links"><a href="{% url 'register' %}">Create an account</a>{% if reset_url %}<a href="{{ reset_url }}">Forgot password?</a>{% endif %}</p>
+{% endif %}
+{% endblock %}

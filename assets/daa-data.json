@@ -1,0 +1,1028 @@
+{
+  "version": "2.0",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "CSPCC3001",
+  "academicYear": 3,
+  "uploadCount": 2,
+  "sourceNote": "Semester 5 scans from 5th sem PYQs.pdf and Sem 5 papers- cc mangeshhhh.pdf (duplicate copies). Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "daa-s5-sept",
+      "name": "Class Test I · 2025-09-02",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3001",
+      "semester": 5,
+      "date": "2025-09-02",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        19
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "daa/s5-pyq-19.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 19.",
+      "instructions": "Section 1: any two for 10 marks. Section 2: any one for 5 marks."
+    },
+    {
+      "id": "daa-s5-oct",
+      "name": "Class Test I · 2025-10-06",
+      "type": "CT2",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3001",
+      "semester": 5,
+      "date": "2025-10-06",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        20
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "daa/s5-pyq-20.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 20. The October paper prints Class Test I. It is indexed with the second test because the same course has a September Class Test I. The printed label is retained.",
+      "instructions": "Section 1: any two for 10 marks. Section 2: any one for 5 marks."
+    },
+    {
+      "id": "daa-s5-end",
+      "name": "End Semester · 2025-11-28",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC3001",
+      "semester": 5,
+      "date": "2025-11-28",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        21,
+        22
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "daa/s5-pyq-21.jpg",
+        "daa/s5-pyq-22.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 21, 22.",
+      "instructions": "Q1 and Q4: attempt all. Q2, Q3 and Q5: attempt any two per section."
+    }
+  ],
+  "questions": [
+    {
+      "id": "daa-s5-sept-section1q1",
+      "paper": "daa-s5-sept",
+      "ref": "Section 1 Q1",
+      "marks": 5,
+      "topic": "Efficiency",
+      "title": "Define algorithm and explain how its performance is analyzed.",
+      "original": "Define algorithm and explain how its performance is analyzed.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-sept-section1q1-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "daa-s5-sept-section1q2",
+      "paper": "daa-s5-sept",
+      "ref": "Section 1 Q2",
+      "marks": 5,
+      "topic": "Minimum spanning trees",
+      "title": "Define a minimum-cost spanning tree and explain Prim’s algorithm with an example.",
+      "original": "Define a minimum-cost spanning tree and explain Prim’s algorithm with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-sept-section1q2-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "daa-s5-sept-section1q3",
+      "paper": "daa-s5-sept",
+      "ref": "Section 1 Q3",
+      "marks": 5,
+      "topic": "Merge sort",
+      "title": "State the fundamentals of algorithmic problem solving and construct merge sort.",
+      "original": "State the fundamentals of algorithmic problem solving and construct merge sort.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-sept-section1q3-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "daa-s5-sept-section2q1",
+      "paper": "daa-s5-sept",
+      "ref": "Section 2 Q1",
+      "marks": 5,
+      "topic": "Efficiency",
+      "title": "Explain asymptotic notations and basic efficiency classes.",
+      "original": "Explain asymptotic notations and basic efficiency classes.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-sept-section2q1-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-sept-section2q2",
+      "paper": "daa-s5-sept",
+      "ref": "Section 2 Q2",
+      "marks": 5,
+      "topic": "Knapsack",
+      "title": "Solve fractional knapsack with capacity 16 and items (weight, value) (10,100), (7,63), (8,56), (4,12).",
+      "original": "Solve fractional knapsack with capacity 16 and items (weight, value) (10,100), (7,63), (8,56), (4,12).",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-sept-section2q2-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-oct-section1qa",
+      "paper": "daa-s5-oct",
+      "ref": "Section 1 Q(A)",
+      "marks": 5,
+      "topic": "Hamiltonian cycles",
+      "title": "Identify a Hamiltonian cycle in the printed graph.",
+      "original": "Identify a Hamiltonian cycle in the pictured undirected graph with vertices A–G. The edges shown are AB, AF, BF, BC, BG, FG, FE, GC, GE, CE, CD and DE.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section1qa-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "daa-s5-oct-section1qb",
+      "paper": "daa-s5-oct",
+      "ref": "Section 1 Q(B)",
+      "marks": 5,
+      "topic": "Shortest paths",
+      "title": "Define dynamic programming and explain the all-pairs shortest path algorithm with an example.",
+      "original": "Define dynamic programming and explain the all-pairs shortest path algorithm with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section1qb-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": "",
+      "marksInferred": true,
+      "family": "daa-s5-oct-section1qb"
+    },
+    {
+      "id": "daa-s5-oct-section1qc",
+      "paper": "daa-s5-oct",
+      "ref": "Section 1 Q(C)",
+      "marks": 5,
+      "topic": "Sum of subsets",
+      "title": "Apply backtracking to {5,10,12,13,15,18} with target 30.",
+      "original": "Apply backtracking to {5,10,12,13,15,18} with target 30.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section1qc-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": "",
+      "marksInferred": true
+    },
+    {
+      "id": "daa-s5-oct-section2qd",
+      "paper": "daa-s5-oct",
+      "ref": "Section 2 Q(D)",
+      "marks": 5,
+      "topic": "N-queens",
+      "title": "Explain the queens problem using backtracking.",
+      "original": "Explain the queens problem using backtracking.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section2qd-answer"
+      ],
+      "page": 20,
+      "note": "The number in the scan is overwritten. The solution below uses 8 queens and the algorithm works for any N.",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-oct-section2qe",
+      "paper": "daa-s5-oct",
+      "ref": "Section 2 Q(E)",
+      "marks": 5,
+      "topic": "Travelling salesperson",
+      "title": "Explain travelling salesperson using dynamic programming.",
+      "original": "Explain travelling salesperson using dynamic programming.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section2qe-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": "",
+      "family": "daa-s5-oct-section2qe"
+    },
+    {
+      "id": "daa-s5-end-q1a",
+      "paper": "daa-s5-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Efficiency",
+      "title": "Define algorithm and explain Big O, Omega and Theta with an example.",
+      "original": "Define algorithm and explain Big O, Omega and Theta with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q1a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q1b",
+      "paper": "daa-s5-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Merge sort",
+      "title": "Explain sorting and merge sort, including time and space complexity.",
+      "original": "Explain sorting and merge sort, including time and space complexity.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q1b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q2a",
+      "paper": "daa-s5-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Knapsack",
+      "title": "Explain the greedy method using the 0/1 knapsack problem.",
+      "original": "Explain the greedy method using the 0/1 knapsack problem.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q2a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q2b",
+      "paper": "daa-s5-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Minimum spanning trees",
+      "title": "Compare Prim and Kruskal for minimum spanning trees with an example.",
+      "original": "Compare Prim and Kruskal for minimum spanning trees with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q2b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q2c",
+      "paper": "daa-s5-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Huffman coding",
+      "title": "Construct Huffman codes for A,B,C,D,E with frequencies 5,9,12,13,16.",
+      "original": "Construct Huffman codes for A,B,C,D,E with frequencies 5,9,12,13,16.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q2c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q3a",
+      "paper": "daa-s5-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Shortest paths",
+      "title": "Explain Floyd–Warshall for all-pairs shortest paths with an example.",
+      "original": "Explain Floyd–Warshall for all-pairs shortest paths with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section1qb-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": "",
+      "family": "daa-s5-oct-section1qb"
+    },
+    {
+      "id": "daa-s5-end-q3b",
+      "paper": "daa-s5-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Travelling salesperson",
+      "title": "Define dynamic programming and construct a solution for travelling salesperson.",
+      "original": "Define dynamic programming and construct a solution for travelling salesperson.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-oct-section2qe-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": "",
+      "family": "daa-s5-oct-section2qe"
+    },
+    {
+      "id": "daa-s5-end-q3c",
+      "paper": "daa-s5-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Optimal BST",
+      "title": "Discuss the optimal binary search tree problem.",
+      "original": "Discuss the optimal binary search tree problem.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q3c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q4a",
+      "paper": "daa-s5-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "N-queens",
+      "title": "Solve the 8-queens problem by backtracking and show all solutions.",
+      "original": "Solve the 8-queens problem by backtracking and show all solutions.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q4a-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q4b",
+      "paper": "daa-s5-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Sum of subsets",
+      "title": "Solve sum of subsets by backtracking for {1,9,7,5,18,12,20,15} and target 35.",
+      "original": "Solve sum of subsets by backtracking for {1,9,7,5,18,12,20,15} and target 35.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q4b-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q5a",
+      "paper": "daa-s5-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Graph traversal",
+      "title": "Write algorithms for breadth-first search and depth-first search.",
+      "original": "Write algorithms for breadth-first search and depth-first search.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q5a-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q5b",
+      "paper": "daa-s5-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Graph traversal",
+      "title": "Explain how to identify connected components using graph traversal.",
+      "original": "Explain how to identify connected components using graph traversal.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q5b-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "daa-s5-end-q5c",
+      "paper": "daa-s5-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Graph traversal",
+      "title": "Explain how to construct a spanning tree using graph traversal.",
+      "original": "Explain how to construct a spanning tree using graph traversal.",
+      "wordingNormalized": true,
+      "answers": [
+        "daa-s5-end-q5c-answer"
+      ],
+      "page": 22,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "daa-s5-sept-section1q1-answer": {
+      "title": "Define algorithm and explain how its performance is analyzed.",
+      "text": "An algorithm is a finite sequence of unambiguous steps that transforms valid inputs into the required outputs and terminates. For sequential search, the best case is one comparison and the worst is n comparisons. Worst-case time is Θ(n) and extra space is Θ(1). Choose an input-size measure, such as number of elements n. Count a dominant operation, such as comparisons, as a function of n. State the case being studied and express growth using asymptotic notation. Count extra memory for data structures and recursion separately.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "An algorithm is a finite sequence of unambiguous steps that transforms valid inputs into the required outputs and terminates."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Analysis",
+          "paragraphs": [
+            "For sequential search, the best case is one comparison and the worst is n comparisons. Worst-case time is Θ(n) and extra space is Θ(1)."
+          ],
+          "bullets": [
+            "Choose an input-size measure, such as number of elements n.",
+            "Count a dominant operation, such as comparisons, as a function of n.",
+            "State the case being studied and express growth using asymptotic notation.",
+            "Count extra memory for data structures and recursion separately."
+          ],
+          "ordered": true
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-sept-section1q2-answer": {
+      "title": "Define a minimum-cost spanning tree and explain Prim’s algorithm with an example.",
+      "text": "An MST connects every vertex of a connected, undirected weighted graph using V−1 edges, no cycle and minimum total weight. Start with one vertex. Repeatedly pick the lightest edge crossing from the current tree to a vertex outside it. The cut property makes each chosen edge safe. Edges AB=1, BC=2, AC=4 and CD=3. From A, pick AB(1), BC(2) and CD(3). The total weight is 6. A priority queue with adjacency lists gives O(E log V) for the usual heap implementation.",
+      "sections": [
+        {
+          "title": "Definition and method",
+          "paragraphs": [
+            "An MST connects every vertex of a connected, undirected weighted graph using V−1 edges, no cycle and minimum total weight. Start with one vertex. Repeatedly pick the lightest edge crossing from the current tree to a vertex outside it. The cut property makes each chosen edge safe."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Edges AB=1, BC=2, AC=4 and CD=3. From A, pick AB(1), BC(2) and CD(3). The total weight is 6. A priority queue with adjacency lists gives O(E log V) for the usual heap implementation."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-sept-section1q3-answer": {
+      "title": "State the fundamentals of algorithmic problem solving and construct merge sort.",
+      "text": "Define the inputs and desired output, choose data structures and a design strategy, prove correctness, analyze time and space, then test edge cases such as an empty input. T(n)=2T(n/2)+Θ(n) gives Θ(n log n) time. Array merge uses Θ(n) auxiliary space. Take from the left on ties to keep the sort stable. MERGE_SORT(A):\n  if length(A) ≤ 1: return A\n  split A into left and right halves\n  L = MERGE_SORT(left)\n  R = MERGE_SORT(right)\n  merge L and R by repeatedly taking their smaller first unused element\n  append the remaining elements and return the result",
+      "sections": [
+        {
+          "title": "Problem solving",
+          "paragraphs": [
+            "Define the inputs and desired output, choose data structures and a design strategy, prove correctness, analyze time and space, then test edge cases such as an empty input."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Divide and conquer",
+          "paragraphs": [
+            "T(n)=2T(n/2)+Θ(n) gives Θ(n log n) time. Array merge uses Θ(n) auxiliary space. Take from the left on ties to keep the sort stable."
+          ],
+          "bullets": [],
+          "code": "MERGE_SORT(A):\n  if length(A) ≤ 1: return A\n  split A into left and right halves\n  L = MERGE_SORT(left)\n  R = MERGE_SORT(right)\n  merge L and R by repeatedly taking their smaller first unused element\n  append the remaining elements and return the result"
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-sept-section2q1-answer": {
+      "title": "Explain asymptotic notations and basic efficiency classes.",
+      "text": "O(g(n)) bounds growth above: f(n) ≤ c·g(n) for all sufficiently large n. Ω(g(n)) bounds growth below: f(n) ≥ c·g(n) eventually. Θ(g(n)) gives both bounds using possibly different positive constants. Example — 3n²+2n+1 is Θ(n²). These notations describe bounds on a function; the best or worst case must be stated separately. Θ(1) array lookup, Θ(log n) binary search, Θ(n) scan, Θ(n log n) merge sort, Θ(n²) simple nested comparison sort, Θ(2ⁿ) testing all subsets and Θ(n!) enumerating permutations.",
+      "sections": [
+        {
+          "title": "Growth bounds",
+          "paragraphs": [],
+          "bullets": [
+            "O(g(n)) bounds growth above: f(n) ≤ c·g(n) for all sufficiently large n.",
+            "Ω(g(n)) bounds growth below: f(n) ≥ c·g(n) eventually.",
+            "Θ(g(n)) gives both bounds using possibly different positive constants.",
+            "Example — 3n²+2n+1 is Θ(n²). These notations describe bounds on a function; the best or worst case must be stated separately."
+          ]
+        },
+        {
+          "title": "Typical classes",
+          "paragraphs": [
+            "Θ(1) array lookup, Θ(log n) binary search, Θ(n) scan, Θ(n log n) merge sort, Θ(n²) simple nested comparison sort, Θ(2ⁿ) testing all subsets and Θ(n!) enumerating permutations."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-sept-section2q2-answer": {
+      "title": "Solve fractional knapsack with capacity 16 and items (weight, value) (10,100), (7,63), (8,56), (4,12).",
+      "text": "1 10 All 10 units 100 2 9 6 of 7 units 54 3 7 0 0 4 3 0 0 Weight used = 10 + 6 = 16. Maximum value = 154. Fractional picking is allowed, so moving any capacity from a higher-ratio available item to a lower-ratio item cannot improve the result.",
+      "sections": [
+        {
+          "title": "Greedy calculation",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Item",
+              "Value per unit weight",
+              "Taken",
+              "Value gained"
+            ],
+            "rows": [
+              [
+                "1",
+                "10",
+                "All 10 units",
+                "100"
+              ],
+              [
+                "2",
+                "9",
+                "6 of 7 units",
+                "54"
+              ],
+              [
+                "3",
+                "7",
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "3",
+                "0",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "Weight used = 10 + 6 = 16. Maximum value = 154. Fractional picking is allowed, so moving any capacity from a higher-ratio available item to a lower-ratio item cannot improve the result."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-oct-section1qa-answer": {
+      "title": "Identify a Hamiltonian cycle in the printed graph.",
+      "text": "A → B → C → D → E → G → F → A. Each consecutive edge appears in the scan. The cycle visits the seven distinct vertices once and then returns to A. A Hamiltonian cycle covers vertices. Other edges such as B–F remain unused. A and D each have degree two, so both incident edges at those vertices must be part of every Hamiltonian cycle.",
+      "sections": [
+        {
+          "title": "Cycle",
+          "paragraphs": [
+            "A → B → C → D → E → G → F → A. Each consecutive edge appears in the scan. The cycle visits the seven distinct vertices once and then returns to A."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Why it qualifies",
+          "paragraphs": [
+            "A Hamiltonian cycle covers vertices. Other edges such as B–F remain unused. A and D each have degree two, so both incident edges at those vertices must be part of every Hamiltonian cycle."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-oct-section1qb-answer": {
+      "title": "Define dynamic programming and explain the all-pairs shortest path algorithm with an example.",
+      "text": "Dynamic programming stores answers to smaller cases. Floyd–Warshall updates the shortest distance i→j by checking whether going through k helps. Initialize diagonal to zero, direct edges to their weights and missing edges to infinity. for k in vertices:\n  for i in vertices:\n    for j in vertices:\n      D[i,j] = min(D[i,j], D[i,k] + D[k,j]) A→B=4, B→C=2, A→C=9. With B as an intermediate, D[A,C] becomes min(9,4+2)=6. The algorithm uses Θ(V³) time and Θ(V²) space. A negative diagonal at completion reveals a negative cycle.",
+      "sections": [
+        {
+          "title": "Idea",
+          "paragraphs": [
+            "Dynamic programming stores answers to smaller cases. Floyd–Warshall updates the shortest distance i→j by checking whether going through k helps. Initialize diagonal to zero, direct edges to their weights and missing edges to infinity."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Pseudocode",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "for k in vertices:\n  for i in vertices:\n    for j in vertices:\n      D[i,j] = min(D[i,j], D[i,k] + D[k,j])"
+        },
+        {
+          "title": "Example and cost",
+          "paragraphs": [
+            "A→B=4, B→C=2, A→C=9. With B as an intermediate, D[A,C] becomes min(9,4+2)=6. The algorithm uses Θ(V³) time and Θ(V²) space. A negative diagonal at completion reveals a negative cycle."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-oct-section1qc-answer": {
+      "title": "Apply backtracking to {5,10,12,13,15,18} with target 30.",
+      "text": "SEARCH(i, total, chosen):\n  if total = target: output chosen; return\n  if i = n or total > target: return\n  if total + sum of remaining items < target: return\n  SEARCH(i+1, total + S[i], chosen with S[i] added)\n  SEARCH(i+1, total, chosen) Choosing 5 then 10 leaves 15; skip 12 and 13 and choose 15. Choosing 5, skipping 10 and taking 12 leaves 13, which succeeds. Skipping 5 and 10 and taking 12 leaves 18. The three solutions are {5,10,15}, {5,12,13} and {12,18}. Positive values make the pruning safe.",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "SEARCH(i, total, chosen):\n  if total = target: output chosen; return\n  if i = n or total > target: return\n  if total + sum of remaining items < target: return\n  SEARCH(i+1, total + S[i], chosen with S[i] added)\n  SEARCH(i+1, total, chosen)"
+        },
+        {
+          "title": "Trace and result",
+          "paragraphs": [
+            "Choosing 5 then 10 leaves 15; skip 12 and 13 and choose 15. Choosing 5, skipping 10 and taking 12 leaves 13, which succeeds. Skipping 5 and 10 and taking 12 leaves 18. The three solutions are {5,10,15}, {5,12,13} and {12,18}. Positive values make the pruning safe."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-oct-section2qd-answer": {
+      "title": "Explain the queens problem using backtracking.",
+      "text": "Place a queen in each row, checking that its column and both diagonals are unused. A conflict exists if columns match or if |r₁−r₂|=|c₁−c₂|. If no column is safe, remove the previous queen and try its next column. PLACE(r):\n  if r = N: output the chosen columns; return\n  for c from 1 to N:\n    if column c and diagonals r-c, r+c are free:\n      mark them used; record c in row r\n      PLACE(r+1)\n      unmark them For 8 queens, columns by row may be [1,5,8,6,3,7,2,4]. Column and diagonal occupancy sets make each placement test constant time.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [
+            "Place a queen in each row, checking that its column and both diagonals are unused. A conflict exists if columns match or if |r₁−r₂|=|c₁−c₂|. If no column is safe, remove the previous queen and try its next column."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Pseudocode",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "PLACE(r):\n  if r = N: output the chosen columns; return\n  for c from 1 to N:\n    if column c and diagonals r-c, r+c are free:\n      mark them used; record c in row r\n      PLACE(r+1)\n      unmark them"
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For 8 queens, columns by row may be [1,5,8,6,3,7,2,4]. Column and diagonal occupancy sets make each placement test constant time."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-oct-section2qe-answer": {
+      "title": "Explain travelling salesperson using dynamic programming.",
+      "text": "Fix start city s. Let F(S,j) be the cheapest route from s through exactly the other cities in S ending at j∈S. Base F({j},j)=w(s,j). Use F(S,j)=min over i∈S\\{j} of [F(S\\{j},i)+w(i,j)]. Add the edge j→s and choose the least total. Four cities arranged in a square with sides 10 and diagonals 15 have an optimal tour A→B→C→D→A of cost 40. All tours take four edges costing at least 10. Save parent choices to reconstruct the tour. Time is O(n²·2ⁿ), space O(n·2ⁿ).",
+      "sections": [
+        {
+          "title": "Held–Karp recurrence",
+          "paragraphs": [
+            "Fix start city s. Let F(S,j) be the cheapest route from s through exactly the other cities in S ending at j∈S. Base F({j},j)=w(s,j). Use F(S,j)=min over i∈S\\{j} of [F(S\\{j},i)+w(i,j)]. Add the edge j→s and choose the least total."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and complexity",
+          "paragraphs": [
+            "Four cities arranged in a square with sides 10 and diagonals 15 have an optimal tour A→B→C→D→A of cost 40. All tours take four edges costing at least 10. Save parent choices to reconstruct the tour. Time is O(n²·2ⁿ), space O(n·2ⁿ)."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q1a-answer": {
+      "title": "Define algorithm and explain Big O, Omega and Theta with an example.",
+      "text": "An algorithm is a terminating sequence of precisely defined steps mapping a valid input to the required output. For n≥1, if counting comparisons gives T(n)=3n²+2n+1, then 3n²≤T(n)≤6n². Thus T is O(n²) by the upper bound, Ω(n²) by the lower bound and Θ(n²) by both. The same T is also O(n³), which is a valid but weaker upper bound. Analysis compares how work grows with size rather than comparing machine speeds.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "An algorithm is a terminating sequence of precisely defined steps mapping a valid input to the required output."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For n≥1, if counting comparisons gives T(n)=3n²+2n+1, then 3n²≤T(n)≤6n². Thus T is O(n²) by the upper bound, Ω(n²) by the lower bound and Θ(n²) by both. The same T is also O(n³), which is a valid but weaker upper bound. Analysis compares how work grows with size rather than comparing machine speeds."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q1b-answer": {
+      "title": "Explain sorting and merge sort, including time and space complexity.",
+      "text": "Sorting rearranges records by a key. Merge sort splits the array until each part has at most one element, then merges sorted pieces by comparing the next element of each side. SORT(A):\n  if length(A) < 2: return A\n  L = SORT(first half of A); R = SORT(second half of A)\n  while both L and R have unused elements:\n    append the smaller next element; prefer L on ties\n  append any remaining elements\n  return the merged sequence [8,3,7,2] → [8,3] and [7,2] → [3,8] and [2,7] → [2,3,7,8]. The merge work is Θ(n) per level across Θ(log n) levels. Time is Θ(n log n) even in the best case for the standard implementation. Extra array workspace is Θ(n) and recursion depth is Θ(log n).",
+      "sections": [
+        {
+          "title": "Sorting and merge procedure",
+          "paragraphs": [
+            "Sorting rearranges records by a key. Merge sort splits the array until each part has at most one element, then merges sorted pieces by comparing the next element of each side."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "SORT(A):\n  if length(A) < 2: return A\n  L = SORT(first half of A); R = SORT(second half of A)\n  while both L and R have unused elements:\n    append the smaller next element; prefer L on ties\n  append any remaining elements\n  return the merged sequence"
+        },
+        {
+          "title": "Trace and costs",
+          "paragraphs": [
+            "[8,3,7,2] → [8,3] and [7,2] → [3,8] and [2,7] → [2,3,7,8]. The merge work is Θ(n) per level across Θ(log n) levels. Time is Θ(n log n) even in the best case for the standard implementation. Extra array workspace is Θ(n) and recursion depth is Θ(log n)."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q2a-answer": {
+      "title": "Explain the greedy method using the 0/1 knapsack problem.",
+      "text": "Greedy takes the best immediate choice under a chosen rule. For 0/1 knapsack, the ratio value/weight is a useful heuristic, but it does not guarantee an optimal whole-item solution. Capacity 50, items (weight,value) = (10,60), (20,100), (30,120). The ratios are 6,5,4. Greedy takes the first two for value 160 and cannot fit the third. The second and third together weigh 50 and give value 220. With integer weights, dp[i,w] is the better of skipping item i or taking it and adding its value to dp[i−1,w−weightᵢ] when it fits. The fractional version can take the unused 20/30 share and reach 240 using ratio order.",
+      "sections": [
+        {
+          "title": "Greedy method and limitation",
+          "paragraphs": [
+            "Greedy takes the best immediate choice under a chosen rule. For 0/1 knapsack, the ratio value/weight is a useful heuristic, but it does not guarantee an optimal whole-item solution."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Worked counterexample",
+          "paragraphs": [
+            "Capacity 50, items (weight,value) = (10,60), (20,100), (30,120). The ratios are 6,5,4. Greedy takes the first two for value 160 and cannot fit the third. The second and third together weigh 50 and give value 220."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Exact alternative",
+          "paragraphs": [
+            "With integer weights, dp[i,w] is the better of skipping item i or taking it and adding its value to dp[i−1,w−weightᵢ] when it fits. The fractional version can take the unused 20/30 share and reach 240 using ratio order."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q2b-answer": {
+      "title": "Compare Prim and Kruskal for minimum spanning trees with an example.",
+      "text": "Growth Grows a connected tree from a start vertex Merges components of a forest Choice Lightest edge leaving the current tree Globally lightest remaining edge joining different components Typical structure Priority queue of crossing edges Sorted edges and disjoint sets Complexity O(E log V) with binary heap and adjacency lists O(E log E) with sorting and disjoint sets Edges AB=1, BC=2, AC=4 and CD=3. Prim from D chooses DC, CB, BA. Kruskal chooses AB, BC, CD in sorted order and ignores AC. Both use three edges of total weight 6.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Prim",
+              "Kruskal"
+            ],
+            "rows": [
+              [
+                "Growth",
+                "Grows a connected tree from a start vertex",
+                "Merges components of a forest"
+              ],
+              [
+                "Choice",
+                "Lightest edge leaving the current tree",
+                "Globally lightest remaining edge joining different components"
+              ],
+              [
+                "Typical structure",
+                "Priority queue of crossing edges",
+                "Sorted edges and disjoint sets"
+              ],
+              [
+                "Complexity",
+                "O(E log V) with binary heap and adjacency lists",
+                "O(E log E) with sorting and disjoint sets"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Edges AB=1, BC=2, AC=4 and CD=3. Prim from D chooses DC, CB, BA. Kruskal chooses AB, BC, CD in sorted order and ignores AC. Both use three edges of total weight 6."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q2c-answer": {
+      "title": "Construct Huffman codes for A,B,C,D,E with frequencies 5,9,12,13,16.",
+      "text": "Combine A(5) and B(9) → 14. Combine C(12) and D(13) → 25. Combine 14 and E(16) → 30. Combine 25 and 30 → 55. Label left edges 0 and right edges 1. Cost is 124 bits for 55 symbols, about 2.25 bits/symbol. No code is a prefix of another. Swapping left and right labels gives an equivalent solution. A 100 B 101 C 00 D 01 E 11",
+      "sections": [
+        {
+          "title": "Merges",
+          "paragraphs": [],
+          "bullets": [
+            "Combine A(5) and B(9) → 14.",
+            "Combine C(12) and D(13) → 25.",
+            "Combine 14 and E(16) → 30.",
+            "Combine 25 and 30 → 55. Label left edges 0 and right edges 1."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Codes",
+          "paragraphs": [
+            "Cost is 124 bits for 55 symbols, about 2.25 bits/symbol. No code is a prefix of another. Swapping left and right labels gives an equivalent solution."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Symbol",
+              "Code"
+            ],
+            "rows": [
+              [
+                "A",
+                "100"
+              ],
+              [
+                "B",
+                "101"
+              ],
+              [
+                "C",
+                "00"
+              ],
+              [
+                "D",
+                "01"
+              ],
+              [
+                "E",
+                "11"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q3c-answer": {
+      "title": "Discuss the optimal binary search tree problem.",
+      "text": "Given sorted keys and search frequencies, choose a BST that minimizes weighted search cost. Frequently searched keys usually belong nearer the root. For the successful-search-only version, let C(i,j) be minimum cost and W(i,j) the sum of frequencies. C(i,j)=W(i,j)+min over roots r of [C(i,r−1)+C(r+1,j)], with empty ranges costing 0. Fill ranges by increasing length and save the best root. Keys A,B,C with weights 3,8,2 cost 8+2·3+2·2=18 with B as root, the best choice. O(n³) time and O(n²) space for the basic algorithm. The full model also weights unsuccessful searches at dummy leaves.",
+      "sections": [
+        {
+          "title": "Objective",
+          "paragraphs": [
+            "Given sorted keys and search frequencies, choose a BST that minimizes weighted search cost. Frequently searched keys usually belong nearer the root. For the successful-search-only version, let C(i,j) be minimum cost and W(i,j) the sum of frequencies."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Recurrence and example",
+          "paragraphs": [
+            "C(i,j)=W(i,j)+min over roots r of [C(i,r−1)+C(r+1,j)], with empty ranges costing 0. Fill ranges by increasing length and save the best root. Keys A,B,C with weights 3,8,2 cost 8+2·3+2·2=18 with B as root, the best choice. O(n³) time and O(n²) space for the basic algorithm. The full model also weights unsuccessful searches at dummy leaves."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q4a-answer": {
+      "title": "Solve the 8-queens problem by backtracking and show all solutions.",
+      "text": "Place queens one row at a time. Recurse only if the proposed column and diagonals r−c and r+c are unused. When row 9 is reached, emit the eight columns and backtrack. Try all columns through every recursive call to enumerate the full solution set. Each sequence gives the column for rows 1 to 8. Board rotations and reflections are included. 15863724 16837425 17468253 17582463 24683175\n25713864 25741863 26174835 26831475 27368514\n27581463 28613574 31758246 35281746 35286471\n35714286 35841726 36258174 36271485 36275184\n36418572 36428571 36814752 36815724 36824175\n37285146 37286415 38471625 41582736 41586372\n42586137 42736815 42736851 42751863 42857136\n42861357 46152837 46827135 46831752 47185263\n47382516 47526138 47531682 48136275 48157263\n48531726 51468273 51842736 51863724 52468317\n52473861 52617483 52814736 53168247 53172864\n53847162 57138642 57142863 57248136 57263148\n57263184 57413862 58413627 58417263 61528374\n62713584 62714853 63175824 63184275 63185247\n63571428 63581427 63724815 63728514 63741825\n64158273 64285713 64713528 64718253 68241753\n71386425 72418536 72631485 73168524 73825164\n74258136 74286135 75316824 82417536 82531746\n83162574 84136275",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [
+            "Place queens one row at a time. Recurse only if the proposed column and diagonals r−c and r+c are unused. When row 9 is reached, emit the eight columns and backtrack. Try all columns through every recursive call to enumerate the full solution set."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "All 92 solutions",
+          "paragraphs": [
+            "Each sequence gives the column for rows 1 to 8. Board rotations and reflections are included."
+          ],
+          "bullets": [],
+          "code": "15863724 16837425 17468253 17582463 24683175\n25713864 25741863 26174835 26831475 27368514\n27581463 28613574 31758246 35281746 35286471\n35714286 35841726 36258174 36271485 36275184\n36418572 36428571 36814752 36815724 36824175\n37285146 37286415 38471625 41582736 41586372\n42586137 42736815 42736851 42751863 42857136\n42861357 46152837 46827135 46831752 47185263\n47382516 47526138 47531682 48136275 48157263\n48531726 51468273 51842736 51863724 52468317\n52473861 52617483 52814736 53168247 53172864\n53847162 57138642 57142863 57248136 57263148\n57263184 57413862 58413627 58417263 61528374\n62713584 62714853 63175824 63184275 63185247\n63571428 63581427 63724815 63728514 63741825\n64158273 64285713 64713528 64718253 68241753\n71386425 72418536 72631485 73168524 73825164\n74258136 74286135 75316824 82417536 82531746\n83162574 84136275"
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q4b-answer": {
+      "title": "Solve sum of subsets by backtracking for {1,9,7,5,18,12,20,15} and target 35.",
+      "text": "At each item, recurse once including it and once excluding it. Report a branch when its sum is 35. Stop if the partial sum exceeds 35 or the remaining positive items cannot reach 35. For example, 1+9+7=17 leaves 18 and selecting 18 completes that branch. Worst-case time is O(2ⁿ), with O(n) recursion space apart from output. {20,15} {5,18,12} {1,9,7,18} {1,9,5,20} {1,7,12,15}",
+      "sections": [
+        {
+          "title": "Algorithm and pruning",
+          "paragraphs": [
+            "At each item, recurse once including it and once excluding it. Report a branch when its sum is 35. Stop if the partial sum exceeds 35 or the remaining positive items cannot reach 35. For example, 1+9+7=17 leaves 18 and selecting 18 completes that branch."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "All solutions",
+          "paragraphs": [
+            "Worst-case time is O(2ⁿ), with O(n) recursion space apart from output."
+          ],
+          "bullets": [
+            "{20,15}",
+            "{5,18,12}",
+            "{1,9,7,18}",
+            "{1,9,5,20}",
+            "{1,7,12,15}"
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q5a-answer": {
+      "title": "Write algorithms for breadth-first search and depth-first search.",
+      "text": "BFS(s):\n  mark s visited and enqueue it\n  while the queue is nonempty:\n    u = dequeue()\n    visit u\n    for each neighbour v of u:\n      if v is unvisited: mark v visited; enqueue v With adjacency lists both take O(V+E) time for a whole graph. BFS discovers vertices by distance in edges. DFS goes deep along one branch and then backtracks. DFS(u):\n  mark u visited; visit u\n  for each neighbour v of u:\n    if v is unvisited: DFS(v)",
+      "sections": [
+        {
+          "title": "BFS uses a queue",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "BFS(s):\n  mark s visited and enqueue it\n  while the queue is nonempty:\n    u = dequeue()\n    visit u\n    for each neighbour v of u:\n      if v is unvisited: mark v visited; enqueue v"
+        },
+        {
+          "title": "DFS uses recursion or a stack",
+          "paragraphs": [
+            "With adjacency lists both take O(V+E) time for a whole graph. BFS discovers vertices by distance in edges. DFS goes deep along one branch and then backtracks."
+          ],
+          "bullets": [],
+          "code": "DFS(u):\n  mark u visited; visit u\n  for each neighbour v of u:\n    if v is unvisited: DFS(v)"
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q5b-answer": {
+      "title": "Explain how to identify connected components using graph traversal.",
+      "text": "For an undirected graph, mark all vertices unvisited. Scan the vertices and start a BFS or DFS at each unvisited vertex. Give all vertices reached in that traversal one component ID. A traversal reaches every vertex connected to that start by a path. Edges A–B, B–C and D–E, plus isolated F, give components {A,B,C}, {D,E} and {F}. Adjacency lists permit O(V+E) time and O(V) work space.",
+      "sections": [
+        {
+          "title": "Procedure",
+          "paragraphs": [
+            "For an undirected graph, mark all vertices unvisited. Scan the vertices and start a BFS or DFS at each unvisited vertex. Give all vertices reached in that traversal one component ID. A traversal reaches every vertex connected to that start by a path."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and cost",
+          "paragraphs": [
+            "Edges A–B, B–C and D–E, plus isolated F, give components {A,B,C}, {D,E} and {F}. Adjacency lists permit O(V+E) time and O(V) work space."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "daa-s5-end-q5c-answer": {
+      "title": "Explain how to construct a spanning tree using graph traversal.",
+      "text": "Start BFS or DFS at any vertex of a connected undirected graph. Whenever u discovers an unvisited v, record edge (u,v) as v’s parent edge. Record only discoveries. The root has no parent and every other vertex receives exactly one, so the result spans all vertices with V−1 edges and no cycle. In triangle A–B–C–A, BFS from A can choose A–B and A–C. DFS visiting B first can choose A–B and B–C. Both are spanning trees. For a disconnected graph the same procedure gives a spanning forest.",
+      "sections": [
+        {
+          "title": "Procedure",
+          "paragraphs": [
+            "Start BFS or DFS at any vertex of a connected undirected graph. Whenever u discovers an unvisited v, record edge (u,v) as v’s parent edge. Record only discoveries. The root has no parent and every other vertex receives exactly one, so the result spans all vertices with V−1 edges and no cycle."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "In triangle A–B–C–A, BFS from A can choose A–B and A–C. DFS visiting B first can choose A–B and B–C. Both are spanning trees. For a disconnected graph the same procedure gives a spanning forest."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {}
+}

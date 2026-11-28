@@ -1,0 +1,910 @@
+{
+  "version": "2.0",
+  "subject": "Formal Language and Automata Theory",
+  "course": "CSPCC3003",
+  "academicYear": 3,
+  "uploadCount": 2,
+  "sourceNote": "Semester 5 scans from 5th sem PYQs.pdf and Sem 5 papers- cc mangeshhhh.pdf (duplicate copies). Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "flats-s5-ct1",
+      "name": "Class Test I · 2025",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3003",
+      "semester": 5,
+      "date": null,
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        11
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "flats/s5-pyq-11.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 11.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "flats-s5-ct2",
+      "name": "Class Test II · 2025",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSPCC3003",
+      "semester": 5,
+      "date": null,
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        12
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "flats/s5-pyq-12.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 12.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "flats-s5-end",
+      "name": "End Semester · 2025-11-24",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC3003",
+      "semester": 5,
+      "date": "2025-11-24",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        13,
+        14
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "flats/s5-pyq-13.jpg",
+        "flats/s5-pyq-14.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 13, 14.",
+      "instructions": "Q1, Q2 and Q3: any two each. Q4 and Q5: attempt all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "flats-s5-ct1-q1a",
+      "paper": "flats-s5-ct1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Finite automata",
+      "title": "Convert the printed NFA into an equivalent DFA.",
+      "original": "Convert the NFA with start q0 and final q2 into an equivalent DFA. q0 has a loop on 0 and 1 and a transition to q1 on 1. q1 goes to q2 on 0 or 1.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-ct1-q1b",
+      "paper": "flats-s5-ct1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Regular expressions",
+      "title": "Define regular expressions, operators and precedence with examples.",
+      "original": "Define regular expressions, operators and precedence with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-ct1-q1c",
+      "paper": "flats-s5-ct1",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Regular expressions",
+      "title": "Convert the printed two-state finite automaton to a regular expression.",
+      "original": "Convert the automaton with start q1 and accepting q2 to a regular expression. q1 loops on c and goes to q2 on a. q2 loops on d and returns to q1 on b.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1c-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct1-q1c"
+    },
+    {
+      "id": "flats-s5-ct1-q1d",
+      "paper": "flats-s5-ct1",
+      "ref": "Q1(D)",
+      "marks": 5,
+      "topic": "Finite automata",
+      "title": "Formally define an epsilon-NFA with an example.",
+      "original": "Formally define an epsilon-NFA with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1d-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct1-q1d"
+    },
+    {
+      "id": "flats-s5-ct2-q1a",
+      "paper": "flats-s5-ct2",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Pushdown automata",
+      "title": "Define a pushdown automaton and construct one for L={aⁿb²ⁿ : n≥1}.",
+      "original": "Define a pushdown automaton and construct one for L={aⁿb²ⁿ : n≥1}.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct2-q1a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-ct2-q1b",
+      "paper": "flats-s5-ct2",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Context-free grammars",
+      "title": "Define a CFG and show leftmost and rightmost derivations and the parse tree.",
+      "original": "Define a CFG and show leftmost and rightmost derivations and the parse tree.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct2-q1b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-ct2-q1c",
+      "paper": "flats-s5-ct2",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Context-free grammars",
+      "title": "Check ambiguity of E→E or E ∣ E and E ∣ not E ∣ True ∣ False. Remove ambiguity.",
+      "original": "Check ambiguity of E→E or E ∣ E and E ∣ not E ∣ True ∣ False. Remove ambiguity.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct2-q1c-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-ct2-q1d",
+      "paper": "flats-s5-ct2",
+      "ref": "Q1(D)",
+      "marks": 5,
+      "topic": "Pumping lemmas",
+      "title": "State the CFL pumping lemma and explain its use with an example.",
+      "original": "State the CFL pumping lemma and explain its use with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct2-q1d-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct2-q1d"
+    },
+    {
+      "id": "flats-s5-end-q1a",
+      "paper": "flats-s5-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Automata foundations",
+      "title": "List and explain the central concepts of automata theory.",
+      "original": "List and explain the central concepts of automata theory.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q1a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q1b",
+      "paper": "flats-s5-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Finite automata",
+      "title": "Differentiate an NFA and a DFA.",
+      "original": "Differentiate an NFA and a DFA.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q1b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q1c",
+      "paper": "flats-s5-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Finite automata",
+      "title": "Formally define NFA with epsilon moves and give an example.",
+      "original": "Formally define NFA with epsilon moves and give an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1d-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct1-q1d"
+    },
+    {
+      "id": "flats-s5-end-q2a",
+      "paper": "flats-s5-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Regular expressions",
+      "title": "Write regular expressions for the six printed languages.",
+      "original": "Write regular expressions for binary strings starting with 1 and ending with 0; strings starting and ending with a with only b in between; binary strings containing both symbols; even length over {0}; binary strings where every 0 is immediately followed by 11; and binary strings without the substring 01.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q2a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q2b",
+      "paper": "flats-s5-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Regular expressions",
+      "title": "Convert the printed two-state automaton to a regular expression.",
+      "original": "Convert the automaton with start q1 and accepting q2 to a regular expression. q1 loops on c and goes to q2 on a. q2 loops on d and returns to q1 on b.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct1-q1c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct1-q1c"
+    },
+    {
+      "id": "flats-s5-end-q2c",
+      "paper": "flats-s5-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Pumping lemmas",
+      "title": "State the regular language pumping lemma, with an example and its significance.",
+      "original": "State the regular language pumping lemma, with an example and its significance.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q2c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q3a",
+      "paper": "flats-s5-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Pushdown automata",
+      "title": "Construct a PDA for L={aⁿbⁿ : n≥1} and demonstrate acceptance.",
+      "original": "Construct a PDA for L={aⁿbⁿ : n≥1} and demonstrate acceptance.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q3a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q3b",
+      "paper": "flats-s5-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Pushdown automata",
+      "title": "Demonstrate string acceptance in a pushdown automaton.",
+      "original": "Demonstrate string acceptance in a pushdown automaton.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q3b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q3c",
+      "paper": "flats-s5-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Context-free grammars",
+      "title": "Remove ambiguity from R→R+R ∣ R.R ∣ R* ∣ a ∣ b.",
+      "original": "Remove ambiguity from R→R+R ∣ R.R ∣ R* ∣ a ∣ b.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q3c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q4a",
+      "paper": "flats-s5-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Grammar normal forms",
+      "title": "Convert S→aAD; A→aB ∣ bAB; B→b; D→d into Chomsky normal form.",
+      "original": "Convert S→aAD; A→aB ∣ bAB; B→b; D→d into Chomsky normal form.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q4a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q4b",
+      "paper": "flats-s5-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Pumping lemmas",
+      "title": "Describe the CFL pumping lemma and explain its significance.",
+      "original": "Describe the CFL pumping lemma and explain its significance.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-ct2-q1d-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": "",
+      "family": "flats-s5-ct2-q1d"
+    },
+    {
+      "id": "flats-s5-end-q5a",
+      "paper": "flats-s5-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Turing machines",
+      "title": "Formally define a Turing machine and draw one for L={aⁿbⁿ : n≥1}.",
+      "original": "Formally define a Turing machine and draw one for L={aⁿbⁿ : n≥1}.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q5a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "flats-s5-end-q5b",
+      "paper": "flats-s5-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Computability",
+      "title": "Write a short note on undecidable problems.",
+      "original": "Write a short note on undecidable problems.",
+      "wordingNormalized": true,
+      "answers": [
+        "flats-s5-end-q5b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "flats-s5-ct1-q1a-answer": {
+      "title": "Convert the printed NFA into an equivalent DFA.",
+      "text": "q₀ loops on 0,1, has a second transition on 1 to q₁, and q₁ goes to final q₂ on either symbol. For each DFA state, union the NFA destinations from all members. A subset is final if it contains q₂. A (start) {q₀} A B B {q₀,q₁} C D C (final) {q₀,q₂} A B D (final) {q₀,q₁,q₂} C D Reading 10 takes A→B→C, so it accepts. The machine accepts exactly the binary strings whose second-last symbol is 1.",
+      "sections": [
+        {
+          "title": "Subset construction",
+          "paragraphs": [
+            "q₀ loops on 0,1, has a second transition on 1 to q₁, and q₁ goes to final q₂ on either symbol. For each DFA state, union the NFA destinations from all members. A subset is final if it contains q₂."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "DFA state",
+              "NFA subset",
+              "Input 0",
+              "Input 1"
+            ],
+            "rows": [
+              [
+                "A (start)",
+                "{q₀}",
+                "A",
+                "B"
+              ],
+              [
+                "B",
+                "{q₀,q₁}",
+                "C",
+                "D"
+              ],
+              [
+                "C (final)",
+                "{q₀,q₂}",
+                "A",
+                "B"
+              ],
+              [
+                "D (final)",
+                "{q₀,q₁,q₂}",
+                "C",
+                "D"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Check",
+          "paragraphs": [
+            "Reading 10 takes A→B→C, so it accepts. The machine accepts exactly the binary strings whose second-last symbol is 1."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct1-q1b-answer": {
+      "title": "Define regular expressions, operators and precedence with examples.",
+      "text": "A regular expression describes a regular language over an alphabet. Base expressions are ∅, ε and each literal symbol. Union r|s allows a string from either language. Concatenation rs joins a word from r followed by a word from s. Kleene star r* allows zero or more repetitions of words in r. Star binds most tightly, then concatenation, then union. Parentheses override the order. For example, a|bc* means either a or b followed by zero or more c symbols. (a|b)c means ac or bc.",
+      "sections": [
+        {
+          "title": "Operators",
+          "paragraphs": [
+            "A regular expression describes a regular language over an alphabet. Base expressions are ∅, ε and each literal symbol."
+          ],
+          "bullets": [
+            "Union r|s allows a string from either language.",
+            "Concatenation rs joins a word from r followed by a word from s.",
+            "Kleene star r* allows zero or more repetitions of words in r."
+          ]
+        },
+        {
+          "title": "Precedence",
+          "paragraphs": [
+            "Star binds most tightly, then concatenation, then union. Parentheses override the order. For example, a|bc* means either a or b followed by zero or more c symbols. (a|b)c means ac or bc."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct1-q1c-answer": {
+      "title": "Convert the printed two-state finite automaton to a regular expression.",
+      "text": "q₁ is the start and loops on c. To reach final q₂ take a. At q₂, loops contribute d*. If taking b back to q₁, take c* and then a to get back to q₂. c*a(d|bc*a)*. Start with c*a. Every repeat is either a d-loop or one complete round trip via b. For example, ccadda and b alone are rejected, while ccaddbca is accepted.",
+      "sections": [
+        {
+          "title": "Read the paths",
+          "paragraphs": [
+            "q₁ is the start and loops on c. To reach final q₂ take a. At q₂, loops contribute d*. If taking b back to q₁, take c* and then a to get back to q₂."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "c*a(d|bc*a)*. Start with c*a. Every repeat is either a d-loop or one complete round trip via b. For example, ccadda and b alone are rejected, while ccaddbca is accepted."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct1-q1d-answer": {
+      "title": "Formally define an epsilon-NFA with an example.",
+      "text": "An ε-NFA is (Q, Σ, δ, q₀, F). Q is its finite state set, Σ is the input alphabet, q₀ is the start and F is the accepting set. The transition function is δ:Q×(Σ∪{ε})→2^Q. An ε-edge moves without reading input. An input is accepted if any full path reaches a final state after consuming it. Let Q={p,q,r}, Σ={a}, start p, F={r}. The only nonempty transitions are δ(p,ε)={q} and δ(q,a)={r}. ε-closure(p)={p,q}, and the machine accepts exactly a.",
+      "sections": [
+        {
+          "title": "Formal definition",
+          "paragraphs": [
+            "An ε-NFA is (Q, Σ, δ, q₀, F). Q is its finite state set, Σ is the input alphabet, q₀ is the start and F is the accepting set. The transition function is δ:Q×(Σ∪{ε})→2^Q. An ε-edge moves without reading input. An input is accepted if any full path reaches a final state after consuming it."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Let Q={p,q,r}, Σ={a}, start p, F={r}. The only nonempty transitions are δ(p,ε)={q} and δ(q,a)={r}. ε-closure(p)={p,q}, and the machine accepts exactly a."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct2-q1a-answer": {
+      "title": "Define a pushdown automaton and construct one for L={aⁿb²ⁿ : n≥1}.",
+      "text": "A PDA is (Q,Σ,Γ,δ,q₀,Z₀,F). Γ is the stack alphabet and Z₀ the bottom symbol. δ maps a state, input (possibly ε), and top symbol to possible next states and stack replacements. Start in q₀ with Z₀. On the first a push two X symbols and enter qₐ. For each later a in qₐ push two more X. On the first b pop one X and enter qᵦ. In qᵦ pop one X per b. When the next top is Z₀, take an ε-step to a final state. Accept only after consuming all input. aa pushes four X symbols. bbbb removes all four and leaves Z₀, so aabbbb is accepted. A later a, an extra b, an early stop or ε cannot reach acceptance.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "A PDA is (Q,Σ,Γ,δ,q₀,Z₀,F). Γ is the stack alphabet and Z₀ the bottom symbol. δ maps a state, input (possibly ε), and top symbol to possible next states and stack replacements."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Construction",
+          "paragraphs": [
+            "Start in q₀ with Z₀. On the first a push two X symbols and enter qₐ. For each later a in qₐ push two more X. On the first b pop one X and enter qᵦ. In qᵦ pop one X per b. When the next top is Z₀, take an ε-step to a final state. Accept only after consuming all input."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Trace",
+          "paragraphs": [
+            "aa pushes four X symbols. bbbb removes all four and leaves Z₀, so aabbbb is accepted. A later a, an extra b, an early stop or ε cannot reach acceptance."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct2-q1b-answer": {
+      "title": "Define a CFG and show leftmost and rightmost derivations and the parse tree.",
+      "text": "A CFG is (V,Σ,P,S): nonterminals V, terminals Σ, productions P and start symbol S. Every production has one nonterminal on its left. Use S→AB, A→aA|a and B→b. Leftmost: S ⇒ AB ⇒ aAB ⇒ aaB ⇒ aab. Rightmost: S ⇒ AB ⇒ Ab ⇒ aAb ⇒ aab. Its leaves from left to right spell aab. Both derivation orders build the same tree.       S\n     / \\\n    A   B\n   / \\  |\n  a   A b\n      |\n      a",
+      "sections": [
+        {
+          "title": "Grammar",
+          "paragraphs": [
+            "A CFG is (V,Σ,P,S): nonterminals V, terminals Σ, productions P and start symbol S. Every production has one nonterminal on its left. Use S→AB, A→aA|a and B→b."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Derivations of aab",
+          "paragraphs": [],
+          "bullets": [
+            "Leftmost: S ⇒ AB ⇒ aAB ⇒ aaB ⇒ aab.",
+            "Rightmost: S ⇒ AB ⇒ Ab ⇒ aAb ⇒ aab."
+          ]
+        },
+        {
+          "title": "Parse tree",
+          "paragraphs": [
+            "Its leaves from left to right spell aab. Both derivation orders build the same tree."
+          ],
+          "bullets": [],
+          "code": "      S\n     / \\\n    A   B\n   / \\  |\n  a   A b\n      |\n      a"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct2-q1c-answer": {
+      "title": "Check ambiguity of E→E or E ∣ E and E ∣ not E ∣ True ∣ False. Remove ambiguity.",
+      "text": "A grammar is ambiguous if at least one string has two distinct parse trees. True or False and False can mean (True or False) and False or True or (False and False). They even evaluate to different Boolean values. not binds first, then and, then or. The left-recursive rules give left association for repeated binary operators. Add U→(E) only if explicit grouping is also required. E → E or T | T\nT → T and U | U\nU → not U | True | False",
+      "sections": [
+        {
+          "title": "Ambiguity",
+          "paragraphs": [
+            "A grammar is ambiguous if at least one string has two distinct parse trees. True or False and False can mean (True or False) and False or True or (False and False). They even evaluate to different Boolean values."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Revised grammar",
+          "paragraphs": [
+            "not binds first, then and, then or. The left-recursive rules give left association for repeated binary operators. Add U→(E) only if explicit grouping is also required."
+          ],
+          "bullets": [],
+          "code": "E → E or T | T\nT → T and U | U\nU → not U | True | False"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-ct2-q1d-answer": {
+      "title": "State the CFL pumping lemma and explain its use with an example.",
+      "text": "If L is context-free, a pumping length p exists. Every w∈L with |w|≥p splits as uvxyz such that |vxy|≤p, |vy|>0 and uvⁱxyⁱz∈L for all i≥0. For L={aⁿbⁿcⁿ}, choose w=aᵖbᵖcᵖ. The window vxy cannot meet all three blocks. Pumping down removes at least one symbol from the blocks it meets and leaves at least one block of length p. Equal counts fail. This contradicts the lemma and proves the language is not context-free. The lemma is a necessary condition and does not by itself establish that a language is context-free.",
+      "sections": [
+        {
+          "title": "Lemma",
+          "paragraphs": [
+            "If L is context-free, a pumping length p exists. Every w∈L with |w|≥p splits as uvxyz such that |vxy|≤p, |vy|>0 and uvⁱxyⁱz∈L for all i≥0."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Use",
+          "paragraphs": [
+            "For L={aⁿbⁿcⁿ}, choose w=aᵖbᵖcᵖ. The window vxy cannot meet all three blocks. Pumping down removes at least one symbol from the blocks it meets and leaves at least one block of length p. Equal counts fail. This contradicts the lemma and proves the language is not context-free. The lemma is a necessary condition and does not by itself establish that a language is context-free."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q1a-answer": {
+      "title": "List and explain the central concepts of automata theory.",
+      "text": "Alphabet Σ — a finite set of symbols, such as {0,1}. String — a finite sequence of symbols. The empty string ε has length 0. Σ* — all finite strings over Σ, including ε. Σ⁺ omits ε. Language — any subset of Σ*, for example the binary strings with even length. Grammar — rules for generating strings in a language. Automaton — a state machine that recognizes a language by processing input. Acceptance depends on full-input behaviour. Finite automata capture regular languages, pushdown automata capture context-free languages and Turing machines describe general computation.",
+      "sections": [
+        {
+          "title": "Concepts",
+          "paragraphs": [],
+          "bullets": [
+            "Alphabet Σ — a finite set of symbols, such as {0,1}.",
+            "String — a finite sequence of symbols. The empty string ε has length 0.",
+            "Σ* — all finite strings over Σ, including ε. Σ⁺ omits ε.",
+            "Language — any subset of Σ*, for example the binary strings with even length.",
+            "Grammar — rules for generating strings in a language.",
+            "Automaton — a state machine that recognizes a language by processing input. Acceptance depends on full-input behaviour."
+          ]
+        },
+        {
+          "title": "Models",
+          "paragraphs": [
+            "Finite automata capture regular languages, pushdown automata capture context-free languages and Turing machines describe general computation."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q1b-answer": {
+      "title": "Differentiate an NFA and a DFA.",
+      "text": "Both recognize exactly the regular languages. Subset construction tracks all NFA states that can be reached after the prefix read so far. Next state Exactly one for every state and symbol A set of zero, one or multiple possible next states Computation One unique run Multiple possible runs Acceptance Unique run ends in a final state At least one run ends in a final state Epsilon edges Absent Available in the ε-NFA extension Representation Can need more states May be more compact for the same language",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Both recognize exactly the regular languages. Subset construction tracks all NFA states that can be reached after the prefix read so far."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "DFA",
+              "NFA"
+            ],
+            "rows": [
+              [
+                "Next state",
+                "Exactly one for every state and symbol",
+                "A set of zero, one or multiple possible next states"
+              ],
+              [
+                "Computation",
+                "One unique run",
+                "Multiple possible runs"
+              ],
+              [
+                "Acceptance",
+                "Unique run ends in a final state",
+                "At least one run ends in a final state"
+              ],
+              [
+                "Epsilon edges",
+                "Absent",
+                "Available in the ε-NFA extension"
+              ],
+              [
+                "Representation",
+                "Can need more states",
+                "May be more compact for the same language"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q2a-answer": {
+      "title": "Write regular expressions for the six printed languages.",
+      "text": "Binary strings starting 1, ending 0 1(0|1)*0. The middle is arbitrary. Starts and ends with a, only b in between ab*a. If one a may serve as both ends, also include a. Has at least one 0 and one 1 (0|1)*(01|10)(0|1)*. A string containing both symbols must have an adjacent change. Even length over {0} (00)*. The empty word also has even length. Every 0 immediately followed by 11 (1|011)*. Each zero begins a whole 011 block. Binary strings with no 01 1*0*. Once the first 0 appears, only 0 may follow.",
+      "sections": [
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Language",
+              "Expression and reason"
+            ],
+            "rows": [
+              [
+                "Binary strings starting 1, ending 0",
+                "1(0|1)*0. The middle is arbitrary."
+              ],
+              [
+                "Starts and ends with a, only b in between",
+                "ab*a. If one a may serve as both ends, also include a."
+              ],
+              [
+                "Has at least one 0 and one 1",
+                "(0|1)*(01|10)(0|1)*. A string containing both symbols must have an adjacent change."
+              ],
+              [
+                "Even length over {0}",
+                "(00)*. The empty word also has even length."
+              ],
+              [
+                "Every 0 immediately followed by 11",
+                "(1|011)*. Each zero begins a whole 011 block."
+              ],
+              [
+                "Binary strings with no 01",
+                "1*0*. Once the first 0 appears, only 0 may follow."
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q2c-answer": {
+      "title": "State the regular language pumping lemma, with an example and its significance.",
+      "text": "If L is regular, some p exists such that every w∈L of length at least p splits as xyz with |xy|≤p, |y|>0 and xyⁱz∈L for all i≥0. A DFA reading the first p symbols must revisit a state, so the segment y can be repeated. For {0ⁿ1ⁿ}, choose 0ᵖ1ᵖ. Since |xy|≤p, nonempty y contains only zeros. Pumping y down leaves fewer zeros than ones, a contradiction. The lemma can refute regularity. Satisfying a pumping condition alone is insufficient to prove regularity.",
+      "sections": [
+        {
+          "title": "Lemma",
+          "paragraphs": [
+            "If L is regular, some p exists such that every w∈L of length at least p splits as xyz with |xy|≤p, |y|>0 and xyⁱz∈L for all i≥0. A DFA reading the first p symbols must revisit a state, so the segment y can be repeated."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and significance",
+          "paragraphs": [
+            "For {0ⁿ1ⁿ}, choose 0ᵖ1ᵖ. Since |xy|≤p, nonempty y contains only zeros. Pumping y down leaves fewer zeros than ones, a contradiction. The lemma can refute regularity. Satisfying a pumping condition alone is insufficient to prove regularity."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "MIT · Regular pumping lemma and CFGs",
+          "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/lecture-videos/"
+        }
+      ]
+    },
+    "flats-s5-end-q3a-answer": {
+      "title": "Construct a PDA for L={aⁿbⁿ : n≥1} and demonstrate acceptance.",
+      "text": "Initial state q₀ has bottom symbol Z. Read at least one a and push one X per a while in qₐ. The first b pops an X and enters qᵦ. Each subsequent b pops one X in qᵦ. When Z is on top, take an ε-transition to qf. Accept only with all input consumed. There is no transition on a in qᵦ. A string with unequal counts either leaves symbols on the stack or cannot consume all its b symbols. (q₀,aabb,Z) → (qₐ,abb,XZ) → (qₐ,bb,XXZ)\n→ (qᵦ,b,XZ) → (qᵦ,ε,Z) → (qf,ε,Z)",
+      "sections": [
+        {
+          "title": "Construction",
+          "paragraphs": [
+            "Initial state q₀ has bottom symbol Z. Read at least one a and push one X per a while in qₐ. The first b pops an X and enters qᵦ. Each subsequent b pops one X in qᵦ. When Z is on top, take an ε-transition to qf. Accept only with all input consumed."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Trace on aabb (stack top at left)",
+          "paragraphs": [
+            "There is no transition on a in qᵦ. A string with unequal counts either leaves symbols on the stack or cannot consume all its b symbols."
+          ],
+          "bullets": [],
+          "code": "(q₀,aabb,Z) → (qₐ,abb,XZ) → (qₐ,bb,XXZ)\n→ (qᵦ,b,XZ) → (qᵦ,ε,Z) → (qf,ε,Z)"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q3b-answer": {
+      "title": "Demonstrate string acceptance in a pushdown automaton.",
+      "text": "By final state, a run accepts if all input has been consumed and its state is accepting. By empty stack, a run accepts if all input has been consumed and the stack is empty. The modes can be converted into each other for nondeterministic PDAs, with a redesigned machine. Push X for each a and pop X for each b. With top on the left, the stack runs Z→XZ→XXZ→XZ→Z. A final-state design now enters the accepting state on ε. An empty-stack design can pop Z on ε after the b-phase.",
+      "sections": [
+        {
+          "title": "Acceptance modes",
+          "paragraphs": [
+            "By final state, a run accepts if all input has been consumed and its state is accepting. By empty stack, a run accepts if all input has been consumed and the stack is empty. The modes can be converted into each other for nondeterministic PDAs, with a redesigned machine."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example aabb",
+          "paragraphs": [
+            "Push X for each a and pop X for each b. With top on the left, the stack runs Z→XZ→XXZ→XZ→Z. A final-state design now enters the accepting state on ε. An empty-stack design can pop Z on ε after the b-phase."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q3c-answer": {
+      "title": "Remove ambiguity from R→R+R ∣ R.R ∣ R* ∣ a ∣ b.",
+      "text": "a+b.a can parse with + or concatenation as the root in the original grammar. Encode star before concatenation and concatenation before union. The production levels force a+(b.a) for a+b.a. The left recursion gives a fixed association for repeated operators. Add parenthesized R as an atom only if grouping belongs to the language. R → R + C | C\nC → C . K | K\nK → K * | A\nA → a | b",
+      "sections": [
+        {
+          "title": "Problem and grammar",
+          "paragraphs": [
+            "a+b.a can parse with + or concatenation as the root in the original grammar. Encode star before concatenation and concatenation before union.",
+            "The production levels force a+(b.a) for a+b.a. The left recursion gives a fixed association for repeated operators. Add parenthesized R as an atom only if grouping belongs to the language."
+          ],
+          "bullets": [],
+          "code": "R → R + C | C\nC → C . K | K\nK → K * | A\nA → a | b"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q4a-answer": {
+      "title": "Convert S→aAD; A→aB ∣ bAB; B→b; D→d into Chomsky normal form.",
+      "text": "CNF uses A→BC or A→a, with a special start-to-ε rule only if ε is in the language and the start is kept off right sides. Replace terminals in long rules by variables and break every length-three rule into two binary rules. For instance A→BV⇒bAB recovers the original long alternative. Every right side now has two variables or one terminal. S → X U\nU → A D\nA → X B | B V\nV → A B\nX → a\nB → b\nD → d",
+      "sections": [
+        {
+          "title": "Normal form",
+          "paragraphs": [
+            "CNF uses A→BC or A→a, with a special start-to-ε rule only if ε is in the language and the start is kept off right sides. Replace terminals in long rules by variables and break every length-three rule into two binary rules."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "For instance A→BV⇒bAB recovers the original long alternative. Every right side now has two variables or one terminal."
+          ],
+          "bullets": [],
+          "code": "S → X U\nU → A D\nA → X B | B V\nV → A B\nX → a\nB → b\nD → d"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q5a-answer": {
+      "title": "Formally define a Turing machine and draw one for L={aⁿbⁿ : n≥1}.",
+      "text": "Use (Q,Σ,Γ,δ,q₀,qaccept,qreject). Γ contains input symbols, work symbols and blank □. δ reads the current symbol and chooses the next state, symbol to write and head movement L or R. Missing transitions reject. X marks a matched a and Y a matched b. For aabb, markings after successive passes are XaYb and XXYY. Tail check rejects leftover a or b, and the start rejects empty input. start ── a/X,R ──→ seekB\nseekB ── a/a,R or Y/Y,R ──→ seekB\nseekB ── b/Y,L ──→ rewind\nrewind ── any nonblank/same,L ──→ rewind\nrewind ── □/□,R ──→ nextA\nnextA ── X/X,R ──→ nextA\nnextA ── a/X,R ──→ seekB\nnextA ── Y/Y,R ──→ checkTail\ncheckTail ── Y/Y,R ──→ checkTail\ncheckTail ── □/□,R ──→ accept",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Use (Q,Σ,Γ,δ,q₀,qaccept,qreject). Γ contains input symbols, work symbols and blank □. δ reads the current symbol and chooses the next state, symbol to write and head movement L or R."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Transition diagram in edge notation",
+          "paragraphs": [
+            "Missing transitions reject. X marks a matched a and Y a matched b. For aabb, markings after successive passes are XaYb and XXYY. Tail check rejects leftover a or b, and the start rejects empty input."
+          ],
+          "bullets": [],
+          "code": "start ── a/X,R ──→ seekB\nseekB ── a/a,R or Y/Y,R ──→ seekB\nseekB ── b/Y,L ──→ rewind\nrewind ── any nonblank/same,L ──→ rewind\nrewind ── □/□,R ──→ nextA\nnextA ── X/X,R ──→ nextA\nnextA ── a/X,R ──→ seekB\nnextA ── Y/Y,R ──→ checkTail\ncheckTail ── Y/Y,R ──→ checkTail\ncheckTail ── □/□,R ──→ accept"
+        }
+      ],
+      "externalReferences": []
+    },
+    "flats-s5-end-q5b-answer": {
+      "title": "Write a short note on undecidable problems.",
+      "text": "A decision problem is undecidable if no algorithm halts on every input and always answers correctly. The halting problem asks if a program P halts on input x. If a decider H existed, construct a program D that loops when H says D’s input program halts on its own description and halts when H says it loops. Running D on its own description produces a contradiction. Some undecidable problems are recognizable, so a machine can halt and accept a yes-instance even though it can run forever on a no-instance. Reductions transfer undecidability from a known problem to another.",
+      "sections": [
+        {
+          "title": "Meaning and example",
+          "paragraphs": [
+            "A decision problem is undecidable if no algorithm halts on every input and always answers correctly. The halting problem asks if a program P halts on input x. If a decider H existed, construct a program D that loops when H says D’s input program halts on its own description and halts when H says it loops. Running D on its own description produces a contradiction."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Significance",
+          "paragraphs": [
+            "Some undecidable problems are recognizable, so a machine can halt and accept a yes-instance even though it can run forever on a no-instance. Reductions transfer undecidability from a known problem to another."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {}
+}

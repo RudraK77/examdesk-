@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} | Exam Desk{% endblock %}
+{% block body %}
+<h1>{{ title }}</h1>
+<p>{{ message }}</p>
+<a href="{% url 'sign-in' %}">Back to sign in</a>
+{% endblock %}

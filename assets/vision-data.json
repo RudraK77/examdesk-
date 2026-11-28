@@ -1,0 +1,1099 @@
+{
+  "version": "2.0",
+  "subject": "Computer Vision",
+  "course": "CSPEC3008",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "vision-s6-ct1",
+      "name": "In Semester Examination · 2026-03-11",
+      "type": "CT1",
+      "printedExam": "In Semester Examination",
+      "printedCourse": "CSPEC3008",
+      "semester": 6,
+      "date": "2026-03-11",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        5
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "vision/s6-adobe-05.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 5. The March paper's exam heading is cut after “In Semester Examination–”. The April sheet explicitly prints Examination-II.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "vision-s6-ct2",
+      "name": "In Semester Examination-II · 2026-04-16",
+      "type": "CT2",
+      "printedExam": "In Semester Examination-II",
+      "printedCourse": "CSPEC3008",
+      "semester": 6,
+      "date": "2026-04-16",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        10
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "vision/s6-adobe-10.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 10. April header explicitly identifies Examination-II.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "vision-s6-end",
+      "name": "End Semester · 2026-06-02",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPEC3008",
+      "semester": 6,
+      "date": "2026-06-02",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        17,
+        18
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "vision/s6-adobe-17.jpg",
+        "vision/s6-adobe-18.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, pages 17, 18.",
+      "instructions": "Attempt any two each from Q1, Q2 and Q3. Attempt both options in Q4 and Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "vision-s6-ct1-q1",
+      "paper": "vision-s6-ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Digital images",
+      "title": "Explain image digitization, two digital image properties and stochastic image processing.",
+      "original": "Explain image digitization, two digital image properties and stochastic image processing.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct1-q1-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct1-q2",
+      "paper": "vision-s6-ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Geometric transformations",
+      "title": "Explain three geometric image transformations and their applied uses.",
+      "original": "Explain three geometric image transformations and their applied uses.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct1-q2-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct1-q3",
+      "paper": "vision-s6-ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Distance",
+      "title": "For A(2,3), B(7,9), C(10,5), find Euclidean distances AB and BC and explain their meaning.",
+      "original": "For A(2,3), B(7,9), C(10,5), find Euclidean distances AB and BC and explain their meaning.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct1-q3-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct1-q4",
+      "paper": "vision-s6-ct1",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Representation",
+      "title": "Define image data structures, explain levels of representation and illustrate a topological representation.",
+      "original": "Define image data structures, explain levels of representation and illustrate a topological representation.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct1-q4-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct2-q1",
+      "paper": "vision-s6-ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Clustering",
+      "title": "Assign [2,4,6,10,12] to medoids 2 and 10 and calculate the total cost.",
+      "original": "Assign [2,4,6,10,12] to medoids 2 and 10 and calculate the total cost.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct2-q1-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct2-q2",
+      "paper": "vision-s6-ct2",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Stereo vision",
+      "title": "Explain stereo vision, disparity-based depth and scene reconstruction from multiple views.",
+      "original": "Explain stereo vision, disparity-based depth and scene reconstruction from multiple views.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct2-q2-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct2-q3",
+      "paper": "vision-s6-ct2",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Clustering",
+      "title": "Run one K-means assignment and update on the six printed 2D points, with centres (2,2) and (10,10).",
+      "original": "Run one K-means assignment and update on the six printed 2D points, with centres (2,2) and (10,10).",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct2-q3-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-ct2-q4",
+      "paper": "vision-s6-ct2",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Projective geometry",
+      "title": "Define projective geometry and explain homogeneous coordinates and their use in 3D vision.",
+      "original": "Define projective geometry and explain homogeneous coordinates and their use in 3D vision.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-ct2-q4-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q1a",
+      "paper": "vision-s6-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Digital images",
+      "title": "Explain acquisition, sampling, quantization and representation in digital image formation.",
+      "original": "Explain acquisition, sampling, quantization and representation in digital image formation.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q1a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q1b",
+      "paper": "vision-s6-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Digital images",
+      "title": "Define stochastic image processing and explain how it handles uncertainty and noise.",
+      "original": "Define stochastic image processing and explain how it handles uncertainty and noise.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q1b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q1c",
+      "paper": "vision-s6-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Contrast enhancement",
+      "title": "Explain histogram equalization and compare it with CLAHE.",
+      "original": "Explain histogram equalization and compare it with CLAHE.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q1c-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q2a",
+      "paper": "vision-s6-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Representation",
+      "title": "Compare image data structures by memory use and computation.",
+      "original": "Compare image data structures by memory use and computation.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q2a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q2b",
+      "paper": "vision-s6-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Geometric transformations",
+      "title": "Explain geometric transformations, mathematical expressions, applications and homogeneous coordinates.",
+      "original": "Explain geometric transformations, mathematical expressions, applications and homogeneous coordinates.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q2b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q2c",
+      "paper": "vision-s6-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Shape models",
+      "title": "Define the Point Distribution Model and explain landmark selection, alignment, means and variation.",
+      "original": "Define the Point Distribution Model and explain landmark selection, alignment, means and variation.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q2c-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q3a",
+      "paper": "vision-s6-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Clustering",
+      "title": "Run K-means for the eight height-weight points using initial centres (170,56) and (188,77).",
+      "original": "Apply K-means until convergence on height-weight points (185,72), (170,56), (168,60), (179,68), (182,72), (188,77), (172,58), (176,65). Start with C1=(170,56) and C2=(188,77).",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q3a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q3b",
+      "paper": "vision-s6-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Segmentation",
+      "title": "Apply region growing to the printed 4×4 image from seed (2,2)=48 and threshold 5.",
+      "original": "Apply region growing to the 4×4 matrix with rows [45,46,47,90], [44,48,50,92], [43,47,49,95], [80,82,84,97]. Start at (2,2), intensity 48, and use threshold 5.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q3b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q3c",
+      "paper": "vision-s6-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Segmentation",
+      "title": "Explain Mean Shift segmentation and its advantages and limitations.",
+      "original": "Explain Mean Shift segmentation and its advantages and limitations.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q3c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q4a",
+      "paper": "vision-s6-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Stereo vision",
+      "title": "Explain how depth and 3D structure are recovered from multiple views.",
+      "original": "Explain how depth and 3D structure are recovered from multiple views.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q4a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q4b",
+      "paper": "vision-s6-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Stereo vision",
+      "title": "Explain stereo vision and calculate disparity when xL=210 px and xR=170 px.",
+      "original": "Explain stereo vision and calculate disparity when xL=210 px and xR=170 px.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q4b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q5a",
+      "paper": "vision-s6-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Video analysis",
+      "title": "Explain background subtraction, background modeling and moving-object detection.",
+      "original": "Explain background subtraction, background modeling and moving-object detection.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q5a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "vision-s6-end-q5b",
+      "paper": "vision-s6-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Stereo vision",
+      "title": "Explain dynamic stereo with an example and how it estimates depth over time.",
+      "original": "Explain dynamic stereo with an example and how it estimates depth over time.",
+      "wordingNormalized": true,
+      "answers": [
+        "vision-s6-end-q5b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "vision-s6-ct1-q1-answer": {
+      "title": "Explain image digitization, two digital image properties and stochastic image processing.",
+      "text": "A sensor measures light from a scene. Sampling selects discrete positions in the image grid. Quantization rounds the measured value at each position to a discrete level. Store the values as a matrix for grayscale or as multiple channel arrays for colour. Spatial resolution is the number of samples, such as 1920×1080 pixels. Bit depth is the precision of each sample. Eight bits per channel can represent 256 levels. Model image formation or noise using probabilities. For example, average repeated frames to reduce independent random sensor noise.",
+      "sections": [
+        {
+          "title": "Digitization",
+          "paragraphs": [
+            "A sensor measures light from a scene. Sampling selects discrete positions in the image grid. Quantization rounds the measured value at each position to a discrete level. Store the values as a matrix for grayscale or as multiple channel arrays for colour."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Two properties",
+          "paragraphs": [],
+          "bullets": [
+            "Spatial resolution is the number of samples, such as 1920×1080 pixels.",
+            "Bit depth is the precision of each sample. Eight bits per channel can represent 256 levels."
+          ]
+        },
+        {
+          "title": "Stochastic image processing",
+          "paragraphs": [
+            "Model image formation or noise using probabilities. For example, average repeated frames to reduce independent random sensor noise."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct1-q2-answer": {
+      "title": "Explain three geometric image transformations and their applied uses.",
+      "text": "Geometric transformations change the location of pixels. Use inverse mapping and interpolation to sample source intensities for output pixels. A rotation about the image centre first subtracts the centre and then adds it back after rotation. Translation (x+tₓ, y+tᵧ) Align video frames with a positional shift Rotation (x cosθ−y sinθ, x sinθ+y cosθ) about origin Straighten a tilted document Scaling (sₓx, sᵧy) Resize images for a display or model",
+      "sections": [
+        {
+          "title": "Transformations",
+          "paragraphs": [
+            "Geometric transformations change the location of pixels. Use inverse mapping and interpolation to sample source intensities for output pixels.",
+            "A rotation about the image centre first subtracts the centre and then adds it back after rotation."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Transformation",
+              "Formula for point (x,y)",
+              "Use"
+            ],
+            "rows": [
+              [
+                "Translation",
+                "(x+tₓ, y+tᵧ)",
+                "Align video frames with a positional shift"
+              ],
+              [
+                "Rotation",
+                "(x cosθ−y sinθ, x sinθ+y cosθ) about origin",
+                "Straighten a tilted document"
+              ],
+              [
+                "Scaling",
+                "(sₓx, sᵧy)",
+                "Resize images for a display or model"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct1-q3-answer": {
+      "title": "For A(2,3), B(7,9), C(10,5), find Euclidean distances AB and BC and explain their meaning.",
+      "text": "Euclidean distance measures straight-line geometric separation. It is useful for nearest-neighbour tests in image coordinates, assuming comparable units on both axes. Spatial closeness alone does not make two visual descriptors similar. AB=√[(7−2)²+(9−3)²]=√61≈7.81 pixels. BC=√[(10−7)²+(5−9)²]=√25=5 pixels. B and C are closer in image space.",
+      "sections": [
+        {
+          "title": "Calculation and interpretation",
+          "paragraphs": [
+            "Euclidean distance measures straight-line geometric separation. It is useful for nearest-neighbour tests in image coordinates, assuming comparable units on both axes. Spatial closeness alone does not make two visual descriptors similar."
+          ],
+          "bullets": [
+            "AB=√[(7−2)²+(9−3)²]=√61≈7.81 pixels.",
+            "BC=√[(10−7)²+(5−9)²]=√25=5 pixels.",
+            "B and C are closer in image space."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct1-q4-answer": {
+      "title": "Define image data structures, explain levels of representation and illustrate a topological representation.",
+      "text": "Pixel level — arrays store intensity or colour, such as a grayscale matrix. Feature level — lists or graphs store edges, keypoints, regions and their descriptors. Object level — labels, boundaries and relationships describe objects and their layout. A topological representation records properties such as adjacency, connectivity and containment. In a region adjacency graph, nodes are regions and an edge means two regions share a boundary. In a road image, connected road segments can be represented as graph paths even when their exact pixel coordinates change.",
+      "sections": [
+        {
+          "title": "Levels",
+          "paragraphs": [],
+          "bullets": [
+            "Pixel level — arrays store intensity or colour, such as a grayscale matrix.",
+            "Feature level — lists or graphs store edges, keypoints, regions and their descriptors.",
+            "Object level — labels, boundaries and relationships describe objects and their layout."
+          ]
+        },
+        {
+          "title": "Topology",
+          "paragraphs": [
+            "A topological representation records properties such as adjacency, connectivity and containment. In a region adjacency graph, nodes are regions and an edge means two regions share a boundary. In a road image, connected road segments can be represented as graph paths even when their exact pixel coordinates change."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct2-q1-answer": {
+      "title": "Assign [2,4,6,10,12] to medoids 2 and 10 and calculate the total cost.",
+      "text": "2 0 8 M1 4 2 6 M1 6 4 4 M1 (tie) 10 8 0 M2 12 10 2 M2 With ties assigned to M1, clusters are {2,4,6} and {10,12}. Total cost is 0+2+4+0+2=8. Assigning 6 to M2 gives the same cost. Medoid replacement is outside the requested assignment step.",
+      "sections": [
+        {
+          "title": "Absolute-distance calculation",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Distance to 2",
+              "Distance to 10",
+              "Assignment"
+            ],
+            "rows": [
+              [
+                "2",
+                "0",
+                "8",
+                "M1"
+              ],
+              [
+                "4",
+                "2",
+                "6",
+                "M1"
+              ],
+              [
+                "6",
+                "4",
+                "4",
+                "M1 (tie)"
+              ],
+              [
+                "10",
+                "8",
+                "0",
+                "M2"
+              ],
+              [
+                "12",
+                "10",
+                "2",
+                "M2"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "With ties assigned to M1, clusters are {2,4,6} and {10,12}. Total cost is 0+2+4+0+2=8. Assigning 6 to M2 gives the same cost. Medoid replacement is outside the requested assignment step."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct2-q2-answer": {
+      "title": "Explain stereo vision, disparity-based depth and scene reconstruction from multiple views.",
+      "text": "Two calibrated cameras view the same point. In rectified views, matching points lie on the same scanline. Disparity d=xL−xR. With focal length f in pixels and baseline B in distance units, Z=fB/d in the baseline’s units. Larger disparity means nearer depth with the same geometry. Match features in overlapping views, use camera calibration and poses to cast rays, and triangulate their intersections. Reprojection error can refine camera poses and points in bundle adjustment. Densify and combine views to form a point cloud or surface. Occlusions and repeated patterns can produce uncertain matches.",
+      "sections": [
+        {
+          "title": "Stereo",
+          "paragraphs": [
+            "Two calibrated cameras view the same point. In rectified views, matching points lie on the same scanline. Disparity d=xL−xR. With focal length f in pixels and baseline B in distance units, Z=fB/d in the baseline’s units. Larger disparity means nearer depth with the same geometry."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Reconstruction",
+          "paragraphs": [
+            "Match features in overlapping views, use camera calibration and poses to cast rays, and triangulate their intersections. Reprojection error can refine camera poses and points in bundle adjustment. Densify and combine views to form a point cloud or surface. Occlusions and repeated patterns can produce uncertain matches."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct2-q3-answer": {
+      "title": "Run one K-means assignment and update on the six printed 2D points, with centres (2,2) and (10,10).",
+      "text": "(2,2) 0 128 1 (3,3) 2 98 1 (4,4) 8 72 1 (10,10) 128 0 2 (11,11) 162 2 2 (12,12) 200 8 2 The mean of (2,2), (3,3), (4,4) is (3,3). The mean of (10,10), (11,11), (12,12) is (11,11). This completes one iteration.",
+      "sections": [
+        {
+          "title": "Assignment using squared Euclidean distance",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "d² to (2,2)",
+              "d² to (10,10)",
+              "Cluster"
+            ],
+            "rows": [
+              [
+                "(2,2)",
+                "0",
+                "128",
+                "1"
+              ],
+              [
+                "(3,3)",
+                "2",
+                "98",
+                "1"
+              ],
+              [
+                "(4,4)",
+                "8",
+                "72",
+                "1"
+              ],
+              [
+                "(10,10)",
+                "128",
+                "0",
+                "2"
+              ],
+              [
+                "(11,11)",
+                "162",
+                "2",
+                "2"
+              ],
+              [
+                "(12,12)",
+                "200",
+                "8",
+                "2"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Update",
+          "paragraphs": [
+            "The mean of (2,2), (3,3), (4,4) is (3,3). The mean of (10,10), (11,11), (12,12) is (11,11). This completes one iteration."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-ct2-q4-answer": {
+      "title": "Define projective geometry and explain homogeneous coordinates and their use in 3D vision.",
+      "text": "Perspective projection maps 3D points to image rays. Projective geometry expresses relationships that remain meaningful under perspective, including incidence and collinearity. Parallel lines may meet at a vanishing point. An ordinary 3D point (X,Y,Z) becomes [X,Y,Z,1]. Nonzero scalar multiples represent the same projective point. If W≠0, recover (X/W,Y/W,Z/W); W=0 can represent a direction at infinity. Use 4×4 matrices for 3D affine transforms including translation. A calibrated camera has a 3×4 projection matrix mapping a 3D homogeneous point to [u,v,w], then divide by w to obtain the image pixel.",
+      "sections": [
+        {
+          "title": "Geometry",
+          "paragraphs": [
+            "Perspective projection maps 3D points to image rays. Projective geometry expresses relationships that remain meaningful under perspective, including incidence and collinearity. Parallel lines may meet at a vanishing point."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Homogeneous coordinates",
+          "paragraphs": [
+            "An ordinary 3D point (X,Y,Z) becomes [X,Y,Z,1]. Nonzero scalar multiples represent the same projective point. If W≠0, recover (X/W,Y/W,Z/W); W=0 can represent a direction at infinity. Use 4×4 matrices for 3D affine transforms including translation. A calibrated camera has a 3×4 projection matrix mapping a 3D homogeneous point to [u,v,w], then divide by w to obtain the image pixel."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q1a-answer": {
+      "title": "Explain acquisition, sampling, quantization and representation in digital image formation.",
+      "text": "A lens forms an optical image and a sensor measures light. Exposure and sensor response affect measured intensity. Sample the image on a spatial grid. Coarse sampling can cause aliasing, so low-pass filtering before downsampling can reduce false detail. Quantize each sample to a fixed set of levels. Eight-bit grayscale stores integers 0 through 255. Store the result as a matrix I[row,column] or a multi-channel array for colour. The file representation also records dimensions and encoding. A 512×512 grayscale image with 8 bits per pixel has 262,144 bytes of raw pixel data. File headers and compression change storage size.",
+      "sections": [
+        {
+          "title": "Image formation",
+          "paragraphs": [],
+          "bullets": [
+            "A lens forms an optical image and a sensor measures light. Exposure and sensor response affect measured intensity.",
+            "Sample the image on a spatial grid. Coarse sampling can cause aliasing, so low-pass filtering before downsampling can reduce false detail.",
+            "Quantize each sample to a fixed set of levels. Eight-bit grayscale stores integers 0 through 255.",
+            "Store the result as a matrix I[row,column] or a multi-channel array for colour. The file representation also records dimensions and encoding."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A 512×512 grayscale image with 8 bits per pixel has 262,144 bytes of raw pixel data. File headers and compression change storage size."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q1b-answer": {
+      "title": "Define stochastic image processing and explain how it handles uncertainty and noise.",
+      "text": "A stochastic model treats some unknown image or measurement quantities as random variables. An observation model may write I=S+N, where S is the clean signal and N is additive noise with an estimated distribution. A model should match the noise source. A mean filter may blur edges even when it reduces variance. Independent, zero-mean noise can be reduced by averaging repeated, aligned measurements. The variance of the average drops from σ² to σ²/n under the model. Shot noise may be modelled with a Poisson distribution. Filtering can then reflect signal-dependent noise. Bayesian restoration combines a likelihood for observed pixels and a prior encouraging plausible images. It can estimate both a restored value and uncertainty.",
+      "sections": [
+        {
+          "title": "Definition and examples",
+          "paragraphs": [
+            "A stochastic model treats some unknown image or measurement quantities as random variables. An observation model may write I=S+N, where S is the clean signal and N is additive noise with an estimated distribution.",
+            "A model should match the noise source. A mean filter may blur edges even when it reduces variance."
+          ],
+          "bullets": [
+            "Independent, zero-mean noise can be reduced by averaging repeated, aligned measurements. The variance of the average drops from σ² to σ²/n under the model.",
+            "Shot noise may be modelled with a Poisson distribution. Filtering can then reflect signal-dependent noise.",
+            "Bayesian restoration combines a likelihood for observed pixels and a prior encouraging plausible images. It can estimate both a restored value and uncertainty."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q1c-answer": {
+      "title": "Explain histogram equalization and compare it with CLAHE.",
+      "text": "Count frequencies per gray level, normalize to probabilities and form their cumulative distribution. Map old level r to a level proportional to its cumulative probability, usually scaled to 0…L−1. The mapping is applied across the entire image. Contrast-Limited Adaptive Histogram Equalization divides the image into tiles, clips each histogram and redistributes clipped counts. Interpolate between neighbouring tile mappings to avoid seams. Clipping limits noise amplification. Global equalization can improve a uniformly dim scan. CLAHE can reveal detail in both shadowed and well-lit parts of a photograph, but overly fine tiles may emphasize textures or seams.",
+      "sections": [
+        {
+          "title": "Global histogram equalization",
+          "paragraphs": [
+            "Count frequencies per gray level, normalize to probabilities and form their cumulative distribution. Map old level r to a level proportional to its cumulative probability, usually scaled to 0…L−1. The mapping is applied across the entire image."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "CLAHE",
+          "paragraphs": [
+            "Contrast-Limited Adaptive Histogram Equalization divides the image into tiles, clips each histogram and redistributes clipped counts. Interpolate between neighbouring tile mappings to avoid seams. Clipping limits noise amplification."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Global equalization can improve a uniformly dim scan. CLAHE can reveal detail in both shadowed and well-lit parts of a photograph, but overly fine tiles may emphasize textures or seams."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "OpenCV · Histogram equalization and CLAHE",
+          "url": "https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html"
+        }
+      ]
+    },
+    "vision-s6-end-q2a-answer": {
+      "title": "Compare image data structures by memory use and computation.",
+      "text": "Use dense arrays for frequent pixel-level arithmetic and sparse structures when the data and required operations support a smaller representation. Pixel array O(HW) per channel O(1) indexed access, convenient filtering Run-length representation O(number of runs) Saves space in long uniform rows; arbitrary access can require scanning or indexing Quadtree Small for large uniform areas, may grow to O(HW) Fast hierarchical region operations when large regions collapse; traversal has overhead Region adjacency graph O(V+E) besides pixel boundaries or labels Efficient region-neighbour operations, unable to represent all pixel values on its own",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Use dense arrays for frequent pixel-level arithmetic and sparse structures when the data and required operations support a smaller representation."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Structure",
+              "Memory",
+              "Computation and use"
+            ],
+            "rows": [
+              [
+                "Pixel array",
+                "O(HW) per channel",
+                "O(1) indexed access, convenient filtering"
+              ],
+              [
+                "Run-length representation",
+                "O(number of runs)",
+                "Saves space in long uniform rows; arbitrary access can require scanning or indexing"
+              ],
+              [
+                "Quadtree",
+                "Small for large uniform areas, may grow to O(HW)",
+                "Fast hierarchical region operations when large regions collapse; traversal has overhead"
+              ],
+              [
+                "Region adjacency graph",
+                "O(V+E) besides pixel boundaries or labels",
+                "Efficient region-neighbour operations, unable to represent all pixel values on its own"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q2b-answer": {
+      "title": "Explain geometric transformations, mathematical expressions, applications and homogeneous coordinates.",
+      "text": "Translation (x+tₓ,y+tᵧ) Image registration Scaling (sₓx,sᵧy) Resize Rotation (x cosθ−y sinθ,x sinθ+y cosθ) Deskew Shear x (x+ky,y) Correct slant Homography [u,v,w]ᵀ=H[x,y,1]ᵀ, output (u/w,v/w) Rectify a photographed flat page Write a point as [x,y,1]ᵀ so translation can be put into a 3×3 matrix with tₓ and tᵧ in the last column. Matrix multiplication composes transforms. Inverse-map each output pixel and use interpolation to avoid gaps or aliasing.",
+      "sections": [
+        {
+          "title": "Expressions and uses",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Transform",
+              "Expression",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Translation",
+                "(x+tₓ,y+tᵧ)",
+                "Image registration"
+              ],
+              [
+                "Scaling",
+                "(sₓx,sᵧy)",
+                "Resize"
+              ],
+              [
+                "Rotation",
+                "(x cosθ−y sinθ,x sinθ+y cosθ)",
+                "Deskew"
+              ],
+              [
+                "Shear x",
+                "(x+ky,y)",
+                "Correct slant"
+              ],
+              [
+                "Homography",
+                "[u,v,w]ᵀ=H[x,y,1]ᵀ, output (u/w,v/w)",
+                "Rectify a photographed flat page"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Homogeneous coordinates",
+          "paragraphs": [
+            "Write a point as [x,y,1]ᵀ so translation can be put into a 3×3 matrix with tₓ and tᵧ in the last column. Matrix multiplication composes transforms. Inverse-map each output pixel and use interpolation to avoid gaps or aliasing."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q2c-answer": {
+      "title": "Define the Point Distribution Model and explain landmark selection, alignment, means and variation.",
+      "text": "Mark consistent anatomical or object landmarks in training images, in the same order. Align shapes using translation, rotation and scale, typically with Procrustes alignment. Store each aligned shape as a vector of landmark coordinates. Average the vectors to obtain the mean shape. Apply PCA to deviations from the mean. Eigenvectors give modes, eigenvalues describe how much variation each mode explains. Generate x≈x̄+Pb, where P contains selected modes. Limit coefficients b to plausible values based on observed variation. For example, a face-shape mode can vary eye separation while preserving the landmark structure.",
+      "sections": [
+        {
+          "title": "Building a PDM",
+          "paragraphs": [],
+          "bullets": [
+            "Mark consistent anatomical or object landmarks in training images, in the same order.",
+            "Align shapes using translation, rotation and scale, typically with Procrustes alignment.",
+            "Store each aligned shape as a vector of landmark coordinates. Average the vectors to obtain the mean shape.",
+            "Apply PCA to deviations from the mean. Eigenvectors give modes, eigenvalues describe how much variation each mode explains."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Shape generation and use",
+          "paragraphs": [
+            "Generate x≈x̄+Pb, where P contains selected modes. Limit coefficients b to plausible values based on observed variation. For example, a face-shape mode can vary eye separation while preserving the landmark structure."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q3a-answer": {
+      "title": "Run K-means for the eight height-weight points using initial centres (170,56) and (188,77).",
+      "text": "(185,72) 481 34 2 (170,56) 0 765 1 (168,60) 20 689 1 (179,68) 225 162 2 (182,72) 400 61 2 (188,77) 765 0 2 (172,58) 8 617 1 (176,65) 117 288 1 C1=(686/4,239/4)=(171.5,59.75). C2=(734/4,289/4)=(183.5,72.25). Reassigning all eight points with these new centres leaves every assignment unchanged. For example, (176,65) has squared distances 47.8125 and 108.8125. Thus the table gives the final clusters. The exercise uses raw height and weight units.",
+      "sections": [
+        {
+          "title": "First assignment (squared Euclidean distance)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "d² to C1",
+              "d² to C2",
+              "Cluster"
+            ],
+            "rows": [
+              [
+                "(185,72)",
+                "481",
+                "34",
+                "2"
+              ],
+              [
+                "(170,56)",
+                "0",
+                "765",
+                "1"
+              ],
+              [
+                "(168,60)",
+                "20",
+                "689",
+                "1"
+              ],
+              [
+                "(179,68)",
+                "225",
+                "162",
+                "2"
+              ],
+              [
+                "(182,72)",
+                "400",
+                "61",
+                "2"
+              ],
+              [
+                "(188,77)",
+                "765",
+                "0",
+                "2"
+              ],
+              [
+                "(172,58)",
+                "8",
+                "617",
+                "1"
+              ],
+              [
+                "(176,65)",
+                "117",
+                "288",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Update and stopping",
+          "paragraphs": [
+            "C1=(686/4,239/4)=(171.5,59.75). C2=(734/4,289/4)=(183.5,72.25). Reassigning all eight points with these new centres leaves every assignment unchanged. For example, (176,65) has squared distances 47.8125 and 108.8125. Thus the table gives the final clusters. The exercise uses raw height and weight units."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q3b-answer": {
+      "title": "Apply region growing to the printed 4×4 image from seed (2,2)=48 and threshold 5.",
+      "text": "Use one-based coordinates, 4-neighbour connectivity and a fixed seed comparison |I−48|≤5. The accepted interval is [43,53]. Start at the seed and visit accessible neighbours that satisfy the rule. 45  46  47  90\n44  48  50  92\n43  47  49  95\n80  82  84  97 The nine top-left pixels form one connected region. For example, (2,1)=44 differs by 4 and (3,1)=43 differs by 5, while (4,1)=80 lies outside the threshold. A strict inequality would exclude 43. 1 1 1 0\n1 1 1 0\n1 1 1 0\n0 0 0 0",
+      "sections": [
+        {
+          "title": "Input and rule",
+          "paragraphs": [
+            "Use one-based coordinates, 4-neighbour connectivity and a fixed seed comparison |I−48|≤5. The accepted interval is [43,53]. Start at the seed and visit accessible neighbours that satisfy the rule."
+          ],
+          "bullets": [],
+          "code": "45  46  47  90\n44  48  50  92\n43  47  49  95\n80  82  84  97"
+        },
+        {
+          "title": "Resulting binary mask",
+          "paragraphs": [
+            "The nine top-left pixels form one connected region. For example, (2,1)=44 differs by 4 and (3,1)=43 differs by 5, while (4,1)=80 lies outside the threshold. A strict inequality would exclude 43."
+          ],
+          "bullets": [],
+          "code": "1 1 1 0\n1 1 1 0\n1 1 1 0\n0 0 0 0"
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q3c-answer": {
+      "title": "Explain Mean Shift segmentation and its advantages and limitations.",
+      "text": "Represent each pixel by position and colour features. Start a window at a feature point and compute the kernel-weighted mean of neighbouring points within a bandwidth. Move the window toward that mean and repeat until it stabilizes near a density mode. Group pixels that converge to nearby modes. For example, nearby red pixels tend to join before similarly red pixels far across a blue region if position is included. It can find regions without declaring the number of clusters first. Spatial and colour bandwidths control the scale and help preserve boundaries. Small bandwidth may split one object; large bandwidth can merge objects. Repeated neighbour searches can be slow.",
+      "sections": [
+        {
+          "title": "Procedure",
+          "paragraphs": [
+            "Represent each pixel by position and colour features. Start a window at a feature point and compute the kernel-weighted mean of neighbouring points within a bandwidth. Move the window toward that mean and repeat until it stabilizes near a density mode. Group pixels that converge to nearby modes."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Trade-offs",
+          "paragraphs": [
+            "For example, nearby red pixels tend to join before similarly red pixels far across a blue region if position is included."
+          ],
+          "bullets": [
+            "It can find regions without declaring the number of clusters first.",
+            "Spatial and colour bandwidths control the scale and help preserve boundaries.",
+            "Small bandwidth may split one object; large bandwidth can merge objects. Repeated neighbour searches can be slow."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q4a-answer": {
+      "title": "Explain how depth and 3D structure are recovered from multiple views.",
+      "text": "An uncalibrated scale or an unknown baseline generally leaves absolute size ambiguous. Textureless areas, occlusions and moving objects can limit reconstruction. Calibrate camera intrinsics or estimate them from suitable data. Find and match feature points between overlapping views. Reject matches incompatible with the epipolar geometry. Estimate relative poses and triangulate matching rays. Use multiple views to reduce noise. Refine cameras and points by minimizing reprojection error in bundle adjustment. Densify and fuse depth maps into a point cloud or surface, and optionally add texture.",
+      "sections": [
+        {
+          "title": "Reconstruction",
+          "paragraphs": [
+            "An uncalibrated scale or an unknown baseline generally leaves absolute size ambiguous. Textureless areas, occlusions and moving objects can limit reconstruction."
+          ],
+          "bullets": [
+            "Calibrate camera intrinsics or estimate them from suitable data.",
+            "Find and match feature points between overlapping views. Reject matches incompatible with the epipolar geometry.",
+            "Estimate relative poses and triangulate matching rays. Use multiple views to reduce noise.",
+            "Refine cameras and points by minimizing reprojection error in bundle adjustment.",
+            "Densify and fuse depth maps into a point cloud or surface, and optionally add texture."
+          ],
+          "ordered": true
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q4b-answer": {
+      "title": "Explain stereo vision and calculate disparity when xL=210 px and xR=170 px.",
+      "text": "Rectified cameras see a point at different horizontal positions. Disparity d=xL−xR=210−170=40 pixels. The given 120 mm baseline and focal length are not needed for disparity. Z=fB/d when f and disparity are in compatible image units. If the stated f=35 were in pixels, the depth would be 35×120/40=105 mm. If f is given in millimetres, convert it to pixels using the sensor pixel pitch before computing depth. The question asks for disparity.",
+      "sections": [
+        {
+          "title": "Calculation",
+          "paragraphs": [
+            "Rectified cameras see a point at different horizontal positions. Disparity d=xL−xR=210−170=40 pixels. The given 120 mm baseline and focal length are not needed for disparity."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Depth relationship",
+          "paragraphs": [
+            "Z=fB/d when f and disparity are in compatible image units. If the stated f=35 were in pixels, the depth would be 35×120/40=105 mm. If f is given in millimetres, convert it to pixels using the sensor pixel pitch before computing depth. The question asks for disparity."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q5a-answer": {
+      "title": "Explain background subtraction, background modeling and moving-object detection.",
+      "text": "Estimate the background from a reference, running average or per-pixel Gaussian mixture. Compare each new frame with that model, for example flag pixels when |Iₜ−Bₜ|>threshold. Clean the foreground mask with morphological operations and group pixels into connected objects. Update stable background pixels gradually so the model adapts to lighting changes. A parked camera can separate walking people from a stationary scene. Shadows, camera movement, sudden lighting change and objects staying still can cause errors. Stabilization, adaptive models and shadow handling can reduce them.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Estimate the background from a reference, running average or per-pixel Gaussian mixture.",
+            "Compare each new frame with that model, for example flag pixels when |Iₜ−Bₜ|>threshold.",
+            "Clean the foreground mask with morphological operations and group pixels into connected objects.",
+            "Update stable background pixels gradually so the model adapts to lighting changes."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example and limitations",
+          "paragraphs": [
+            "A parked camera can separate walking people from a stationary scene. Shadows, camera movement, sudden lighting change and objects staying still can cause errors. Stabilization, adaptive models and shadow handling can reduce them."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "vision-s6-end-q5b-answer": {
+      "title": "Explain dynamic stereo with an example and how it estimates depth over time.",
+      "text": "Dynamic stereo estimates depth across successive stereo pairs while the cameras or objects move. Capture synchronized left/right frames, calibrate and rectify them, then compute disparity and depth for each instant. Temporal tracking and motion or pose estimates can help match objects across pairs and stabilize depth. A vehicle can measure a pedestrian’s depth from each stereo pair and use temporal association to estimate movement. Different capture times, motion blur, occlusion and weak texture can make moving-object disparity unreliable. Account for camera motion when combining depth maps.",
+      "sections": [
+        {
+          "title": "Dynamic stereo",
+          "paragraphs": [
+            "Dynamic stereo estimates depth across successive stereo pairs while the cameras or objects move. Capture synchronized left/right frames, calibrate and rectify them, then compute disparity and depth for each instant. Temporal tracking and motion or pose estimates can help match objects across pairs and stabilize depth."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A vehicle can measure a pedestrian’s depth from each stereo pair and use temporal association to estimate movement. Different capture times, motion blur, occlusion and weak texture can make moving-object disparity unreliable. Account for camera motion when combining depth maps."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {}
+}

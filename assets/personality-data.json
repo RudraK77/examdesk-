@@ -1,0 +1,1337 @@
+{
+  "version": "2.0",
+  "subject": "Personality Development",
+  "course": "CSEEM1020",
+  "academicYear": 2,
+  "uploadCount": 3,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, sem4endsem (1).pdf, 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "personality-s4-25ct1",
+      "name": "CT1 · 2025-02-20",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CSEEM1020",
+      "semester": 4,
+      "date": "2025-02-20",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        5
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "personality/s4-mix-05.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 5.",
+      "instructions": "Choose one option in Q1 and one in Q2."
+    },
+    {
+      "id": "personality-s4-25ct2",
+      "name": "CT2 · 2025-04-03",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "printedCourse": "CSEEM1020",
+      "semester": 4,
+      "date": "2025-04-03",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        6
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "personality/s4-mix-06.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 6.",
+      "instructions": "Choose one option in Q1 and one in Q2."
+    },
+    {
+      "id": "personality-s4-25end",
+      "name": "End Semester · 2025-05-26",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSEEM1020",
+      "semester": 4,
+      "date": "2025-05-26",
+      "year": 2025,
+      "marks": 30,
+      "sourcePages": [
+        21
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "personality/s4-mix-21.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 21. The Q3 choice wording is reproduced from the scan.",
+      "instructions": "The scan says “Attempt any two” in each group. Q3 also prints “OR” between A and B."
+    },
+    {
+      "id": "personality-s4-26ct1",
+      "name": "CT1 · 2026-03-11",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CSEEM1020",
+      "semester": 4,
+      "date": "2026-03-11",
+      "year": 2026,
+      "marks": 10,
+      "sourcePages": [
+        5
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "personality/s4-ct1-05.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 5.",
+      "instructions": "Choose one option in Q1 and one in Q2."
+    },
+    {
+      "id": "personality-s4-26end",
+      "name": "End Semester · 2026-06-03",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSEEM1020",
+      "semester": 4,
+      "date": "2026-06-03",
+      "year": 2026,
+      "marks": null,
+      "sourcePages": [
+        3
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "personality/s4-end-03.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, page 3. The paper total at the right edge is cropped. The individual marks are visible.",
+      "instructions": "Attempt any two options in each of Q1–Q3."
+    }
+  ],
+  "questions": [
+    {
+      "id": "personality-s4-25ct1-q1a",
+      "paper": "personality-s4-25ct1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define personality and explain its significance.",
+      "original": "Define personality and explain its significance.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct1-q1a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct1-q1b",
+      "paper": "personality-s4-25ct1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain how to develop your personality.",
+      "original": "Explain how to develop your personality.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct1-q1b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct1-q2a",
+      "paper": "personality-s4-25ct1",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Describe Erikson’s psychosocial stages.",
+      "original": "Describe Erikson’s psychosocial stages.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct1-q2a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct1-q2b",
+      "paper": "personality-s4-25ct1",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "original": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct1-q2b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct2-q1a",
+      "paper": "personality-s4-25ct2",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain steps to build a positive attitude.",
+      "original": "Explain steps to build a positive attitude.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct2-q1a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct2-q1b",
+      "paper": "personality-s4-25ct2",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain different aspects of self-concept.",
+      "original": "Explain different aspects of self-concept.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct2-q1b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct2-q2a",
+      "paper": "personality-s4-25ct2",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Self-development",
+      "title": "Illustrate SWOT analysis for a person.",
+      "original": "Illustrate SWOT analysis for a person.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct2-q2a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25ct2-q2b",
+      "paper": "personality-s4-25ct2",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define a trait and explain ergs, metaergs, surface, source and dynamic traits.",
+      "original": "Define a trait and explain ergs, metaergs, surface, source and dynamic traits.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25ct2-q2b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q1a",
+      "paper": "personality-s4-25end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Freud’s three elements of personality.",
+      "original": "Explain Freud’s three elements of personality.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q1a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q1b",
+      "paper": "personality-s4-25end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Rogers’s real and ideal self with an example.",
+      "original": "Explain Rogers’s real and ideal self with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q1b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q1c",
+      "paper": "personality-s4-25end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Suggest ways to enhance personality.",
+      "original": "Suggest ways to enhance personality.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q1c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q2a",
+      "paper": "personality-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Summarise Pavlov’s experiment and connect it to everyday life.",
+      "original": "Summarise Pavlov’s experiment and connect it to everyday life.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q2a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q2b",
+      "paper": "personality-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define attitude and suggest steps to build a positive attitude.",
+      "original": "Define attitude and suggest steps to build a positive attitude.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q2b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q2c",
+      "paper": "personality-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Compare intrinsic and extrinsic motivation in a table.",
+      "original": "Compare intrinsic and extrinsic motivation in a table.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q2c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q3a",
+      "paper": "personality-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Describe high and low self-esteem and ways to improve it.",
+      "original": "Describe high and low self-esteem and ways to improve it.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q3a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q3b",
+      "paper": "personality-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Self-development",
+      "title": "Explain the Johari Window with an example.",
+      "original": "Explain the Johari Window with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q3b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-25end-q3c",
+      "paper": "personality-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Self-development",
+      "title": "Explain SWOT analysis for an organisation.",
+      "original": "Explain SWOT analysis for an organisation.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-25end-q3c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26ct1-q1a",
+      "paper": "personality-s4-26ct1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Freud’s psychoanalytic theory.",
+      "original": "Explain Freud’s psychoanalytic theory.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26ct1-q1a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26ct1-q1b",
+      "paper": "personality-s4-26ct1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Discuss the significance of personality development.",
+      "original": "Discuss the significance of personality development.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26ct1-q1b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26ct1-q2a",
+      "paper": "personality-s4-26ct1",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain the importance of motivation in student life.",
+      "original": "Explain the importance of motivation in student life.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26ct1-q2a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26ct1-q2b",
+      "paper": "personality-s4-26ct1",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Carl Rogers’s concept of self.",
+      "original": "Explain Carl Rogers’s concept of self.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26ct1-q2b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q1a",
+      "paper": "personality-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain the structure of Freud’s theory with an example.",
+      "original": "Explain the structure of Freud’s theory with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q1a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q1b",
+      "paper": "personality-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define personality and explain its importance in student life.",
+      "original": "Define personality and explain its importance in student life.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q1b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q1c",
+      "paper": "personality-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain the Big Five personality dimensions.",
+      "original": "Explain the Big Five personality dimensions.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q1c-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q2a",
+      "paper": "personality-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define attitude and list factors affecting its formation.",
+      "original": "Define attitude and list factors affecting its formation.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q2a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q2b",
+      "paper": "personality-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "original": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q2b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q2c",
+      "paper": "personality-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define intrinsic and extrinsic motivation and explain their importance.",
+      "original": "Define intrinsic and extrinsic motivation and explain their importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q2c-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q3a",
+      "paper": "personality-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Explain self-esteem and signs of high and low self-esteem.",
+      "original": "Explain self-esteem and signs of high and low self-esteem.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q3a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q3b",
+      "paper": "personality-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Personality and motivation",
+      "title": "Define self-concept and explain aggressive and submissive behaviour with examples.",
+      "original": "Define self-concept and explain aggressive and submissive behaviour with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q3b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "personality-s4-26end-q3c",
+      "paper": "personality-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Self-development",
+      "title": "Illustrate SWOT for a manufacturer aiming to increase output and turnover.",
+      "original": "Illustrate SWOT for a manufacturer aiming to increase output and turnover.",
+      "wordingNormalized": true,
+      "answers": [
+        "personality-s4-26end-q3c-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "personality-s4-25ct1-q1a-answer": {
+      "title": "Define personality and explain its significance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices.",
+            "For example, learning to accept feedback can improve both group work and self-confidence."
+          ]
+        }
+      ],
+      "text": "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices. For example, learning to accept feedback can improve both group work and self-confidence.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct1-q1b-answer": {
+      "title": "Explain how to develop your personality.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Identify a habit or skill to improve. Set a small measurable goal, practise it regularly and ask for specific feedback.",
+            "Listen before responding, communicate clearly, take responsibility and keep commitments. Develop time management and healthy routines. Review progress and adapt."
+          ]
+        }
+      ],
+      "text": "Identify a habit or skill to improve. Set a small measurable goal, practise it regularly and ask for specific feedback. Listen before responding, communicate clearly, take responsibility and keep commitments. Develop time management and healthy routines. Review progress and adapt.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct1-q2a-answer": {
+      "title": "Describe Erikson’s psychosocial stages.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Erikson proposed eight stages, each with a psychosocial task.",
+            "Infancy: trust vs mistrust. Early childhood: autonomy vs shame and doubt. Preschool: initiative vs guilt. School years: industry vs inferiority. Adolescence: identity vs role confusion. Early adulthood: intimacy vs isolation. Middle adulthood: generativity vs stagnation. Later adulthood: integrity vs despair.",
+            "For example, a school-age child develops industry by practising and succeeding at manageable tasks."
+          ]
+        }
+      ],
+      "text": "Erikson proposed eight stages, each with a psychosocial task. Infancy: trust vs mistrust. Early childhood: autonomy vs shame and doubt. Preschool: initiative vs guilt. School years: industry vs inferiority. Adolescence: identity vs role confusion. Early adulthood: intimacy vs isolation. Middle adulthood: generativity vs stagnation. Later adulthood: integrity vs despair. For example, a school-age child develops industry by practising and succeeding at manageable tasks.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct1-q2b-answer": {
+      "title": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "sections": [
+        {
+          "title": "Maslow’s hierarchy",
+          "paragraphs": [],
+          "bullets": [
+            "Physiological needs include food, water and sleep. Safety includes security. Belonging includes friendship and relationships. Esteem includes competence and respect. Self-actualisation means developing one’s potential.",
+            "Maslow proposed that basic needs often demand attention first. People may pursue needs at several levels at the same time."
+          ],
+          "diagram": "s4-maslow"
+        }
+      ],
+      "text": "Physiological needs include food, water and sleep. Safety includes security. Belonging includes friendship and relationships. Esteem includes competence and respect. Self-actualisation means developing one’s potential. Maslow proposed that basic needs often demand attention first. People may pursue needs at several levels at the same time.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct2-q1a-answer": {
+      "title": "Explain steps to build a positive attitude.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes.",
+            "Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time."
+          ]
+        }
+      ],
+      "text": "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes. Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct2-q1b-answer": {
+      "title": "Explain different aspects of self-concept.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Self-concept is the picture a person has of themselves. It includes physical self (how I view my body), social self (how I relate to others), academic self (how I view my ability to learn) and emotional self (how I see my reactions and feelings).",
+            "Rogers also distinguishes the perceived real self and the ideal self. A person may feel socially confident but unsure about mathematics, showing that self-concept is multidimensional."
+          ]
+        }
+      ],
+      "text": "Self-concept is the picture a person has of themselves. It includes physical self (how I view my body), social self (how I relate to others), academic self (how I view my ability to learn) and emotional self (how I see my reactions and feelings). Rogers also distinguishes the perceived real self and the ideal self. A person may feel socially confident but unsure about mathematics, showing that self-concept is multidimensional.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct2-q2a-answer": {
+      "title": "Illustrate SWOT analysis for a person.",
+      "sections": [
+        {
+          "title": "SWOT matrix",
+          "paragraphs": [
+            "Strengths and weaknesses are internal. Opportunities and threats are external."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "",
+              "Helpful",
+              "Harmful"
+            ],
+            "rows": [
+              [
+                "Internal",
+                "Dependable team member",
+                "Nervous in presentations"
+              ],
+              [
+                "External",
+                "College speaking club",
+                "Limited time during exams"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Action",
+          "paragraphs": [
+            "Use the speaking club to practise a short talk, and block a realistic time each week."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Strengths and weaknesses are internal. Opportunities and threats are external. Internal Dependable team member Nervous in presentations External College speaking club Limited time during exams Use the speaking club to practise a short talk, and block a realistic time each week.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25ct2-q2b-answer": {
+      "title": "Define a trait and explain ergs, metaergs, surface, source and dynamic traits.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A trait is a relatively consistent tendency in thought or behaviour. In Cattell’s theory, surface traits are observable patterns and source traits are underlying factors inferred from those patterns.",
+            "Dynamic traits help explain motivation. Ergs are basic inborn drives. Metaergs are learned motives or patterns of interest, such as attachments and sentiments acquired through experience."
+          ]
+        }
+      ],
+      "text": "A trait is a relatively consistent tendency in thought or behaviour. In Cattell’s theory, surface traits are observable patterns and source traits are underlying factors inferred from those patterns. Dynamic traits help explain motivation. Ergs are basic inborn drives. Metaergs are learned motives or patterns of interest, such as attachments and sentiments acquired through experience.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q1a-answer": {
+      "title": "Explain Freud’s three elements of personality.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals.",
+            "A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model."
+          ]
+        }
+      ],
+      "text": "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals. A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q1b-answer": {
+      "title": "Explain Rogers’s real and ideal self with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Carl Rogers explained self-concept as how people see themselves. The real or perceived self is how I see myself now, and the ideal self is who I wish to be. Congruence means these are reasonably aligned.",
+            "A student who sees themself as a beginner speaker and wants to become confident can develop through practice and supportive feedback. Unconditional positive regard helps people accept themselves and grow."
+          ]
+        }
+      ],
+      "text": "Carl Rogers explained self-concept as how people see themselves. The real or perceived self is how I see myself now, and the ideal self is who I wish to be. Congruence means these are reasonably aligned. A student who sees themself as a beginner speaker and wants to become confident can develop through practice and supportive feedback. Unconditional positive regard helps people accept themselves and grow.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q1c-answer": {
+      "title": "Suggest ways to enhance personality.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Identify a habit or skill to improve. Set a small measurable goal, practise it regularly and ask for specific feedback.",
+            "Listen before responding, communicate clearly, take responsibility and keep commitments. Develop time management and healthy routines. Review progress and adapt."
+          ]
+        }
+      ],
+      "text": "Identify a habit or skill to improve. Set a small measurable goal, practise it regularly and ask for specific feedback. Listen before responding, communicate clearly, take responsibility and keep commitments. Develop time management and healthy routines. Review progress and adapt.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q2a-answer": {
+      "title": "Summarise Pavlov’s experiment and connect it to everyday life.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Food naturally caused a dog to salivate. Pavlov paired a neutral sound with food. After repeated pairings, the sound alone produced salivation.",
+            "Food is the unconditioned stimulus and salivation to food is the unconditioned response. The sound becomes the conditioned stimulus and salivation to that sound is the conditioned response. A familiar lunch bell can similarly make people expect food."
+          ]
+        }
+      ],
+      "text": "Food naturally caused a dog to salivate. Pavlov paired a neutral sound with food. After repeated pairings, the sound alone produced salivation. Food is the unconditioned stimulus and salivation to food is the unconditioned response. The sound becomes the conditioned stimulus and salivation to that sound is the conditioned response. A familiar lunch bell can similarly make people expect food.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q2b-answer": {
+      "title": "Define attitude and suggest steps to build a positive attitude.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes.",
+            "Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time."
+          ]
+        }
+      ],
+      "text": "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes. Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q2c-answer": {
+      "title": "Compare intrinsic and extrinsic motivation in a table.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Intrinsic",
+              "Extrinsic"
+            ],
+            "rows": [
+              [
+                "Source",
+                "Interest or enjoyment",
+                "External outcome"
+              ],
+              [
+                "Example",
+                "Reading because the topic is engaging",
+                "Reading to earn marks"
+              ],
+              [
+                "Effect",
+                "May sustain interest on its own",
+                "Can encourage effort toward a specific reward"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Source Interest or enjoyment External outcome Example Reading because the topic is engaging Reading to earn marks Effect May sustain interest on its own Can encourage effort toward a specific reward",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q3a-answer": {
+      "title": "Describe high and low self-esteem and ways to improve it.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Self-esteem is a person’s overall evaluation of their own worth. Low self-esteem may show as persistent self-criticism, avoidance or difficulty accepting praise. Healthy high self-esteem can show as self-respect, willingness to try and ability to handle feedback.",
+            "To strengthen it, set achievable goals, notice progress, challenge harsh self-judgement and seek supportive feedback."
+          ]
+        }
+      ],
+      "text": "Self-esteem is a person’s overall evaluation of their own worth. Low self-esteem may show as persistent self-criticism, avoidance or difficulty accepting praise. Healthy high self-esteem can show as self-respect, willingness to try and ability to handle feedback. To strengthen it, set achievable goals, notice progress, challenge harsh self-judgement and seek supportive feedback.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-25end-q3b-answer": {
+      "title": "Explain the Johari Window with an example.",
+      "sections": [
+        {
+          "title": "Four areas",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Area",
+              "Known to whom",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Open",
+                "Self and others",
+                "I speak confidently and the team sees it."
+              ],
+              [
+                "Blind",
+                "Others only",
+                "The team notices I speak too fast."
+              ],
+              [
+                "Hidden",
+                "Self only",
+                "I feel nervous but keep it private."
+              ],
+              [
+                "Unknown",
+                "Neither yet",
+                "A skill that emerges in a new situation."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Using the model",
+          "paragraphs": [
+            "Feedback can reduce the blind area. Appropriate self-disclosure can reduce the hidden area."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Open Self and others I speak confidently and the team sees it. Blind Others only The team notices I speak too fast. Hidden Self only I feel nervous but keep it private. Unknown Neither yet A skill that emerges in a new situation. Feedback can reduce the blind area. Appropriate self-disclosure can reduce the hidden area.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        },
+        {
+          "title": "University of Minnesota · Communication in the Real World",
+          "url": "https://open.lib.umn.edu/communication/"
+        }
+      ]
+    },
+    "personality-s4-25end-q3c-answer": {
+      "title": "Explain SWOT analysis for an organisation.",
+      "sections": [
+        {
+          "title": "SWOT matrix",
+          "paragraphs": [
+            "Strengths and weaknesses are internal. Opportunities and threats are external."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "",
+              "Helpful",
+              "Harmful"
+            ],
+            "rows": [
+              [
+                "Internal",
+                "Skilled staff",
+                "Slow manual inspections"
+              ],
+              [
+                "External",
+                "Supplier offers inspection software",
+                "Competitors cut prices"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Action",
+          "paragraphs": [
+            "Pilot the software and track inspection time and defects before expanding."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Strengths and weaknesses are internal. Opportunities and threats are external. Internal Skilled staff Slow manual inspections External Supplier offers inspection software Competitors cut prices Pilot the software and track inspection time and defects before expanding.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26ct1-q1a-answer": {
+      "title": "Explain Freud’s psychoanalytic theory.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals.",
+            "A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model.",
+            "Freud also emphasised unconscious processes and childhood experience. In his theory, defence mechanisms reduce anxiety from conflicts, for example rationalisation makes an unhelpful action sound reasonable."
+          ]
+        }
+      ],
+      "text": "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals. A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model. Freud also emphasised unconscious processes and childhood experience. In his theory, defence mechanisms reduce anxiety from conflicts, for example rationalisation makes an unhelpful action sound reasonable.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26ct1-q1b-answer": {
+      "title": "Discuss the significance of personality development.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices.",
+            "For example, learning to accept feedback can improve both group work and self-confidence."
+          ]
+        }
+      ],
+      "text": "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices. For example, learning to accept feedback can improve both group work and self-confidence.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26ct1-q2a-answer": {
+      "title": "Explain the importance of motivation in student life.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Motivation starts, directs and sustains effort. It helps students set priorities, persist through setbacks and practise regularly.",
+            "A student can turn “do well in exams” into a weekly task, track small gains and ask for help on difficult topics. Interest and constructive feedback help sustain effort."
+          ]
+        }
+      ],
+      "text": "Motivation starts, directs and sustains effort. It helps students set priorities, persist through setbacks and practise regularly. A student can turn “do well in exams” into a weekly task, track small gains and ask for help on difficult topics. Interest and constructive feedback help sustain effort.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26ct1-q2b-answer": {
+      "title": "Explain Carl Rogers’s concept of self.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Carl Rogers explained self-concept as how people see themselves. The real or perceived self is how I see myself now, and the ideal self is who I wish to be. Congruence means these are reasonably aligned.",
+            "A student who sees themself as a beginner speaker and wants to become confident can develop through practice and supportive feedback. Unconditional positive regard helps people accept themselves and grow."
+          ]
+        }
+      ],
+      "text": "Carl Rogers explained self-concept as how people see themselves. The real or perceived self is how I see myself now, and the ideal self is who I wish to be. Congruence means these are reasonably aligned. A student who sees themself as a beginner speaker and wants to become confident can develop through practice and supportive feedback. Unconditional positive regard helps people accept themselves and grow.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q1a-answer": {
+      "title": "Explain the structure of Freud’s theory with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals.",
+            "A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model."
+          ]
+        }
+      ],
+      "text": "Freud proposed three interacting parts of personality. The id seeks immediate satisfaction. The ego considers reality and consequences. The superego represents internalised moral rules and ideals. A student wants to copy homework (id), knows it is unfair (superego), and decides to ask for help and submit their own work (ego). This is a historical psychoanalytic model.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q1b-answer": {
+      "title": "Define personality and explain its importance in student life.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices.",
+            "For example, learning to accept feedback can improve both group work and self-confidence."
+          ]
+        }
+      ],
+      "text": "Personality is the relatively enduring pattern of thoughts, feelings and behaviours that distinguishes a person. Its development helps a student communicate, cooperate, manage emotions, build confidence and make responsible choices. For example, learning to accept feedback can improve both group work and self-confidence.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q1c-answer": {
+      "title": "Explain the Big Five personality dimensions.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Openness is curiosity and willingness to try ideas. Conscientiousness is organisation and dependability. Extraversion is sociability and energy in social settings. Agreeableness is cooperation and concern for others. Neuroticism is greater tendency toward emotional distress.",
+            "OCEAN is a memory aid. People vary along each dimension. Use the framework to recognise strengths and choose habits to develop."
+          ]
+        }
+      ],
+      "text": "Openness is curiosity and willingness to try ideas. Conscientiousness is organisation and dependability. Extraversion is sociability and energy in social settings. Agreeableness is cooperation and concern for others. Neuroticism is greater tendency toward emotional distress. OCEAN is a memory aid. People vary along each dimension. Use the framework to recognise strengths and choose habits to develop.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q2a-answer": {
+      "title": "Define attitude and list factors affecting its formation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes.",
+            "Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time."
+          ]
+        }
+      ],
+      "text": "An attitude is a learned tendency to evaluate a person, object or situation. It can include beliefs, feelings and a tendency to act. Family, peers, experience, culture and media shape attitudes. Build a positive attitude by checking negative assumptions, setting realistic goals, practising constructive self-talk, seeking feedback and acting on one controllable step at a time.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q2b-answer": {
+      "title": "Explain Maslow’s hierarchy of needs with a diagram.",
+      "sections": [
+        {
+          "title": "Maslow’s hierarchy",
+          "paragraphs": [],
+          "bullets": [
+            "Physiological needs include food, water and sleep. Safety includes security. Belonging includes friendship and relationships. Esteem includes competence and respect. Self-actualisation means developing one’s potential.",
+            "Maslow proposed that basic needs often demand attention first. People may pursue needs at several levels at the same time."
+          ],
+          "diagram": "s4-maslow"
+        }
+      ],
+      "text": "Physiological needs include food, water and sleep. Safety includes security. Belonging includes friendship and relationships. Esteem includes competence and respect. Self-actualisation means developing one’s potential. Maslow proposed that basic needs often demand attention first. People may pursue needs at several levels at the same time.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q2c-answer": {
+      "title": "Define intrinsic and extrinsic motivation and explain their importance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Intrinsic motivation comes from interest or satisfaction in the activity. Example: learning Java because solving problems feels rewarding. Extrinsic motivation comes from an outside outcome such as marks, a certificate or avoidance of a penalty.",
+            "Intrinsic interest can support sustained learning. External goals can add structure. Both may act together when a student enjoys a subject and wants a good grade."
+          ]
+        }
+      ],
+      "text": "Intrinsic motivation comes from interest or satisfaction in the activity. Example: learning Java because solving problems feels rewarding. Extrinsic motivation comes from an outside outcome such as marks, a certificate or avoidance of a penalty. Intrinsic interest can support sustained learning. External goals can add structure. Both may act together when a student enjoys a subject and wants a good grade.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q3a-answer": {
+      "title": "Explain self-esteem and signs of high and low self-esteem.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Self-esteem is a person’s overall evaluation of their own worth. Low self-esteem may show as persistent self-criticism, avoidance or difficulty accepting praise. Healthy high self-esteem can show as self-respect, willingness to try and ability to handle feedback.",
+            "To strengthen it, set achievable goals, notice progress, challenge harsh self-judgement and seek supportive feedback."
+          ]
+        }
+      ],
+      "text": "Self-esteem is a person’s overall evaluation of their own worth. Low self-esteem may show as persistent self-criticism, avoidance or difficulty accepting praise. Healthy high self-esteem can show as self-respect, willingness to try and ability to handle feedback. To strengthen it, set achievable goals, notice progress, challenge harsh self-judgement and seek supportive feedback.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q3b-answer": {
+      "title": "Define self-concept and explain aggressive and submissive behaviour with examples.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Self-concept is the description and beliefs a person holds about themselves.",
+            "Aggressive behaviour pushes one’s needs while disregarding others, such as shouting at a teammate to force agreement. Submissive behaviour avoids expressing one’s needs, such as agreeing to an unfair workload to avoid disagreement. Assertive behaviour expresses needs calmly while respecting others."
+          ]
+        }
+      ],
+      "text": "Self-concept is the description and beliefs a person holds about themselves. Aggressive behaviour pushes one’s needs while disregarding others, such as shouting at a teammate to force agreement. Submissive behaviour avoids expressing one’s needs, such as agreeing to an unfair workload to avoid disagreement. Assertive behaviour expresses needs calmly while respecting others.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    },
+    "personality-s4-26end-q3c-answer": {
+      "title": "Illustrate SWOT for a manufacturer aiming to increase output and turnover.",
+      "sections": [
+        {
+          "title": "SWOT matrix",
+          "paragraphs": [
+            "Strengths and weaknesses are internal. Opportunities and threats are external."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "",
+              "Helpful",
+              "Harmful"
+            ],
+            "rows": [
+              [
+                "Internal",
+                "Trained operators",
+                "Long machine setup time"
+              ],
+              [
+                "External",
+                "Growing orders in a new market",
+                "Rising input prices"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Action",
+          "paragraphs": [
+            "Reduce changeover time, then use the released capacity to fulfill more orders. Track units produced, defect rate and sales revenue."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Strengths and weaknesses are internal. Opportunities and threats are external. Internal Trained operators Long machine setup time External Growing orders in a new market Rising input prices Reduce changeover time, then use the released capacity to fulfill more orders. Track units produced, defect rate and sales revenue.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Psychology",
+          "url": "https://openstax.org/details/books/psychology-2e"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "s4-maslow": {
+      "caption": "Maslow’s five levels from basic needs upward",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 320\" role=\"img\" aria-label=\"Maslow’s five levels from basic needs upward\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<path d=\"M330 15L635 282H25Z\" fill=\"#e8f1f7\"/>\n<path d=\"M217 114H443 M167 158H493 M117 202H543 M67 246H593\"/>\n<g stroke=\"none\" fill=\"#17283c\" font-size=\"17\" text-anchor=\"middle\"><text x=\"330\" y=\"103\">Self-actualisation</text>\n<text x=\"330\" y=\"142\">Esteem</text><text x=\"330\" y=\"187\">Belonging</text><text x=\"330\" y=\"231\">Safety</text>\n<text x=\"330\" y=\"271\">Physiological needs</text></g></g></svg>"
+    }
+  }
+}

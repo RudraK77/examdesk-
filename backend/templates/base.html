@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Exam Desk{% endblock %}</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="account-page">
+  <header class="top">
+    <a class="brand" href="/"><span class="logo" aria-hidden="true">▤</span> EXAM DESK</a>
+  </header>
+  <main class="account-window">
+    <div class="window-titlebar">{% block section %}STUDENT ACCOUNT{% endblock %}</div>
+    <div class="window-body">{% block body %}{% endblock %}</div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,3699 @@
+{
+  "version": "2.0",
+  "subject": "Basics of Electronics Engineering",
+  "course": "ETESC1003 · First year",
+  "academicYear": 1,
+  "uploadCount": 3,
+  "papers": [
+    {
+      "id": "electronics-ise2",
+      "name": "ISE-II · 28 Mar 2024",
+      "type": "CT2",
+      "year": 2024,
+      "date": "2024-03-28",
+      "marks": 15,
+      "files": [
+        "electronics/2023-33.jpg"
+      ],
+      "instructions": "Choose one in Q1 and two in Q2. The two tasks printed within options Q2(a) and Q2(b) share the marks for that option.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "electronics-end",
+      "name": "End Semester · 17 May 2024",
+      "type": "End Semester",
+      "year": 2024,
+      "date": "2024-05-17",
+      "marks": 60,
+      "files": [
+        "electronics/2023-34.jpg",
+        "electronics/2023-35.jpg"
+      ],
+      "instructions": "Choose two in each question group.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "electronics-2024-02-15",
+      "name": "ISE-I · 2024-02-15",
+      "type": "CT1",
+      "printedExam": "ISE-I",
+      "year": 2024,
+      "date": "2024-02-15",
+      "marks": 15,
+      "files": [
+        "electronics/2024-02-15-1.jpg"
+      ],
+      "instructions": "Choose two devices in Q1, answer Q2, and choose one in Q3.",
+      "note": "second sem.pdf, page 1.",
+      "sourcePages": [
+        1
+      ]
+    },
+    {
+      "id": "electronics-2025-03-10",
+      "name": "ISE-I · 2025-03-10",
+      "type": "CT1",
+      "printedExam": "ISE-I",
+      "year": 2025,
+      "date": "2025-03-10",
+      "marks": 15,
+      "files": [
+        "electronics/2025-03-10-1.jpg"
+      ],
+      "instructions": "Choose any three in Q1 and one in Q2.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 7.",
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "electronics-2025-04-15",
+      "name": "ISE-II · 2025-04-15",
+      "type": "CT2",
+      "printedExam": "ISE-II",
+      "year": 2025,
+      "date": "2025-04-15",
+      "marks": 15,
+      "files": [
+        "electronics/2025-04-15-1.jpg"
+      ],
+      "instructions": "Choose one in Q1 and two in Q2. Q2(b) combines subtraction and the half-subtractor in one 5-mark option.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 8.",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "electronics-2025-05-20",
+      "name": "End Semester · 2025-05-20",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2025,
+      "date": "2025-05-20",
+      "marks": 60,
+      "files": [
+        "electronics/2025-05-20-1.jpg"
+      ],
+      "instructions": "Answer both parts of Q1. Choose three in each of Q2 and Q3, and two in each of Q4 and Q5.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 16.",
+      "sourcePages": [
+        16
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "electronics-q01",
+      "paper": "electronics-ise2",
+      "ref": "Q1(a)",
+      "marks": 5,
+      "answers": [
+        "codes27"
+      ],
+      "title": "Represent 27 and 396 in binary, BCD, Excess-3, Gray, octal and hexadecimal.",
+      "original": "Represent 27 and 396 in binary, BCD, Excess-3, Gray, octal and hexadecimal.",
+      "topic": "Number systems",
+      "page": 33,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-codes27"
+    },
+    {
+      "id": "electronics-q02",
+      "paper": "electronics-ise2",
+      "ref": "Q1(b)",
+      "marks": 5,
+      "answers": [
+        "universal"
+      ],
+      "title": "Describe universal gates with their symbols and truth table. Justify their name.",
+      "original": "Describe universal gates with their symbols and truth table. Justify their name.",
+      "topic": "Digital logic",
+      "page": 33,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-universal"
+    },
+    {
+      "id": "electronics-q03",
+      "paper": "electronics-ise2",
+      "ref": "Q2(a)",
+      "marks": 5,
+      "answers": [
+        "cmos"
+      ],
+      "title": "Differentiate BJT and FET in four points and explain a CMOS inverter with a diagram.",
+      "original": "Differentiate BJT and FET in four points and explain a CMOS inverter with a diagram.",
+      "topic": "Transistors",
+      "page": 33,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-cmos"
+    },
+    {
+      "id": "electronics-q04",
+      "paper": "electronics-ise2",
+      "ref": "Q2(b)",
+      "marks": 5,
+      "answers": [
+        "adder"
+      ],
+      "title": "Evaluate 48 − (−23) and −48 − 23 in 8-bit two’s complement. Draw a full adder and give its truth table.",
+      "original": "Evaluate 48 − (−23) and −48 − 23 in 8-bit two’s complement. Draw a full adder and give its truth table.",
+      "topic": "Digital logic",
+      "page": 33,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-adder"
+    },
+    {
+      "id": "electronics-q05",
+      "paper": "electronics-ise2",
+      "ref": "Q2(c)",
+      "marks": 5,
+      "answers": [
+        "7483"
+      ],
+      "title": "Demonstrate IC 7483 with one example and write its pin functions.",
+      "original": "Demonstrate IC 7483 with one example and write its pin functions.",
+      "topic": "Digital logic",
+      "page": 33,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-7483"
+    },
+    {
+      "id": "electronics-q06",
+      "paper": "electronics-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "answers": [
+        "depletion"
+      ],
+      "title": "Describe a p–n junction and explain formation of its depletion layer.",
+      "original": "Describe a p–n junction and explain formation of its depletion layer.",
+      "topic": "Diodes",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-depletion"
+    },
+    {
+      "id": "electronics-q07",
+      "paper": "electronics-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "answers": [
+        "led"
+      ],
+      "title": "Explain the construction and working of an LED and give its applications.",
+      "original": "Explain the construction and working of an LED and give its applications.",
+      "topic": "Diodes",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-led"
+    },
+    {
+      "id": "electronics-q08",
+      "paper": "electronics-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "answers": [
+        "configs"
+      ],
+      "title": "Distinguish common-base, common-emitter and common-collector BJT configurations.",
+      "original": "Distinguish common-base, common-emitter and common-collector BJT configurations.",
+      "topic": "Transistors",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-configs"
+    },
+    {
+      "id": "electronics-q09",
+      "paper": "electronics-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "answers": [
+        "mosfet"
+      ],
+      "title": "Explain construction and operation of an n-channel depletion MOSFET. Compare FET and BJT.",
+      "original": "Explain construction and operation of an n-channel depletion MOSFET. Compare FET and BJT.",
+      "topic": "Transistors",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-mosfet"
+    },
+    {
+      "id": "electronics-q10",
+      "paper": "electronics-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "answers": [
+        "ce"
+      ],
+      "title": "Explain common-emitter operation and its input and output characteristics. Derive the amplification factor.",
+      "original": "Explain common-emitter operation and its input and output characteristics. Derive the amplification factor.",
+      "topic": "Transistors",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-ce"
+    },
+    {
+      "id": "electronics-q11",
+      "paper": "electronics-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "answers": [
+        "switch"
+      ],
+      "title": "Describe a transistor as a switch and derive relations between α, β and γ.",
+      "original": "Describe a transistor as a switch and derive relations between α, β and γ.",
+      "topic": "Transistors",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-switch"
+    },
+    {
+      "id": "electronics-q12",
+      "paper": "electronics-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "answers": [
+        "codes315"
+      ],
+      "title": "Represent 315, 1009 and 225 in binary, BCD, Excess-3 and Gray code.",
+      "original": "Represent 315, 1009 and 225 in binary, BCD, Excess-3 and Gray code.",
+      "topic": "Number systems",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-codes315"
+    },
+    {
+      "id": "electronics-q13",
+      "paper": "electronics-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "answers": [
+        "universal"
+      ],
+      "title": "Justify why NAND and NOR are universal gates. Give their symbols and truth table.",
+      "original": "Justify why NAND and NOR are universal gates. Give their symbols and truth table.",
+      "topic": "Digital logic",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-universal"
+    },
+    {
+      "id": "electronics-q14",
+      "paper": "electronics-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "answers": [
+        "hamming"
+      ],
+      "title": "Locate the erroneous bit in the even-parity Hamming word 1100111.",
+      "original": "Locate the erroneous bit in the even-parity Hamming word 1100111.",
+      "topic": "Digital logic",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-hamming"
+    },
+    {
+      "id": "electronics-q15",
+      "paper": "electronics-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "answers": [
+        "crc"
+      ],
+      "title": "For data 1101011011 and generator x⁴ + x + 1, find the CRC frame and state how the receiver checks it.",
+      "original": "For data 1101011011 and generator x⁴ + x + 1, find the CRC frame and state how the receiver checks it.",
+      "topic": "Digital logic",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-crc"
+    },
+    {
+      "id": "electronics-q16",
+      "paper": "electronics-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "answers": [
+        "subtract"
+      ],
+      "title": "Perform 32 − 15, −47 − 35 and 75 − (−56) using two’s complement.",
+      "original": "Perform 32 − 15, −47 − 35 and 75 − (−56) using two’s complement.",
+      "topic": "Number systems",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-subtract"
+    },
+    {
+      "id": "electronics-q17",
+      "paper": "electronics-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "answers": [
+        "bcd"
+      ],
+      "title": "Draw and explain a BCD adder with an example.",
+      "original": "Draw and explain a BCD adder with an example.",
+      "topic": "Digital logic",
+      "page": 34,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-bcd"
+    },
+    {
+      "id": "electronics-q18",
+      "paper": "electronics-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "answers": [
+        "kmap"
+      ],
+      "title": "Minimise F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11,14) with a Karnaugh map.",
+      "original": "Minimise F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11,14) with a Karnaugh map.",
+      "topic": "Digital logic",
+      "page": 35,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-kmap"
+    },
+    {
+      "id": "electronics-q19",
+      "paper": "electronics-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "answers": [
+        "boolean"
+      ],
+      "title": "Simplify the three printed expressions using Boolean algebra.",
+      "original": "Simplify the three printed expressions using Boolean algebra.",
+      "topic": "Digital logic",
+      "page": 35,
+      "note": "The overbars were read from the scan. Apostrophes mark complements in the answer.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-boolean"
+    },
+    {
+      "id": "electronics-q20",
+      "paper": "electronics-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "answers": [
+        "jk"
+      ],
+      "title": "Explain the race-around condition in a JK flip-flop and justify a remedy using a diagram and truth table.",
+      "original": "Explain the race-around condition in a JK flip-flop and justify a remedy using a diagram and truth table.",
+      "topic": "Digital logic",
+      "page": 35,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-jk"
+    },
+    {
+      "id": "electronics-2024-02-15-q1i",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q1(i)",
+      "marks": 3,
+      "title": "Explain how a full-wave bridge rectifier works.",
+      "original": "Explain how a full-wave bridge rectifier works.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2024-02-15-q1i-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "electronics-2024-02-15-q1i"
+    },
+    {
+      "id": "electronics-2024-02-15-q1ii",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q1(ii)",
+      "marks": 3,
+      "title": "Explain how a photodiode works.",
+      "original": "Explain how a photodiode works.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2024-02-15-q1ii-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "electronics-2024-02-15-q1ii"
+    },
+    {
+      "id": "electronics-2024-02-15-q1iii",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q1(iii)",
+      "marks": 3,
+      "title": "Explain how a Zener diode works.",
+      "original": "Explain how a Zener diode works.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2024-02-15-q1iii-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "electronics-2024-02-15-q1iii"
+    },
+    {
+      "id": "electronics-2024-02-15-q2",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q2",
+      "marks": 4,
+      "title": "Compare CB, CE and CC transistor configurations using at least eight points.",
+      "original": "Compare CB, CE and CC transistor configurations using at least eight points.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2024-02-15-q2-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2024-02-15-q2"
+    },
+    {
+      "id": "electronics-2024-02-15-q3i",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q3(i)",
+      "marks": 5,
+      "title": "Explain the transistor as a switch.",
+      "original": "Explain the transistor as a switch.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2024-02-15-q3i-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2024-02-15-q3i"
+    },
+    {
+      "id": "electronics-2024-02-15-q3ii",
+      "paper": "electronics-2024-02-15",
+      "ref": "Q3(ii)",
+      "marks": 5,
+      "title": "Explain a common-emitter transistor amplifier.",
+      "original": "Explain a common-emitter transistor amplifier.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2024-02-15-q3ii-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2024-02-15-q3ii"
+    },
+    {
+      "id": "electronics-2025-03-10-q1a",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q1(A)",
+      "marks": 4,
+      "title": "Compare a BJT and a FET in eight points.",
+      "original": "Compare a BJT and a FET in eight points.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-03-10-q1a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q1a"
+    },
+    {
+      "id": "electronics-2025-03-10-q1b",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q1(B)",
+      "marks": 4,
+      "title": "Derive the relation between α and β. Find β for α = 0.975 and α for β = 200.",
+      "original": "Derive the relation between α and β. Find β for α = 0.975 and α for β = 200.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-03-10-q1b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q1b"
+    },
+    {
+      "id": "electronics-2025-03-10-q1c",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q1(C)",
+      "marks": 4,
+      "title": "Explain p–n junction diode construction and operation with its V–I characteristics.",
+      "original": "Explain p–n junction diode construction and operation with its V–I characteristics.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2025-03-10-q1c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q1c"
+    },
+    {
+      "id": "electronics-2025-03-10-q1d",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q1(D)",
+      "marks": 4,
+      "title": "Explain a bridge rectifier and draw its waveform.",
+      "original": "Explain a bridge rectifier and draw its waveform.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2025-03-10-q1d-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q1d"
+    },
+    {
+      "id": "electronics-2025-03-10-q2a",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q2(A)",
+      "marks": 3,
+      "title": "Define the DC load line and the Q point. Explain how to select the Q point.",
+      "original": "Define the DC load line and the Q point. Explain how to select the Q point.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-03-10-q2a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q2a"
+    },
+    {
+      "id": "electronics-2025-03-10-q2b",
+      "paper": "electronics-2025-03-10",
+      "ref": "Q2(B)",
+      "marks": 3,
+      "title": "Give advantages, disadvantages and applications of the bridge rectifier.",
+      "original": "Give advantages, disadvantages and applications of the bridge rectifier.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2025-03-10-q2b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-03-10-q2b"
+    },
+    {
+      "id": "electronics-2025-04-15-q1a",
+      "paper": "electronics-2025-04-15",
+      "ref": "Q1(a)",
+      "marks": 5,
+      "title": "Convert 27 and 237 to binary, BCD, Excess-3, octal and hexadecimal.",
+      "original": "Convert 27 and 237 to binary, BCD, Excess-3, octal and hexadecimal.",
+      "topic": "Number systems",
+      "answers": [
+        "electronics-2025-04-15-q1a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-04-15-q1a"
+    },
+    {
+      "id": "electronics-2025-04-15-q1b",
+      "paper": "electronics-2025-04-15",
+      "ref": "Q1(b)",
+      "marks": 5,
+      "title": "Show binary-to-decimal, octal-to-binary, Gray-to-binary and binary-to-Gray conversions.",
+      "original": "Show binary-to-decimal, octal-to-binary, Gray-to-binary and binary-to-Gray conversions.",
+      "topic": "Number systems",
+      "answers": [
+        "electronics-2025-04-15-q1b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-04-15-q1b"
+    },
+    {
+      "id": "electronics-2025-04-15-q2a",
+      "paper": "electronics-2025-04-15",
+      "ref": "Q2(a)",
+      "marks": 5,
+      "title": "Draw and explain a one-digit BCD adder.",
+      "original": "Draw and explain a one-digit BCD adder.",
+      "topic": "Arithmetic circuits",
+      "answers": [
+        "electronics-2025-04-15-q2a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-04-15-q2a"
+    },
+    {
+      "id": "electronics-2025-04-15-q2b",
+      "paper": "electronics-2025-04-15",
+      "ref": "Q2(b)",
+      "marks": 5,
+      "title": "Use two’s complement for 48 − 23 and 23 − 48, then draw the half subtractor and give its truth table.",
+      "original": "Use two’s complement for 48 − 23 and 23 − 48, then draw the half subtractor and give its truth table.",
+      "topic": "Arithmetic circuits",
+      "answers": [
+        "electronics-2025-04-15-q2b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-04-15-q2b"
+    },
+    {
+      "id": "electronics-2025-04-15-q2c",
+      "paper": "electronics-2025-04-15",
+      "ref": "Q2(c)",
+      "marks": 5,
+      "title": "Draw and explain universal gates with truth tables and justify their name.",
+      "original": "Draw and explain universal gates with truth tables and justify their name.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-04-15-q2c-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-04-15-q2c"
+    },
+    {
+      "id": "electronics-2025-05-20-q1a",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q1(A)",
+      "marks": 4,
+      "title": "Draw the bridge rectifier circuit and output waveform.",
+      "original": "Draw the bridge rectifier circuit and output waveform.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2025-05-20-q1a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q1a"
+    },
+    {
+      "id": "electronics-2025-05-20-q1b",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q1(B)",
+      "marks": 4,
+      "title": "Explain the Zener diode as a regulator and list its specifications.",
+      "original": "Explain the Zener diode as a regulator and list its specifications.",
+      "topic": "Diodes",
+      "answers": [
+        "electronics-2025-05-20-q1b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q1b"
+    },
+    {
+      "id": "electronics-2025-05-20-q2a",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Explain NPN transistor operation and draw common-emitter output characteristics.",
+      "original": "Explain NPN transistor operation and draw common-emitter output characteristics.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-05-20-q2a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q2a"
+    },
+    {
+      "id": "electronics-2025-05-20-q2b",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Compare CE, CB and CC BJT configurations.",
+      "original": "Compare CE, CB and CC BJT configurations.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-05-20-q2b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q2b"
+    },
+    {
+      "id": "electronics-2025-05-20-q2c",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "title": "Define CMOS logic and explain its working principle.",
+      "original": "Define CMOS logic and explain its working principle.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q2c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q2c"
+    },
+    {
+      "id": "electronics-2025-05-20-q2d",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q2(D)",
+      "marks": 5,
+      "title": "Explain the field effect and operation of an n-channel JFET.",
+      "original": "Explain the field effect and operation of an n-channel JFET.",
+      "topic": "Transistors",
+      "answers": [
+        "electronics-2025-05-20-q2d-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q2d"
+    },
+    {
+      "id": "electronics-2025-05-20-q3a",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Convert 25 and 180 to binary, BCD, octal and hexadecimal.",
+      "original": "Convert 25 and 180 to binary, BCD, octal and hexadecimal.",
+      "topic": "Number systems",
+      "answers": [
+        "electronics-2025-05-20-q3a-answer"
+      ],
+      "page": 16,
+      "note": "The scan jumps from item (ii) to (iv). The answer covers the four printed formats.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q3a"
+    },
+    {
+      "id": "electronics-2025-05-20-q3b",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Explain AND, OR and XOR and give one application of each.",
+      "original": "Explain AND, OR and XOR and give one application of each.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q3b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q3b"
+    },
+    {
+      "id": "electronics-2025-05-20-q3c",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "title": "Convert Gray code into binary and give one Gray-code application.",
+      "original": "Convert Gray code into binary and give one Gray-code application.",
+      "topic": "Number systems",
+      "answers": [
+        "electronics-2025-05-20-q3c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q3c"
+    },
+    {
+      "id": "electronics-2025-05-20-q3d",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q3(D)",
+      "marks": 5,
+      "title": "Write a brief note on error-detecting and correcting codes.",
+      "original": "Write a brief note on error-detecting and correcting codes.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q3d-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q3d"
+    },
+    {
+      "id": "electronics-2025-05-20-q4a",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "title": "State and explain the rules for BCD addition with examples.",
+      "original": "State and explain the rules for BCD addition with examples.",
+      "topic": "Arithmetic circuits",
+      "answers": [
+        "electronics-2025-05-20-q4a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q4a"
+    },
+    {
+      "id": "electronics-2025-05-20-q4b",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "title": "Draw the one-digit BCD adder using 7483 adders and show when correction is needed.",
+      "original": "Draw the one-digit BCD adder using 7483 adders and show when correction is needed.",
+      "topic": "Arithmetic circuits",
+      "answers": [
+        "electronics-2025-05-20-q4b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q4b"
+    },
+    {
+      "id": "electronics-2025-05-20-q4c",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "title": "Explain a full subtractor.",
+      "original": "Explain a full subtractor.",
+      "topic": "Arithmetic circuits",
+      "answers": [
+        "electronics-2025-05-20-q4c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q4c"
+    },
+    {
+      "id": "electronics-2025-05-20-q5a",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q5(A)",
+      "marks": 5,
+      "title": "Discuss the working of a JK flip-flop.",
+      "original": "Discuss the working of a JK flip-flop.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q5a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q5a"
+    },
+    {
+      "id": "electronics-2025-05-20-q5b",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q5(B)",
+      "marks": 5,
+      "title": "Minimize F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11) using a Karnaugh map.",
+      "original": "Minimize F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11) using a Karnaugh map.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q5b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q5b"
+    },
+    {
+      "id": "electronics-2025-05-20-q5c",
+      "paper": "electronics-2025-05-20",
+      "ref": "Q5(C)",
+      "marks": 5,
+      "title": "Differentiate combinational and sequential logic.",
+      "original": "Differentiate combinational and sequential logic.",
+      "topic": "Digital logic",
+      "answers": [
+        "electronics-2025-05-20-q5c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "electronics-2025-05-20-q5c"
+    }
+  ],
+  "answers": {
+    "codes27": {
+      "title": "Represent 27 and 396 in binary, BCD, Excess-3, Gray, octal and hexadecimal.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Convert the whole value to binary by dividing by 2 or using powers of 2. BCD encodes each decimal digit separately in four bits.",
+            "For Excess-3, add 3 to each decimal digit first, then write its four bits. For Gray code, copy the first binary bit, then XOR each pair of neighbouring binary bits."
+          ]
+        },
+        {
+          "title": "Worked example",
+          "paragraphs": [],
+          "bullets": [
+            "27 = 1 + 2 + 8 + 16 = 11011₂.",
+            "For 27, BCD is 0010 0111, Excess-3 is 0101 1010, and binary XOR its one-place right shift gives Gray 10110."
+          ]
+        },
+        {
+          "title": "Results",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Decimal",
+              "Binary",
+              "8421 BCD",
+              "Excess-3",
+              "Gray",
+              "Octal",
+              "Hex"
+            ],
+            "rows": [
+              [
+                "27",
+                "11011",
+                "0010 0111",
+                "0101 1010",
+                "10110",
+                "33",
+                "1B"
+              ],
+              [
+                "396",
+                "110001100",
+                "0011 1001 0110",
+                "0110 1100 1001",
+                "101001010",
+                "614",
+                "18C"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Octal and hexadecimal working",
+          "paragraphs": [],
+          "bullets": [
+            "Group binary from the right in threes for octal and fours for hexadecimal. Add leading zeros only to complete a group.",
+            "396: 110|001|100 → 614₈. 0001|1000|1100 → 18C₁₆."
+          ]
+        }
+      ],
+      "text": "Represent 27 and 396 in binary, BCD, Excess-3, Gray, octal and hexadecimal.\nMethod\nConvert the whole value to binary by dividing by 2 or using powers of 2. BCD encodes each decimal digit separately in four bits.\nFor Excess-3, add 3 to each decimal digit first, then write its four bits. For Gray code, copy the first binary bit, then XOR each pair of neighbouring binary bits.\n\nWorked example\n27 = 1 + 2 + 8 + 16 = 11011₂.\nFor 27, BCD is 0010 0111, Excess-3 is 0101 1010, and binary XOR its one-place right shift gives Gray 10110.\n\nResults\n{'headers': ['Decimal', 'Binary', '8421 BCD', 'Excess-3', 'Gray', 'Octal', 'Hex'], 'rows': [['27', '11011', '0010 0111', '0101 1010', '10110', '33', '1B'], ['396', '110001100', '0011 1001 0110', '0110 1100 1001', '101001010', '614', '18C']]}\nOctal and hexadecimal working\nGroup binary from the right in threes for octal and fours for hexadecimal. Add leading zeros only to complete a group.\n396: 110|001|100 → 614₈. 0001|1000|1100 → 18C₁₆.\n",
+      "externalReferences": []
+    },
+    "universal": {
+      "title": "Describe universal gates with their symbols and truth table. Justify their name.",
+      "sections": [
+        {
+          "title": "Symbols and meaning",
+          "paragraphs": [],
+          "bullets": [
+            "A NAND gate inverts AND. A NOR gate inverts OR."
+          ],
+          "diagram": "universal"
+        },
+        {
+          "title": "Truth table",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "NAND (AB)′",
+              "NOR (A+B)′"
+            ],
+            "rows": [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Why each is universal",
+          "paragraphs": [],
+          "bullets": [
+            "Using NAND only: NOT A = NAND(A,A). AND is NAND followed by a NAND inverter. OR = NAND(NAND(A,A), NAND(B,B)).",
+            "Using NOR only: NOT A = NOR(A,A). OR is NOR followed by a NOR inverter. AND = NOR(NOR(A,A), NOR(B,B)).",
+            "Since NOT, AND and OR can form any Boolean function, either gate alone is sufficient."
+          ]
+        }
+      ],
+      "text": "Describe universal gates with their symbols and truth table. Justify their name.\nSymbols and meaning\nA NAND gate inverts AND. A NOR gate inverts OR.\n\nTruth table\n{'headers': ['A', 'B', 'NAND (AB)′', 'NOR (A+B)′'], 'rows': [[0, 0, 1, 1], [0, 1, 1, 0], [1, 0, 1, 0], [1, 1, 0, 0]]}\nWhy each is universal\nUsing NAND only: NOT A = NAND(A,A). AND is NAND followed by a NAND inverter. OR = NAND(NAND(A,A), NAND(B,B)).\nUsing NOR only: NOT A = NOR(A,A). OR is NOR followed by a NOR inverter. AND = NOR(NOR(A,A), NOR(B,B)).\nSince NOT, AND and OR can form any Boolean function, either gate alone is sufficient.\n",
+      "externalReferences": []
+    },
+    "cmos": {
+      "title": "Differentiate BJT and FET in four points and explain a CMOS inverter with a diagram.",
+      "sections": [
+        {
+          "title": "Four differences",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "BJT",
+              "FET"
+            ],
+            "rows": [
+              [
+                "Full name and carriers",
+                "Bipolar junction transistor. Both carrier types are involved.",
+                "Field-effect transistor. Channel conduction mainly uses one carrier type."
+              ],
+              [
+                "Terminals",
+                "Emitter, base, collector",
+                "Source, gate, drain"
+              ],
+              [
+                "Control",
+                "In the circuit model, base current controls a larger collector current.",
+                "Gate voltage controls channel current."
+              ],
+              [
+                "Input impedance",
+                "Usually lower because the base junction draws current.",
+                "Usually higher. A MOSFET gate is insulated."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "CMOS inverter circuit",
+          "paragraphs": [],
+          "bullets": [
+            "Connect pMOS from VDD to output and nMOS from output to ground. Tie both gates to the input."
+          ],
+          "diagram": "cmos"
+        },
+        {
+          "title": "Operation",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Input",
+              "pMOS",
+              "nMOS",
+              "Output"
+            ],
+            "rows": [
+              [
+                "0",
+                "On",
+                "Off",
+                "1, pulled to VDD"
+              ],
+              [
+                "1",
+                "Off",
+                "On",
+                "0, pulled to ground"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Differentiate BJT and FET in four points and explain a CMOS inverter with a diagram.\nFour differences\n{'headers': ['Basis', 'BJT', 'FET'], 'rows': [['Full name and carriers', 'Bipolar junction transistor. Both carrier types are involved.', 'Field-effect transistor. Channel conduction mainly uses one carrier type.'], ['Terminals', 'Emitter, base, collector', 'Source, gate, drain'], ['Control', 'In the circuit model, base current controls a larger collector current.', 'Gate voltage controls channel current.'], ['Input impedance', 'Usually lower because the base junction draws current.', 'Usually higher. A MOSFET gate is insulated.']]}\nCMOS inverter circuit\nConnect pMOS from VDD to output and nMOS from output to ground. Tie both gates to the input.\n\nOperation\n{'headers': ['Input', 'pMOS', 'nMOS', 'Output'], 'rows': [['0', 'On', 'Off', '1, pulled to VDD'], ['1', 'Off', 'On', '0, pulled to ground']]}",
+      "externalReferences": []
+    },
+    "adder": {
+      "title": "Evaluate 48 − (−23) and −48 − 23 in 8-bit two’s complement. Draw a full adder and give its truth table.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Use 8-bit signed two’s-complement numbers. To compute A − B, invert the bits of B and add 1, then add this to A. Keep the low 8 bits.",
+            "Check signed overflow separately. If two same-sign addends give a result with the opposite sign, the signed answer does not fit."
+          ]
+        },
+        {
+          "title": "Working",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Expression",
+              "A",
+              "B",
+              "−B",
+              "Sum retained",
+              "Value"
+            ],
+            "rows": [
+              [
+                "48 − (-23)",
+                "00110000",
+                "11101001",
+                "00010111",
+                "01000111",
+                "71"
+              ],
+              [
+                "-48 − (23)",
+                "11010000",
+                "00010111",
+                "11101001",
+                "10111001",
+                "-71"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Full adder logic",
+          "paragraphs": [],
+          "bullets": [
+            "A full adder adds A, B and input carry Cᵢₙ. Set P = A ⊕ B. Sum S = P ⊕ Cᵢₙ and carry Cₒᵤₜ = AB + PCᵢₙ."
+          ],
+          "diagram": "fulladder"
+        },
+        {
+          "title": "Full adder truth table",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "Cᵢₙ",
+              "S",
+              "Cₒᵤₜ"
+            ],
+            "rows": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Evaluate 48 − (−23) and −48 − 23 in 8-bit two’s complement. Draw a full adder and give its truth table.\nMethod\nUse 8-bit signed two’s-complement numbers. To compute A − B, invert the bits of B and add 1, then add this to A. Keep the low 8 bits.\nCheck signed overflow separately. If two same-sign addends give a result with the opposite sign, the signed answer does not fit.\n\nWorking\n{'headers': ['Expression', 'A', 'B', '−B', 'Sum retained', 'Value'], 'rows': [['48 − (-23)', '00110000', '11101001', '00010111', '01000111', '71'], ['-48 − (23)', '11010000', '00010111', '11101001', '10111001', '-71']]}\nFull adder logic\nA full adder adds A, B and input carry Cᵢₙ. Set P = A ⊕ B. Sum S = P ⊕ Cᵢₙ and carry Cₒᵤₜ = AB + PCᵢₙ.\n\nFull adder truth table\n{'headers': ['A', 'B', 'Cᵢₙ', 'S', 'Cₒᵤₜ'], 'rows': [[0, 0, 0, 0, 0], [0, 0, 1, 1, 0], [0, 1, 0, 1, 0], [0, 1, 1, 0, 1], [1, 0, 0, 1, 0], [1, 0, 1, 0, 1], [1, 1, 0, 0, 1], [1, 1, 1, 1, 1]]}",
+      "externalReferences": []
+    },
+    "7483": {
+      "title": "Demonstrate IC 7483 with one example and write its pin functions.",
+      "sections": [
+        {
+          "title": "Working and example",
+          "paragraphs": [],
+          "bullets": [
+            "A 7483-family full adder adds A and B, both four bits wide, plus carry-in C₀. It gives four sum bits and carry-out C₄. Bit 1 is the least significant.",
+            "Example: 1001₂ + 0110₂ + 1 = 10000₂. The four sum outputs read 0000, and C₄ = 1. Carry-out can feed C₀ of the next group for wider addition."
+          ]
+        },
+        {
+          "title": "Pin functions for TI SN7483A, 16-pin top view",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Signal",
+              "Pins, in signal order",
+              "Function"
+            ],
+            "rows": [
+              [
+                "A₁ A₂ A₃ A₄",
+                "10, 6, 3, 1",
+                "First operand"
+              ],
+              [
+                "B₁ B₂ B₃ B₄",
+                "11, 7, 4, 16",
+                "Second operand"
+              ],
+              [
+                "Σ₁ Σ₂ Σ₃ Σ₄",
+                "9, 8, 2, 15",
+                "Sum"
+              ],
+              [
+                "C₀ and C₄",
+                "13 and 14",
+                "Carry in and carry out"
+              ],
+              [
+                "VCC and GND",
+                "5 and 12",
+                "Supply and ground"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Package check",
+          "paragraphs": [],
+          "bullets": [
+            "The pin numbers above are for the SN7483A. Use the exact IC marking and datasheet for wiring. The 74283 uses a different pin arrangement."
+          ]
+        }
+      ],
+      "text": "Demonstrate IC 7483 with one example and write its pin functions.\nWorking and example\nA 7483-family full adder adds A and B, both four bits wide, plus carry-in C₀. It gives four sum bits and carry-out C₄. Bit 1 is the least significant.\nExample: 1001₂ + 0110₂ + 1 = 10000₂. The four sum outputs read 0000, and C₄ = 1. Carry-out can feed C₀ of the next group for wider addition.\n\nPin functions for TI SN7483A, 16-pin top view\n{'headers': ['Signal', 'Pins, in signal order', 'Function'], 'rows': [['A₁ A₂ A₃ A₄', '10, 6, 3, 1', 'First operand'], ['B₁ B₂ B₃ B₄', '11, 7, 4, 16', 'Second operand'], ['Σ₁ Σ₂ Σ₃ Σ₄', '9, 8, 2, 15', 'Sum'], ['C₀ and C₄', '13 and 14', 'Carry in and carry out'], ['VCC and GND', '5 and 12', 'Supply and ground']]}\nPackage check\nThe pin numbers above are for the SN7483A. Use the exact IC marking and datasheet for wiring. The 74283 uses a different pin arrangement.\n",
+      "externalReferences": [
+        {
+          "title": "Texas Instruments TTL data book, pages 7-53 to 7-54",
+          "url": "https://www.bitsavers.org/components/ti/_dataBooks/1981_TI_The_TTL_Data_Book_For_Design_Engineers_2ed.pdf"
+        }
+      ]
+    },
+    "depletion": {
+      "title": "Describe a p–n junction and explain formation of its depletion layer.",
+      "sections": [
+        {
+          "title": "Junction",
+          "paragraphs": [
+            "A p–n junction forms where p-type and n-type regions meet in one semiconductor. Holes are the majority carriers on the p side and electrons on the n side."
+          ],
+          "bullets": [],
+          "diagram": "junction"
+        },
+        {
+          "title": "Formation of the layer",
+          "paragraphs": [],
+          "bullets": [
+            "A concentration difference causes electrons to diffuse from n to p and holes from p to n. They recombine near the junction.",
+            "This leaves fixed negative acceptor ions on the p side and positive donor ions on the n side. The region has few mobile carriers, so it is called the depletion region.",
+            "The fixed ions create an electric field from n to p. It pushes mobile carriers in a direction that opposes further majority-carrier diffusion.",
+            "The potential difference across the depletion region is the built-in barrier. At equilibrium, drift and diffusion currents balance. No net current flows."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Describe a p–n junction and explain formation of its depletion layer.\nJunction\nA p–n junction forms where p-type and n-type regions meet in one semiconductor. Holes are the majority carriers on the p side and electrons on the n side.\n\nFormation of the layer\nA concentration difference causes electrons to diffuse from n to p and holes from p to n. They recombine near the junction.\nThis leaves fixed negative acceptor ions on the p side and positive donor ions on the n side. The region has few mobile carriers, so it is called the depletion region.\nThe fixed ions create an electric field from n to p. It pushes mobile carriers in a direction that opposes further majority-carrier diffusion.\nThe potential difference across the depletion region is the built-in barrier. At equilibrium, drift and diffusion currents balance. No net current flows.\n",
+      "externalReferences": []
+    },
+    "led": {
+      "title": "Explain the construction and working of an LED and give its applications.",
+      "sections": [
+        {
+          "title": "Construction",
+          "paragraphs": [],
+          "bullets": [
+            "An LED is a p–n junction made of a material that emits light efficiently, typically a direct-band-gap compound semiconductor. Its two contacts are anode and cathode. The clear package lets light leave the chip."
+          ],
+          "diagram": "led"
+        },
+        {
+          "title": "Working",
+          "paragraphs": [],
+          "bullets": [
+            "Apply forward bias. Electrons and holes cross the junction and can recombine.",
+            "In radiative recombination, the released energy appears as a photon. The semiconductor band gap determines the approximate wavelength, E ≈ hc/λ.",
+            "Keep current within the device rating using a suitable driver or current-limiting resistor."
+          ]
+        },
+        {
+          "title": "Applications",
+          "paragraphs": [],
+          "bullets": [
+            "Indicators and displays, lighting, optocouplers and infrared remote controls."
+          ]
+        }
+      ],
+      "text": "Explain the construction and working of an LED and give its applications.\nConstruction\nAn LED is a p–n junction made of a material that emits light efficiently, typically a direct-band-gap compound semiconductor. Its two contacts are anode and cathode. The clear package lets light leave the chip.\n\nWorking\nApply forward bias. Electrons and holes cross the junction and can recombine.\nIn radiative recombination, the released energy appears as a photon. The semiconductor band gap determines the approximate wavelength, E ≈ hc/λ.\nKeep current within the device rating using a suitable driver or current-limiting resistor.\n\nApplications\nIndicators and displays, lighting, optocouplers and infrared remote controls.\n",
+      "externalReferences": []
+    },
+    "configs": {
+      "title": "Distinguish common-base, common-emitter and common-collector BJT configurations.",
+      "sections": [
+        {
+          "title": "Common terminal",
+          "paragraphs": [
+            "The common terminal belongs to both the input and output circuits. The gains below describe typical small-signal applications in the active region."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Common base",
+              "Common emitter",
+              "Common collector"
+            ],
+            "rows": [
+              [
+                "Common terminal",
+                "Base",
+                "Emitter",
+                "Collector"
+              ],
+              [
+                "Input → output",
+                "Emitter → collector",
+                "Base → collector",
+                "Base → emitter"
+              ],
+              [
+                "Current gain",
+                "α, slightly below 1",
+                "β, generally large",
+                "γ = β + 1"
+              ],
+              [
+                "Voltage gain",
+                "Can be high",
+                "Can be high",
+                "Just below 1 for the emitter follower"
+              ],
+              [
+                "Voltage phase",
+                "No inversion",
+                "180° inversion",
+                "No inversion"
+              ],
+              [
+                "Input / output resistance",
+                "Low / high",
+                "Moderate / relatively high",
+                "High / low"
+              ],
+              [
+                "Use",
+                "High-frequency stage",
+                "Voltage amplification",
+                "Buffer and impedance matching"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Distinguish common-base, common-emitter and common-collector BJT configurations.\nCommon terminal\nThe common terminal belongs to both the input and output circuits. The gains below describe typical small-signal applications in the active region.\n\nComparison\n{'headers': ['Feature', 'Common base', 'Common emitter', 'Common collector'], 'rows': [['Common terminal', 'Base', 'Emitter', 'Collector'], ['Input → output', 'Emitter → collector', 'Base → collector', 'Base → emitter'], ['Current gain', 'α, slightly below 1', 'β, generally large', 'γ = β + 1'], ['Voltage gain', 'Can be high', 'Can be high', 'Just below 1 for the emitter follower'], ['Voltage phase', 'No inversion', '180° inversion', 'No inversion'], ['Input / output resistance', 'Low / high', 'Moderate / relatively high', 'High / low'], ['Use', 'High-frequency stage', 'Voltage amplification', 'Buffer and impedance matching']]}",
+      "externalReferences": []
+    },
+    "mosfet": {
+      "title": "Explain construction and operation of an n-channel depletion MOSFET. Compare FET and BJT.",
+      "sections": [
+        {
+          "title": "Construction",
+          "paragraphs": [],
+          "bullets": [
+            "Two heavily doped n-type regions form source and drain in p-type material. An n-channel already joins them. The gate is insulated from the channel by a thin oxide."
+          ],
+          "diagram": "mosfet"
+        },
+        {
+          "title": "How gate voltage changes current",
+          "paragraphs": [],
+          "bullets": [
+            "With VGS = 0 and drain positive, the existing channel conducts.",
+            "Negative VGS repels electrons from the channel and reduces ID. A sufficiently negative VGS turns it off.",
+            "Positive VGS attracts more electrons and increases channel conduction. This is enhancement operation of the depletion device."
+          ]
+        },
+        {
+          "title": "Four differences",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "BJT",
+              "FET"
+            ],
+            "rows": [
+              [
+                "Full name and carriers",
+                "Bipolar junction transistor. Both carrier types are involved.",
+                "Field-effect transistor. Channel conduction mainly uses one carrier type."
+              ],
+              [
+                "Terminals",
+                "Emitter, base, collector",
+                "Source, gate, drain"
+              ],
+              [
+                "Control",
+                "In the circuit model, base current controls a larger collector current.",
+                "Gate voltage controls channel current."
+              ],
+              [
+                "Input impedance",
+                "Usually lower because the base junction draws current.",
+                "Usually higher. A MOSFET gate is insulated."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain construction and operation of an n-channel depletion MOSFET. Compare FET and BJT.\nConstruction\nTwo heavily doped n-type regions form source and drain in p-type material. An n-channel already joins them. The gate is insulated from the channel by a thin oxide.\n\nHow gate voltage changes current\nWith VGS = 0 and drain positive, the existing channel conducts.\nNegative VGS repels electrons from the channel and reduces ID. A sufficiently negative VGS turns it off.\nPositive VGS attracts more electrons and increases channel conduction. This is enhancement operation of the depletion device.\n\nFour differences\n{'headers': ['Basis', 'BJT', 'FET'], 'rows': [['Full name and carriers', 'Bipolar junction transistor. Both carrier types are involved.', 'Field-effect transistor. Channel conduction mainly uses one carrier type.'], ['Terminals', 'Emitter, base, collector', 'Source, gate, drain'], ['Control', 'In the circuit model, base current controls a larger collector current.', 'Gate voltage controls channel current.'], ['Input impedance', 'Usually lower because the base junction draws current.', 'Usually higher. A MOSFET gate is insulated.']]}",
+      "externalReferences": []
+    },
+    "ce": {
+      "title": "Explain common-emitter operation and its input and output characteristics. Derive the amplification factor.",
+      "sections": [
+        {
+          "title": "Circuit principle",
+          "paragraphs": [],
+          "bullets": [
+            "The emitter is common to both circuits. In active operation an NPN base–emitter junction is forward biased and its collector–base junction is reverse biased.",
+            "A small change in base current produces a larger change in collector current. With a collector resistor, higher IC gives a larger voltage drop and lower collector voltage."
+          ]
+        },
+        {
+          "title": "Characteristics",
+          "paragraphs": [],
+          "bullets": [
+            "Input plots IB against VBE at fixed VCE. Current rises quickly as base–emitter forward bias increases.",
+            "Output plots IC against VCE for several fixed IB values. At small VCE the device is saturated. In the active region IC mainly follows IB. With IB near zero it is near cut-off."
+          ],
+          "diagram": "ce"
+        },
+        {
+          "title": "Current amplification",
+          "paragraphs": [],
+          "bullets": [
+            "β = ΔIC/ΔIB at fixed VCE. From IE = IC + IB, ΔIB = ΔIE − ΔIC.",
+            "Using α = ΔIC/ΔIE for the same changes, β = ΔIC/(ΔIE − ΔIC) = α/(1 − α). For DC currents the corresponding ratio is IC/IB."
+          ]
+        }
+      ],
+      "text": "Explain common-emitter operation and its input and output characteristics. Derive the amplification factor.\nCircuit principle\nThe emitter is common to both circuits. In active operation an NPN base–emitter junction is forward biased and its collector–base junction is reverse biased.\nA small change in base current produces a larger change in collector current. With a collector resistor, higher IC gives a larger voltage drop and lower collector voltage.\n\nCharacteristics\nInput plots IB against VBE at fixed VCE. Current rises quickly as base–emitter forward bias increases.\nOutput plots IC against VCE for several fixed IB values. At small VCE the device is saturated. In the active region IC mainly follows IB. With IB near zero it is near cut-off.\n\nCurrent amplification\nβ = ΔIC/ΔIB at fixed VCE. From IE = IC + IB, ΔIB = ΔIE − ΔIC.\nUsing α = ΔIC/ΔIE for the same changes, β = ΔIC/(ΔIE − ΔIC) = α/(1 − α). For DC currents the corresponding ratio is IC/IB.\n",
+      "externalReferences": []
+    },
+    "switch": {
+      "title": "Describe a transistor as a switch and derive relations between α, β and γ.",
+      "sections": [
+        {
+          "title": "NPN switch",
+          "paragraphs": [],
+          "bullets": [
+            "Place the load between collector and positive supply. Connect the emitter to ground and drive the base through a resistor.",
+            "At low input the transistor is in cut-off. Load current is nearly zero, so the switch is open.",
+            "Sufficient base current drives it into saturation. VCE is small and the load current is set mainly by the load and supply. The switch is closed."
+          ]
+        },
+        {
+          "title": "Current gains",
+          "paragraphs": [],
+          "bullets": [
+            "Use current magnitudes: α = IC/IE, β = IC/IB and γ = IE/IB. Since IE = IC + IB, 1 = α + IB/IE.",
+            "β = (IC/IE)/(IB/IE) = α/(1 − α), so α = β/(β + 1).",
+            "γ = (IC + IB)/IB = β + 1 = 1/(1 − α). These gain relations describe the current ratios. Switching operation uses cut-off and saturation."
+          ]
+        }
+      ],
+      "text": "Describe a transistor as a switch and derive relations between α, β and γ.\nNPN switch\nPlace the load between collector and positive supply. Connect the emitter to ground and drive the base through a resistor.\nAt low input the transistor is in cut-off. Load current is nearly zero, so the switch is open.\nSufficient base current drives it into saturation. VCE is small and the load current is set mainly by the load and supply. The switch is closed.\n\nCurrent gains\nUse current magnitudes: α = IC/IE, β = IC/IB and γ = IE/IB. Since IE = IC + IB, 1 = α + IB/IE.\nβ = (IC/IE)/(IB/IE) = α/(1 − α), so α = β/(β + 1).\nγ = (IC + IB)/IB = β + 1 = 1/(1 − α). These gain relations describe the current ratios. Switching operation uses cut-off and saturation.\n",
+      "externalReferences": []
+    },
+    "codes315": {
+      "title": "Represent 315, 1009 and 225 in binary, BCD, Excess-3 and Gray code.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Convert the whole value to binary by dividing by 2 or using powers of 2. BCD encodes each decimal digit separately in four bits.",
+            "For Excess-3, add 3 to each decimal digit first, then write its four bits. For Gray code, copy the first binary bit, then XOR each pair of neighbouring binary bits."
+          ]
+        },
+        {
+          "title": "Worked example",
+          "paragraphs": [],
+          "bullets": [
+            "315 = 1 + 2 + 8 + 16 + 32 + 256 = 100111011₂.",
+            "For 315, BCD is 0011 0001 0101, Excess-3 is 0110 0100 1000, and binary XOR its one-place right shift gives Gray 110100110."
+          ]
+        },
+        {
+          "title": "Results",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Decimal",
+              "Binary",
+              "8421 BCD",
+              "Excess-3",
+              "Gray"
+            ],
+            "rows": [
+              [
+                "315",
+                "100111011",
+                "0011 0001 0101",
+                "0110 0100 1000",
+                "110100110"
+              ],
+              [
+                "1009",
+                "1111110001",
+                "0001 0000 0000 1001",
+                "0100 0011 0011 1100",
+                "1000001001"
+              ],
+              [
+                "225",
+                "11100001",
+                "0010 0010 0101",
+                "0101 0101 1000",
+                "10010001"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Represent 315, 1009 and 225 in binary, BCD, Excess-3 and Gray code.\nMethod\nConvert the whole value to binary by dividing by 2 or using powers of 2. BCD encodes each decimal digit separately in four bits.\nFor Excess-3, add 3 to each decimal digit first, then write its four bits. For Gray code, copy the first binary bit, then XOR each pair of neighbouring binary bits.\n\nWorked example\n315 = 1 + 2 + 8 + 16 + 32 + 256 = 100111011₂.\nFor 315, BCD is 0011 0001 0101, Excess-3 is 0110 0100 1000, and binary XOR its one-place right shift gives Gray 110100110.\n\nResults\n{'headers': ['Decimal', 'Binary', '8421 BCD', 'Excess-3', 'Gray'], 'rows': [['315', '100111011', '0011 0001 0101', '0110 0100 1000', '110100110'], ['1009', '1111110001', '0001 0000 0000 1001', '0100 0011 0011 1100', '1000001001'], ['225', '11100001', '0010 0010 0101', '0101 0101 1000', '10010001']]}",
+      "externalReferences": []
+    },
+    "hamming": {
+      "title": "Locate the erroneous bit in the even-parity Hamming word 1100111.",
+      "sections": [
+        {
+          "title": "Set position numbers",
+          "paragraphs": [],
+          "bullets": [
+            "Number positions 1 through 7 from the left for this solution. Positions 1, 2 and 4 hold parity bits. Include each parity bit in its check."
+          ]
+        },
+        {
+          "title": "Even-parity checks",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Check",
+              "Positions",
+              "Bits",
+              "XOR"
+            ],
+            "rows": [
+              [
+                "s₁",
+                "1, 3, 5, 7",
+                "1, 0, 1, 1",
+                "1"
+              ],
+              [
+                "s₂",
+                "2, 3, 6, 7",
+                "1, 0, 1, 1",
+                "1"
+              ],
+              [
+                "s₄",
+                "4, 5, 6, 7",
+                "0, 1, 1, 1",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Locate and correct",
+          "paragraphs": [],
+          "bullets": [
+            "Syndrome s₄s₂s₁ = 111₂ = 7. Flip position 7 under the single-error assumption. Corrected word = 1100110.",
+            "If the paper’s convention numbers from the right, the syndrome is 001₂. That names the same physical bit, the rightmost bit."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Locate the erroneous bit in the even-parity Hamming word 1100111.\nSet position numbers\nNumber positions 1 through 7 from the left for this solution. Positions 1, 2 and 4 hold parity bits. Include each parity bit in its check.\n\nEven-parity checks\n{'headers': ['Check', 'Positions', 'Bits', 'XOR'], 'rows': [['s₁', '1, 3, 5, 7', '1, 0, 1, 1', '1'], ['s₂', '2, 3, 6, 7', '1, 0, 1, 1', '1'], ['s₄', '4, 5, 6, 7', '0, 1, 1, 1', '1']]}\nLocate and correct\nSyndrome s₄s₂s₁ = 111₂ = 7. Flip position 7 under the single-error assumption. Corrected word = 1100110.\nIf the paper’s convention numbers from the right, the syndrome is 001₂. That names the same physical bit, the rightmost bit.\n",
+      "externalReferences": []
+    },
+    "crc": {
+      "title": "For data 1101011011 and generator x⁴ + x + 1, find the CRC frame and state how the receiver checks it.",
+      "sections": [
+        {
+          "title": "Generate the check bits",
+          "paragraphs": [],
+          "bullets": [
+            "The generator is 10011. Its degree is 4, so append four zeros: 11010110110000. Divide by 10011 using XOR in place of subtraction."
+          ]
+        },
+        {
+          "title": "Nonzero XOR steps",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Current bits",
+              "Aligned divisor",
+              "After XOR"
+            ],
+            "rows": [
+              [
+                "11010110110000",
+                "10011000000000",
+                "01001110110000"
+              ],
+              [
+                "01001110110000",
+                "01001100000000",
+                "00000010110000"
+              ],
+              [
+                "00000010110000",
+                "00000010011000",
+                "00000000101000"
+              ],
+              [
+                "00000000101000",
+                "00000000100110",
+                "00000000001110"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Frame and receiver check",
+          "paragraphs": [],
+          "bullets": [
+            "Remainder = 1110. Replace the four appended zeros with it. Transmitted bits = 11010110111110.",
+            "Dividing this constructed frame by 10011 gives remainder 0000. A nonzero remainder on a received frame means an error was detected. A zero remainder means the check detected no error.",
+            "The question provides no separate received frame, so we cannot establish what happened during actual transmission."
+          ],
+          "result": true
+        }
+      ],
+      "text": "For data 1101011011 and generator x⁴ + x + 1, find the CRC frame and state how the receiver checks it.\nGenerate the check bits\nThe generator is 10011. Its degree is 4, so append four zeros: 11010110110000. Divide by 10011 using XOR in place of subtraction.\n\nNonzero XOR steps\n{'headers': ['Current bits', 'Aligned divisor', 'After XOR'], 'rows': [['11010110110000', '10011000000000', '01001110110000'], ['01001110110000', '01001100000000', '00000010110000'], ['00000010110000', '00000010011000', '00000000101000'], ['00000000101000', '00000000100110', '00000000001110']]}\nFrame and receiver check\nRemainder = 1110. Replace the four appended zeros with it. Transmitted bits = 11010110111110.\nDividing this constructed frame by 10011 gives remainder 0000. A nonzero remainder on a received frame means an error was detected. A zero remainder means the check detected no error.\nThe question provides no separate received frame, so we cannot establish what happened during actual transmission.\n",
+      "externalReferences": []
+    },
+    "subtract": {
+      "title": "Perform 32 − 15, −47 − 35 and 75 − (−56) using two’s complement.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Use 8-bit signed two’s-complement numbers. To compute A − B, invert the bits of B and add 1, then add this to A. Keep the low 8 bits.",
+            "Check signed overflow separately. If two same-sign addends give a result with the opposite sign, the signed answer does not fit."
+          ]
+        },
+        {
+          "title": "Working",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Expression",
+              "A",
+              "B",
+              "−B",
+              "Sum retained",
+              "Value"
+            ],
+            "rows": [
+              [
+                "32 − (15)",
+                "00100000",
+                "00001111",
+                "11110001",
+                "00010001",
+                "17"
+              ],
+              [
+                "-47 − (35)",
+                "11010001",
+                "00100011",
+                "11011101",
+                "10101110",
+                "-82"
+              ],
+              [
+                "75 − (-56)",
+                "01001011",
+                "11001000",
+                "00111000",
+                "10000011",
+                "Overflow at 8 bits. Exact result 131"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Show the third result at adequate width",
+          "paragraphs": [],
+          "bullets": [
+            "131 exceeds the 8-bit signed limit of +127. At 9 bits, 75 = 001001011 and 56 = 000111000. Adding gives 010000011₂ = +131."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Perform 32 − 15, −47 − 35 and 75 − (−56) using two’s complement.\nMethod\nUse 8-bit signed two’s-complement numbers. To compute A − B, invert the bits of B and add 1, then add this to A. Keep the low 8 bits.\nCheck signed overflow separately. If two same-sign addends give a result with the opposite sign, the signed answer does not fit.\n\nWorking\n{'headers': ['Expression', 'A', 'B', '−B', 'Sum retained', 'Value'], 'rows': [['32 − (15)', '00100000', '00001111', '11110001', '00010001', '17'], ['-47 − (35)', '11010001', '00100011', '11011101', '10101110', '-82'], ['75 − (-56)', '01001011', '11001000', '00111000', '10000011', 'Overflow at 8 bits. Exact result 131']]}\nShow the third result at adequate width\n131 exceeds the 8-bit signed limit of +127. At 9 bits, 75 = 001001011 and 56 = 000111000. Adding gives 010000011₂ = +131.\n",
+      "externalReferences": []
+    },
+    "bcd": {
+      "title": "Draw and explain a BCD adder with an example.",
+      "sections": [
+        {
+          "title": "Circuit",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "bcd"
+        },
+        {
+          "title": "When to correct",
+          "paragraphs": [],
+          "bullets": [
+            "First add the two valid BCD digits and any decimal carry-in as binary. If the result exceeds 9, the low four bits alone are an invalid or incomplete decimal digit.",
+            "Let S₃S₂S₁S₀ be the low sum and C₄ the binary carry. Set K = C₄ + S₃S₂ + S₃S₁. In the second adder add 0110 when K = 1 and 0000 when K = 0. Use K as the decimal carry."
+          ]
+        },
+        {
+          "title": "Example 7 + 8",
+          "paragraphs": [],
+          "bullets": [
+            "0111 + 1000 = 1111. This is 15 in binary, so K = 1.",
+            "1111 + 0110 = 1 0101. The decimal digit is 0101 (5), and the decimal carry is 1. The BCD result is 0001 0101 (15)."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Draw and explain a BCD adder with an example.\nCircuit\n\nWhen to correct\nFirst add the two valid BCD digits and any decimal carry-in as binary. If the result exceeds 9, the low four bits alone are an invalid or incomplete decimal digit.\nLet S₃S₂S₁S₀ be the low sum and C₄ the binary carry. Set K = C₄ + S₃S₂ + S₃S₁. In the second adder add 0110 when K = 1 and 0000 when K = 0. Use K as the decimal carry.\n\nExample 7 + 8\n0111 + 1000 = 1111. This is 15 in binary, so K = 1.\n1111 + 0110 = 1 0101. The decimal digit is 0101 (5), and the decimal carry is 1. The BCD result is 0001 0101 (15).\n",
+      "externalReferences": []
+    },
+    "kmap": {
+      "title": "Minimise F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11,14) with a Karnaugh map.",
+      "sections": [
+        {
+          "title": "K-map",
+          "paragraphs": [],
+          "bullets": [
+            "Rows are AB and columns are CD. Use Gray order 00, 01, 11, 10 and allow top–bottom wraparound."
+          ],
+          "table": {
+            "headers": [
+              "AB / CD",
+              "00",
+              "01",
+              "11",
+              "10"
+            ],
+            "rows": [
+              [
+                "00",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              [
+                "01",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "11",
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "10",
+                "1",
+                "1",
+                "1",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Circle these groups",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Minterms",
+              "Variables that stay fixed",
+              "Product term"
+            ],
+            "rows": [
+              [
+                "0, 1, 2, 3",
+                "A=0 and B=0",
+                "A′B′"
+              ],
+              [
+                "0, 1, 8, 9",
+                "B=0 and C=0",
+                "B′C′"
+              ],
+              [
+                "1, 3, 5, 7",
+                "A=0 and D=1",
+                "A′D"
+              ],
+              [
+                "1, 3, 9, 11",
+                "B=0 and D=1",
+                "B′D"
+              ],
+              [
+                "14",
+                "A=1, B=1, C=1 and D=0",
+                "ABCD′"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Minimum SOP",
+          "paragraphs": [],
+          "bullets": [
+            "F = A′B′ + B′C′ + A′D + B′D + ABCD′. Minterm 14 has no adjacent 1, so it remains alone. Overlap is allowed when it gives larger groups."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Minimise F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11,14) with a Karnaugh map.\nK-map\nRows are AB and columns are CD. Use Gray order 00, 01, 11, 10 and allow top–bottom wraparound.\n{'headers': ['AB / CD', '00', '01', '11', '10'], 'rows': [['00', '1', '1', '1', '1'], ['01', '0', '1', '1', '0'], ['11', '0', '0', '0', '1'], ['10', '1', '1', '1', '0']]}\nCircle these groups\n{'headers': ['Minterms', 'Variables that stay fixed', 'Product term'], 'rows': [['0, 1, 2, 3', 'A=0 and B=0', 'A′B′'], ['0, 1, 8, 9', 'B=0 and C=0', 'B′C′'], ['1, 3, 5, 7', 'A=0 and D=1', 'A′D'], ['1, 3, 9, 11', 'B=0 and D=1', 'B′D'], ['14', 'A=1, B=1, C=1 and D=0', 'ABCD′']]}\nMinimum SOP\nF = A′B′ + B′C′ + A′D + B′D + ABCD′. Minterm 14 has no adjacent 1, so it remains alone. Overlap is allowed when it gives larger groups.\n",
+      "externalReferences": []
+    },
+    "boolean": {
+      "title": "Simplify the three printed expressions using Boolean algebra.",
+      "sections": [
+        {
+          "title": "1. (A+B)(A+B′)(A′+C)",
+          "paragraphs": [],
+          "bullets": [
+            "Use (X+Y)(X+Y′) = X on the first two factors. Y = A(A′+C) = AA′ + AC = AC."
+          ]
+        },
+        {
+          "title": "2. A′A + A′C′ + AB′ + B′C′ + B′B + B′C",
+          "paragraphs": [],
+          "bullets": [
+            "A′A and B′B are zero. Combine B′C′ + B′C = B′(C′+C) = B′.",
+            "Now Y = A′C′ + AB′ + B′. Absorption B′ + AB′ = B′ gives Y = B′ + A′C′."
+          ]
+        },
+        {
+          "title": "3. (AB+X+Y+Z)(AB+X′Y′Z′)",
+          "paragraphs": [],
+          "bullets": [
+            "Set S = X+Y+Z. By De Morgan’s law, S′ = X′Y′Z′.",
+            "Y = (AB+S)(AB+S′) = AB."
+          ]
+        }
+      ],
+      "text": "Simplify the three printed expressions using Boolean algebra.\n1. (A+B)(A+B′)(A′+C)\nUse (X+Y)(X+Y′) = X on the first two factors. Y = A(A′+C) = AA′ + AC = AC.\n\n2. A′A + A′C′ + AB′ + B′C′ + B′B + B′C\nA′A and B′B are zero. Combine B′C′ + B′C = B′(C′+C) = B′.\nNow Y = A′C′ + AB′ + B′. Absorption B′ + AB′ = B′ gives Y = B′ + A′C′.\n\n3. (AB+X+Y+Z)(AB+X′Y′Z′)\nSet S = X+Y+Z. By De Morgan’s law, S′ = X′Y′Z′.\nY = (AB+S)(AB+S′) = AB.\n",
+      "externalReferences": []
+    },
+    "jk": {
+      "title": "Explain the race-around condition in a JK flip-flop and justify a remedy using a diagram and truth table.",
+      "sections": [
+        {
+          "title": "Why race-around occurs",
+          "paragraphs": [],
+          "bullets": [
+            "In a level-sensitive JK circuit with J = K = 1, output feedback asks the circuit to toggle. If the active clock level lasts long enough for feedback to return more than once, Q can toggle repeatedly. The final state depends on timing."
+          ]
+        },
+        {
+          "title": "Master–slave or edge-triggered solution",
+          "paragraphs": [],
+          "bullets": [
+            "Use opposite clock phases for two latches. The master samples while the slave is closed. When the master closes, the slave copies the stored state. An output change cannot update the master in that same phase.",
+            "An edge-triggered JK flip-flop likewise accepts one update per active edge, subject to its timing requirements."
+          ],
+          "diagram": "jk"
+        },
+        {
+          "title": "One update at the clock edge",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "J",
+              "K",
+              "Q(next)",
+              "Action"
+            ],
+            "rows": [
+              [
+                0,
+                0,
+                "Q",
+                "Hold"
+              ],
+              [
+                0,
+                1,
+                "0",
+                "Reset"
+              ],
+              [
+                1,
+                0,
+                "1",
+                "Set"
+              ],
+              [
+                1,
+                1,
+                "Q′",
+                "Toggle once"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain the race-around condition in a JK flip-flop and justify a remedy using a diagram and truth table.\nWhy race-around occurs\nIn a level-sensitive JK circuit with J = K = 1, output feedback asks the circuit to toggle. If the active clock level lasts long enough for feedback to return more than once, Q can toggle repeatedly. The final state depends on timing.\n\nMaster–slave or edge-triggered solution\nUse opposite clock phases for two latches. The master samples while the slave is closed. When the master closes, the slave copies the stored state. An output change cannot update the master in that same phase.\nAn edge-triggered JK flip-flop likewise accepts one update per active edge, subject to its timing requirements.\n\nOne update at the clock edge\n{'headers': ['J', 'K', 'Q(next)', 'Action'], 'rows': [[0, 0, 'Q', 'Hold'], [0, 1, '0', 'Reset'], [1, 0, '1', 'Set'], [1, 1, 'Q′', 'Toggle once']]}",
+      "externalReferences": []
+    },
+    "electronics-2024-02-15-q1i-answer": {
+      "title": "Explain how a full-wave bridge rectifier works.",
+      "sections": [
+        {
+          "title": "Bridge circuit and waveforms",
+          "paragraphs": [],
+          "bullets": [
+            "Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal.",
+            "When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A.",
+            "The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output."
+          ],
+          "diagram": "bridge25"
+        }
+      ],
+      "text": "Bridge circuit and waveforms Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal. When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A. The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2024-02-15-q1ii-answer": {
+      "title": "Explain how a photodiode works.",
+      "sections": [
+        {
+          "title": "Photodiode",
+          "paragraphs": [],
+          "bullets": [
+            "Light absorbed in or near the depletion region creates electron–hole pairs.",
+            "The junction field sweeps the carriers apart, producing a photocurrent. In reverse bias the current grows with incident optical power, with a small dark current present even without light.",
+            "Common uses include optical receivers and light sensing."
+          ]
+        }
+      ],
+      "text": "Photodiode Light absorbed in or near the depletion region creates electron–hole pairs. The junction field sweeps the carriers apart, producing a photocurrent. In reverse bias the current grows with incident optical power, with a small dark current present even without light. Common uses include optical receivers and light sensing.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2024-02-15-q1iii-answer": {
+      "title": "Explain how a Zener diode works.",
+      "sections": [
+        {
+          "title": "Zener diode",
+          "paragraphs": [],
+          "bullets": [
+            "In forward bias it acts like a diode. Under reverse bias, only a small current flows until the designed breakdown voltage is reached.",
+            "Above breakdown, the reverse current changes substantially for a small change in voltage. A series resistor limits current in regulator circuits.",
+            "The diode is operated within its reverse power rating."
+          ]
+        }
+      ],
+      "text": "Zener diode In forward bias it acts like a diode. Under reverse bias, only a small current flows until the designed breakdown voltage is reached. Above breakdown, the reverse current changes substantially for a small change in voltage. A series resistor limits current in regulator circuits. The diode is operated within its reverse power rating.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2024-02-15-q2-answer": {
+      "title": "Compare CB, CE and CC transistor configurations using at least eight points.",
+      "sections": [
+        {
+          "title": "Compare the three BJT connections",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Common base",
+              "Common emitter",
+              "Common collector"
+            ],
+            "rows": [
+              [
+                "Terminal shared",
+                "Base",
+                "Emitter",
+                "Collector"
+              ],
+              [
+                "Input",
+                "Emitter–base",
+                "Base–emitter",
+                "Base–collector"
+              ],
+              [
+                "Output",
+                "Collector–base",
+                "Collector–emitter",
+                "Emitter–collector"
+              ],
+              [
+                "Current gain",
+                "α < 1",
+                "β, usually large",
+                "β+1"
+              ],
+              [
+                "Voltage gain",
+                "High",
+                "High",
+                "Close to 1"
+              ],
+              [
+                "Input resistance",
+                "Low",
+                "Medium",
+                "High"
+              ],
+              [
+                "Output resistance",
+                "High",
+                "Medium to high",
+                "Low"
+              ],
+              [
+                "Output phase",
+                "Non-inverting",
+                "Inverts 180°",
+                "Non-inverting"
+              ],
+              [
+                "Application",
+                "High-frequency stage",
+                "Voltage amplification",
+                "Buffer or impedance matching"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Compare the three BJT connections Terminal shared Base Emitter Collector Input Emitter–base Base–emitter Base–collector Output Collector–base Collector–emitter Emitter–collector Current gain α < 1 β, usually large β+1 Voltage gain High High Close to 1 Input resistance Low Medium High Output resistance High Medium to high Low Output phase Non-inverting Inverts 180° Non-inverting Application High-frequency stage Voltage amplification Buffer or impedance matching",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2024-02-15-q3i-answer": {
+      "title": "Explain the transistor as a switch.",
+      "sections": [
+        {
+          "title": "NPN low-side switch",
+          "paragraphs": [],
+          "bullets": [
+            "Connect the load between V_CC and the collector. Ground the emitter and feed the base through a resistor.",
+            "When base drive is absent, the transistor is in cutoff. Collector current is nearly zero and the load is off.",
+            "With enough base current, the transistor saturates. V_CE is small and the load current is set mainly by the load.",
+            "The base resistor limits drive current. Choose the base current using a suitably low forced current gain when reliable saturation is needed."
+          ],
+          "diagram": "switch25"
+        }
+      ],
+      "text": "NPN low-side switch Connect the load between V_CC and the collector. Ground the emitter and feed the base through a resistor. When base drive is absent, the transistor is in cutoff. Collector current is nearly zero and the load is off. With enough base current, the transistor saturates. V_CE is small and the load current is set mainly by the load. The base resistor limits drive current. Choose the base current using a suitably low forced current gain when reliable saturation is needed.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2024-02-15-q3ii-answer": {
+      "title": "Explain a common-emitter transistor amplifier.",
+      "sections": [
+        {
+          "title": "Circuit and working",
+          "paragraphs": [],
+          "bullets": [
+            "A divider biases the base, R_E helps stabilise the DC point, and the collector connects to V_CC through R_C. Capacitors can couple the source and load without changing the DC bias.",
+            "Bias the transistor in the active region. A small rise in base voltage increases collector current. The drop across R_C rises and collector voltage falls.",
+            "The output is larger and phase-inverted. With an AC-grounded emitter, the small-signal voltage gain is approximately −g_m(R_C ∥ R_L). With an unbypassed emitter resistor, the gain magnitude is lower."
+          ],
+          "diagram": "amp25"
+        }
+      ],
+      "text": "Circuit and working A divider biases the base, R_E helps stabilise the DC point, and the collector connects to V_CC through R_C. Capacitors can couple the source and load without changing the DC bias. Bias the transistor in the active region. A small rise in base voltage increases collector current. The drop across R_C rises and collector voltage falls. The output is larger and phase-inverted. With an AC-grounded emitter, the small-signal voltage gain is approximately −g_m(R_C ∥ R_L). With an unbypassed emitter resistor, the gain magnitude is lower.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q1a-answer": {
+      "title": "Compare a BJT and a FET in eight points.",
+      "sections": [
+        {
+          "title": "Eight differences",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "BJT",
+              "FET"
+            ],
+            "rows": [
+              [
+                "Carrier types",
+                "Bipolar, involving electrons and holes",
+                "Unipolar channel conduction"
+              ],
+              [
+                "Control",
+                "Base-emitter drive requires base current",
+                "Gate voltage controls the channel"
+              ],
+              [
+                "Input terminal",
+                "Base",
+                "Gate"
+              ],
+              [
+                "Output terminal",
+                "Collector",
+                "Drain"
+              ],
+              [
+                "Reference terminal",
+                "Emitter",
+                "Source"
+              ],
+              [
+                "Input resistance",
+                "Lower in typical circuits",
+                "High, especially with an insulated gate"
+              ],
+              [
+                "Families",
+                "NPN and PNP",
+                "JFET and MOSFET, n- or p-channel"
+              ],
+              [
+                "Characteristic gain",
+                "Current gain β = I_C/I_B",
+                "Transconductance g_m = ∂I_D/∂V_GS"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Eight differences Carrier types Bipolar, involving electrons and holes Unipolar channel conduction Control Base-emitter drive requires base current Gate voltage controls the channel Input terminal Base Gate Output terminal Collector Drain Reference terminal Emitter Source Input resistance Lower in typical circuits High, especially with an insulated gate Families NPN and PNP JFET and MOSFET, n- or p-channel Characteristic gain Current gain β = I_C/I_B Transconductance g_m = ∂I_D/∂V_GS",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q1b-answer": {
+      "title": "Derive the relation between α and β. Find β for α = 0.975 and α for β = 200.",
+      "sections": [
+        {
+          "title": "Derivation and answers",
+          "paragraphs": [],
+          "bullets": [
+            "I_E = I_C + I_B. With α = I_C/I_E and β = I_C/I_B, α = β/(1+β), so β = α/(1−α).",
+            "For α = 0.975, β = 0.975/0.025 = 39.",
+            "For β = 200, α = 200/201 ≈ 0.9950."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Derivation and answers I_E = I_C + I_B. With α = I_C/I_E and β = I_C/I_B, α = β/(1+β), so β = α/(1−α). For α = 0.975, β = 0.975/0.025 = 39. For β = 200, α = 200/201 ≈ 0.9950.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q1c-answer": {
+      "title": "Explain p–n junction diode construction and operation with its V–I characteristics.",
+      "sections": [
+        {
+          "title": "Construction and operation",
+          "paragraphs": [],
+          "bullets": [
+            "Join p-type and n-type regions in one semiconductor crystal. Carrier diffusion creates a depletion region and built-in barrier.",
+            "Forward bias connects p to positive and n to negative. It lowers the barrier and current rises strongly as voltage increases.",
+            "Reverse bias widens the depletion region. A small reverse current flows until breakdown, where reverse current rises rapidly."
+          ],
+          "diagram": "diodeiv25"
+        }
+      ],
+      "text": "Construction and operation Join p-type and n-type regions in one semiconductor crystal. Carrier diffusion creates a depletion region and built-in barrier. Forward bias connects p to positive and n to negative. It lowers the barrier and current rises strongly as voltage increases. Reverse bias widens the depletion region. A small reverse current flows until breakdown, where reverse current rises rapidly.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q1d-answer": {
+      "title": "Explain a bridge rectifier and draw its waveform.",
+      "sections": [
+        {
+          "title": "Bridge circuit and waveforms",
+          "paragraphs": [],
+          "bullets": [
+            "Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal.",
+            "When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A.",
+            "The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output."
+          ],
+          "diagram": "bridge25"
+        }
+      ],
+      "text": "Bridge circuit and waveforms Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal. When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A. The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q2a-answer": {
+      "title": "Define the DC load line and the Q point. Explain how to select the Q point.",
+      "sections": [
+        {
+          "title": "DC load line",
+          "paragraphs": [],
+          "bullets": [
+            "For a circuit with a grounded emitter, V_CC = I_C R_C + V_CE. Draw the line between (V_CE = V_CC, I_C = 0) and (V_CE = 0, I_C = V_CC/R_C).",
+            "The Q point is the intersection of this line and the transistor curve for the chosen base drive. For a linear amplifier, use the active region with enough room for the signal to swing both ways and allow for drift."
+          ],
+          "diagram": "load25"
+        }
+      ],
+      "text": "DC load line For a circuit with a grounded emitter, V_CC = I_C R_C + V_CE. Draw the line between (V_CE = V_CC, I_C = 0) and (V_CE = 0, I_C = V_CC/R_C). The Q point is the intersection of this line and the transistor curve for the chosen base drive. For a linear amplifier, use the active region with enough room for the signal to swing both ways and allow for drift.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-03-10-q2b-answer": {
+      "title": "Give advantages, disadvantages and applications of the bridge rectifier.",
+      "sections": [
+        {
+          "title": "Advantages",
+          "paragraphs": [],
+          "bullets": [
+            "Uses both AC half-cycles.",
+            "Needs no centre-tapped transformer.",
+            "Ripple frequency is twice the supply frequency, easing filtering."
+          ]
+        },
+        {
+          "title": "Disadvantages",
+          "paragraphs": [],
+          "bullets": [
+            "Uses four diodes.",
+            "Two diodes conduct in the path, reducing the output voltage.",
+            "A filter is required for smooth DC."
+          ]
+        },
+        {
+          "title": "Applications",
+          "paragraphs": [],
+          "bullets": [
+            "DC power adapters.",
+            "Battery charger input stages.",
+            "DC supply stages for control circuits."
+          ]
+        }
+      ],
+      "text": "Advantages Uses both AC half-cycles. Needs no centre-tapped transformer. Ripple frequency is twice the supply frequency, easing filtering. Disadvantages Uses four diodes. Two diodes conduct in the path, reducing the output voltage. A filter is required for smooth DC. Applications DC power adapters. Battery charger input stages. DC supply stages for control circuits.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2025-04-15-q1a-answer": {
+      "title": "Convert 27 and 237 to binary, BCD, Excess-3, octal and hexadecimal.",
+      "sections": [
+        {
+          "title": "Conversion results",
+          "paragraphs": [
+            "Binary, octal and hexadecimal encode the whole number. BCD encodes each decimal digit in four bits. For Excess-3, add 3 to each digit before encoding it."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Decimal",
+              "Binary",
+              "BCD",
+              "Octal",
+              "Hexadecimal",
+              "Excess-3"
+            ],
+            "rows": [
+              [
+                "27",
+                "11011",
+                "0010 0111",
+                "33",
+                "1B",
+                "0101 1010"
+              ],
+              [
+                "237",
+                "11101101",
+                "0010 0011 0111",
+                "355",
+                "ED",
+                "0101 0110 1010"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Conversion results Binary, octal and hexadecimal encode the whole number. BCD encodes each decimal digit in four bits. For Excess-3, add 3 to each digit before encoding it. 27 11011 0010 0111 33 1B 0101 1010 237 11101101 0010 0011 0111 355 ED 0101 0110 1010",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-04-15-q1b-answer": {
+      "title": "Show binary-to-decimal, octal-to-binary, Gray-to-binary and binary-to-Gray conversions.",
+      "sections": [
+        {
+          "title": "Four worked conversions",
+          "paragraphs": [],
+          "bullets": [
+            "Binary to decimal: 1011₂ = 8 + 0 + 2 + 1 = 11.",
+            "Octal to binary: replace each octal digit with three bits. 57₈ = 101 111₂.",
+            "Gray to binary: copy the first bit, then XOR each Gray bit with the previous binary bit. 1011 Gray becomes 1101₂.",
+            "Binary to Gray: copy the first bit, then XOR each adjacent pair of binary bits. 1101₂ becomes 1011 Gray."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Four worked conversions Binary to decimal: 1011₂ = 8 + 0 + 2 + 1 = 11. Octal to binary: replace each octal digit with three bits. 57₈ = 101 111₂. Gray to binary: copy the first bit, then XOR each Gray bit with the previous binary bit. 1011 Gray becomes 1101₂. Binary to Gray: copy the first bit, then XOR each adjacent pair of binary bits. 1101₂ becomes 1011 Gray.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-04-15-q2a-answer": {
+      "title": "Draw and explain a one-digit BCD adder.",
+      "sections": [
+        {
+          "title": "One-digit BCD adder",
+          "paragraphs": [],
+          "bullets": [
+            "The first 4-bit binary adder adds the two BCD digits and carry-in, producing C₄ and S₃S₂S₁S₀.",
+            "Generate correction K = C₄ + S₃S₂ + S₃S₁. A second 4-bit adder adds 0KK0, which is 0110 when K = 1.",
+            "Connect K as the decimal carry-out. Example: 9 + 8 gives 1 0001 at the first adder. Add 0110 to 0001 to obtain 0111. K = 1, so the output digits are 0001 0111 (17)."
+          ],
+          "diagram": "bcd"
+        }
+      ],
+      "text": "One-digit BCD adder The first 4-bit binary adder adds the two BCD digits and carry-in, producing C₄ and S₃S₂S₁S₀. Generate correction K = C₄ + S₃S₂ + S₃S₁. A second 4-bit adder adds 0KK0, which is 0110 when K = 1. Connect K as the decimal carry-out. Example: 9 + 8 gives 1 0001 at the first adder. Add 0110 to 0001 to obtain 0111. K = 1, so the output digits are 0001 0111 (17).",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        },
+        {
+          "title": "Texas Instruments · Four-bit full adder reference",
+          "url": "https://www.ti.com/product/SN74LS283"
+        }
+      ]
+    },
+    "electronics-2025-04-15-q2b-answer": {
+      "title": "Use two’s complement for 48 − 23 and 23 − 48, then draw the half subtractor and give its truth table.",
+      "sections": [
+        {
+          "title": "Two’s-complement subtraction",
+          "paragraphs": [],
+          "bullets": [
+            "Use 8 bits. 48 = 00110000 and 23 = 00010111. To subtract, invert the subtrahend and add 1, then add to the minuend.",
+            "48 − 23: 00110000 + 11101001 = 1 00011001. Drop the carry-out. Answer = +25.",
+            "23 − 48: 00010111 + 11010000 = 11100111. Its sign bit is 1. Invert and add 1 to get magnitude 00011001 = 25, so the answer is −25."
+          ]
+        },
+        {
+          "title": "Half subtractor",
+          "paragraphs": [],
+          "bullets": [
+            "A is the minuend and B is the subtrahend. Difference D = A ⊕ B. Borrow out = A̅B."
+          ],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "Difference",
+              "Borrow"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "diagram": "half25"
+        }
+      ],
+      "text": "Two’s-complement subtraction Use 8 bits. 48 = 00110000 and 23 = 00010111. To subtract, invert the subtrahend and add 1, then add to the minuend. 48 − 23: 00110000 + 11101001 = 1 00011001. Drop the carry-out. Answer = +25. 23 − 48: 00010111 + 11010000 = 11100111. Its sign bit is 1. Invert and add 1 to get magnitude 00011001 = 25, so the answer is −25. Half subtractor A is the minuend and B is the subtrahend. Difference D = A ⊕ B. Borrow out = A̅B. 0 0 0 0 0 1 1 1 1 0 1 0 1 1 0 0",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-04-15-q2c-answer": {
+      "title": "Draw and explain universal gates with truth tables and justify their name.",
+      "sections": [
+        {
+          "title": "NAND and NOR truth table",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "NAND",
+              "NOR"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          "diagram": "universal"
+        },
+        {
+          "title": "Why either gate is universal",
+          "paragraphs": [],
+          "bullets": [
+            "With NAND gates: NOT A = NAND(A,A). AND is NAND followed by inversion. OR is NAND of the two inverted inputs.",
+            "With NOR gates: NOT A = NOR(A,A). OR is NOR followed by inversion. AND is NOR of the two inverted inputs.",
+            "Since NOT, AND and OR can build any Boolean expression, either NAND alone or NOR alone can implement any Boolean circuit."
+          ]
+        }
+      ],
+      "text": "NAND and NOR truth table 0 0 1 1 0 1 1 0 1 0 1 0 1 1 0 0 Why either gate is universal With NAND gates: NOT A = NAND(A,A). AND is NAND followed by inversion. OR is NAND of the two inverted inputs. With NOR gates: NOT A = NOR(A,A). OR is NOR followed by inversion. AND is NOR of the two inverted inputs. Since NOT, AND and OR can build any Boolean expression, either NAND alone or NOR alone can implement any Boolean circuit.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q1a-answer": {
+      "title": "Draw the bridge rectifier circuit and output waveform.",
+      "sections": [
+        {
+          "title": "Bridge circuit and waveforms",
+          "paragraphs": [],
+          "bullets": [
+            "Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal.",
+            "When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A.",
+            "The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output."
+          ],
+          "diagram": "bridge25"
+        }
+      ],
+      "text": "Bridge circuit and waveforms Four diodes form a bridge. The AC source is connected across one diagonal. The load is connected across the DC diagonal. When A is positive relative to B, current goes A → D1 → + → load → − → D4 → B. When B is positive, it goes B → D2 → + → load → − → D3 → A. The current through the load has the same direction during both halves. The output is pulsating DC with ripple at twice the input frequency. Two forward diode drops reduce the peak output.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q1b-answer": {
+      "title": "Explain the Zener diode as a regulator and list its specifications.",
+      "sections": [
+        {
+          "title": "Reverse breakdown and voltage regulation",
+          "paragraphs": [],
+          "bullets": [
+            "A Zener diode is connected reverse-biased across the load, with a series resistor between the supply and output.",
+            "When the reverse voltage reaches V_Z, the diode conducts while its voltage changes only slightly. The resistor limits current. Supply current divides into load current and Zener current.",
+            "Choose the resistor so I_Z remains above the knee and below the power limit over the stated input and load range. Main ratings include V_Z, test current, tolerance, maximum power and dynamic impedance."
+          ],
+          "diagram": "zener25"
+        }
+      ],
+      "text": "Reverse breakdown and voltage regulation A Zener diode is connected reverse-biased across the load, with a series resistor between the supply and output. When the reverse voltage reaches V_Z, the diode conducts while its voltage changes only slightly. The resistor limits current. Supply current divides into load current and Zener current. Choose the resistor so I_Z remains above the knee and below the power limit over the stated input and load range. Main ratings include V_Z, test current, tolerance, maximum power and dynamic impedance.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        },
+        {
+          "title": "UC Davis · Diode circuits laboratory reader",
+          "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/Pages%20from%20Student%20Manual%20For%20The%20Art%20Of%20Electronics.pdf"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q2a-answer": {
+      "title": "Explain NPN transistor operation and draw common-emitter output characteristics.",
+      "sections": [
+        {
+          "title": "NPN transistor",
+          "paragraphs": [],
+          "bullets": [
+            "The emitter injects electrons across the forward-biased base–emitter junction. The base is thin and lightly doped. Most electrons cross it and are swept into the collector by the reverse-biased base–collector junction.",
+            "The CE output graph plots I_C against V_CE at several fixed base currents. For each base current, the curve is steep near saturation and nearly flat in the active region. With negligible base current the transistor is near cutoff."
+          ],
+          "diagram": "ce"
+        }
+      ],
+      "text": "NPN transistor The emitter injects electrons across the forward-biased base–emitter junction. The base is thin and lightly doped. Most electrons cross it and are swept into the collector by the reverse-biased base–collector junction. The CE output graph plots I_C against V_CE at several fixed base currents. For each base current, the curve is steep near saturation and nearly flat in the active region. With negligible base current the transistor is near cutoff.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q2b-answer": {
+      "title": "Compare CE, CB and CC BJT configurations.",
+      "sections": [
+        {
+          "title": "Compare the three BJT connections",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Common base",
+              "Common emitter",
+              "Common collector"
+            ],
+            "rows": [
+              [
+                "Terminal shared",
+                "Base",
+                "Emitter",
+                "Collector"
+              ],
+              [
+                "Input",
+                "Emitter–base",
+                "Base–emitter",
+                "Base–collector"
+              ],
+              [
+                "Output",
+                "Collector–base",
+                "Collector–emitter",
+                "Emitter–collector"
+              ],
+              [
+                "Current gain",
+                "α < 1",
+                "β, usually large",
+                "β+1"
+              ],
+              [
+                "Voltage gain",
+                "High",
+                "High",
+                "Close to 1"
+              ],
+              [
+                "Input resistance",
+                "Low",
+                "Medium",
+                "High"
+              ],
+              [
+                "Output resistance",
+                "High",
+                "Medium to high",
+                "Low"
+              ],
+              [
+                "Output phase",
+                "Non-inverting",
+                "Inverts 180°",
+                "Non-inverting"
+              ],
+              [
+                "Application",
+                "High-frequency stage",
+                "Voltage amplification",
+                "Buffer or impedance matching"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Compare the three BJT connections Terminal shared Base Emitter Collector Input Emitter–base Base–emitter Base–collector Output Collector–base Collector–emitter Emitter–collector Current gain α < 1 β, usually large β+1 Voltage gain High High Close to 1 Input resistance Low Medium High Output resistance High Medium to high Low Output phase Non-inverting Inverts 180° Non-inverting Application High-frequency stage Voltage amplification Buffer or impedance matching",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q2c-answer": {
+      "title": "Define CMOS logic and explain its working principle.",
+      "sections": [
+        {
+          "title": "CMOS inverter",
+          "paragraphs": [],
+          "bullets": [
+            "Complementary MOS uses n-channel and p-channel MOSFETs. In an inverter, the PMOS is the pull-up to V_DD and the NMOS is the pull-down to ground.",
+            "The two gates share the input, and the two drains join at the output. Input low turns the PMOS on and the NMOS off, so the output is high.",
+            "Input high turns the PMOS off and the NMOS on, so the output is low. In steady ideal states there is no direct current path between supply and ground."
+          ],
+          "diagram": "cmos"
+        }
+      ],
+      "text": "CMOS inverter Complementary MOS uses n-channel and p-channel MOSFETs. In an inverter, the PMOS is the pull-up to V_DD and the NMOS is the pull-down to ground. The two gates share the input, and the two drains join at the output. Input low turns the PMOS on and the NMOS off, so the output is high. Input high turns the PMOS off and the NMOS on, so the output is low. In steady ideal states there is no direct current path between supply and ground.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q2d-answer": {
+      "title": "Explain the field effect and operation of an n-channel JFET.",
+      "sections": [
+        {
+          "title": "Field effect in a JFET",
+          "paragraphs": [],
+          "bullets": [
+            "An electric field from a reverse-biased gate changes the width of the conducting channel. The n-type channel joins the drain and source, and the p-type gate forms a junction with the channel.",
+            "At V_GS = 0 and small V_DS, current increases with V_DS. Raising V_DS widens depletion near the drain. At pinch-off, the current becomes nearly constant as V_DS increases.",
+            "Making V_GS more negative narrows the channel further and reduces drain current. At V_GS(off), conduction is nearly zero. Gate current remains very small in reverse bias."
+          ],
+          "diagram": "jfet25"
+        }
+      ],
+      "text": "Field effect in a JFET An electric field from a reverse-biased gate changes the width of the conducting channel. The n-type channel joins the drain and source, and the p-type gate forms a junction with the channel. At V_GS = 0 and small V_DS, current increases with V_DS. Raising V_DS widens depletion near the drain. At pinch-off, the current becomes nearly constant as V_DS increases. Making V_GS more negative narrows the channel further and reduces drain current. At V_GS(off), conduction is nearly zero. Gate current remains very small in reverse bias.",
+      "externalReferences": [
+        {
+          "title": "MVCC · Semiconductor Devices",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29"
+        },
+        {
+          "title": "MIT · Circuits and electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+        },
+        {
+          "title": "UC Berkeley · Semiconductor devices",
+          "url": "https://www-inst.eecs.berkeley.edu/~ee130/sp03/lecture.html"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q3a-answer": {
+      "title": "Convert 25 and 180 to binary, BCD, octal and hexadecimal.",
+      "sections": [
+        {
+          "title": "Results",
+          "paragraphs": [
+            "Convert the whole number for each positional base. For BCD, convert each decimal digit independently."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Decimal",
+              "Binary",
+              "BCD",
+              "Octal",
+              "Hexadecimal"
+            ],
+            "rows": [
+              [
+                "25",
+                "11001",
+                "0010 0101",
+                "31",
+                "19"
+              ],
+              [
+                "180",
+                "10110100",
+                "0001 1000 0000",
+                "264",
+                "B4"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Results Convert the whole number for each positional base. For BCD, convert each decimal digit independently. 25 11001 0010 0101 31 19 180 10110100 0001 1000 0000 264 B4",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q3b-answer": {
+      "title": "Explain AND, OR and XOR and give one application of each.",
+      "sections": [
+        {
+          "title": "Truth table and uses",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "AND",
+              "OR",
+              "XOR"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1",
+                "1",
+                "1",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "One use per gate",
+          "paragraphs": [],
+          "bullets": [
+            "AND: require both an enable signal and a request.",
+            "OR: activate an alarm when either sensor reports a fault.",
+            "XOR: produce the sum bit of a half adder."
+          ]
+        }
+      ],
+      "text": "Truth table and uses 0 0 0 0 0 0 1 0 1 1 1 0 0 1 1 1 1 1 1 0 One use per gate AND: require both an enable signal and a request. OR: activate an alarm when either sensor reports a fault. XOR: produce the sum bit of a half adder.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q3c-answer": {
+      "title": "Convert Gray code into binary and give one Gray-code application.",
+      "sections": [
+        {
+          "title": "Convert Gray to binary",
+          "paragraphs": [],
+          "bullets": [
+            "Copy the most significant Gray bit to the most significant binary position.",
+            "Move left to right. Each new binary bit equals the previous binary bit XOR the current Gray bit.",
+            "Example: Gray 1011 gives binary 1, 1⊕0 = 1, 1⊕1 = 0, 0⊕1 = 1. Therefore the result is 1101₂.",
+            "A rotary position encoder can use Gray code because adjacent positions differ by one bit."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Convert Gray to binary Copy the most significant Gray bit to the most significant binary position. Move left to right. Each new binary bit equals the previous binary bit XOR the current Gray bit. Example: Gray 1011 gives binary 1, 1⊕0 = 1, 1⊕1 = 0, 0⊕1 = 1. Therefore the result is 1101₂. A rotary position encoder can use Gray code because adjacent positions differ by one bit.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q3d-answer": {
+      "title": "Write a brief note on error-detecting and correcting codes.",
+      "sections": [
+        {
+          "title": "Detection and correction",
+          "paragraphs": [],
+          "bullets": [
+            "Error detection signals that the data are damaged. An even parity bit detects any odd number of changed bits, including a single-bit error.",
+            "CRC uses a polynomial remainder. The receiver divides the received bit sequence by the agreed generator and checks the remainder. Different generators give different detection guarantees.",
+            "Error correction locates errors as well as detecting them. Hamming (7,4) uses three check bits for four data bits. The failed checks form a syndrome that identifies a single-bit error.",
+            "Adding an overall parity bit allows the usual extended Hamming code to correct one error and detect two."
+          ]
+        }
+      ],
+      "text": "Detection and correction Error detection signals that the data are damaged. An even parity bit detects any odd number of changed bits, including a single-bit error. CRC uses a polynomial remainder. The receiver divides the received bit sequence by the agreed generator and checks the remainder. Different generators give different detection guarantees. Error correction locates errors as well as detecting them. Hamming (7,4) uses three check bits for four data bits. The failed checks form a syndrome that identifies a single-bit error. Adding an overall parity bit allows the usual extended Hamming code to correct one error and detect two.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q4a-answer": {
+      "title": "State and explain the rules for BCD addition with examples.",
+      "sections": [
+        {
+          "title": "BCD addition rules",
+          "paragraphs": [],
+          "bullets": [
+            "Add the two four-bit digits and the incoming carry in binary.",
+            "If the raw sum is 0–9 and there is no carry, keep the four bits.",
+            "If there is a carry or the low nibble exceeds 1001, add 0110 to the low nibble and send a decimal carry to the next digit.",
+            "Examples: 3 + 4 gives 0111. For 8 + 7, 1111 + 0110 = 1 0101, so the BCD result is 0001 0101 (15)."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "BCD addition rules Add the two four-bit digits and the incoming carry in binary. If the raw sum is 0–9 and there is no carry, keep the four bits. If there is a carry or the low nibble exceeds 1001, add 0110 to the low nibble and send a decimal carry to the next digit. Examples: 3 + 4 gives 0111. For 8 + 7, 1111 + 0110 = 1 0101, so the BCD result is 0001 0101 (15).",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q4b-answer": {
+      "title": "Draw the one-digit BCD adder using 7483 adders and show when correction is needed.",
+      "sections": [
+        {
+          "title": "One-digit BCD adder",
+          "paragraphs": [],
+          "bullets": [
+            "The first 4-bit binary adder adds the two BCD digits and carry-in, producing C₄ and S₃S₂S₁S₀.",
+            "Generate correction K = C₄ + S₃S₂ + S₃S₁. A second 4-bit adder adds 0KK0, which is 0110 when K = 1.",
+            "Connect K as the decimal carry-out. Example: 9 + 8 gives 1 0001 at the first adder. Add 0110 to 0001 to obtain 0111. K = 1, so the output digits are 0001 0111 (17)."
+          ],
+          "diagram": "bcd"
+        }
+      ],
+      "text": "One-digit BCD adder The first 4-bit binary adder adds the two BCD digits and carry-in, producing C₄ and S₃S₂S₁S₀. Generate correction K = C₄ + S₃S₂ + S₃S₁. A second 4-bit adder adds 0KK0, which is 0110 when K = 1. Connect K as the decimal carry-out. Example: 9 + 8 gives 1 0001 at the first adder. Add 0110 to 0001 to obtain 0111. K = 1, so the output digits are 0001 0111 (17).",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        },
+        {
+          "title": "Texas Instruments · Four-bit full adder reference",
+          "url": "https://www.ti.com/product/SN74LS283"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q4c-answer": {
+      "title": "Explain a full subtractor.",
+      "sections": [
+        {
+          "title": "Operation",
+          "paragraphs": [],
+          "bullets": [
+            "A full subtractor computes A − B − B_in. The outputs are difference D and borrow B_out.",
+            "D = A ⊕ B ⊕ B_in. B_out = A̅B + A̅B_in + BB_in. Build it from two half subtractors and OR their borrow signals."
+          ],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "B_in",
+              "D",
+              "B_out"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "1",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Operation A full subtractor computes A − B − B_in. The outputs are difference D and borrow B_out. D = A ⊕ B ⊕ B_in. B_out = A̅B + A̅B_in + BB_in. Build it from two half subtractors and OR their borrow signals. 0 0 0 0 0 0 0 1 1 1 0 1 0 1 1 0 1 1 0 1 1 0 0 1 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q5a-answer": {
+      "title": "Discuss the working of a JK flip-flop.",
+      "sections": [
+        {
+          "title": "JK flip-flop",
+          "paragraphs": [],
+          "bullets": [
+            "On the active clock edge, the output stays unchanged for 00, resets to 0 for 01, sets to 1 for 10, and toggles for 11.",
+            "The characteristic equation is Q(next) = JQ̅ + K̅Q. Edge triggering or master–slave operation permits one change per clock event."
+          ],
+          "table": {
+            "headers": [
+              "J",
+              "K",
+              "Q(next)"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "Q"
+              ],
+              [
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "1",
+                "Q̅"
+              ]
+            ]
+          },
+          "diagram": "jk"
+        }
+      ],
+      "text": "JK flip-flop On the active clock edge, the output stays unchanged for 00, resets to 0 for 01, sets to 1 for 10, and toggles for 11. The characteristic equation is Q(next) = JQ̅ + K̅Q. Edge triggering or master–slave operation permits one change per clock event. 0 0 Q 0 1 0 1 0 1 1 1 Q̅",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q5b-answer": {
+      "title": "Minimize F(A,B,C,D) = Σm(0,1,2,3,5,7,8,9,11) using a Karnaugh map.",
+      "sections": [
+        {
+          "title": "Place the minterms",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "AB / CD",
+              "00",
+              "01",
+              "11",
+              "10"
+            ],
+            "rows": [
+              [
+                "00",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              [
+                "01",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "11",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "10",
+                "1",
+                "1",
+                "1",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Form groups of four",
+          "paragraphs": [],
+          "bullets": [
+            "Group 0,1,2,3 → A̅B̅.",
+            "Group 1,3,5,7 → A̅D.",
+            "Group 0,1,8,9 using wraparound → B̅C̅.",
+            "Group 1,3,9,11 using wraparound → B̅D."
+          ]
+        },
+        {
+          "title": "Minimal sum of products",
+          "paragraphs": [
+            "F = A̅B̅ + A̅D + B̅C̅ + B̅D."
+          ],
+          "bullets": [],
+          "result": true
+        }
+      ],
+      "text": "Place the minterms 00 1 1 1 1 01 0 1 1 0 11 0 0 0 0 10 1 1 1 0 Form groups of four Group 0,1,2,3 → A̅B̅. Group 1,3,5,7 → A̅D. Group 0,1,8,9 using wraparound → B̅C̅. Group 1,3,9,11 using wraparound → B̅D. Minimal sum of products F = A̅B̅ + A̅D + B̅C̅ + B̅D.",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    },
+    "electronics-2025-05-20-q5c-answer": {
+      "title": "Differentiate combinational and sequential logic.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Combinational",
+              "Sequential"
+            ],
+            "rows": [
+              [
+                "Output depends on",
+                "Present inputs",
+                "Present inputs and stored state"
+              ],
+              [
+                "Memory",
+                "None",
+                "Uses state storage such as latches or flip-flops"
+              ],
+              [
+                "Timing",
+                "Gate propagation delay",
+                "State change depends on timing. Synchronous circuits use a clock."
+              ],
+              [
+                "Examples",
+                "Adder, multiplexer, decoder",
+                "Register, counter, finite-state controller"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Output depends on Present inputs Present inputs and stored state Memory None Uses state storage such as latches or flip-flops Timing Gate propagation delay State change depends on timing. Synchronous circuits use a clock. Examples Adder, multiplexer, decoder Register, counter, finite-state controller",
+      "externalReferences": [
+        {
+          "title": "Stanford · Digital systems reader",
+          "url": "https://web.stanford.edu/class/archive/ee/ee108a/ee108a.1082/reader/ch1to12.pdf"
+        },
+        {
+          "title": "UPC · Digital circuits and systems",
+          "url": "https://digsys.upc.edu/csd/books/toc.html"
+        },
+        {
+          "title": "UMBC · Combinational logic design",
+          "url": "https://courses.cs.umbc.edu/undergraduate/CMSC313/spring08/burt/lectures/CombinationalLogicDesign/"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "universal": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 172\" role=\"img\" aria-label=\"The output bubble indicates inversion. NAND uses an AND shape, and NOR uses an OR shape.\"><defs><marker id=\"arrow-universal\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"172\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><path d=\"M88 64 H116 A22 22 0 0 1 116 108 H88 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"143\" cy=\"86\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"48,76 91,76\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"48,96 91,96\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"148,86 196,86\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"27\" y=\"80\" fill=\"#18364b\" stroke=\"none\">A</text><text x=\"27\" y=\"101\" fill=\"#18364b\" stroke=\"none\">B</text><text x=\"204\" y=\"91\" fill=\"#18364b\" stroke=\"none\">Y</text><text x=\"94\" y=\"143\" fill=\"#18364b\" stroke=\"none\">NAND</text><path d=\"M363 64 Q400 63 419 86 Q399 109 363 108 Q378 86 363 64 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"424\" cy=\"86\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"323,76 366,76\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"323,96 366,96\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"429,86 471,86\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"302\" y=\"80\" fill=\"#18364b\" stroke=\"none\">A</text><text x=\"302\" y=\"101\" fill=\"#18364b\" stroke=\"none\">B</text><text x=\"479\" y=\"91\" fill=\"#18364b\" stroke=\"none\">Y</text><text x=\"369\" y=\"143\" fill=\"#18364b\" stroke=\"none\">NOR</text></g></svg>",
+      "caption": "The output bubble indicates inversion. NAND uses an AND shape, and NOR uses an OR shape."
+    },
+    "cmos": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 311\" role=\"img\" aria-label=\"CMOS inverter. Both gates share Vin, and both drains meet at Vout.\"><defs><marker id=\"arrow-cmos\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"311\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"301,31 301,68\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"301,236 301,272\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"284\" y=\"21\" fill=\"#18364b\" stroke=\"none\">VDD</text><text x=\"282\" y=\"294\" fill=\"#18364b\" stroke=\"none\">GND</text><path d=\"M301 68 V81 H286 M301 114 V101 H286 M286 77 V85 M286 97 V105\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"274,72 274,110\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M301 190 V203 H286 M301 236 V223 H286 M286 199 V207 M286 219 V227\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"274,194 274,232\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"264\" cy=\"91\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"259,91 206,91 206,213 274,213\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"126,151 206,151\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"80\" y=\"155\" fill=\"#18364b\" stroke=\"none\">Vin</text><polyline points=\"301,114 301,190\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"301,151 436,151\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"301\" cy=\"151\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"445\" y=\"157\" fill=\"#18364b\" stroke=\"none\">Vout</text><text x=\"326\" y=\"96\" fill=\"#18364b\" stroke=\"none\">pMOS</text><text x=\"326\" y=\"215\" fill=\"#18364b\" stroke=\"none\">nMOS</text></g></svg>",
+      "caption": "CMOS inverter. Both gates share Vin, and both drains meet at Vout."
+    },
+    "fulladder": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 235\" role=\"img\" aria-label=\"Two XOR gates form the sum. Two AND gates and an OR gate form the carry.\"><defs><marker id=\"arrow-fulladder\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"235\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><path d=\"M135 43 Q172 42 191 65 Q171 88 135 87 Q150 65 135 43 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M129 43 Q144 65 129 87\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M276 43 Q313 42 332 65 Q312 88 276 87 Q291 65 276 43 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M270 43 Q285 65 270 87\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M135 165 H163 A22 22 0 0 1 163 209 H135 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M281 123 H309 A22 22 0 0 1 309 167 H281 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><path d=\"M422 147 Q459 146 478 169 Q458 192 422 191 Q437 169 422 147 Z\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"50,54 136,54\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"50,76 136,76\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"82,54 82,176 135,176\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"104,76 104,198 135,198\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"191,65 234,65 234,55 277,55\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"234,65 234,134 281,134\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"218,112 252,112 252,76 277,76\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"252,112 252,156 281,156\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"331,65 533,65\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"331,145 381,145 381,158 424,158\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"185,187 382,187 382,181 424,181\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"478,169 537,169\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"82\" cy=\"54\" r=\"3\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"76\" r=\"3\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"234\" cy=\"65\" r=\"3\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"252\" cy=\"112\" r=\"3\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"27\" y=\"59\" fill=\"#18364b\" stroke=\"none\">A</text><text x=\"27\" y=\"81\" fill=\"#18364b\" stroke=\"none\">B</text><text x=\"176\" y=\"117\" fill=\"#18364b\" stroke=\"none\">Cᵢₙ</text><text x=\"541\" y=\"70\" fill=\"#18364b\" stroke=\"none\">S</text><text x=\"542\" y=\"174\" fill=\"#18364b\" stroke=\"none\">Cₒᵤₜ</text><text x=\"196\" y=\"44\" fill=\"#18364b\" stroke=\"none\">P</text></g></svg>",
+      "caption": "Two XOR gates form the sum. Two AND gates and an OR gate form the carry."
+    },
+    "junction": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 244\" role=\"img\" aria-label=\"Equilibrium junction with fixed ions in the depletion region.\"><defs><marker id=\"arrow-junction\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"244\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"54\" y=\"62\" width=\"216\" height=\"56\" fill=\"#fee8e2\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"62\" y=\"95.0\" fill=\"#18364b\" stroke=\"none\">p region</text><rect x=\"331\" y=\"62\" width=\"216\" height=\"56\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"339\" y=\"95.0\" fill=\"#18364b\" stroke=\"none\">n region</text><rect x=\"270\" y=\"62\" width=\"61\" height=\"56\" fill=\"#f5edc7\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"278\" y=\"95.0\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"273\" y=\"84\" fill=\"#18364b\" stroke=\"none\">−  +</text><text x=\"273\" y=\"105\" fill=\"#18364b\" stroke=\"none\">−  +</text><text x=\"232\" y=\"40\" fill=\"#18364b\" stroke=\"none\">Depletion region</text><polyline points=\"333,150 268,150\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-junction)\"/><text x=\"113\" y=\"185\" fill=\"#18364b\" stroke=\"none\">Electric field points from n to p</text><text x=\"61\" y=\"224\" fill=\"#18364b\" stroke=\"none\">Fixed acceptors (−) and donors (+) remain near the junction.</text></g></svg>",
+      "caption": "Equilibrium junction with fixed ions in the depletion region."
+    },
+    "led": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 286\" role=\"img\" aria-label=\"A forward-biased LED emits light from the junction. The clear package lets light escape.\"><defs><marker id=\"arrow-led\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"286\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"101\" y=\"64\" width=\"395\" height=\"126\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"109\" y=\"132.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"142\" y=\"119\" width=\"255\" height=\"33\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"150\" y=\"140.5\" fill=\"#18364b\" stroke=\"none\">p region</text><rect x=\"142\" y=\"152\" width=\"255\" height=\"29\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"150\" y=\"171.5\" fill=\"#18364b\" stroke=\"none\">n region</text><polyline points=\"149,127 110,127 110,243\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"396,166 442,166 442,243\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"47\" y=\"265\" fill=\"#18364b\" stroke=\"none\">Anode (+)</text><text x=\"422\" y=\"265\" fill=\"#18364b\" stroke=\"none\">Cathode (−)</text><polyline points=\"219,122 181,41\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-led)\"/><polyline points=\"284,123 263,39\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-led)\"/><polyline points=\"332,123 352,39\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-led)\"/><text x=\"358\" y=\"32\" fill=\"#18364b\" stroke=\"none\">Light</text><text x=\"338\" y=\"89\" fill=\"#18364b\" stroke=\"none\">Clear package / lens</text></g></svg>",
+      "caption": "A forward-biased LED emits light from the junction. The clear package lets light escape."
+    },
+    "mosfet": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 243\" role=\"img\" aria-label=\"An insulated gate controls an n-channel already present at zero gate voltage.\"><defs><marker id=\"arrow-mosfet\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"243\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"86\" y=\"115\" width=\"429\" height=\"103\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"94\" y=\"171.5\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"225\" y=\"199\" fill=\"#18364b\" stroke=\"none\">p-type substrate</text><rect x=\"105\" y=\"114\" width=\"78\" height=\"65\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"113\" y=\"151.5\" fill=\"#18364b\" stroke=\"none\">n⁺ source</text><rect x=\"417\" y=\"114\" width=\"82\" height=\"65\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"425\" y=\"151.5\" fill=\"#18364b\" stroke=\"none\">n⁺ drain</text><rect x=\"183\" y=\"114\" width=\"234\" height=\"28\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"191\" y=\"133.0\" fill=\"#18364b\" stroke=\"none\">Existing n-channel</text><rect x=\"196\" y=\"94\" width=\"207\" height=\"20\" fill=\"#fff2bd\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"204\" y=\"109.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"196\" y=\"68\" width=\"207\" height=\"24\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"204\" y=\"85.0\" fill=\"#18364b\" stroke=\"none\">Metal gate</text><text x=\"413\" y=\"105\" fill=\"#18364b\" stroke=\"none\">SiO₂</text><polyline points=\"142,114 142,41\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"300,68 300,41\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"458,114 458,41\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"132\" y=\"35\" fill=\"#18364b\" stroke=\"none\">S</text><text x=\"293\" y=\"35\" fill=\"#18364b\" stroke=\"none\">G</text><text x=\"448\" y=\"35\" fill=\"#18364b\" stroke=\"none\">D</text></g></svg>",
+      "caption": "An insulated gate controls an n-channel already present at zero gate voltage."
+    },
+    "ce": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 256\" role=\"img\" aria-label=\"Typical common-emitter input and output curves. The nearly flat output sections are active region.\"><defs><marker id=\"arrow-ce\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"256\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"35,186 270,186\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ce)\"/><polyline points=\"48,195 48,29\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ce)\"/><text x=\"15\" y=\"25\" fill=\"#18364b\" stroke=\"none\">Iᴮ</text><text x=\"229\" y=\"210\" fill=\"#18364b\" stroke=\"none\">Vᴮᴱ</text><text x=\"69\" y=\"23\" fill=\"#18364b\" stroke=\"none\">Input, fixed VCE</text><path d=\"M50 185 Q132 185 161 169 Q188 152 204 64\" fill=\"none\" stroke=\"#317c9e\" stroke-width=\"3\"/><polyline points=\"326,186 569,186\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ce)\"/><polyline points=\"337,197 337,30\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ce)\"/><text x=\"302\" y=\"25\" fill=\"#18364b\" stroke=\"none\">I꜀</text><text x=\"527\" y=\"210\" fill=\"#18364b\" stroke=\"none\">V꜀ᴇ</text><path d=\"M338 184 Q350 76 374 74 L540 66\" fill=\"none\" stroke=\"#317c9e\" stroke-width=\"3\"/><path d=\"M338 184 Q350 112 374 110 L540 102\" fill=\"none\" stroke=\"#317c9e\" stroke-width=\"3\"/><path d=\"M338 184 Q350 146 374 144 L540 136\" fill=\"none\" stroke=\"#317c9e\" stroke-width=\"3\"/><text x=\"384\" y=\"22\" fill=\"#18364b\" stroke=\"none\">Output, steps of IB</text><text x=\"345\" y=\"240\" fill=\"#18364b\" stroke=\"none\">Knee: saturation</text><text x=\"480\" y=\"55\" fill=\"#18364b\" stroke=\"none\">IB increases</text></g></svg>",
+      "caption": "Typical common-emitter input and output curves. The nearly flat output sections are active region."
+    },
+    "bcd": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 230\" role=\"img\" aria-label=\"The first adder gives a binary sum. The second adds six when correction logic asserts K.\"><defs><marker id=\"arrow-bcd\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"230\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"38\" y=\"47\" width=\"166\" height=\"55\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"46\" y=\"79.5\" fill=\"#18364b\" stroke=\"none\">Add A + B + Cin</text><rect x=\"233\" y=\"47\" width=\"150\" height=\"55\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"241\" y=\"79.5\" fill=\"#18364b\" stroke=\"none\">Correction K</text><rect x=\"416\" y=\"47\" width=\"149\" height=\"55\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"424\" y=\"79.5\" fill=\"#18364b\" stroke=\"none\">Add 0110 if K</text><polyline points=\"204,73 233,73\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bcd)\"/><polyline points=\"383,73 416,73\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bcd)\"/><polyline points=\"119,102 119,159 488,159 488,102\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bcd)\"/><text x=\"166\" y=\"151\" fill=\"#18364b\" stroke=\"none\">First sum bits S3 S2 S1 S0</text><polyline points=\"565,75 580,75\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bcd)\"/><text x=\"366\" y=\"209\" fill=\"#18364b\" stroke=\"none\">Corrected output digit</text><text x=\"56\" y=\"209\" fill=\"#18364b\" stroke=\"none\">Decimal carry: K</text></g></svg>",
+      "caption": "The first adder gives a binary sum. The second adds six when correction logic asserts K."
+    },
+    "jk": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 241\" role=\"img\" aria-label=\"Opposite clock phases prevent the output change from retriggering the master during the same pulse.\"><defs><marker id=\"arrow-jk\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"241\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"90\" y=\"58\" width=\"172\" height=\"75\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"98\" y=\"100.5\" fill=\"#18364b\" stroke=\"none\">Master JK latch</text><rect x=\"341\" y=\"58\" width=\"172\" height=\"75\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"349\" y=\"100.5\" fill=\"#18364b\" stroke=\"none\">Slave latch</text><polyline points=\"41,79 90,79\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"41,109 90,109\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"21\" y=\"84\" fill=\"#18364b\" stroke=\"none\">J</text><text x=\"21\" y=\"114\" fill=\"#18364b\" stroke=\"none\">K</text><polyline points=\"262,79 341,79\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-jk)\"/><polyline points=\"262,109 341,109\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-jk)\"/><polyline points=\"513,79 574,79\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"542\" y=\"69\" fill=\"#18364b\" stroke=\"none\">Q</text><polyline points=\"176,133 176,176 60,176\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"427,133 427,191 338,191\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"61\" y=\"202\" fill=\"#18364b\" stroke=\"none\">Clock</text><text x=\"310\" y=\"220\" fill=\"#18364b\" stroke=\"none\">Inverted clock</text><polyline points=\"513,110 542,110 542,43 70,43 70,59\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/></g></svg>",
+      "caption": "Opposite clock phases prevent the output change from retriggering the master during the same pulse."
+    },
+    "bridge25": {
+      "caption": "Bridge diodes, load and full-wave output",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 272\" role=\"img\" aria-label=\"Bridge diodes, load and full-wave output\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(103.5 69.5) rotate(-45)\"><path d=\"M-34 0h24m20 0h24M-10-9v18L9 0zM10-11v22\"/></g><g transform=\"translate(202.5 69.5) rotate(-135)\"><path d=\"M-34 0h24m20 0h24M-10-9v18L9 0zM10-11v22\"/></g><g transform=\"translate(103.5 168.5) rotate(-135)\"><path d=\"M-34 0h24m20 0h24M-10-9v18L9 0zM10-11v22\"/></g><g transform=\"translate(202.5 168.5) rotate(-45)\"><path d=\"M-34 0h24m20 0h24M-10-9v18L9 0zM10-11v22\"/></g><path d=\"M54 119l26-26m47-47 26-26 26 26m47 47 26 26-26 26m-47 47-26 26-26-26m-47-47-26-26M54 119H25m227 0h30M153 20H317v78m0 48v72H153\"/><rect x=\"304\" y=\"98\" width=\"26\" height=\"48\"/><text x=\"33\" y=\"108\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">A ~</text><text x=\"254\" y=\"108\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">B ~</text><text x=\"159\" y=\"42\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">+</text><text x=\"158\" y=\"208\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">−</text><text x=\"74\" y=\"59\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">D1</text><text x=\"216\" y=\"59\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">D2</text><text x=\"72\" y=\"190\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">D3</text><text x=\"213\" y=\"190\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">D4</text><text x=\"336\" y=\"128\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Rᴸ</text><path d=\"M404 79h220M404 193h220\"/><path d=\"M405 79q24-61 48 0t48 0t48 0t48 0M405 193q24-61 48 0q24-61 48 0q24-61 48 0q24-61 48 0\" stroke=\"#287ba0\" stroke-width=\"3\"/><text x=\"406\" y=\"31\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">AC across A and B</text><text x=\"406\" y=\"228\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">DC voltage across Rᴸ</text></g></svg>"
+    },
+    "zener25": {
+      "caption": "Zener shunt regulator",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 210\" role=\"img\" aria-label=\"Zener shunt regulator\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M50 40h86m95 0h302v48m0 45v43H50m283 0v-55m0-40V40\"/><rect x=\"136\" y=\"30\" width=\"95\" height=\"20\"/><rect x=\"522\" y=\"88\" width=\"22\" height=\"45\"/><path d=\"M322 113h22l-11-22zM320 89h26m-26 0v-6m26 6v7m-13 17v8\" /><text x=\"50\" y=\"25\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Input +</text><text x=\"145\" y=\"22\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Series resistor</text><text x=\"346\" y=\"105\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Zener</text><text x=\"453\" y=\"29\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Output +</text><text x=\"548\" y=\"115\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Load</text><text x=\"48\" y=\"196\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Ground</text></g></svg>"
+    },
+    "half25": {
+      "caption": "Half subtractor implemented with XOR, NOT and AND",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 156\" role=\"img\" aria-label=\"Half subtractor implemented with XOR, NOT and AND\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M30 40h120l42 10h46m-208 35h105l57-22h46M115 40v85h100m-80-40v55h212m-64-15h64m134 7h75m-183-76h179\"/><rect x=\"238\" y=\"32\" width=\"135\" height=\"47\"/><rect x=\"215\" y=\"110\" width=\"68\" height=\"32\"/><rect x=\"347\" y=\"110\" width=\"134\" height=\"42\"/><text x=\"17\" y=\"32\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">A</text><text x=\"17\" y=\"78\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">B</text><text x=\"287\" y=\"61\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">XOR</text><text x=\"232\" y=\"132\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">NOT</text><text x=\"403\" y=\"137\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">AND</text><text x=\"532\" y=\"50\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">D</text><text x=\"541\" y=\"122\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Borrow</text></g></svg>"
+    },
+    "switch25": {
+      "caption": "NPN low-side switch with a base resistor",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 210\" role=\"img\" aria-label=\"NPN low-side switch with a base resistor\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M300 35v21m0 42v24l-65 23m0 0l65 28v22M120 145h28m55 0h32m0-18v43m63-5l2 8-9-1M278 195h44m-32 6h20\"/><rect x=\"287\" y=\"56\" width=\"26\" height=\"42\"/><rect x=\"148\" y=\"136\" width=\"55\" height=\"18\"/><text x=\"279\" y=\"26\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">VCC</text><text x=\"327\" y=\"82\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Load</text><text x=\"148\" y=\"128\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">RB</text><text x=\"55\" y=\"150\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Input</text><text x=\"335\" y=\"149\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">NPN</text></g></svg>"
+    },
+    "amp25": {
+      "caption": "Common-emitter amplifier with base bias and coupling capacitors",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 235\" role=\"img\" aria-label=\"Common-emitter amplifier with base bias and coupling capacitors\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M180 26h240M180 26v39m0 35v70m0 28v16h300M340 26v37m0 30v43l-63 21m0 0l63 28v2M340 209v5m-63-73v32M180 157h97M48 157H105m10 0h162M340 112h100m9 0h124\"/><rect x=\"169\" y=\"65\" width=\"22\" height=\"35\"/><rect x=\"169\" y=\"170\" width=\"22\" height=\"28\"/><rect x=\"329\" y=\"63\" width=\"22\" height=\"30\"/><rect x=\"329\" y=\"187\" width=\"22\" height=\"22\"/><path d=\"M105 143v28m10-28v28m325-72v26m9-26v26m-116 52 7 8-10-2\"/><text x=\"202\" y=\"19\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">VCC</text><text x=\"138\" y=\"83\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">R1</text><text x=\"137\" y=\"188\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">R2</text><text x=\"362\" y=\"83\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">RC</text><text x=\"361\" y=\"202\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">RE</text><text x=\"49\" y=\"143\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Input</text><text x=\"525\" y=\"100\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Output</text><text x=\"486\" y=\"220\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Ground</text></g></svg>"
+    },
+    "load25": {
+      "caption": "DC load line and a typical active-region Q point",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 247\" role=\"img\" aria-label=\"DC load line and a typical active-region Q point\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M73 32v171h458M73 54l383 149M80 145q34-38 66-46t360-8M80 153q34-22 66-23t360-7M80 171q34-15 66-16t360-4\"/><circle cx=\"261\" cy=\"127\" r=\"6\" fill=\"#287ba0\"/><text x=\"17\" y=\"34\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">IC</text><text x=\"465\" y=\"225\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">VCE</text><text x=\"275\" y=\"117\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Q point</text><text x=\"40\" y=\"51\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">VCC/RC</text><text x=\"421\" y=\"226\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">VCC</text></g></svg>"
+    },
+    "diodeiv25": {
+      "caption": "Diode current–voltage curve",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 610 237\" role=\"img\" aria-label=\"Diode current–voltage curve\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M38 142h535M305 20v197M70 208q4-57 35-61h194q44 0 100-17t82-105\" stroke=\"#287ba0\" stroke-width=\"3\"/><text x=\"570\" y=\"160\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">V</text><text x=\"314\" y=\"26\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">I</text><text x=\"79\" y=\"133\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Reverse leakage</text><text x=\"87\" y=\"207\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Breakdown</text><text x=\"469\" y=\"56\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Forward conduction</text></g></svg>"
+    },
+    "jfet25": {
+      "caption": "N-channel JFET with depletion regions around the gate",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 222\" role=\"img\" aria-label=\"N-channel JFET with depletion regions around the gate\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"214\" y=\"47\" width=\"180\" height=\"123\" fill=\"#dcf3ff\"/><path d=\"M214 64q84 54 0 88m180-88q-84 54 0 88\" stroke-dasharray=\"5 4\"/><rect x=\"196\" y=\"72\" width=\"22\" height=\"71\" fill=\"#efd9d9\"/><rect x=\"390\" y=\"72\" width=\"22\" height=\"71\" fill=\"#efd9d9\"/><path d=\"M207 108H98m314 0h88M305 16v31m0 123v35\"/><text x=\"313\" y=\"27\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Drain</text><text x=\"313\" y=\"205\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Source</text><text x=\"40\" y=\"113\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">Gate</text><text x=\"270\" y=\"116\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">n channel</text><text x=\"425\" y=\"148\" fill=\"#17283c\" stroke=\"none\" font-size=\"16\">p-type gate</text></g></svg>"
+    }
+  },
+  "sourceNote": "Based on the supplied first-year B.Tech. papers. All printed options are included. Marks marked with * are inferred from the paper. Additional scans: second sem.pdf, DocScanner 18-Apr-2026 8-28 pm.pdf."
+}

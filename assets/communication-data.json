@@ -1,0 +1,2067 @@
+{
+  "version": "2.0",
+  "subject": "Communication Skills",
+  "course": "INAEC1001 · First year",
+  "academicYear": 1,
+  "uploadCount": 3,
+  "papers": [
+    {
+      "id": "communication-ise1",
+      "name": "ISE-I · 13 Apr 2024",
+      "type": "CT1",
+      "year": 2024,
+      "date": "2024-04-13",
+      "marks": 10,
+      "files": [
+        "communication/2023-19.jpg"
+      ],
+      "instructions": "Choose one in Q1. Answer Q2 and Q3.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "communication-ise2",
+      "name": "ISE-II · 27 Mar 2024",
+      "type": "CT2",
+      "year": 2024,
+      "date": "2024-03-27",
+      "marks": 10,
+      "files": [
+        "communication/2023-20.jpg"
+      ],
+      "instructions": "Choose one in Q1. Answer Q2 and Q3.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "communication-end",
+      "name": "End Semester · 6 May 2024",
+      "type": "End Semester",
+      "year": 2024,
+      "date": "2024-05-06",
+      "marks": 30,
+      "files": [
+        "communication/2023-21.jpg"
+      ],
+      "instructions": "Choose two each in Q1 and Q2. Answer all parts of Q3.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "communication-2024-02-14",
+      "name": "ISE-I · 2024-02-14",
+      "type": "CT1",
+      "printedExam": "ISE-I",
+      "year": 2024,
+      "date": "2024-02-14",
+      "marks": 10,
+      "files": [
+        "communication/2024-02-14-1.jpg"
+      ],
+      "instructions": "Choose one in Q1. Answer Q2 and Q3.",
+      "note": "second sem.pdf, page 9.",
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "communication-2025-03-20",
+      "name": "ISE-I · 2025-03-20",
+      "type": "CT1",
+      "printedExam": "ISE-I",
+      "year": 2025,
+      "date": "2025-03-20",
+      "marks": 10,
+      "files": [
+        "communication/2025-03-20-1.jpg"
+      ],
+      "instructions": "Choose one in Q1. Complete all five blanks in Q2.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 20. The upper half of the PDF page contains this paper.",
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "id": "communication-2025-04-16",
+      "name": "ISE-II · 2025-04-16",
+      "type": "CT2",
+      "printedExam": "ISE-II",
+      "year": 2025,
+      "date": "2025-04-16",
+      "marks": 10,
+      "files": [
+        "communication/2025-04-16-1.jpg"
+      ],
+      "instructions": "Write any two short notes in Q1 and any one detailed answer in Q2.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 20. The lower half of the PDF page contains this paper.",
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "id": "communication-2025-05-13",
+      "name": "End Semester · 2025-05-13",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2025,
+      "date": "2025-05-13",
+      "marks": 30,
+      "files": [
+        "communication/2025-05-13-1.jpg"
+      ],
+      "instructions": "Choose two in Q1. Complete Q2. Choose one in Q3.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 11. PDF page 12 is another scan of the same exam.",
+      "sourcePages": [
+        11
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "communication-q01",
+      "paper": "communication-ise1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "answers": [
+        "speech"
+      ],
+      "title": "What are parts of speech? Explain any five with examples.",
+      "original": "What are parts of speech? Explain any five with examples.",
+      "topic": "Grammar and vocabulary",
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-speech"
+    },
+    {
+      "id": "communication-q02",
+      "paper": "communication-ise1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "answers": [
+        "concept"
+      ],
+      "title": "What is communication? Explain the concept.",
+      "original": "What is communication? Explain the concept.",
+      "topic": "Communication basics",
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-concept"
+    },
+    {
+      "id": "communication-q03",
+      "paper": "communication-ise1",
+      "ref": "Q2(A–C)",
+      "marks": 3,
+      "answers": [
+        "terms"
+      ],
+      "title": "Define upward communication, informal communication and internal communication.",
+      "original": "Define upward communication, informal communication and internal communication.",
+      "topic": "Communication basics",
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-terms"
+    },
+    {
+      "id": "communication-q04",
+      "paper": "communication-ise1",
+      "ref": "Q3(A–B)",
+      "marks": 2,
+      "answers": [
+        "tense"
+      ],
+      "title": "Write the formulas for future perfect tense and past continuous tense.",
+      "original": "Write the formulas for future perfect tense and past continuous tense.",
+      "topic": "Grammar and vocabulary",
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-tense"
+    },
+    {
+      "id": "communication-q05",
+      "paper": "communication-ise2",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "answers": [
+        "report"
+      ],
+      "title": "Write a report on a tree plantation programme organised by your college.",
+      "original": "Write a report on a tree plantation programme organised by your college.",
+      "topic": "Professional writing",
+      "page": 20,
+      "note": "The names, date and plantation count are illustrative details for the exam draft.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-report"
+    },
+    {
+      "id": "communication-q06",
+      "paper": "communication-ise2",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "answers": [
+        "memo"
+      ],
+      "title": "Write a memo to your junior clerk for absence from duty without prior permission.",
+      "original": "Write a memo to your junior clerk for absence from duty without prior permission.",
+      "topic": "Professional writing",
+      "page": 20,
+      "note": "The memo uses illustrative names and dates.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-memo"
+    },
+    {
+      "id": "communication-q07",
+      "paper": "communication-ise2",
+      "ref": "Q2(A–C)",
+      "marks": 3,
+      "answers": [
+        "signals"
+      ],
+      "title": "Explain posture, silence, and dress and appearance with one example each.",
+      "original": "Explain posture, silence, and dress and appearance with one example each.",
+      "topic": "Nonverbal communication",
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-signals"
+    },
+    {
+      "id": "communication-q08",
+      "paper": "communication-ise2",
+      "ref": "Q3(A–B)",
+      "marks": 2,
+      "answers": [
+        "blanks"
+      ],
+      "title": "Fill the blanks about nonverbal signals and the codes that support spoken communication.",
+      "original": "Fill the blanks about nonverbal signals and the codes that support spoken communication.",
+      "topic": "Nonverbal communication",
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-blanks"
+    },
+    {
+      "id": "communication-q09",
+      "paper": "communication-end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "answers": [
+        "notice"
+      ],
+      "title": "Draft a notice informing students about a sports meet, giving the schedule of activities.",
+      "original": "Draft a notice informing students about a sports meet, giving the schedule of activities.",
+      "topic": "Professional writing",
+      "page": 21,
+      "note": "The schedule is an illustrative exam draft.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-notice"
+    },
+    {
+      "id": "communication-q10",
+      "paper": "communication-end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "answers": [
+        "process"
+      ],
+      "title": "Explain the process of communication using its different elements.",
+      "original": "Explain the process of communication using its different elements.",
+      "topic": "Communication basics",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-process"
+    },
+    {
+      "id": "communication-q11",
+      "paper": "communication-end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "answers": [
+        "circular"
+      ],
+      "title": "As General Secretary of the Students’ Association, draft a circular announcing the town’s book bank facility.",
+      "original": "As General Secretary of the Students’ Association, draft a circular announcing the town’s book bank facility.",
+      "topic": "Professional writing",
+      "page": 21,
+      "note": "The facility details are illustrative for the exam draft.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-circular"
+    },
+    {
+      "id": "communication-q12",
+      "paper": "communication-end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "answers": [
+        "barriers"
+      ],
+      "title": "What is a psychological barrier? Explain any four with remedies.",
+      "original": "What is a psychological barrier? Explain any four with remedies.",
+      "topic": "Communication basics",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-barriers"
+    },
+    {
+      "id": "communication-q13",
+      "paper": "communication-end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "answers": [
+        "email"
+      ],
+      "title": "What is email communication? State the importance of email etiquette in the workplace.",
+      "original": "What is email communication? State the importance of email etiquette in the workplace.",
+      "topic": "Professional writing",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-email"
+    },
+    {
+      "id": "communication-q14",
+      "paper": "communication-end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "answers": [
+        "body"
+      ],
+      "title": "What is nonverbal communication? Explain different aspects of body language.",
+      "original": "What is nonverbal communication? Explain different aspects of body language.",
+      "topic": "Nonverbal communication",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-body"
+    },
+    {
+      "id": "communication-q15",
+      "paper": "communication-end",
+      "ref": "Q3(A)(1)",
+      "marks": 2,
+      "answers": [
+        "voice"
+      ],
+      "title": "Write a short note on voice modulation.",
+      "original": "Write a short note on voice modulation.",
+      "topic": "Nonverbal communication",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-voice"
+    },
+    {
+      "id": "communication-q16",
+      "paper": "communication-end",
+      "ref": "Q3(A)(2)",
+      "marks": 2,
+      "answers": [
+        "clothes"
+      ],
+      "title": "Write a short note on professional clothing etiquette.",
+      "original": "Write a short note on professional clothing etiquette.",
+      "topic": "Nonverbal communication",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-clothes"
+    },
+    {
+      "id": "communication-q17",
+      "paper": "communication-end",
+      "ref": "Q3(B)(1)",
+      "marks": 2,
+      "answers": [
+        "synonym"
+      ],
+      "title": "Write synonyms of reel and upright.",
+      "original": "Write synonyms of reel and upright.",
+      "topic": "Grammar and vocabulary",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-synonym"
+    },
+    {
+      "id": "communication-q18",
+      "paper": "communication-end",
+      "ref": "Q3(B)(2)",
+      "marks": 2,
+      "answers": [
+        "antonym"
+      ],
+      "title": "Write antonyms of talent and kindle.",
+      "original": "Write antonyms of talent and kindle.",
+      "topic": "Grammar and vocabulary",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-antonym"
+    },
+    {
+      "id": "communication-q19",
+      "paper": "communication-end",
+      "ref": "Q3(B)(3)",
+      "marks": 2,
+      "answers": [
+        "adverb"
+      ],
+      "title": "Identify the adverbs in “The postman comes to her daily” and “The mangoes are almost ripe.”",
+      "original": "Identify the adverbs in “The postman comes to her daily” and “The mangoes are almost ripe.”",
+      "topic": "Grammar and vocabulary",
+      "page": 21,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-adverb"
+    },
+    {
+      "id": "communication-2024-02-14-q1a",
+      "paper": "communication-2024-02-14",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Explain five tenses with examples",
+      "original": "What is tense? Explain any five with examples.",
+      "topic": "Grammar and vocabulary",
+      "answers": [
+        "communication-2024-02-14-q1a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2024-02-14-q1a"
+    },
+    {
+      "id": "communication-2024-02-14-q1b",
+      "paper": "communication-2024-02-14",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Explain the concept of communication",
+      "original": "What is communication? Explain the concept of communication.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2024-02-14-q1b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2024-02-14-q1b"
+    },
+    {
+      "id": "communication-2024-02-14-q2ac",
+      "paper": "communication-2024-02-14",
+      "ref": "Q2(A–C)",
+      "marks": 3,
+      "title": "Formal, downward and diagonal communication",
+      "original": "Define formal, downward and diagonal communication.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2024-02-14-q2ac-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2024-02-14-q2ac"
+    },
+    {
+      "id": "communication-2024-02-14-q3ab",
+      "paper": "communication-2024-02-14",
+      "ref": "Q3(A–B)",
+      "marks": 2,
+      "title": "Complete the sentences",
+      "original": "Fill in the blanks: I saw ___ one-eyed person. An interjection is a word or phrase we use to ___ a strong feeling or emotion.",
+      "topic": "Grammar and vocabulary",
+      "answers": [
+        "communication-2024-02-14-q3ab-answer"
+      ],
+      "page": 9,
+      "note": "The scan appears to print “injection” where the grammar term should be “interjection”.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2024-02-14-q3ab"
+    },
+    {
+      "id": "communication-2025-03-20-q1a",
+      "paper": "communication-2025-03-20",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Draw and explain the elements of communication",
+      "original": "Describe the elements of the communication process. Draw a diagram.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2025-03-20-q1a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-03-20-q1a"
+    },
+    {
+      "id": "communication-2025-03-20-q1b",
+      "paper": "communication-2025-03-20",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Barriers to communication and how to overcome them",
+      "original": "Write short notes on barriers to communication and how to overcome them.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2025-03-20-q1b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-03-20-q1b"
+    },
+    {
+      "id": "communication-2025-03-20-q2ae",
+      "paper": "communication-2025-03-20",
+      "ref": "Q2(A–E)",
+      "marks": 5,
+      "title": "Complete five statements on communication",
+      "original": "Complete the statements about the start and end of communication, number of ways, oral response, sender and feedback.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2025-03-20-q2ae-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-03-20-q2ae"
+    },
+    {
+      "id": "communication-2025-04-16-q1a",
+      "paper": "communication-2025-04-16",
+      "ref": "Q1(A)",
+      "marks": 2.5,
+      "title": "Elements of professional appearance",
+      "original": "Write a short note on elements of professional appearance.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-04-16-q1a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "communication-2025-04-16-q1a"
+    },
+    {
+      "id": "communication-2025-04-16-q1b",
+      "paper": "communication-2025-04-16",
+      "ref": "Q1(B)",
+      "marks": 2.5,
+      "title": "Define nonverbal communication",
+      "original": "Write a short note defining nonverbal communication.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-04-16-q1b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "communication-2025-04-16-q1b"
+    },
+    {
+      "id": "communication-2025-04-16-q1c",
+      "paper": "communication-2025-04-16",
+      "ref": "Q1(C)",
+      "marks": 2.5,
+      "title": "Why dress codes matter",
+      "original": "Explain why dress code plays an important role.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-04-16-q1c-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "communication-2025-04-16-q1c"
+    },
+    {
+      "id": "communication-2025-04-16-q2a",
+      "paper": "communication-2025-04-16",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Body language, importance and main aspects",
+      "original": "Define body language, give its importance and explain its aspects.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-04-16-q2a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-04-16-q2a"
+    },
+    {
+      "id": "communication-2025-04-16-q2b",
+      "paper": "communication-2025-04-16",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Voice dynamics and voice modulation",
+      "original": "Define voice dynamics and voice modulation and explain their importance.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-04-16-q2b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-04-16-q2b"
+    },
+    {
+      "id": "communication-2025-05-13-q1a",
+      "paper": "communication-2025-05-13",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Draw and explain the communication cycle",
+      "original": "Explain the communication cycle with a diagram.",
+      "topic": "Communication process",
+      "answers": [
+        "communication-2025-05-13-q1a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q1a"
+    },
+    {
+      "id": "communication-2025-05-13-q1b",
+      "paper": "communication-2025-05-13",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Haptics and proxemics",
+      "original": "Explain haptics and proximity in detail.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-05-13-q1b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q1b"
+    },
+    {
+      "id": "communication-2025-05-13-q1c",
+      "paper": "communication-2025-05-13",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "Main forms of graphic language",
+      "original": "Write the aspects of graphic language.",
+      "topic": "Nonverbal communication",
+      "answers": [
+        "communication-2025-05-13-q1c-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q1c"
+    },
+    {
+      "id": "communication-2025-05-13-q2a",
+      "paper": "communication-2025-05-13",
+      "ref": "Q2(A)",
+      "marks": 4,
+      "title": "Identify the parts of speech",
+      "original": "Identify the underlined words “until” and “yourself” in the two sentences.",
+      "topic": "Grammar and vocabulary",
+      "answers": [
+        "communication-2025-05-13-q2a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q2a"
+    },
+    {
+      "id": "communication-2025-05-13-q2b",
+      "paper": "communication-2025-05-13",
+      "ref": "Q2(B)",
+      "marks": 3,
+      "title": "Choose the correct articles",
+      "original": "Complete: John gave her ___ gift. She is ___ good friend. They are ___ scientists.",
+      "topic": "Grammar and vocabulary",
+      "answers": [
+        "communication-2025-05-13-q2b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q2b"
+    },
+    {
+      "id": "communication-2025-05-13-q2c",
+      "paper": "communication-2025-05-13",
+      "ref": "Q2(C)",
+      "marks": 3,
+      "title": "Synonyms and antonym",
+      "original": "Give a synonym for commenced, an antonym for muster, and a synonym for devour.",
+      "topic": "Grammar and vocabulary",
+      "answers": [
+        "communication-2025-05-13-q2c-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q2c"
+    },
+    {
+      "id": "communication-2025-05-13-q3a",
+      "paper": "communication-2025-05-13",
+      "ref": "Q3(A)",
+      "marks": 10,
+      "title": "Draft a circular about a housing loan scheme",
+      "original": "Draft a Junior Engineers Association circular announcing a co-operative bank housing loan scheme. Include benefits and a contact person.",
+      "topic": "Professional writing",
+      "answers": [
+        "communication-2025-05-13-q3a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q3a"
+    },
+    {
+      "id": "communication-2025-05-13-q3b",
+      "paper": "communication-2025-05-13",
+      "ref": "Q3(B)",
+      "marks": 10,
+      "title": "Define email and explain five etiquette rules",
+      "original": "What is an email? List five basic principles of email etiquette.",
+      "topic": "Professional writing",
+      "answers": [
+        "communication-2025-05-13-q3b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q3b"
+    },
+    {
+      "id": "communication-2025-05-13-q3c",
+      "paper": "communication-2025-05-13",
+      "ref": "Q3(C)",
+      "marks": 10,
+      "title": "Draft a principal’s memorandum about repeated misconduct",
+      "original": "Draft a memorandum about repeated misbehaviour despite verbal warnings. Mention the specific behaviour and warn about stricter action.",
+      "topic": "Professional writing",
+      "answers": [
+        "communication-2025-05-13-q3c-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "communication-2025-05-13-q3c"
+    }
+  ],
+  "answers": {
+    "speech": {
+      "title": "What are parts of speech? Explain any five with examples.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Parts of speech are groups of words based on the job they do in a sentence. The same word can do different jobs in different sentences."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Five parts of speech",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Part",
+              "Job",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Noun",
+                "Names a person, place, thing or idea",
+                "The LIBRARY is open."
+              ],
+              [
+                "Pronoun",
+                "Takes the place of a noun or noun phrase",
+                "Riya is here. SHE is early."
+              ],
+              [
+                "Verb",
+                "Expresses an action or a state",
+                "They WRITE notes."
+              ],
+              [
+                "Adjective",
+                "Describes a noun",
+                "The BLUE bag is mine."
+              ],
+              [
+                "Adverb",
+                "Modifies a verb, adjective or another adverb",
+                "He spoke CLEARLY."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "What are parts of speech? Explain any five with examples.\nDefinition\nParts of speech are groups of words based on the job they do in a sentence. The same word can do different jobs in different sentences.\n\nFive parts of speech\n{'headers': ['Part', 'Job', 'Example'], 'rows': [['Noun', 'Names a person, place, thing or idea', 'The LIBRARY is open.'], ['Pronoun', 'Takes the place of a noun or noun phrase', 'Riya is here. SHE is early.'], ['Verb', 'Expresses an action or a state', 'They WRITE notes.'], ['Adjective', 'Describes a noun', 'The BLUE bag is mine.'], ['Adverb', 'Modifies a verb, adjective or another adverb', 'He spoke CLEARLY.']]}",
+      "externalReferences": []
+    },
+    "concept": {
+      "title": "What is communication? Explain the concept.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Communication is the exchange of information, ideas or feelings so that people can understand one another. A sender expresses a message. A receiver interprets it and may respond."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "How understanding is reached",
+          "paragraphs": [],
+          "bullets": [
+            "People can communicate through speech, writing, signs, gestures or a combination of these.",
+            "Meaning depends on the words, situation and people involved. Noise, unfamiliar terms or assumptions can change how the message is understood.",
+            "Feedback helps check understanding. For example, a class representative announces a new deadline and asks a student to repeat the date."
+          ]
+        }
+      ],
+      "text": "What is communication? Explain the concept.\nMeaning\nCommunication is the exchange of information, ideas or feelings so that people can understand one another. A sender expresses a message. A receiver interprets it and may respond.\n\nHow understanding is reached\nPeople can communicate through speech, writing, signs, gestures or a combination of these.\nMeaning depends on the words, situation and people involved. Noise, unfamiliar terms or assumptions can change how the message is understood.\nFeedback helps check understanding. For example, a class representative announces a new deadline and asks a student to repeat the date.\n",
+      "externalReferences": []
+    },
+    "terms": {
+      "title": "Define upward communication, informal communication and internal communication.",
+      "sections": [
+        {
+          "title": "Three terms",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Term",
+              "Meaning",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Upward",
+                "Information moves from a lower level to a higher level in an organization.",
+                "A clerk sends a progress report to a supervisor."
+              ],
+              [
+                "Informal",
+                "Information travels through unofficial channels.",
+                "Coworkers discuss a scheduling change over lunch."
+              ],
+              [
+                "Internal",
+                "People exchange messages within the same organization.",
+                "The office sends an internal meeting notice."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Define upward communication, informal communication and internal communication.\nThree terms\n{'headers': ['Term', 'Meaning', 'Example'], 'rows': [['Upward', 'Information moves from a lower level to a higher level in an organization.', 'A clerk sends a progress report to a supervisor.'], ['Informal', 'Information travels through unofficial channels.', 'Coworkers discuss a scheduling change over lunch.'], ['Internal', 'People exchange messages within the same organization.', 'The office sends an internal meeting notice.']]}",
+      "externalReferences": []
+    },
+    "tense": {
+      "title": "Write the formulas for future perfect tense and past continuous tense.",
+      "sections": [
+        {
+          "title": "Tense formulas",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Tense",
+              "Affirmative structure",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Future perfect",
+                "Subject + will have + past participle (V3)",
+                "She will have submitted the report by Friday."
+              ],
+              [
+                "Past continuous",
+                "Subject + was/were + verb-ing",
+                "They were studying at 6 p.m."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Write the formulas for future perfect tense and past continuous tense.\nTense formulas\n{'headers': ['Tense', 'Affirmative structure', 'Example'], 'rows': [['Future perfect', 'Subject + will have + past participle (V3)', 'She will have submitted the report by Friday.'], ['Past continuous', 'Subject + was/were + verb-ing', 'They were studying at 6 p.m.']]}",
+      "externalReferences": []
+    },
+    "report": {
+      "title": "Write a report on a tree plantation programme organised by your college.",
+      "sections": [
+        {
+          "title": "Tree Plantation Programme",
+          "paragraphs": [
+            "By Ananya Patil, Student Reporter",
+            "Government College of Engineering organised a tree plantation programme on 21 March 2024 at the college campus. The NSS unit arranged the event to increase green cover and encourage students to care for native trees.",
+            "After a short briefing, student volunteers and teachers planted 50 neem, jamun and other native saplings near the sports ground and along the campus boundary. The grounds team showed volunteers how to water the plants and protect them with tree guards.",
+            "At the end of the programme, the NSS coordinator assigned each volunteer group a section to maintain. The unit will check survival and watering every month."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Write a report on a tree plantation programme organised by your college.\nTree Plantation Programme\nBy Ananya Patil, Student Reporter\nGovernment College of Engineering organised a tree plantation programme on 21 March 2024 at the college campus. The NSS unit arranged the event to increase green cover and encourage students to care for native trees.\nAfter a short briefing, student volunteers and teachers planted 50 neem, jamun and other native saplings near the sports ground and along the campus boundary. The grounds team showed volunteers how to water the plants and protect them with tree guards.\nAt the end of the programme, the NSS coordinator assigned each volunteer group a section to maintain. The unit will check survival and watering every month.\n",
+      "externalReferences": []
+    },
+    "memo": {
+      "title": "Write a memo to your junior clerk for absence from duty without prior permission.",
+      "sections": [
+        {
+          "title": "Office memorandum",
+          "paragraphs": [
+            "Government College of Engineering",
+            "Date — 27 March 2024\nTo — Mr R. Deshmukh, Junior Clerk\nFrom — Office Superintendent\nSubject — Absence from duty on 26 March 2024",
+            "The attendance record shows that you were absent on 26 March 2024 and that the office received no prior leave request or notice. Please submit a written explanation by 29 March 2024.",
+            "For planned leave, obtain approval before leaving duty. In an emergency, inform the office as soon as possible. Please acknowledge receipt of this memo.",
+            "Office Superintendent"
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Write a memo to your junior clerk for absence from duty without prior permission.\nOffice memorandum\nGovernment College of Engineering\nDate — 27 March 2024\nTo — Mr R. Deshmukh, Junior Clerk\nFrom — Office Superintendent\nSubject — Absence from duty on 26 March 2024\nThe attendance record shows that you were absent on 26 March 2024 and that the office received no prior leave request or notice. Please submit a written explanation by 29 March 2024.\nFor planned leave, obtain approval before leaving duty. In an emergency, inform the office as soon as possible. Please acknowledge receipt of this memo.\nOffice Superintendent\n",
+      "externalReferences": []
+    },
+    "signals": {
+      "title": "Explain posture, silence, and dress and appearance with one example each.",
+      "sections": [
+        {
+          "title": "Meaning and example",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Aspect",
+              "Meaning and example"
+            ],
+            "rows": [
+              [
+                "Posture",
+                "The way we hold our body. Sitting upright while listening can show attention."
+              ],
+              [
+                "Silence",
+                "A pause or absence of speech can convey a message in context. Pausing after a question gives the listener time to think."
+              ],
+              [
+                "Dress and appearance",
+                "Clothing and grooming shape the impression we give. Wearing clean formal clothes to an interview shows attention to the occasion."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain posture, silence, and dress and appearance with one example each.\nMeaning and example\n{'headers': ['Aspect', 'Meaning and example'], 'rows': [['Posture', 'The way we hold our body. Sitting upright while listening can show attention.'], ['Silence', 'A pause or absence of speech can convey a message in context. Pausing after a question gives the listener time to think.'], ['Dress and appearance', 'Clothing and grooming shape the impression we give. Wearing clean formal clothes to an interview shows attention to the occasion.']]}",
+      "externalReferences": []
+    },
+    "blanks": {
+      "title": "Fill the blanks about nonverbal signals and the codes that support spoken communication.",
+      "sections": [
+        {
+          "title": "A. Sound",
+          "paragraphs": [
+            "Choose sound from the printed choices. A sigh or a change in tone can carry meaning without words."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "B. Nonverbal",
+          "paragraphs": [
+            "The expected choice is nonverbal. In speech, tone, pauses and facial expressions can help explain what the words mean. Written and other verbal messages use different cues."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Fill the blanks about nonverbal signals and the codes that support spoken communication.\nA. Sound\nChoose sound from the printed choices. A sigh or a change in tone can carry meaning without words.\n\nB. Nonverbal\nThe expected choice is nonverbal. In speech, tone, pauses and facial expressions can help explain what the words mean. Written and other verbal messages use different cues.\n",
+      "externalReferences": []
+    },
+    "notice": {
+      "title": "Draft a notice informing students about a sports meet, giving the schedule of activities.",
+      "sections": [
+        {
+          "title": "Government College of Engineering · NOTICE",
+          "paragraphs": [
+            "6 May 2024\nAnnual Sports Meet",
+            "All students are invited to the Annual Sports Meet on 18 May 2024 at the college sports ground. Participants should report to the registration desk by 8:30 a.m."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Schedule",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Time",
+              "Activity"
+            ],
+            "rows": [
+              [
+                "9:00 a.m.",
+                "Opening and march-past"
+              ],
+              [
+                "9:30 a.m.",
+                "Track races"
+              ],
+              [
+                "11:30 a.m.",
+                "Long jump and shot put"
+              ],
+              [
+                "2:00 p.m.",
+                "Relay finals"
+              ],
+              [
+                "4:00 p.m.",
+                "Prize distribution"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Registration",
+          "paragraphs": [
+            "Register with the sports office by 15 May. Bring your college ID and suitable sportswear.\nSports Secretary, Students’ Association"
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Draft a notice informing students about a sports meet, giving the schedule of activities.\nGovernment College of Engineering · NOTICE\n6 May 2024\nAnnual Sports Meet\nAll students are invited to the Annual Sports Meet on 18 May 2024 at the college sports ground. Participants should report to the registration desk by 8:30 a.m.\n\nSchedule\n{'headers': ['Time', 'Activity'], 'rows': [['9:00 a.m.', 'Opening and march-past'], ['9:30 a.m.', 'Track races'], ['11:30 a.m.', 'Long jump and shot put'], ['2:00 p.m.', 'Relay finals'], ['4:00 p.m.', 'Prize distribution']]}\nRegistration\nRegister with the sports office by 15 May. Bring your college ID and suitable sportswear.\nSports Secretary, Students’ Association\n",
+      "externalReferences": []
+    },
+    "process": {
+      "title": "Explain the process of communication using its different elements.",
+      "sections": [
+        {
+          "title": "Communication cycle",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "message"
+        },
+        {
+          "title": "Elements in order",
+          "paragraphs": [],
+          "bullets": [
+            "Sender forms an idea. Encoding turns that idea into words, images or another signal.",
+            "The message is the information sent. The channel is the route, such as speech, email or a notice.",
+            "The receiver gets the message and decodes it by interpreting its meaning.",
+            "Feedback is the response that tells the sender whether the message was understood.",
+            "Noise is any interference, such as background sound, unclear wording or a broken connection. Context shapes how both people interpret the exchange."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A teacher emails a revised deadline. A student reads the date and replies to confirm it. An incomplete subject line could make the student overlook the update."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Explain the process of communication using its different elements.\nCommunication cycle\n\nElements in order\nSender forms an idea. Encoding turns that idea into words, images or another signal.\nThe message is the information sent. The channel is the route, such as speech, email or a notice.\nThe receiver gets the message and decodes it by interpreting its meaning.\nFeedback is the response that tells the sender whether the message was understood.\nNoise is any interference, such as background sound, unclear wording or a broken connection. Context shapes how both people interpret the exchange.\n\nExample\nA teacher emails a revised deadline. A student reads the date and replies to confirm it. An incomplete subject line could make the student overlook the update.\n",
+      "externalReferences": []
+    },
+    "circular": {
+      "title": "As General Secretary of the Students’ Association, draft a circular announcing the town’s book bank facility.",
+      "sections": [
+        {
+          "title": "Students’ Association · CIRCULAR",
+          "paragraphs": [
+            "Circular No. SA/07/2024\n6 May 2024\nTo all students\nBook Bank Facility at the Municipal Library",
+            "The Municipal Library has opened a book bank for college students from 13 May 2024. Students may borrow up to two available textbooks for a semester. The counter is open Monday to Saturday from 10 a.m. to 4 p.m.",
+            "Bring your college ID and a copy of your current enrolment receipt. Register at the library desk, check the return date and retain the issue slip. For help finding titles, contact the Students’ Association office.",
+            "Ananya Patil\nGeneral Secretary, Students’ Association"
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "As General Secretary of the Students’ Association, draft a circular announcing the town’s book bank facility.\nStudents’ Association · CIRCULAR\nCircular No. SA/07/2024\n6 May 2024\nTo all students\nBook Bank Facility at the Municipal Library\nThe Municipal Library has opened a book bank for college students from 13 May 2024. Students may borrow up to two available textbooks for a semester. The counter is open Monday to Saturday from 10 a.m. to 4 p.m.\nBring your college ID and a copy of your current enrolment receipt. Register at the library desk, check the return date and retain the issue slip. For help finding titles, contact the Students’ Association office.\nAnanya Patil\nGeneral Secretary, Students’ Association\n",
+      "externalReferences": []
+    },
+    "barriers": {
+      "title": "What is a psychological barrier? Explain any four with remedies.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "A psychological barrier is a mental or emotional factor that prevents people from sending, receiving or interpreting a message clearly."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Four barriers and remedies",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Barrier",
+              "Effect",
+              "Remedy"
+            ],
+            "rows": [
+              [
+                "Fear or anxiety",
+                "The person avoids speaking or asking questions.",
+                "Invite questions privately or in a supportive setting."
+              ],
+              [
+                "Prejudice",
+                "A person judges the speaker before considering the message.",
+                "Listen fully and check claims against evidence."
+              ],
+              [
+                "Anger or stress",
+                "A neutral message can sound hostile or be misunderstood.",
+                "Pause before responding and return to the discussion calmly."
+              ],
+              [
+                "Lack of attention",
+                "The listener misses essential details.",
+                "Reduce distractions and ask the listener to repeat the main action."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "What is a psychological barrier? Explain any four with remedies.\nDefinition\nA psychological barrier is a mental or emotional factor that prevents people from sending, receiving or interpreting a message clearly.\n\nFour barriers and remedies\n{'headers': ['Barrier', 'Effect', 'Remedy'], 'rows': [['Fear or anxiety', 'The person avoids speaking or asking questions.', 'Invite questions privately or in a supportive setting.'], ['Prejudice', 'A person judges the speaker before considering the message.', 'Listen fully and check claims against evidence.'], ['Anger or stress', 'A neutral message can sound hostile or be misunderstood.', 'Pause before responding and return to the discussion calmly.'], ['Lack of attention', 'The listener misses essential details.', 'Reduce distractions and ask the listener to repeat the main action.']]}",
+      "externalReferences": []
+    },
+    "email": {
+      "title": "What is email communication? State the importance of email etiquette in the workplace.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Email communication is the exchange of written messages and attachments using electronic mail. In a workplace it supports requests, updates and decisions that people can refer to later."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Good practice and its value",
+          "paragraphs": [],
+          "bullets": [
+            "Give a meaningful subject so people can identify and find the message.",
+            "Use a courteous greeting and plain language. State the requested action and deadline early.",
+            "Use To for people expected to act and CC for people who need the information. Take care with Reply All and confidential details.",
+            "Check the recipient list, facts, tone and attachments before sending. This prevents confusion and accidental disclosure.",
+            "Sign with your name and role. Respond in a reasonable time so work can move forward."
+          ]
+        }
+      ],
+      "text": "What is email communication? State the importance of email etiquette in the workplace.\nDefinition\nEmail communication is the exchange of written messages and attachments using electronic mail. In a workplace it supports requests, updates and decisions that people can refer to later.\n\nGood practice and its value\nGive a meaningful subject so people can identify and find the message.\nUse a courteous greeting and plain language. State the requested action and deadline early.\nUse To for people expected to act and CC for people who need the information. Take care with Reply All and confidential details.\nCheck the recipient list, facts, tone and attachments before sending. This prevents confusion and accidental disclosure.\nSign with your name and role. Respond in a reasonable time so work can move forward.\n",
+      "externalReferences": []
+    },
+    "body": {
+      "title": "What is nonverbal communication? Explain different aspects of body language.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Nonverbal communication conveys meaning through signals other than words. Body language includes the movements, positions and expressions people use while communicating."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Aspects of body language",
+          "paragraphs": [],
+          "bullets": [
+            "Facial expressions show emotions such as interest or surprise.",
+            "Eye contact may show attention. Its meaning depends on the setting and culture.",
+            "Gestures add meaning, such as pointing to a diagram or nodding in agreement.",
+            "Posture and movement can suggest how involved a person feels. Leaning slightly towards a speaker can show interest.",
+            "Personal space and orientation affect interaction. Facing a colleague at a comfortable distance makes conversation easier."
+          ]
+        },
+        {
+          "title": "Reading the cues",
+          "paragraphs": [
+            "Interpret several cues along with the situation. A single gesture can have more than one meaning."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "What is nonverbal communication? Explain different aspects of body language.\nMeaning\nNonverbal communication conveys meaning through signals other than words. Body language includes the movements, positions and expressions people use while communicating.\n\nAspects of body language\nFacial expressions show emotions such as interest or surprise.\nEye contact may show attention. Its meaning depends on the setting and culture.\nGestures add meaning, such as pointing to a diagram or nodding in agreement.\nPosture and movement can suggest how involved a person feels. Leaning slightly towards a speaker can show interest.\nPersonal space and orientation affect interaction. Facing a colleague at a comfortable distance makes conversation easier.\n\nReading the cues\nInterpret several cues along with the situation. A single gesture can have more than one meaning.\n",
+      "externalReferences": []
+    },
+    "voice": {
+      "title": "Write a short note on voice modulation.",
+      "sections": [
+        {
+          "title": "Voice modulation",
+          "paragraphs": [
+            "Voice modulation means varying pitch, volume, pace and pauses to make speech clear and expressive. Slow down before a key point and pause after it. This helps listeners recognize what matters and gives them time to understand."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Write a short note on voice modulation.\nVoice modulation\nVoice modulation means varying pitch, volume, pace and pauses to make speech clear and expressive. Slow down before a key point and pause after it. This helps listeners recognize what matters and gives them time to understand.\n",
+      "externalReferences": []
+    },
+    "clothes": {
+      "title": "Write a short note on professional clothing etiquette.",
+      "sections": [
+        {
+          "title": "Professional clothing etiquette",
+          "paragraphs": [
+            "Dress in clean, neat clothing suitable for the work, setting and expected dress code. For example, wear suitable formal clothing to an interview and the required protective footwear in a workshop. Choose clothing that supports both safety and a professional appearance."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Write a short note on professional clothing etiquette.\nProfessional clothing etiquette\nDress in clean, neat clothing suitable for the work, setting and expected dress code. For example, wear suitable formal clothing to an interview and the required protective footwear in a workshop. Choose clothing that supports both safety and a professional appearance.\n",
+      "externalReferences": []
+    },
+    "synonym": {
+      "title": "Write synonyms of reel and upright.",
+      "sections": [
+        {
+          "title": "Synonyms with meaning",
+          "paragraphs": [],
+          "bullets": [
+            "Reel → spool (a noun meaning a roll or holder for film or thread). As a verb meaning lose balance, reel → stagger.",
+            "Upright → erect (standing straight). In the moral sense, upright → honest."
+          ]
+        }
+      ],
+      "text": "Write synonyms of reel and upright.\nSynonyms with meaning\nReel → spool (a noun meaning a roll or holder for film or thread). As a verb meaning lose balance, reel → stagger.\nUpright → erect (standing straight). In the moral sense, upright → honest.\n",
+      "externalReferences": []
+    },
+    "antonym": {
+      "title": "Write antonyms of talent and kindle.",
+      "sections": [
+        {
+          "title": "Antonyms",
+          "paragraphs": [],
+          "bullets": [
+            "Talent → lack of ability or ineptitude, depending on the sentence.",
+            "Kindle → extinguish, when kindle means to start a fire."
+          ]
+        }
+      ],
+      "text": "Write antonyms of talent and kindle.\nAntonyms\nTalent → lack of ability or ineptitude, depending on the sentence.\nKindle → extinguish, when kindle means to start a fire.\n",
+      "externalReferences": []
+    },
+    "adverb": {
+      "title": "Identify the adverbs in “The postman comes to her daily” and “The mangoes are almost ripe.”",
+      "sections": [
+        {
+          "title": "Identify the words",
+          "paragraphs": [],
+          "bullets": [
+            "Daily modifies comes. It tells how often the postman comes.",
+            "Almost modifies ripe. It tells to what degree the mangoes are ripe."
+          ]
+        }
+      ],
+      "text": "Identify the adverbs in “The postman comes to her daily” and “The mangoes are almost ripe.”\nIdentify the words\nDaily modifies comes. It tells how often the postman comes.\nAlmost modifies ripe. It tells to what degree the mangoes are ripe.\n",
+      "externalReferences": []
+    },
+    "communication-2024-02-14-q1a-answer": {
+      "title": "Explain five tenses with examples",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Tense shows when a situation takes place. In exam grammar, tense and aspect are usually taught together. Aspect tells you whether an action is in progress, complete, or habitual."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Five common forms",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Form",
+              "Use",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Simple present",
+                "Habit or general truth",
+                "I study every evening."
+              ],
+              [
+                "Present continuous",
+                "Action in progress now",
+                "I am studying now."
+              ],
+              [
+                "Present perfect",
+                "Past action with a present result",
+                "I have finished my assignment."
+              ],
+              [
+                "Simple past",
+                "Completed action at a past time",
+                "I studied yesterday."
+              ],
+              [
+                "Simple future",
+                "Future event or decision",
+                "I will study tomorrow."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Meaning Tense shows when a situation takes place. In exam grammar, tense and aspect are usually taught together. Aspect tells you whether an action is in progress, complete, or habitual. Five common forms Simple present Habit or general truth I study every evening. Present continuous Action in progress now I am studying now. Present perfect Past action with a present result I have finished my assignment. Simple past Completed action at a past time I studied yesterday. Simple future Future event or decision I will study tomorrow.",
+      "externalReferences": [
+        {
+          "title": "Cambridge · English Grammar Today",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/English"
+        },
+        {
+          "title": "Cambridge · Articles",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles"
+        },
+        {
+          "title": "Purdue OWL · Parts of speech",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html"
+        }
+      ]
+    },
+    "communication-2024-02-14-q1b-answer": {
+      "title": "Explain the concept of communication",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Communication is the process of sharing information, ideas or feelings so that another person can understand them."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "The communication cycle",
+          "paragraphs": [],
+          "bullets": [
+            "The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding.",
+            "The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding.",
+            "The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood.",
+            "Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon."
+          ],
+          "diagram": "message"
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Meaning Communication is the process of sharing information, ideas or feelings so that another person can understand them. The communication cycle The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding. The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding. The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood. Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon. Example A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2024-02-14-q2ac-answer": {
+      "title": "Formal, downward and diagonal communication",
+      "sections": [
+        {
+          "title": "Definitions",
+          "paragraphs": [],
+          "bullets": [
+            "Formal communication follows official channels. Example — a notice from the college office.",
+            "Downward communication flows from a higher level to a lower level. Example — a manager assigns a task to an assistant.",
+            "Diagonal communication crosses both departments and levels. Example — a sales assistant asks the finance manager to verify a bill."
+          ]
+        }
+      ],
+      "text": "Definitions Formal communication follows official channels. Example — a notice from the college office. Downward communication flows from a higher level to a lower level. Example — a manager assigns a task to an assistant. Diagonal communication crosses both departments and levels. Example — a sales assistant asks the finance manager to verify a bill.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2024-02-14-q3ab-answer": {
+      "title": "Complete the sentences",
+      "sections": [
+        {
+          "title": "Completed sentences",
+          "paragraphs": [],
+          "bullets": [
+            "I saw a one-eyed person. “One” begins with a /w/ sound, so the article is “a”.",
+            "An interjection is a word or phrase we use to express a strong feeling or emotion."
+          ]
+        }
+      ],
+      "text": "Completed sentences I saw a one-eyed person. “One” begins with a /w/ sound, so the article is “a”. An interjection is a word or phrase we use to express a strong feeling or emotion.",
+      "externalReferences": [
+        {
+          "title": "Cambridge · English Grammar Today",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/English"
+        },
+        {
+          "title": "Cambridge · Articles",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles"
+        },
+        {
+          "title": "Purdue OWL · Parts of speech",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html"
+        }
+      ]
+    },
+    "communication-2025-03-20-q1a-answer": {
+      "title": "Draw and explain the elements of communication",
+      "sections": [
+        {
+          "title": "The communication cycle",
+          "paragraphs": [],
+          "bullets": [
+            "The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding.",
+            "The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding.",
+            "The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood.",
+            "Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon."
+          ],
+          "diagram": "message"
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "The communication cycle The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding. The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding. The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood. Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon. Example A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-03-20-q1b-answer": {
+      "title": "Barriers to communication and how to overcome them",
+      "sections": [
+        {
+          "title": "Identify the barrier and give a remedy",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Barrier",
+              "Example",
+              "Remedy"
+            ],
+            "rows": [
+              [
+                "Physical",
+                "Background noise",
+                "Move to a quiet room or choose a written channel."
+              ],
+              [
+                "Semantic",
+                "Unfamiliar abbreviations",
+                "Use common words and define technical terms."
+              ],
+              [
+                "Psychological",
+                "Stress or fear of speaking up",
+                "Listen calmly and invite questions."
+              ],
+              [
+                "Organisational",
+                "A message passes through too many people",
+                "Use a clear, direct reporting channel."
+              ],
+              [
+                "Cultural",
+                "A gesture means different things in different groups",
+                "Use respectful language and check how it was understood."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Identify the barrier and give a remedy Physical Background noise Move to a quiet room or choose a written channel. Semantic Unfamiliar abbreviations Use common words and define technical terms. Psychological Stress or fear of speaking up Listen calmly and invite questions. Organisational A message passes through too many people Use a clear, direct reporting channel. Cultural A gesture means different things in different groups Use respectful language and check how it was understood.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-03-20-q2ae-answer": {
+      "title": "Complete five statements on communication",
+      "sections": [
+        {
+          "title": "Write the full sentences",
+          "paragraphs": [],
+          "bullets": [
+            "The communication process starts with the sender and ends with feedback.",
+            "Communication is a two-way process in the interactive model.",
+            "In oral communication there is a possibility of immediate feedback.",
+            "The sender is a person who transmits the message.",
+            "The response to a sender’s message is called feedback."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Write the full sentences The communication process starts with the sender and ends with feedback. Communication is a two-way process in the interactive model. In oral communication there is a possibility of immediate feedback. The sender is a person who transmits the message. The response to a sender’s message is called feedback.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-04-16-q1a-answer": {
+      "title": "Elements of professional appearance",
+      "sections": [
+        {
+          "title": "Elements",
+          "paragraphs": [],
+          "bullets": [
+            "Wear clean clothing appropriate for the workplace or event. Keep shoes and accessories suitable for the task.",
+            "Maintain personal hygiene and tidy grooming. Carry required items such as an ID card or protective clothing.",
+            "Use attentive posture and a respectful manner. Appearance and behaviour together affect first impressions."
+          ]
+        }
+      ],
+      "text": "Elements Wear clean clothing appropriate for the workplace or event. Keep shoes and accessories suitable for the task. Maintain personal hygiene and tidy grooming. Carry required items such as an ID card or protective clothing. Use attentive posture and a respectful manner. Appearance and behaviour together affect first impressions.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-04-16-q1b-answer": {
+      "title": "Define nonverbal communication",
+      "sections": [
+        {
+          "title": "Nonverbal communication",
+          "paragraphs": [
+            "Nonverbal communication conveys meaning through cues such as facial expression, posture, gesture, eye contact, distance and tone of voice. A nod can show agreement, and a long pause can signal hesitation. These cues can support or contradict spoken words."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Nonverbal communication Nonverbal communication conveys meaning through cues such as facial expression, posture, gesture, eye contact, distance and tone of voice. A nod can show agreement, and a long pause can signal hesitation. These cues can support or contradict spoken words.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-04-16-q1c-answer": {
+      "title": "Why dress codes matter",
+      "sections": [
+        {
+          "title": "Why a dress code matters",
+          "paragraphs": [],
+          "bullets": [
+            "Clothing suitable for the occasion shows respect for the audience and helps create a professional first impression.",
+            "A uniform or ID can identify roles. Protective clothing, such as safety shoes in a workshop, also has a practical purpose.",
+            "The rules should fit the setting and task. An interview, a laboratory and a formal function may have different requirements."
+          ]
+        }
+      ],
+      "text": "Why a dress code matters Clothing suitable for the occasion shows respect for the audience and helps create a professional first impression. A uniform or ID can identify roles. Protective clothing, such as safety shoes in a workshop, also has a practical purpose. The rules should fit the setting and task. An interview, a laboratory and a formal function may have different requirements.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-04-16-q2a-answer": {
+      "title": "Body language, importance and main aspects",
+      "sections": [
+        {
+          "title": "Meaning and importance",
+          "paragraphs": [
+            "Body language is the message conveyed by physical behaviour. It helps people judge attention, emotion and confidence. Its meaning can depend on the situation and culture."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Main aspects",
+          "paragraphs": [],
+          "bullets": [
+            "Facial expressions show feelings such as pleasure or concern.",
+            "Eye contact can show attention.",
+            "Gestures, such as pointing or nodding, add meaning to speech.",
+            "Posture and movement can make a speaker appear engaged or withdrawn.",
+            "Personal distance and body orientation affect how comfortable a conversation feels."
+          ]
+        }
+      ],
+      "text": "Meaning and importance Body language is the message conveyed by physical behaviour. It helps people judge attention, emotion and confidence. Its meaning can depend on the situation and culture. Main aspects Facial expressions show feelings such as pleasure or concern. Eye contact can show attention. Gestures, such as pointing or nodding, add meaning to speech. Posture and movement can make a speaker appear engaged or withdrawn. Personal distance and body orientation affect how comfortable a conversation feels.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-04-16-q2b-answer": {
+      "title": "Voice dynamics and voice modulation",
+      "sections": [
+        {
+          "title": "Definitions",
+          "paragraphs": [
+            "Voice dynamics are the changes we hear in a person’s speech, such as pitch, loudness, pace and pauses. Voice modulation is the deliberate use of those changes to make meaning clearer."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "How a speaker uses modulation",
+          "paragraphs": [],
+          "bullets": [
+            "Slow down for difficult information.",
+            "Pause before an important point.",
+            "Stress a key word instead of making the whole sentence louder.",
+            "Vary pitch naturally to signal a question or show interest.",
+            "These habits keep listeners engaged and help them understand emphasis."
+          ]
+        }
+      ],
+      "text": "Definitions Voice dynamics are the changes we hear in a person’s speech, such as pitch, loudness, pace and pauses. Voice modulation is the deliberate use of those changes to make meaning clearer. How a speaker uses modulation Slow down for difficult information. Pause before an important point. Stress a key word instead of making the whole sentence louder. Vary pitch naturally to signal a question or show interest. These habits keep listeners engaged and help them understand emphasis.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q1a-answer": {
+      "title": "Draw and explain the communication cycle",
+      "sections": [
+        {
+          "title": "The communication cycle",
+          "paragraphs": [],
+          "bullets": [
+            "The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding.",
+            "The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding.",
+            "The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood.",
+            "Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon."
+          ],
+          "diagram": "message"
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "The communication cycle The sender turns an idea into a message. Putting the idea into words, images or gestures is called encoding. The message travels through a channel such as speech, email or a notice. The receiver interprets it. This is called decoding. The receiver sends feedback, such as a reply or a question. Feedback helps the sender check whether the message was understood. Noise can interfere at any stage. It can be physical, such as a loud fan, or a problem with meaning, such as unfamiliar jargon. Example A teacher emails the assignment instructions. A student reads them and replies to confirm the deadline. The email is the channel and the reply is feedback.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q1b-answer": {
+      "title": "Haptics and proxemics",
+      "sections": [
+        {
+          "title": "Haptics",
+          "paragraphs": [
+            "Haptics is communication through touch. A handshake can convey a greeting. The purpose and acceptability of touch depend on the relationship, culture and consent."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Proxemics",
+          "paragraphs": [
+            "Proxemics is communication through the use of space. Close distance may suit a private conversation. A larger distance is common when speaking to a class. Typical categories are intimate, personal, social and public space. Boundaries vary by situation and culture."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Haptics Haptics is communication through touch. A handshake can convey a greeting. The purpose and acceptability of touch depend on the relationship, culture and consent. Proxemics Proxemics is communication through the use of space. Close distance may suit a private conversation. A larger distance is common when speaking to a class. Typical categories are intimate, personal, social and public space. Boundaries vary by situation and culture.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q1c-answer": {
+      "title": "Main forms of graphic language",
+      "sections": [
+        {
+          "title": "Graphic language",
+          "paragraphs": [
+            "Graphic language communicates information visually, often faster than a paragraph can."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Main forms",
+          "paragraphs": [],
+          "bullets": [
+            "Symbols and signs use simple pictures, such as an exit sign.",
+            "A chart or graph shows a comparison or trend.",
+            "A map shows location and direction.",
+            "A diagram or flowchart shows parts of a system or the sequence of a process.",
+            "A clear graphic uses labels, a legend where needed, readable scale and an uncluttered layout."
+          ]
+        }
+      ],
+      "text": "Graphic language Graphic language communicates information visually, often faster than a paragraph can. Main forms Symbols and signs use simple pictures, such as an exit sign. A chart or graph shows a comparison or trend. A map shows location and direction. A diagram or flowchart shows parts of a system or the sequence of a process. A clear graphic uses labels, a legend where needed, readable scale and an uncluttered layout.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "University of Minnesota · Nonverbal communication",
+          "url": "https://open.lib.umn.edu/commpractice/chapter/h1-eight-forms-of-nonverbal-communication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q2a-answer": {
+      "title": "Identify the parts of speech",
+      "sections": [
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [
+            "“Until” in “I’ll wait until she arrives” is a subordinating conjunction. It introduces the time clause “she arrives”.",
+            "“Yourself” in “Please look after yourself” is a reflexive pronoun. It refers back to the understood subject “you”."
+          ]
+        }
+      ],
+      "text": "Answers “Until” in “I’ll wait until she arrives” is a subordinating conjunction. It introduces the time clause “she arrives”. “Yourself” in “Please look after yourself” is a reflexive pronoun. It refers back to the understood subject “you”.",
+      "externalReferences": [
+        {
+          "title": "Cambridge · English Grammar Today",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/English"
+        },
+        {
+          "title": "Cambridge · Articles",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles"
+        },
+        {
+          "title": "Purdue OWL · Parts of speech",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q2b-answer": {
+      "title": "Choose the correct articles",
+      "sections": [
+        {
+          "title": "Completed sentences",
+          "paragraphs": [],
+          "bullets": [
+            "John gave her a gift.",
+            "She is a good friend.",
+            "They are scientists. A plural occupation used generally takes no article."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Completed sentences John gave her a gift. She is a good friend. They are scientists. A plural occupation used generally takes no article.",
+      "externalReferences": [
+        {
+          "title": "Cambridge · English Grammar Today",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/English"
+        },
+        {
+          "title": "Cambridge · Articles",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles"
+        },
+        {
+          "title": "Purdue OWL · Parts of speech",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q2c-answer": {
+      "title": "Synonyms and antonym",
+      "sections": [
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [
+            "Commenced → began.",
+            "Muster → disperse, when “muster” means to assemble.",
+            "Devour → gobble, when it means to eat hungrily."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Answers Commenced → began. Muster → disperse, when “muster” means to assemble. Devour → gobble, when it means to eat hungrily.",
+      "externalReferences": [
+        {
+          "title": "Cambridge · English Grammar Today",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/English"
+        },
+        {
+          "title": "Cambridge · Articles",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles"
+        },
+        {
+          "title": "Purdue OWL · Parts of speech",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q3a-answer": {
+      "title": "Draft a circular about a housing loan scheme",
+      "sections": [
+        {
+          "title": "Model circular",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "JUNIOR ENGINEERS ASSOCIATION\nCircular No. JEA/05/2025                                      13 May 2025\nTo: All members\nSubject: Co-operative bank housing loan scheme\n\nThe Association’s co-operative bank has introduced a housing loan\nscheme for eligible members. Members can apply for financing to buy\nor build a home. The scheme offers a choice of repayment periods\nand assistance with the application and documentation.\n\nFor the current interest rate, eligibility rules and application form,\ncontact Ms. Asha Patil, Loan Scheme Coordinator, at the Association\noffice during working hours. Loan approval is subject to bank rules.\n\nRohan Deshmukh\nGeneral Secretary"
+        }
+      ],
+      "text": "Model circular JUNIOR ENGINEERS ASSOCIATION\nCircular No. JEA/05/2025                                      13 May 2025\nTo: All members\nSubject: Co-operative bank housing loan scheme\n\nThe Association’s co-operative bank has introduced a housing loan\nscheme for eligible members. Members can apply for financing to buy\nor build a home. The scheme offers a choice of repayment periods\nand assistance with the application and documentation.\n\nFor the current interest rate, eligibility rules and application form,\ncontact Ms. Asha Patil, Loan Scheme Coordinator, at the Association\noffice during working hours. Loan approval is subject to bank rules.\n\nRohan Deshmukh\nGeneral Secretary",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        },
+        {
+          "title": "Purdue OWL · Email etiquette",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q3b-answer": {
+      "title": "Define email and explain five etiquette rules",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Email is a message sent electronically from one address to another. It can include attached files."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Five rules",
+          "paragraphs": [],
+          "bullets": [
+            "Use a short, specific subject line so the reader knows why you are writing.",
+            "Use a suitable greeting and a respectful tone.",
+            "State the purpose early. Give the required action and deadline clearly.",
+            "Check the To and Cc fields. Attach the files you mention.",
+            "Proofread names, dates and spelling. Close with your name and role when relevant."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Meaning Email is a message sent electronically from one address to another. It can include attached files. Five rules Use a short, specific subject line so the reader knows why you are writing. Use a suitable greeting and a respectful tone. State the purpose early. Give the required action and deadline clearly. Check the To and Cc fields. Attach the files you mention. Proofread names, dates and spelling. Close with your name and role when relevant.",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        },
+        {
+          "title": "Purdue OWL · Email etiquette",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html"
+        }
+      ]
+    },
+    "communication-2025-05-13-q3c-answer": {
+      "title": "Draft a principal’s memorandum about repeated misconduct",
+      "sections": [
+        {
+          "title": "Model memorandum",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "GOVERNMENT COLLEGE OF ENGINEERING\nMEMORANDUM                                                  13 May 2025\nTo: Aditya Patil, First-Year B.Tech.\nFrom: Principal\nSubject: Written warning for repeated disruption in class\n\nYour teacher reports that you continued to talk loudly and interrupt\nclassmates during the lectures on 8 and 12 May, despite verbal warnings.\nThis behaviour disrupted the lesson.\n\nYou are required to follow classroom instructions with immediate effect\nand meet your class teacher by 15 May to discuss the matter. If the\nbehaviour continues, the college may take further disciplinary action\nunder its student conduct rules.\n\nPrincipal"
+        }
+      ],
+      "text": "Model memorandum GOVERNMENT COLLEGE OF ENGINEERING\nMEMORANDUM                                                  13 May 2025\nTo: Aditya Patil, First-Year B.Tech.\nFrom: Principal\nSubject: Written warning for repeated disruption in class\n\nYour teacher reports that you continued to talk loudly and interrupt\nclassmates during the lectures on 8 and 12 May, despite verbal warnings.\nThis behaviour disrupted the lesson.\n\nYou are required to follow classroom instructions with immediate effect\nand meet your class teacher by 15 May to discuss the matter. If the\nbehaviour continues, the college may take further disciplinary action\nunder its student conduct rules.\n\nPrincipal",
+      "externalReferences": [
+        {
+          "title": "University of Minnesota · Business Communication for Success",
+          "url": "https://open.lib.umn.edu/businesscommunication/"
+        },
+        {
+          "title": "Purdue OWL · Tone in business writing",
+          "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/tone_in_business_writing.html"
+        },
+        {
+          "title": "Purdue OWL · Email etiquette",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "message": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 211\" role=\"img\" aria-label=\"A receiver interprets the message and responds. Noise can affect any stage.\"><defs><marker id=\"arrow-message\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"211\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"13\" y=\"65\" width=\"112\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"21\" y=\"94.0\" fill=\"#18364b\" stroke=\"none\">Sender</text><rect x=\"168\" y=\"65\" width=\"110\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"176\" y=\"94.0\" fill=\"#18364b\" stroke=\"none\">Message</text><rect x=\"321\" y=\"65\" width=\"110\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"329\" y=\"94.0\" fill=\"#18364b\" stroke=\"none\">Channel</text><rect x=\"475\" y=\"65\" width=\"112\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"483\" y=\"94.0\" fill=\"#18364b\" stroke=\"none\">Receiver</text><polyline points=\"125,89 168,89\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-message)\"/><polyline points=\"278,89 321,89\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-message)\"/><polyline points=\"431,89 475,89\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-message)\"/><text x=\"129\" y=\"56\" fill=\"#18364b\" stroke=\"none\">Encodes</text><text x=\"460\" y=\"56\" fill=\"#18364b\" stroke=\"none\">Decodes</text><polyline points=\"531,113 531,181 65,181 65,113\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-message)\"/><text x=\"246\" y=\"172\" fill=\"#18364b\" stroke=\"none\">Feedback</text><polyline points=\"374,28 374,64\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-message)\"/><text x=\"347\" y=\"22\" fill=\"#18364b\" stroke=\"none\">Noise</text></g></svg>",
+      "caption": "A receiver interprets the message and responds. Noise can affect any stage."
+    }
+  },
+  "sourceNote": "Based on the supplied first-year B.Tech. papers. All printed options are included. Marks marked with * are inferred from the paper. Additional scans: second sem.pdf, DocScanner 18-Apr-2026 8-28 pm.pdf."
+}

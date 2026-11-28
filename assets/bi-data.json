@@ -1,0 +1,729 @@
+{
+  "version": "2.0",
+  "subject": "Business Intelligence",
+  "course": "INMDM1004",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "bi-s6-ct1",
+      "name": "Class Test I · 2026-03-10",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "INMDM1004",
+      "semester": 6,
+      "date": "2026-03-10",
+      "year": 2026,
+      "marks": 10,
+      "sourcePages": [
+        6
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "bi/s6-adobe-06.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 6.",
+      "instructions": "Attempt any two questions."
+    },
+    {
+      "id": "bi-s6-ct2",
+      "name": "Class Test II · 2026-04-17",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "INMDM1004",
+      "semester": 6,
+      "date": "2026-04-17",
+      "year": 2026,
+      "marks": 10,
+      "sourcePages": [
+        12
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "bi/s6-adobe-12.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 12.",
+      "instructions": "Attempt any two questions."
+    },
+    {
+      "id": "bi-s6-end",
+      "name": "End Semester · 2026-05-25",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "INMDM1004",
+      "semester": 6,
+      "date": "2026-05-25",
+      "year": 2026,
+      "marks": 30,
+      "sourcePages": [
+        21
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "bi/s6-adobe-21.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 21.",
+      "instructions": "Attempt any two options from each of Q1–Q3. Each option carries 5 marks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-s6-ct1-q1a",
+      "paper": "bi-s6-ct1",
+      "ref": "Q1(a)",
+      "marks": 5,
+      "topic": "BI foundations",
+      "title": "Define business intelligence and explain its types.",
+      "original": "Define business intelligence and explain its types.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct1-q1a-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-ct1-q1b",
+      "paper": "bi-s6-ct1",
+      "ref": "Q1(b)",
+      "marks": 5,
+      "topic": "BI architecture",
+      "title": "Explain the key components of BI with a neat sketch.",
+      "original": "Explain the key components of BI with a neat sketch.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct1-q1b-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": "",
+      "family": "bi-s6-ct1-q1b"
+    },
+    {
+      "id": "bi-s6-ct1-q1c",
+      "paper": "bi-s6-ct1",
+      "ref": "Q1(c)",
+      "marks": 5,
+      "topic": "BI deployment",
+      "title": "Explain BI based on solution ownership and distinguish its basic types.",
+      "original": "Explain BI based on solution ownership and distinguish its basic types.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct1-q1c-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-ct1-q1d",
+      "paper": "bi-s6-ct1",
+      "ref": "Q1(d)",
+      "marks": 5,
+      "topic": "Business architecture",
+      "title": "Define business architecture, explain types or views, and draw a labelled example.",
+      "original": "Define business architecture, explain types or views, and draw a labelled example.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct1-q1d-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-ct2-q1a",
+      "paper": "bi-s6-ct2",
+      "ref": "Q1(a)",
+      "marks": 5,
+      "topic": "BI architecture",
+      "title": "Define a data warehouse and explain architecture types.",
+      "original": "Define a data warehouse and explain architecture types.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct2-q1a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": "",
+      "family": "bi-s6-ct2-q1a"
+    },
+    {
+      "id": "bi-s6-ct2-q1b",
+      "paper": "bi-s6-ct2",
+      "ref": "Q1(b)",
+      "marks": 5,
+      "topic": "Data mining",
+      "title": "Explain data mining, its techniques, benefits and applications.",
+      "original": "Explain data mining, its techniques, benefits and applications.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct2-q1b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-ct2-q1c",
+      "paper": "bi-s6-ct2",
+      "ref": "Q1(c)",
+      "marks": 5,
+      "topic": "Data mining",
+      "title": "Draw the KDD process and explain one task in detail.",
+      "original": "Draw the KDD process and explain one task in detail.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct2-q1c-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-ct2-q1d",
+      "paper": "bi-s6-ct2",
+      "ref": "Q1(d)",
+      "marks": 5,
+      "topic": "ETL",
+      "title": "Explain ETL, its benefits and applications. Elaborate one application.",
+      "original": "Explain ETL, its benefits and applications. Elaborate one application.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct2-q1d-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q1a",
+      "paper": "bi-s6-end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "BI foundations",
+      "title": "Define BI and explain its importance with one application.",
+      "original": "Define BI and explain its importance with one application.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q1a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q1b",
+      "paper": "bi-s6-end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "BI architecture",
+      "title": "Explain the components of BI with a labelled sketch.",
+      "original": "Explain the components of BI with a labelled sketch.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct1-q1b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": "",
+      "family": "bi-s6-ct1-q1b"
+    },
+    {
+      "id": "bi-s6-end-q1c",
+      "paper": "bi-s6-end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "BI lifecycle",
+      "title": "Explain the BI lifecycle and its importance.",
+      "original": "Explain the BI lifecycle and its importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q1c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q2a",
+      "paper": "bi-s6-end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "BI architecture",
+      "title": "Explain the importance of data warehousing with one application.",
+      "original": "Explain the importance of data warehousing with one application.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q2a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q2b",
+      "paper": "bi-s6-end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "BI architecture",
+      "title": "Classify and explain data warehouse architecture with a labelled sketch.",
+      "original": "Classify and explain data warehouse architecture with a labelled sketch.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-ct2-q1a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": "",
+      "family": "bi-s6-ct2-q1a"
+    },
+    {
+      "id": "bi-s6-end-q2c",
+      "paper": "bi-s6-end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "ETL",
+      "title": "Identify parameters that affect the ETL process in BI.",
+      "original": "Identify parameters that affect the ETL process in BI.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q2c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q3a",
+      "paper": "bi-s6-end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Visualization",
+      "title": "Explain Tableau and describe one BI application.",
+      "original": "Explain Tableau and describe one BI application.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q3a-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q3b",
+      "paper": "bi-s6-end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Visualization",
+      "title": "Explain dashboard creation in BI.",
+      "original": "Explain dashboard creation in BI.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q3b-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "bi-s6-end-q3c",
+      "paper": "bi-s6-end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Visualization",
+      "title": "Choose and justify a BI tool for a marketing team spending 15 hours a week assembling social media and Salesforce reports.",
+      "original": "Choose and justify a BI tool for a marketing team spending 15 hours a week assembling social media and Salesforce reports.",
+      "wordingNormalized": true,
+      "answers": [
+        "bi-s6-end-q3c-answer"
+      ],
+      "page": 21,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "bi-s6-ct1-q1a-answer": {
+      "title": "Define business intelligence and explain its types.",
+      "text": "BI combines data, software and processes to turn organizational records into information for decisions. Operational BI monitors current processes, such as open tickets and late shipments. Tactical BI supports department-level decisions, such as comparing weekly campaign performance. Strategic BI tracks long-term goals, such as quarterly margin and annual growth. Descriptive analytics explains what happened. Diagnostic explores why. Predictive estimates what may happen. Prescriptive compares possible actions. Example — a shop tracks falling sales, investigates the category, forecasts demand and decides which stock level to change.",
+      "sections": [
+        {
+          "title": "Definition and a common classification",
+          "paragraphs": [
+            "BI combines data, software and processes to turn organizational records into information for decisions."
+          ],
+          "bullets": [
+            "Operational BI monitors current processes, such as open tickets and late shipments.",
+            "Tactical BI supports department-level decisions, such as comparing weekly campaign performance.",
+            "Strategic BI tracks long-term goals, such as quarterly margin and annual growth."
+          ]
+        },
+        {
+          "title": "Analytics used in BI",
+          "paragraphs": [
+            "Descriptive analytics explains what happened. Diagnostic explores why. Predictive estimates what may happen. Prescriptive compares possible actions. Example — a shop tracks falling sales, investigates the category, forecasts demand and decides which stock level to change."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct1-q1b-answer": {
+      "title": "Explain the key components of BI with a neat sketch.",
+      "text": "Governance and security apply across the pipeline. Source ownership, definitions, refresh schedules and access permissions keep results consistent. A typical business intelligence pipeline.",
+      "sections": [
+        {
+          "title": "Components",
+          "paragraphs": [
+            "Governance and security apply across the pipeline. Source ownership, definitions, refresh schedules and access permissions keep results consistent."
+          ],
+          "bullets": [],
+          "diagram": "bi-s6-ct1-q1b-diagram-1"
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct1-q1c-answer": {
+      "title": "Explain BI based on solution ownership and distinguish its basic types.",
+      "text": "Operation Organization installs or manages compute, updates and storage Provider runs the platform and its updates Costs Infrastructure and staffing are typically owned or contracted directly Subscription or usage fees are common Control More direct control of network and configuration Shared responsibility for provider infrastructure and customer data/access Example Company runs a BI server on its own network Company uses a managed BI cloud service An organization may keep sensitive sources on premises while using a managed visualization service. Ownership of the BI service and ownership of the underlying data are separate. Define permissions, refresh credentials and retention even in a managed solution.",
+      "sections": [
+        {
+          "title": "Ownership models",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Organization-managed BI",
+              "Provider-managed BI"
+            ],
+            "rows": [
+              [
+                "Operation",
+                "Organization installs or manages compute, updates and storage",
+                "Provider runs the platform and its updates"
+              ],
+              [
+                "Costs",
+                "Infrastructure and staffing are typically owned or contracted directly",
+                "Subscription or usage fees are common"
+              ],
+              [
+                "Control",
+                "More direct control of network and configuration",
+                "Shared responsibility for provider infrastructure and customer data/access"
+              ],
+              [
+                "Example",
+                "Company runs a BI server on its own network",
+                "Company uses a managed BI cloud service"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Hybrid and governance",
+          "paragraphs": [
+            "An organization may keep sensitive sources on premises while using a managed visualization service. Ownership of the BI service and ownership of the underlying data are separate. Define permissions, refresh credentials and retention even in a managed solution."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct1-q1d-answer": {
+      "title": "Define business architecture, explain types or views, and draw a labelled example.",
+      "text": "Business architecture describes how the organization creates and delivers value. A capability view explains what it can do, a value-stream or process view shows how value flows, an organization view identifies who owns work, and an information view identifies the data required. Order handling is a capability. The order and shipment records are information objects. Owners and metrics such as on-time delivery link the diagram to BI analysis. Retail fulfilment value stream.",
+      "sections": [
+        {
+          "title": "Definition and views",
+          "paragraphs": [
+            "Business architecture describes how the organization creates and delivers value. A capability view explains what it can do, a value-stream or process view shows how value flows, an organization view identifies who owns work, and an information view identifies the data required."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Retail example",
+          "paragraphs": [
+            "Order handling is a capability. The order and shipment records are information objects. Owners and metrics such as on-time delivery link the diagram to BI analysis."
+          ],
+          "bullets": [],
+          "diagram": "bi-s6-ct1-q1d-diagram-2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct2-q1a-answer": {
+      "title": "Define a data warehouse and explain architecture types.",
+      "text": "A data warehouse integrates data from multiple sources, keeps historical records and supports analysis. It typically separates reporting work from operational transactions. Single tier aims to minimize duplicate stores by integrating access close to source data. Two tier connects a reporting or analytical client to a warehouse server directly. Three tier separates warehouse storage, an analytical or semantic server, and client reports. Typical three-tier architecture, from storage to presentation.",
+      "sections": [
+        {
+          "title": "Warehouse",
+          "paragraphs": [
+            "A data warehouse integrates data from multiple sources, keeps historical records and supports analysis. It typically separates reporting work from operational transactions."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Architecture types",
+          "paragraphs": [],
+          "bullets": [
+            "Single tier aims to minimize duplicate stores by integrating access close to source data.",
+            "Two tier connects a reporting or analytical client to a warehouse server directly.",
+            "Three tier separates warehouse storage, an analytical or semantic server, and client reports."
+          ],
+          "diagram": "bi-s6-ct2-q1a-diagram-2"
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Oracle · Data warehouse design",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/18/dwhsg/introduction-data-warehouse-concepts.html"
+        }
+      ]
+    },
+    "bi-s6-ct2-q1b-answer": {
+      "title": "Explain data mining, its techniques, benefits and applications.",
+      "text": "Data mining finds patterns or builds predictive models from data. Classification predicts a category, regression estimates a number, clustering groups similar records, association rules find co-occurrence, and anomaly detection finds unusual records. Check data quality and evaluate on separate cases before using findings to support decisions. A retailer groups customers for relevant offers and uses basket rules to plan stock. A bank flags unusual transactions for review. A maintenance team estimates failure risk using sensor history.",
+      "sections": [
+        {
+          "title": "Definition and techniques",
+          "paragraphs": [
+            "Data mining finds patterns or builds predictive models from data. Classification predicts a category, regression estimates a number, clustering groups similar records, association rules find co-occurrence, and anomaly detection finds unusual records."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Benefits and applications",
+          "paragraphs": [
+            "Check data quality and evaluate on separate cases before using findings to support decisions."
+          ],
+          "bullets": [
+            "A retailer groups customers for relevant offers and uses basket rules to plan stock.",
+            "A bank flags unusual transactions for review.",
+            "A maintenance team estimates failure risk using sensor history."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct2-q1c-answer": {
+      "title": "Draw the KDD process and explain one task in detail.",
+      "text": "Knowledge discovery in databases, from raw data to useful patterns. Remove duplicate sales records, standardize country codes, and decide how to handle missing values. Review ranges and exceptions. For a predictive model, fit transformations on the training data and then apply the same rules to validation data. This lowers error and improves reproducibility.",
+      "sections": [
+        {
+          "title": "Knowledge discovery in databases",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "bi-s6-ct2-q1c-diagram-1"
+        },
+        {
+          "title": "Preprocessing task",
+          "paragraphs": [
+            "Remove duplicate sales records, standardize country codes, and decide how to handle missing values. Review ranges and exceptions. For a predictive model, fit transformations on the training data and then apply the same rules to validation data. This lowers error and improves reproducibility."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-ct2-q1d-answer": {
+      "title": "Explain ETL, its benefits and applications. Elaborate one application.",
+      "text": "Extract full records or incremental changes from files, APIs and databases. Transform by mapping keys, validating data, standardizing units, deduplicating and deriving measures. Load into target dimensions and facts. Log row counts, failures and the last completed watermark. Combine point-of-sale and online orders by product ID, convert currencies, handle cancelled and duplicate orders, then load daily facts. Managers get timely comparable results without running heavy reports on checkout systems. The same technique supports finance reconciliation and service dashboards.",
+      "sections": [
+        {
+          "title": "Process",
+          "paragraphs": [],
+          "bullets": [
+            "Extract full records or incremental changes from files, APIs and databases.",
+            "Transform by mapping keys, validating data, standardizing units, deduplicating and deriving measures.",
+            "Load into target dimensions and facts. Log row counts, failures and the last completed watermark."
+          ]
+        },
+        {
+          "title": "Retail example",
+          "paragraphs": [
+            "Combine point-of-sale and online orders by product ID, convert currencies, handle cancelled and duplicate orders, then load daily facts. Managers get timely comparable results without running heavy reports on checkout systems. The same technique supports finance reconciliation and service dashboards."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q1a-answer": {
+      "title": "Define BI and explain its importance with one application.",
+      "text": "Business intelligence integrates, analyzes and presents organizational data to support decisions. It combines reliable metrics with tools for reporting and exploration. Bring sales, stock and supplier lead times into a common model. A dashboard highlights low stock and slow-moving items by store. Managers can change reorder quantities based on consistent definitions and current visibility. A scheduled refresh reduces repeated manual report assembly.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Business intelligence integrates, analyzes and presents organizational data to support decisions. It combines reliable metrics with tools for reporting and exploration."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Application — retail stock planning",
+          "paragraphs": [
+            "Bring sales, stock and supplier lead times into a common model. A dashboard highlights low stock and slow-moving items by store. Managers can change reorder quantities based on consistent definitions and current visibility. A scheduled refresh reduces repeated manual report assembly."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q1c-answer": {
+      "title": "Explain the BI lifecycle and its importance.",
+      "text": "Define business questions, owners and measures. Identify sources and assess data quality. Integrate data and build a warehouse or governed model. Build reports, validate results against source totals and test with users. Publish with access rules, monitor refresh and adoption, and iterate. The lifecycle connects reports to decisions and helps catch broken definitions, data loads and unused outputs. For example, a revenue dashboard should reconcile to finance totals before rollout.",
+      "sections": [
+        {
+          "title": "Lifecycle",
+          "paragraphs": [],
+          "bullets": [
+            "Define business questions, owners and measures.",
+            "Identify sources and assess data quality.",
+            "Integrate data and build a warehouse or governed model.",
+            "Build reports, validate results against source totals and test with users.",
+            "Publish with access rules, monitor refresh and adoption, and iterate."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Importance",
+          "paragraphs": [
+            "The lifecycle connects reports to decisions and helps catch broken definitions, data loads and unused outputs. For example, a revenue dashboard should reconcile to finance totals before rollout."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q2a-answer": {
+      "title": "Explain the importance of data warehousing with one application.",
+      "text": "A warehouse gives one place for long-term, consistently defined records. It combines sources, preserves historical analysis, allows reusable dimensions and reduces analytical load on operational systems. A bank can integrate branch and online transactions, keep product and customer dimensions, and compare monthly deposits by region. Reconciled facts and standardized dates make those summaries easier to check.",
+      "sections": [
+        {
+          "title": "Importance",
+          "paragraphs": [
+            "A warehouse gives one place for long-term, consistently defined records. It combines sources, preserves historical analysis, allows reusable dimensions and reduces analytical load on operational systems."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A bank can integrate branch and online transactions, keep product and customer dimensions, and compare monthly deposits by region. Reconciled facts and standardized dates make those summaries easier to check."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q2c-answer": {
+      "title": "Identify parameters that affect the ETL process in BI.",
+      "text": "Data volume and change rate determine full versus incremental loading. Variety, mappings and data quality determine transformation and validation work. Refresh needs determine the permitted latency and load schedule. Network, source limits, compute and target indexes determine throughput. Consistency, privacy and recovery needs determine transactions, logging and retry behaviour. For a nightly load, use a reliable updated-at watermark with a tie-break key, process late changes and check totals before publishing.",
+      "sections": [
+        {
+          "title": "Key parameters",
+          "paragraphs": [],
+          "bullets": [
+            "Data volume and change rate determine full versus incremental loading.",
+            "Variety, mappings and data quality determine transformation and validation work.",
+            "Refresh needs determine the permitted latency and load schedule.",
+            "Network, source limits, compute and target indexes determine throughput.",
+            "Consistency, privacy and recovery needs determine transactions, logging and retry behaviour."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For a nightly load, use a reliable updated-at watermark with a tie-break key, process late changes and check totals before publishing."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q3a-answer": {
+      "title": "Explain Tableau and describe one BI application.",
+      "text": "Tableau is a visual analytics tool. It connects to data sources through live connections or extracts. Users build worksheets, combine them into dashboards and use filters, groups and calculated measures. Published dashboards can use scheduled refresh and role-controlled access. Connect orders to product and region data. Build a time chart for sales, a category comparison and a map, then use filters to find freely selectable dates and regions. Validate sums against the warehouse before sharing.",
+      "sections": [
+        {
+          "title": "Tableau",
+          "paragraphs": [
+            "Tableau is a visual analytics tool. It connects to data sources through live connections or extracts. Users build worksheets, combine them into dashboards and use filters, groups and calculated measures. Published dashboards can use scheduled refresh and role-controlled access."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "Connect orders to product and region data. Build a time chart for sales, a category comparison and a map, then use filters to find freely selectable dates and regions. Validate sums against the warehouse before sharing."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q3b-answer": {
+      "title": "Explain dashboard creation in BI.",
+      "text": "Identify the audience, questions and KPI definitions. Connect, model and validate data at the correct grain. Choose charts to fit each question: a line for trends and bars for category comparisons. Add clear filters, consistent units and accessible labels. Test calculations, permissions and refresh. Publish and use feedback to revise.",
+      "sections": [
+        {
+          "title": "Steps",
+          "paragraphs": [],
+          "bullets": [
+            "Identify the audience, questions and KPI definitions.",
+            "Connect, model and validate data at the correct grain.",
+            "Choose charts to fit each question: a line for trends and bars for category comparisons.",
+            "Add clear filters, consistent units and accessible labels.",
+            "Test calculations, permissions and refresh. Publish and use feedback to revise."
+          ],
+          "ordered": true
+        }
+      ],
+      "externalReferences": []
+    },
+    "bi-s6-end-q3c-answer": {
+      "title": "Choose and justify a BI tool for a marketing team spending 15 hours a week assembling social media and Salesforce reports.",
+      "text": "Power BI is a reasonable choice if the company already uses Microsoft tooling and can access the source data through approved connectors or a warehouse. Ingest Salesforce and social-source exports or APIs on a schedule. Map campaign IDs and dates, remove duplicates and publish campaign cost, leads and conversions to a shared dashboard. Scheduled refresh and a shared model replace repeated spreadsheet assembly. Verify source connector access, refresh limits and licensing during a small trial. Compare weekly manual work with the 15-hour baseline and reconcile campaign totals with source systems.",
+      "sections": [
+        {
+          "title": "Recommendation and plan",
+          "paragraphs": [
+            "Power BI is a reasonable choice if the company already uses Microsoft tooling and can access the source data through approved connectors or a warehouse. Ingest Salesforce and social-source exports or APIs on a schedule. Map campaign IDs and dates, remove duplicates and publish campaign cost, leads and conversions to a shared dashboard."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Justification",
+          "paragraphs": [
+            "Scheduled refresh and a shared model replace repeated spreadsheet assembly. Verify source connector access, refresh limits and licensing during a small trial. Compare weekly manual work with the 15-hour baseline and reconcile campaign totals with source systems."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "bi-s6-ct1-q1b-diagram-1": {
+      "caption": "A typical business intelligence pipeline.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 274\" role=\"img\" aria-label=\"A typical business intelligence pipeline.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Source systems: orders, CRM and external feeds</text><path d=\"M197.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Integration: extract, clean and join</text><path d=\"M197.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Storage: data warehouse or marts</text><path d=\"M197.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Analysis: governed metrics and OLAP</text><path d=\"M197.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"390\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"197.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Delivery: dashboards, reports and alerts</text></g></svg>"
+    },
+    "bi-s6-ct1-q1d-diagram-2": {
+      "caption": "Retail fulfilment value stream.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 218\" role=\"img\" aria-label=\"Retail fulfilment value stream.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Sales: accept order</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Inventory: reserve stock</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Logistics: dispatch order</text><path d=\"M170.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Finance: invoice and reconcile</text></g></svg>"
+    },
+    "bi-s6-ct2-q1a-diagram-2": {
+      "caption": "Typical three-tier architecture, from storage to presentation.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 162\" role=\"img\" aria-label=\"Typical three-tier architecture, from storage to presentation.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Bottom: warehouse storage loaded by ETL</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Middle: OLAP and semantic metrics</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Top: reports, dashboards and users</text></g></svg>"
+    },
+    "bi-s6-ct2-q1c-diagram-1": {
+      "caption": "Knowledge discovery in databases, from raw data to useful patterns.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"Knowledge discovery in databases, from raw data to useful patterns.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Select task-relevant data</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Clean and preprocess</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Transform and create features</text><path d=\"M170.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Apply a data mining method</text><path d=\"M170.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Evaluate, interpret and present results</text></g></svg>"
+    }
+  }
+}

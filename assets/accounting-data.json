@@ -1,0 +1,1236 @@
+{
+  "version": "2.0",
+  "subject": "Principles of Accounting",
+  "course": "INMDM1003",
+  "academicYear": 3,
+  "uploadCount": 2,
+  "sourceNote": "Semester 5 scans from 5th sem PYQs.pdf and Sem 5 papers- cc mangeshhhh.pdf (duplicate copies). Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "accounting-s5-ct1",
+      "name": "Class Test I · 2025-09-04",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "INMDM1003",
+      "semester": 5,
+      "date": "2025-09-04",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        1,
+        2
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "accounting/s5-pyq-01.jpg",
+        "accounting/s5-pyq-02.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 1, 2. The date is handwritten over the printed header.",
+      "instructions": "Attempt Q1 or Q2, and Q3 or Q4."
+    },
+    {
+      "id": "accounting-s5-ct2",
+      "name": "Class Test II · 2025-10-08",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "INMDM1003",
+      "semester": 5,
+      "date": "2025-10-08",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "accounting/s5-pyq-03.jpg",
+        "accounting/s5-pyq-04.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 3, 4.",
+      "instructions": "Q1 is compulsory. Attempt one of Q2(a) and Q2(b)."
+    },
+    {
+      "id": "accounting-s5-end",
+      "name": "End Semester · 2025-11-18",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "INMDM1003",
+      "semester": 5,
+      "date": "2025-11-18",
+      "year": 2025,
+      "marks": 30,
+      "sourcePages": [
+        5,
+        6
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "accounting/s5-pyq-05.jpg",
+        "accounting/s5-pyq-06.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 5, 6.",
+      "instructions": "Q1 and Q2: attempt any two options each. Q3: attempt any one option."
+    }
+  ],
+  "questions": [
+    {
+      "id": "accounting-s5-ct1-q1a",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q1(a)",
+      "marks": 3,
+      "topic": "Accounting basics",
+      "title": "State three advantages and three disadvantages of accounting.",
+      "original": "State three advantages and three disadvantages of accounting.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q1a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q1b",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q1(b)",
+      "marks": 2,
+      "topic": "Accounting basics",
+      "title": "Mention and briefly describe four functions of accounting.",
+      "original": "Mention and briefly describe four functions of accounting.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q1b-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q2a",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q2(a)",
+      "marks": 3,
+      "topic": "Accounting concepts",
+      "title": "Name six accounting concepts and describe them briefly.",
+      "original": "Name six accounting concepts and describe them briefly.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q2a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q2b",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q2(b)",
+      "marks": 2,
+      "topic": "Accounting basics",
+      "title": "Name four users of accounting information.",
+      "original": "Name four users of accounting information.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q2b-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q3a",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q3(a)",
+      "marks": 5,
+      "topic": "Accounting equation",
+      "title": "Prepare Meena’s accounting equation for the ten transactions in the paper.",
+      "original": "Construct the accounting equation for Meena. She invested ₹5,00,000, bought furniture for ₹60,000, bought goods for ₹40,000, and bought goods from Manoj for ₹50,000. She sold goods costing ₹25,000 to Mangesh for ₹30,000, paid rent of ₹20,000, insurance of ₹5,000, and settled Manoj’s ₹50,000 for ₹48,000. She paid salaries of ₹40,000 and received commission of ₹5,000.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q3a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q4a",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q4(a)",
+      "marks": 3,
+      "topic": "Accounting equation",
+      "title": "Prepare Rohan’s accounting equation for the six printed transactions.",
+      "original": "Prepare the accounting equation for Rohan. He commenced business with ₹3,00,000, bought furniture for ₹30,000, bought goods for ₹50,000, purchased goods from Ramola for ₹40,000, sold goods costing ₹54,000 for ₹60,000, and paid Ramola ₹36,000 in full settlement.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q4a-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct1-q4b",
+      "paper": "accounting-s5-ct1",
+      "ref": "Q4(b)",
+      "marks": 2,
+      "topic": "Accounting case study",
+      "title": "Give a case study with objective, approach, accounting principle and result.",
+      "original": "Give a case study with objective, approach, accounting principle and result.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct1-q4b-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct2-q1",
+      "paper": "accounting-s5-ct2",
+      "ref": "Q1",
+      "marks": 8,
+      "topic": "Financial statements",
+      "title": "Prepare an allowed pair of statements for Unipetro Ltd. using the printed figures.",
+      "original": "Prepare any two of the income statement, balance sheet and cash flow statement for Unipetro Ltd. (₹). Cash 13,50,000; receivables 2,50,000; chemicals inventory 1,25,000; land 25,00,000; payables 3,75,000; accrued expenses 2,75,000; long-term debt 31,00,000; retained earnings 4,75,000; product and service revenues 10,00,000 and 1,25,000; cost of goods produced and services provided 2,75,000 and 65,000; R&D 3,60,000; marketing 72,000; administration 50,000; tax 80,000; liquid cash 3,00,000; receivables reduced by 75,000; payables increased by 45,000; line of credit 51,000; remaining loan payable 1,80,000; heat exchangers bought for 1,35,000; current notes payable 90,000; equity amount 1,20,000.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct2-q1-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct2-q2a",
+      "paper": "accounting-s5-ct2",
+      "ref": "Q2(a)",
+      "marks": 2,
+      "topic": "Financial statements",
+      "title": "Give a brief note on the balance sheet.",
+      "original": "Give a brief note on the balance sheet.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct2-q2a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-ct2-q2b",
+      "paper": "accounting-s5-ct2",
+      "ref": "Q2(b)",
+      "marks": 2,
+      "topic": "Financial statements",
+      "title": "Give a brief note on the cash flow statement.",
+      "original": "Give a brief note on the cash flow statement.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-ct2-q2b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q1a",
+      "paper": "accounting-s5-end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Accounting basics",
+      "title": "Compare financial and managerial accounting using five parameters.",
+      "original": "Compare financial and managerial accounting using five parameters.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q1a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q1b",
+      "paper": "accounting-s5-end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Financial statements",
+      "title": "Prepare the income statement from the printed dollar values.",
+      "original": "Prepare an income statement from the following amounts in dollars: sales 25,250, revenue from product sales 5,485, cost of producing goods 1,535, cost of providing services 2,295, rent 3,000, utilities 1,750, selling and operating expense 1,340, administration 1,275, marketing 3,500, interest 500.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q1b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q1c",
+      "paper": "accounting-s5-end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Financial statements",
+      "title": "Summarize the balance sheet and classify its components.",
+      "original": "Summarize the balance sheet and classify its components.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q1c-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q2a",
+      "paper": "accounting-s5-end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Management accounting",
+      "title": "Define variance analysis and explain its importance.",
+      "original": "Define variance analysis and explain its importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q2a-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q2b",
+      "paper": "accounting-s5-end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Accounting equation",
+      "title": "Prepare the accounting equation for the printed capital, purchases, sale, settlements and expenses.",
+      "original": "Prepare the accounting equation. Start with cash of ₹10,00,000. Buy furniture for ₹75,250 and goods for ₹2,55,000. Buy goods from a vendor for ₹50,000 and take a loan of ₹4,95,000. Sell goods costing ₹25,000 for ₹30,000. Settle the vendor for ₹48,000 and the loan for ₹4,90,000. Pay salaries of ₹40,000 and receive commission of ₹3,000.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q2b-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q2c",
+      "paper": "accounting-s5-end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Accounting case study",
+      "title": "Present a case study from any engineering stream and identify the parameters involved.",
+      "original": "Present a case study from any engineering stream and identify the parameters involved.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q2c-answer"
+      ],
+      "page": 5,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q3ai",
+      "paper": "accounting-s5-end",
+      "ref": "Q3(A)(i)",
+      "marks": 8,
+      "topic": "Financial statements",
+      "title": "Explain the income statement and classify its items.",
+      "original": "Explain the income statement and classify its items.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q3ai-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q3aii",
+      "paper": "accounting-s5-end",
+      "ref": "Q3(A)(ii)",
+      "marks": 2,
+      "topic": "Financial statements",
+      "title": "Identify drawbacks of financial statements.",
+      "original": "Identify drawbacks of financial statements.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q3aii-answer"
+      ],
+      "page": 6,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "accounting-s5-end-q3b",
+      "paper": "accounting-s5-end",
+      "ref": "Q3(B)",
+      "marks": 10,
+      "topic": "Accounting cycle",
+      "title": "Prepare a four-month accounting cycle from the printed December–March transactions.",
+      "original": "Prepare a four-month accounting cycle ($). Dec 1: cash 30,500. Jan 1: gave equity of 25,800. Feb 2: accounts payable 4,725. Feb 16: earned 5,741 from services. Mar 1: bought equipment for 2,500. Mar 28: utilities expense 3,266.",
+      "wordingNormalized": true,
+      "answers": [
+        "accounting-s5-end-q3b-answer"
+      ],
+      "page": 6,
+      "note": "The counter-accounts for some transactions are unstated. This worked example labels its assumptions.",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "accounting-s5-ct1-q1a-answer": {
+      "title": "State three advantages and three disadvantages of accounting.",
+      "text": "Provides a permanent record of transactions and makes checking them easier. Shows business profit or loss and the firm's assets and liabilities. Helps owners, lenders and managers make decisions using comparable figures. Qualitative factors such as staff morale are difficult to express in money. Historic cost can differ from current value. Results depend on estimates and accounting policies, such as depreciation.",
+      "sections": [
+        {
+          "title": "Advantages",
+          "paragraphs": [],
+          "bullets": [
+            "Provides a permanent record of transactions and makes checking them easier.",
+            "Shows business profit or loss and the firm's assets and liabilities.",
+            "Helps owners, lenders and managers make decisions using comparable figures."
+          ]
+        },
+        {
+          "title": "Limitations",
+          "paragraphs": [],
+          "bullets": [
+            "Qualitative factors such as staff morale are difficult to express in money.",
+            "Historic cost can differ from current value.",
+            "Results depend on estimates and accounting policies, such as depreciation."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q1b-answer": {
+      "title": "Mention and briefly describe four functions of accounting.",
+      "text": "Record transactions from source vouchers in journals. Classify entries in accounts such as cash, sales and rent. Summarize balances in a trial balance and financial statements. Interpret the results and communicate them to users.",
+      "sections": [
+        {
+          "title": "Four functions",
+          "paragraphs": [],
+          "bullets": [
+            "Record transactions from source vouchers in journals.",
+            "Classify entries in accounts such as cash, sales and rent.",
+            "Summarize balances in a trial balance and financial statements.",
+            "Interpret the results and communicate them to users."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q2a-answer": {
+      "title": "Name six accounting concepts and describe them briefly.",
+      "text": "Business entity — separate business transactions from the owner's personal transactions. Money measurement — record events that can be expressed in monetary terms. Going concern — normally prepare accounts on the basis that operations will continue. Historical cost — initially record an acquired asset at its transaction cost. Accrual — recognize income when earned and expenses when incurred. Dual aspect — every transaction has corresponding effects that preserve Assets = Liabilities + Equity.",
+      "sections": [
+        {
+          "title": "Six concepts",
+          "paragraphs": [],
+          "bullets": [
+            "Business entity — separate business transactions from the owner's personal transactions.",
+            "Money measurement — record events that can be expressed in monetary terms.",
+            "Going concern — normally prepare accounts on the basis that operations will continue.",
+            "Historical cost — initially record an acquired asset at its transaction cost.",
+            "Accrual — recognize income when earned and expenses when incurred.",
+            "Dual aspect — every transaction has corresponding effects that preserve Assets = Liabilities + Equity."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q2b-answer": {
+      "title": "Name four users of accounting information.",
+      "text": "Owners assess profit and return on their investment. Managers plan budgets and control costs. Lenders assess repayment capacity. Government agencies use the figures for tax and regulatory purposes.",
+      "sections": [
+        {
+          "title": "Users",
+          "paragraphs": [],
+          "bullets": [
+            "Owners assess profit and return on their investment.",
+            "Managers plan budgets and control costs.",
+            "Lenders assess repayment capacity.",
+            "Government agencies use the figures for tax and regulatory purposes."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q3a-answer": {
+      "title": "Prepare Meena’s accounting equation for the ten transactions in the paper.",
+      "text": "Assets = Liabilities + Equity. Treat the named sale to Mangesh as credit and other unspecified purchases as cash. All amounts below are ₹ thousands. The sale adds 5 to equity because the selling price is 30 and cost is 25. Capital 500 500 0 0 0 0 500 Furniture 60 440 0 0 60 0 500 Goods 40 400 0 40 60 0 500 Credit purchase 50 400 0 90 60 50 500 Credit sale 30, cost 25 400 30 65 60 50 505 Rent 20 380 30 65 60 50 485 Insurance 5 375 30 65 60 50 480 Settle 50 for 48 327 30 65 60 0 482 Salaries 40 287 30 65 60 0 442 Commission 5 292 30 65 60 0 447 ₹4,47,000 assets = ₹0 liabilities + ₹4,47,000 equity. If sale was in cash, shift ₹30,000 from receivables to cash.",
+      "sections": [
+        {
+          "title": "Basis",
+          "paragraphs": [
+            "Assets = Liabilities + Equity. Treat the named sale to Mangesh as credit and other unspecified purchases as cash. All amounts below are ₹ thousands. The sale adds 5 to equity because the selling price is 30 and cost is 25."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Balances after each transaction",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Transaction",
+              "Cash",
+              "Receivable",
+              "Inventory",
+              "Furniture",
+              "Payable",
+              "Equity"
+            ],
+            "rows": [
+              [
+                "Capital 500",
+                "500",
+                "0",
+                "0",
+                "0",
+                "0",
+                "500"
+              ],
+              [
+                "Furniture 60",
+                "440",
+                "0",
+                "0",
+                "60",
+                "0",
+                "500"
+              ],
+              [
+                "Goods 40",
+                "400",
+                "0",
+                "40",
+                "60",
+                "0",
+                "500"
+              ],
+              [
+                "Credit purchase 50",
+                "400",
+                "0",
+                "90",
+                "60",
+                "50",
+                "500"
+              ],
+              [
+                "Credit sale 30, cost 25",
+                "400",
+                "30",
+                "65",
+                "60",
+                "50",
+                "505"
+              ],
+              [
+                "Rent 20",
+                "380",
+                "30",
+                "65",
+                "60",
+                "50",
+                "485"
+              ],
+              [
+                "Insurance 5",
+                "375",
+                "30",
+                "65",
+                "60",
+                "50",
+                "480"
+              ],
+              [
+                "Settle 50 for 48",
+                "327",
+                "30",
+                "65",
+                "60",
+                "0",
+                "482"
+              ],
+              [
+                "Salaries 40",
+                "287",
+                "30",
+                "65",
+                "60",
+                "0",
+                "442"
+              ],
+              [
+                "Commission 5",
+                "292",
+                "30",
+                "65",
+                "60",
+                "0",
+                "447"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Check",
+          "paragraphs": [
+            "₹4,47,000 assets = ₹0 liabilities + ₹4,47,000 equity. If sale was in cash, shift ₹30,000 from receivables to cash."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q4a-answer": {
+      "title": "Prepare Rohan’s accounting equation for the six printed transactions.",
+      "text": "Start with 300 300 0 0 0 300 Furniture 30 270 30 0 0 300 Goods 50 cash 220 30 50 0 300 Goods 40 on credit 220 30 90 40 300 Cash sale 60, cost 54 280 30 36 40 306 Pay 36 in full settlement 244 30 36 0 310 Profit on sale ₹6,000 and discount received ₹4,000 increase equity. Total assets and equity both equal ₹3,10,000. The unnamed sale is treated as cash.",
+      "sections": [
+        {
+          "title": "Balances after each entry (₹ thousands)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Transaction",
+              "Cash",
+              "Furniture",
+              "Inventory",
+              "Ramola payable",
+              "Equity"
+            ],
+            "rows": [
+              [
+                "Start with 300",
+                "300",
+                "0",
+                "0",
+                "0",
+                "300"
+              ],
+              [
+                "Furniture 30",
+                "270",
+                "30",
+                "0",
+                "0",
+                "300"
+              ],
+              [
+                "Goods 50 cash",
+                "220",
+                "30",
+                "50",
+                "0",
+                "300"
+              ],
+              [
+                "Goods 40 on credit",
+                "220",
+                "30",
+                "90",
+                "40",
+                "300"
+              ],
+              [
+                "Cash sale 60, cost 54",
+                "280",
+                "30",
+                "36",
+                "40",
+                "306"
+              ],
+              [
+                "Pay 36 in full settlement",
+                "244",
+                "30",
+                "36",
+                "0",
+                "310"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "Profit on sale ₹6,000 and discount received ₹4,000 increase equity. Total assets and equity both equal ₹3,10,000. The unnamed sale is treated as cash."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct1-q4b-answer": {
+      "title": "Give a case study with objective, approach, accounting principle and result.",
+      "text": "Objective — measure earnings from a printing order. Approach — invoice ₹10,000 on completion and record its ₹6,000 direct cost. Principle — accrual and matching put the sale and related cost in the period of delivery. Result — gross profit is ₹4,000 and ₹10,000 remains receivable until collected.",
+      "sections": [
+        {
+          "title": "Example — campus print shop",
+          "paragraphs": [],
+          "bullets": [
+            "Objective — measure earnings from a printing order.",
+            "Approach — invoice ₹10,000 on completion and record its ₹6,000 direct cost.",
+            "Principle — accrual and matching put the sale and related cost in the period of delivery.",
+            "Result — gross profit is ₹4,000 and ₹10,000 remains receivable until collected."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct2-q1-answer": {
+      "title": "Prepare an allowed pair of statements for Unipetro Ltd. using the printed figures.",
+      "text": "Product revenue + service revenue 10,00,000 + 1,25,000 = 11,25,000 Product and service costs 2,75,000 + 65,000 = 3,40,000 Gross profit 7,85,000 Research, marketing and administration 3,60,000 + 72,000 + 50,000 = 4,82,000 Profit before tax 3,03,000 Tax 80,000 Net profit 2,23,000 Cash 13,50,000 Accounts payable 3,75,000 Accounts receivable 2,50,000 Accrued expenses 2,75,000 Chemicals inventory 1,25,000 Long-term debt 31,00,000 Land 25,00,000 Retained earnings 4,75,000 Total assets 42,25,000 Total liabilities plus equity 42,25,000 Income statement and balance sheet are an allowed pair. The printed cash, receivables, inventory, land, debt and retained earnings give a balanced snapshot. Treat the later liquid cash and movement figures as separately supplied cash-flow data. Their period and relation to the snapshot are unspecified. Treat production cost as the cost of goods sold for this exercise.",
+      "sections": [
+        {
+          "title": "Income statement (₹)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Item",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Product revenue + service revenue",
+                "10,00,000 + 1,25,000 = 11,25,000"
+              ],
+              [
+                "Product and service costs",
+                "2,75,000 + 65,000 = 3,40,000"
+              ],
+              [
+                "Gross profit",
+                "7,85,000"
+              ],
+              [
+                "Research, marketing and administration",
+                "3,60,000 + 72,000 + 50,000 = 4,82,000"
+              ],
+              [
+                "Profit before tax",
+                "3,03,000"
+              ],
+              [
+                "Tax",
+                "80,000"
+              ],
+              [
+                "Net profit",
+                "2,23,000"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Balance sheet snapshot (₹)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Assets",
+              "Amount",
+              "Liabilities and equity",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Cash",
+                "13,50,000",
+                "Accounts payable",
+                "3,75,000"
+              ],
+              [
+                "Accounts receivable",
+                "2,50,000",
+                "Accrued expenses",
+                "2,75,000"
+              ],
+              [
+                "Chemicals inventory",
+                "1,25,000",
+                "Long-term debt",
+                "31,00,000"
+              ],
+              [
+                "Land",
+                "25,00,000",
+                "Retained earnings",
+                "4,75,000"
+              ],
+              [
+                "Total assets",
+                "42,25,000",
+                "Total liabilities plus equity",
+                "42,25,000"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Treatment",
+          "paragraphs": [
+            "Income statement and balance sheet are an allowed pair. The printed cash, receivables, inventory, land, debt and retained earnings give a balanced snapshot. Treat the later liquid cash and movement figures as separately supplied cash-flow data. Their period and relation to the snapshot are unspecified. Treat production cost as the cost of goods sold for this exercise."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "OpenStax · Financial statements",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate"
+        }
+      ]
+    },
+    "accounting-s5-ct2-q2a-answer": {
+      "title": "Give a brief note on the balance sheet.",
+      "text": "A balance sheet shows the financial position on a specified date. It lists current and non-current assets, current and non-current liabilities, and equity. Its basic equation is Assets = Liabilities + Equity.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [
+            "A balance sheet shows the financial position on a specified date. It lists current and non-current assets, current and non-current liabilities, and equity. Its basic equation is Assets = Liabilities + Equity."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-ct2-q2b-answer": {
+      "title": "Give a brief note on the cash flow statement.",
+      "text": "The cash flow statement explains opening-to-closing cash movements over a period. It groups movements into operating, investing and financing activities. Examples are cash from customers, purchase of equipment and proceeds from a loan.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [
+            "The cash flow statement explains opening-to-closing cash movements over a period. It groups movements into operating, investing and financing activities. Examples are cash from customers, purchase of equipment and proceeds from a loan."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q1a-answer": {
+      "title": "Compare financial and managerial accounting using five parameters.",
+      "text": "Audience Owners, investors, lenders and regulators Internal managers Purpose Report performance and financial position Plan, control and decide Time focus Usually reports completed periods Includes forecasts and budgets Rules Applies relevant accounting standards Reporting format is chosen for decisions Level of detail Usually entity-level reports Can break costs down by product or department",
+      "sections": [
+        {
+          "title": "Five differences",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Financial accounting",
+              "Managerial accounting"
+            ],
+            "rows": [
+              [
+                "Audience",
+                "Owners, investors, lenders and regulators",
+                "Internal managers"
+              ],
+              [
+                "Purpose",
+                "Report performance and financial position",
+                "Plan, control and decide"
+              ],
+              [
+                "Time focus",
+                "Usually reports completed periods",
+                "Includes forecasts and budgets"
+              ],
+              [
+                "Rules",
+                "Applies relevant accounting standards",
+                "Reporting format is chosen for decisions"
+              ],
+              [
+                "Level of detail",
+                "Usually entity-level reports",
+                "Can break costs down by product or department"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q1b-answer": {
+      "title": "Prepare the income statement from the printed dollar values.",
+      "text": "Sales plus product sales 25,250 + 5,485 = 30,735 Cost of goods and services 1,535 + 2,295 = 3,830 Gross profit 26,905 Operating expenses 3,000 + 1,750 + 1,340 + 1,275 + 3,500 = 10,865 Operating profit 16,040 Interest 500 Profit before tax 15,540 The two revenue figures are separate amounts. Tax is unspecified. The five operating expenses are rent, utilities, selling, administration and marketing.",
+      "sections": [
+        {
+          "title": "Income statement",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Item",
+              "US dollars"
+            ],
+            "rows": [
+              [
+                "Sales plus product sales",
+                "25,250 + 5,485 = 30,735"
+              ],
+              [
+                "Cost of goods and services",
+                "1,535 + 2,295 = 3,830"
+              ],
+              [
+                "Gross profit",
+                "26,905"
+              ],
+              [
+                "Operating expenses",
+                "3,000 + 1,750 + 1,340 + 1,275 + 3,500 = 10,865"
+              ],
+              [
+                "Operating profit",
+                "16,040"
+              ],
+              [
+                "Interest",
+                "500"
+              ],
+              [
+                "Profit before tax",
+                "15,540"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Assumptions",
+          "paragraphs": [
+            "The two revenue figures are separate amounts. Tax is unspecified. The five operating expenses are rent, utilities, selling, administration and marketing."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q1c-answer": {
+      "title": "Summarize the balance sheet and classify its components.",
+      "text": "Current assets are normally realized in the business cycle, for example inventory and receivables. Non-current assets support the business for longer periods, for example land and machinery. Current liabilities include trade payables and short-term loans. Non-current liabilities include the long-term part of borrowings. Equity is the residual interest after liabilities, including contributed capital and retained earnings. State the reporting date and confirm that total assets equal total liabilities plus equity.",
+      "sections": [
+        {
+          "title": "Classification",
+          "paragraphs": [],
+          "bullets": [
+            "Current assets are normally realized in the business cycle, for example inventory and receivables.",
+            "Non-current assets support the business for longer periods, for example land and machinery.",
+            "Current liabilities include trade payables and short-term loans. Non-current liabilities include the long-term part of borrowings.",
+            "Equity is the residual interest after liabilities, including contributed capital and retained earnings."
+          ]
+        },
+        {
+          "title": "Presentation",
+          "paragraphs": [
+            "State the reporting date and confirm that total assets equal total liabilities plus equity."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q2a-answer": {
+      "title": "Define variance analysis and explain its importance.",
+      "text": "A variance is the difference between actual and budgeted or standard performance. For costs, spending below the standard is favourable, all else equal. For sales revenue, above budget is favourable. Break a material cost variance into price and usage effects to identify the cause. Investigate major deviations to control costs, improve forecasts and assign follow-up. At the actual output, standard material cost is ₹40,000 and actual cost is ₹44,000. The ₹4,000 adverse cost variance prompts a check of purchase prices and material waste.",
+      "sections": [
+        {
+          "title": "Meaning and use",
+          "paragraphs": [],
+          "bullets": [
+            "A variance is the difference between actual and budgeted or standard performance.",
+            "For costs, spending below the standard is favourable, all else equal. For sales revenue, above budget is favourable.",
+            "Break a material cost variance into price and usage effects to identify the cause.",
+            "Investigate major deviations to control costs, improve forecasts and assign follow-up."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "At the actual output, standard material cost is ₹40,000 and actual cost is ₹44,000. The ₹4,000 adverse cost variance prompts a check of purchase prices and material waste."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q2b-answer": {
+      "title": "Prepare the accounting equation for the printed capital, purchases, sale, settlements and expenses.",
+      "text": "Capital 10,00,000 0 0 0 0 10,00,000 Furniture 9,24,750 0 75,250 0 0 10,00,000 Cash purchase 6,69,750 2,55,000 75,250 0 0 10,00,000 Vendor purchase 6,69,750 3,05,000 75,250 0 50,000 10,00,000 Loan 11,64,750 3,05,000 75,250 0 5,45,000 10,00,000 Sale at 30,000 11,64,750 2,80,000 75,250 30,000 5,45,000 10,05,000 Settle vendor 11,16,750 2,80,000 75,250 30,000 4,95,000 10,07,000 Settle loan 6,26,750 2,80,000 75,250 30,000 0 10,12,000 Salaries 5,86,750 2,80,000 75,250 30,000 0 9,72,000 Commission 5,89,750 2,80,000 75,250 30,000 0 9,75,000 Assets and equity each equal ₹9,75,000. The sale is assumed to be on credit. Vendor discount is ₹2,000 and gain on loan settlement is ₹5,000.",
+      "sections": [
+        {
+          "title": "Running balances (₹)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Entry",
+              "Cash",
+              "Inventory",
+              "Furniture",
+              "Receivable",
+              "Liabilities",
+              "Equity"
+            ],
+            "rows": [
+              [
+                "Capital",
+                "10,00,000",
+                "0",
+                "0",
+                "0",
+                "0",
+                "10,00,000"
+              ],
+              [
+                "Furniture",
+                "9,24,750",
+                "0",
+                "75,250",
+                "0",
+                "0",
+                "10,00,000"
+              ],
+              [
+                "Cash purchase",
+                "6,69,750",
+                "2,55,000",
+                "75,250",
+                "0",
+                "0",
+                "10,00,000"
+              ],
+              [
+                "Vendor purchase",
+                "6,69,750",
+                "3,05,000",
+                "75,250",
+                "0",
+                "50,000",
+                "10,00,000"
+              ],
+              [
+                "Loan",
+                "11,64,750",
+                "3,05,000",
+                "75,250",
+                "0",
+                "5,45,000",
+                "10,00,000"
+              ],
+              [
+                "Sale at 30,000",
+                "11,64,750",
+                "2,80,000",
+                "75,250",
+                "30,000",
+                "5,45,000",
+                "10,05,000"
+              ],
+              [
+                "Settle vendor",
+                "11,16,750",
+                "2,80,000",
+                "75,250",
+                "30,000",
+                "4,95,000",
+                "10,07,000"
+              ],
+              [
+                "Settle loan",
+                "6,26,750",
+                "2,80,000",
+                "75,250",
+                "30,000",
+                "0",
+                "10,12,000"
+              ],
+              [
+                "Salaries",
+                "5,86,750",
+                "2,80,000",
+                "75,250",
+                "30,000",
+                "0",
+                "9,72,000"
+              ],
+              [
+                "Commission",
+                "5,89,750",
+                "2,80,000",
+                "75,250",
+                "30,000",
+                "0",
+                "9,75,000"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "Assets and equity each equal ₹9,75,000. The sale is assumed to be on credit. Vendor discount is ₹2,000 and gain on loan settlement is ₹5,000."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q2c-answer": {
+      "title": "Present a case study from any engineering stream and identify the parameters involved.",
+      "text": "Objective — measure profit and cash collection for an engineering design print order. Inputs — sales invoice ₹10,000, material and direct labour ₹6,000 paid, and ₹7,000 received by month end. Approach — recognize revenue on delivery, apply matching for the direct cost and record later collections against receivables. Results — gross profit ₹4,000, receivable ₹3,000 and net operating cash from these events ₹1,000. Control — reconcile invoices against job-completion slips and the cash ledger. Follow up on unpaid invoices.",
+      "sections": [
+        {
+          "title": "Example — campus print shop",
+          "paragraphs": [],
+          "bullets": [
+            "Objective — measure profit and cash collection for an engineering design print order.",
+            "Inputs — sales invoice ₹10,000, material and direct labour ₹6,000 paid, and ₹7,000 received by month end.",
+            "Approach — recognize revenue on delivery, apply matching for the direct cost and record later collections against receivables.",
+            "Results — gross profit ₹4,000, receivable ₹3,000 and net operating cash from these events ₹1,000.",
+            "Control — reconcile invoices against job-completion slips and the cash ledger. Follow up on unpaid invoices."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q3ai-answer": {
+      "title": "Explain the income statement and classify its items.",
+      "text": "An income statement summarizes revenue, expenses and profit over a period. Operating revenue arises from normal sales and services. Returns and discounts reduce gross sales. Deduct direct cost of goods sold and services from net revenue to obtain gross profit. Deduct selling, administration and other operating expenses to obtain operating profit. Include non-operating items such as interest. Profit before tax less income tax gives net profit. In a single-step statement, all revenues are grouped and all expenses are deducted together. A multi-step statement shows the intermediate profit totals. Net sales ₹100,000 − cost of sales ₹60,000 = gross profit ₹40,000. After operating costs of ₹18,000, interest of ₹2,000, and tax of ₹5,000, net profit is ₹15,000.",
+      "sections": [
+        {
+          "title": "Structure and classification",
+          "paragraphs": [],
+          "bullets": [
+            "An income statement summarizes revenue, expenses and profit over a period.",
+            "Operating revenue arises from normal sales and services. Returns and discounts reduce gross sales.",
+            "Deduct direct cost of goods sold and services from net revenue to obtain gross profit.",
+            "Deduct selling, administration and other operating expenses to obtain operating profit.",
+            "Include non-operating items such as interest. Profit before tax less income tax gives net profit.",
+            "In a single-step statement, all revenues are grouped and all expenses are deducted together. A multi-step statement shows the intermediate profit totals."
+          ]
+        },
+        {
+          "title": "Worked example",
+          "paragraphs": [
+            "Net sales ₹100,000 − cost of sales ₹60,000 = gross profit ₹40,000. After operating costs of ₹18,000, interest of ₹2,000, and tax of ₹5,000, net profit is ₹15,000."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q3aii-answer": {
+      "title": "Identify drawbacks of financial statements.",
+      "text": "Historic values and estimates such as depreciation can obscure current value. Qualitative factors such as employee skills are largely outside the statements. Different accounting policies can limit comparison between businesses.",
+      "sections": [
+        {
+          "title": "Limitations",
+          "paragraphs": [],
+          "bullets": [
+            "Historic values and estimates such as depreciation can obscure current value.",
+            "Qualitative factors such as employee skills are largely outside the statements.",
+            "Different accounting policies can limit comparison between businesses."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "accounting-s5-end-q3b-answer": {
+      "title": "Prepare a four-month accounting cycle from the printed December–March transactions.",
+      "text": "Use dollars. Treat opening cash as owner capital, later equity as an additional capital contribution, accounts payable as supplies bought on credit, and service revenue as cash collected. Assume equipment was paid in cash, utilities were paid, and adjustments such as depreciation were not supplied. Dec 1 Cash Capital 30,500 Jan 1 Cash Capital 25,800 Feb 2 Supplies Accounts payable 4,725 Feb 16 Cash Service revenue 5,741 Mar 1 Equipment Cash 2,500 Mar 28 Utilities expense Cash 3,266 Cash is 30,500 + 25,800 + 5,741 − 2,500 − 3,266 = 56,275. Debit balances are cash 56,275, supplies 4,725, equipment 2,500 and utilities 3,266. Credit balances are capital 56,300, accounts payable 4,725 and revenue 5,741. Both trial balance totals are 66,766. Net income is 5,741 − 3,266 = 2,475. Close revenue and expense to income summary, then transfer 2,475 to capital. Closing equity is 58,775 and assets 63,500 equal payable 4,725 plus equity 58,775. A different meaning of “gave equity” changes these balances.",
+      "sections": [
+        {
+          "title": "Assumptions",
+          "paragraphs": [
+            "Use dollars. Treat opening cash as owner capital, later equity as an additional capital contribution, accounts payable as supplies bought on credit, and service revenue as cash collected. Assume equipment was paid in cash, utilities were paid, and adjustments such as depreciation were not supplied."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Journal",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Date",
+              "Debit",
+              "Credit",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Dec 1",
+                "Cash",
+                "Capital",
+                "30,500"
+              ],
+              [
+                "Jan 1",
+                "Cash",
+                "Capital",
+                "25,800"
+              ],
+              [
+                "Feb 2",
+                "Supplies",
+                "Accounts payable",
+                "4,725"
+              ],
+              [
+                "Feb 16",
+                "Cash",
+                "Service revenue",
+                "5,741"
+              ],
+              [
+                "Mar 1",
+                "Equipment",
+                "Cash",
+                "2,500"
+              ],
+              [
+                "Mar 28",
+                "Utilities expense",
+                "Cash",
+                "3,266"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Ledger and trial balance",
+          "paragraphs": [
+            "Cash is 30,500 + 25,800 + 5,741 − 2,500 − 3,266 = 56,275. Debit balances are cash 56,275, supplies 4,725, equipment 2,500 and utilities 3,266. Credit balances are capital 56,300, accounts payable 4,725 and revenue 5,741. Both trial balance totals are 66,766."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Statements and closing",
+          "paragraphs": [
+            "Net income is 5,741 − 3,266 = 2,475. Close revenue and expense to income summary, then transfer 2,475 to capital. Closing equity is 58,775 and assets 63,500 equal payable 4,725 plus equity 58,775. A different meaning of “gave equity” changes these balances."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "OpenStax · Accounting cycle example",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/5-4-appendix-complete-a-comprehensive-accounting-cycle-for-a-business"
+        }
+      ]
+    }
+  },
+  "diagrams": {}
+}

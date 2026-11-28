@@ -1,0 +1,536 @@
+{
+  "version": "2.0",
+  "subject": "Psychology",
+  "course": "CSEEM0010",
+  "academicYear": 2,
+  "papers": [
+    {
+      "id": "psychology-2024-12-06",
+      "name": "End Semester · 2024-12-06",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2024,
+      "date": "2024-12-06",
+      "marks": 30,
+      "files": [
+        "psychology/2024-12-06-1.jpg"
+      ],
+      "instructions": "Attempt two options in each of Q1, Q2 and Q3. The scan prints an OR between Q3(a) and Q3(b).",
+      "note": "3rd sem.pdf, page 18.",
+      "sourcePages": [
+        18
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "psychology-2024-12-06-q1a",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q1(a)",
+      "marks": 5,
+      "title": "Explain why psychology is considered a scientific discipline.",
+      "original": "Explain why psychology is considered a scientific discipline.",
+      "topic": "Schools and perspectives",
+      "answers": [
+        "psychology-2024-12-06-q1a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q1a"
+    },
+    {
+      "id": "psychology-2024-12-06-q1b",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q1(b)",
+      "marks": 5,
+      "title": "Distinguish between structuralism and functionalism.",
+      "original": "Distinguish between structuralism and functionalism.",
+      "topic": "Schools and perspectives",
+      "answers": [
+        "psychology-2024-12-06-q1b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q1b"
+    },
+    {
+      "id": "psychology-2024-12-06-q1c",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q1(c)",
+      "marks": 5,
+      "title": "Explain the behavioural perspective and the biological perspective.",
+      "original": "Explain the behavioural perspective and the biological perspective.",
+      "topic": "Schools and perspectives",
+      "answers": [
+        "psychology-2024-12-06-q1c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q1c"
+    },
+    {
+      "id": "psychology-2024-12-06-q2a",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q2(a)",
+      "marks": 5,
+      "title": "Define psychological research and describe the main research methods.",
+      "original": "Define psychological research and describe the main research methods.",
+      "topic": "Research methods",
+      "answers": [
+        "psychology-2024-12-06-q2a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q2a"
+    },
+    {
+      "id": "psychology-2024-12-06-q2b",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q2(b)",
+      "marks": 5,
+      "title": "Explain survey research, its advantages and its disadvantages.",
+      "original": "Explain survey research, its advantages and its disadvantages.",
+      "topic": "Research methods",
+      "answers": [
+        "psychology-2024-12-06-q2b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q2b"
+    },
+    {
+      "id": "psychology-2024-12-06-q2c",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q2(c)",
+      "marks": 5,
+      "title": "Explain independent and dependent variables and positive and negative correlation with examples.",
+      "original": "Explain independent and dependent variables and positive and negative correlation with examples.",
+      "topic": "Research methods",
+      "answers": [
+        "psychology-2024-12-06-q2c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q2c"
+    },
+    {
+      "id": "psychology-2024-12-06-q3a",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q3(a)",
+      "marks": 5,
+      "title": "Explain five major issues with the stimulus-based model of stress.",
+      "original": "Explain five major issues with the stimulus-based model of stress.",
+      "topic": "Stress and health",
+      "answers": [
+        "psychology-2024-12-06-q3a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q3a"
+    },
+    {
+      "id": "psychology-2024-12-06-q3b",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q3(b)",
+      "marks": 5,
+      "title": "Explain eating disorders and psychosomatic disorders.",
+      "original": "Explain eating disorders and psychosomatic disorders.",
+      "topic": "Stress and health",
+      "answers": [
+        "psychology-2024-12-06-q3b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q3b"
+    },
+    {
+      "id": "psychology-2024-12-06-q3c",
+      "paper": "psychology-2024-12-06",
+      "ref": "Q3(c)",
+      "marks": 5,
+      "title": "Give four observations of socially disruptive behaviour that may occur under stress.",
+      "original": "Give four observations of socially disruptive behaviour that may occur under stress.",
+      "topic": "Stress and health",
+      "answers": [
+        "psychology-2024-12-06-q3c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "psychology-2024-12-06-q3c"
+    }
+  ],
+  "answers": {
+    "psychology-2024-12-06-q1a-answer": {
+      "title": "Explain why psychology is considered a scientific discipline.",
+      "sections": [
+        {
+          "title": "Psychology as a science",
+          "paragraphs": [],
+          "bullets": [
+            "Psychology studies behaviour and mental processes using evidence.",
+            "Researchers turn broad ideas into testable questions and define how each variable will be measured.",
+            "They collect data with methods such as experiments, surveys or controlled observation.",
+            "Other researchers can repeat a study or challenge its findings with new evidence. Ethical rules guide research with people."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "To test whether sleep affects recall, researchers can assign volunteers to different sleep conditions and compare their scores on the same memory test."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Psychology as a science Psychology studies behaviour and mental processes using evidence. Researchers turn broad ideas into testable questions and define how each variable will be measured. They collect data with methods such as experiments, surveys or controlled observation. Other researchers can repeat a study or challenge its findings with new evidence. Ethical rules guide research with people. Example To test whether sleep affects recall, researchers can assign volunteers to different sleep conditions and compare their scores on the same memory test.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · History of psychology",
+          "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology"
+        },
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q1b-answer": {
+      "title": "Distinguish between structuralism and functionalism.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Structuralism",
+              "Functionalism"
+            ],
+            "rows": [
+              [
+                "Main question",
+                "What are the elements of conscious experience?",
+                "What does a mental process do?"
+              ],
+              [
+                "Associated thinker",
+                "Edward Titchener developed structuralism from early experimental psychology.",
+                "William James helped develop the functional approach."
+              ],
+              [
+                "Method",
+                "Trained introspection about immediate experience.",
+                "Broad observation and study of behaviour in context."
+              ],
+              [
+                "Example",
+                "Describe the basic sensations of seeing an orange.",
+                "Explain how recognising the orange helps someone choose food."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Main question What are the elements of conscious experience? What does a mental process do? Associated thinker Edward Titchener developed structuralism from early experimental psychology. William James helped develop the functional approach. Method Trained introspection about immediate experience. Broad observation and study of behaviour in context. Example Describe the basic sensations of seeing an orange. Explain how recognising the orange helps someone choose food.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · History of psychology",
+          "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology"
+        },
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q1c-answer": {
+      "title": "Explain the behavioural perspective and the biological perspective.",
+      "sections": [
+        {
+          "title": "Behavioural perspective",
+          "paragraphs": [
+            "This perspective explains observable behaviour through learning. For example, praise after a student answers in class may make that student more likely to answer again. Classical conditioning involves learning an association between events. Operant conditioning involves learning through consequences."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Biological perspective",
+          "paragraphs": [
+            "This perspective studies how the brain, nervous system, hormones and genes contribute to behaviour. For example, adrenaline helps the body react quickly to a threat. A researcher can study how changes in the brain affect attention or memory."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Behavioural perspective This perspective explains observable behaviour through learning. For example, praise after a student answers in class may make that student more likely to answer again. Classical conditioning involves learning an association between events. Operant conditioning involves learning through consequences. Biological perspective This perspective studies how the brain, nervous system, hormones and genes contribute to behaviour. For example, adrenaline helps the body react quickly to a threat. A researcher can study how changes in the brain affect attention or memory.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · History of psychology",
+          "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology"
+        },
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q2a-answer": {
+      "title": "Define psychological research and describe the main research methods.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Research is a systematic investigation that uses evidence to answer a question."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Main methods",
+          "paragraphs": [],
+          "bullets": [
+            "Observation records behaviour as it occurs. A case study examines one person or a small group in detail.",
+            "A survey collects responses from a sample through questionnaires or interviews.",
+            "A correlational study measures how two variables vary together.",
+            "An experiment changes one variable under controlled conditions and measures the result. Random assignment and suitable controls help support causal conclusions."
+          ]
+        }
+      ],
+      "text": "Definition Research is a systematic investigation that uses evidence to answer a question. Main methods Observation records behaviour as it occurs. A case study examines one person or a small group in detail. A survey collects responses from a sample through questionnaires or interviews. A correlational study measures how two variables vary together. An experiment changes one variable under controlled conditions and measures the result. Random assignment and suitable controls help support causal conclusions.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "OpenStax · Analysing findings",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q2b-answer": {
+      "title": "Explain survey research, its advantages and its disadvantages.",
+      "sections": [
+        {
+          "title": "Survey research",
+          "paragraphs": [
+            "A survey asks a sample the same questions to find patterns in a larger group. A college might ask students how many hours they sleep before exams."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Advantages",
+          "paragraphs": [],
+          "bullets": [
+            "A survey can reach many people quickly. Standard questions make comparison easier. An anonymous survey can encourage candid replies."
+          ]
+        },
+        {
+          "title": "Disadvantages",
+          "paragraphs": [],
+          "bullets": [
+            "Poor wording can bias answers. People may forget or give answers that sound acceptable. Non-response or a biased sample limits generalisation. A survey alone cannot establish cause and effect."
+          ]
+        }
+      ],
+      "text": "Survey research A survey asks a sample the same questions to find patterns in a larger group. A college might ask students how many hours they sleep before exams. Advantages A survey can reach many people quickly. Standard questions make comparison easier. An anonymous survey can encourage candid replies. Disadvantages Poor wording can bias answers. People may forget or give answers that sound acceptable. Non-response or a biased sample limits generalisation. A survey alone cannot establish cause and effect.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "OpenStax · Analysing findings",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q2c-answer": {
+      "title": "Explain independent and dependent variables and positive and negative correlation with examples.",
+      "sections": [
+        {
+          "title": "Variables in an experiment",
+          "paragraphs": [],
+          "bullets": [
+            "The independent variable is the factor the researcher changes. Example — studying with or without music.",
+            "The dependent variable is the outcome measured. Example — the number of words recalled."
+          ]
+        },
+        {
+          "title": "Direction of correlation",
+          "paragraphs": [],
+          "bullets": [
+            "Positive correlation means the variables tend to move in the same direction. More practice may be associated with more correct answers.",
+            "Negative correlation means they tend to move in opposite directions. Higher travel speed may be associated with shorter travel time for the same distance.",
+            "A correlation describes a relationship. An experiment with suitable controls can test causation."
+          ]
+        }
+      ],
+      "text": "Variables in an experiment The independent variable is the factor the researcher changes. Example — studying with or without music. The dependent variable is the outcome measured. Example — the number of words recalled. Direction of correlation Positive correlation means the variables tend to move in the same direction. More practice may be associated with more correct answers. Negative correlation means they tend to move in opposite directions. Higher travel speed may be associated with shorter travel time for the same distance. A correlation describes a relationship. An experiment with suitable controls can test causation.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Approaches to research",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+        },
+        {
+          "title": "OpenStax · Analysing findings",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings"
+        },
+        {
+          "title": "University of Minnesota · Introduction to Psychology",
+          "url": "https://open.lib.umn.edu/intropsyc/"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q3a-answer": {
+      "title": "Explain five major issues with the stimulus-based model of stress.",
+      "sections": [
+        {
+          "title": "Stimulus-based model",
+          "paragraphs": [
+            "The model treats external demands or life events as stressors. For example, moving home or losing a job is counted as a change that requires adjustment."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Five limitations",
+          "paragraphs": [],
+          "bullets": [
+            "People can appraise the same event differently.",
+            "Fixed event scores can miss how intense or long-lasting the event is.",
+            "Repeated everyday problems may matter even when no major event occurs.",
+            "Coping skills, money, social support and past experience can change the impact.",
+            "An event checklist cannot tell us how an individual will respond or prove that the event caused a later health problem."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Stimulus-based model The model treats external demands or life events as stressors. For example, moving home or losing a job is counted as a change that requires adjustment. Five limitations People can appraise the same event differently. Fixed event scores can miss how intense or long-lasting the event is. Repeated everyday problems may matter even when no major event occurs. Coping skills, money, social support and past experience can change the impact. An event checklist cannot tell us how an individual will respond or prove that the event caused a later health problem.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · What is stress?",
+          "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress"
+        },
+        {
+          "title": "OpenStax · Stress and illness",
+          "url": "https://openstax.org/books/psychology-2e/pages/14-3-stress-and-illness"
+        },
+        {
+          "title": "APA · Stress effects on the body",
+          "url": "https://www.apa.org/topics/stress/body"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q3b-answer": {
+      "title": "Explain eating disorders and psychosomatic disorders.",
+      "sections": [
+        {
+          "title": "Eating disorders",
+          "paragraphs": [
+            "Eating disorders are serious conditions involving persistent disturbance in eating or related behaviours. Examples include anorexia nervosa, bulimia nervosa and binge-eating disorder. They can affect physical health and require professional assessment."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Psychosomatic symptoms and conditions",
+          "paragraphs": [
+            "Psychological factors such as prolonged stress can trigger or worsen physical symptoms. For example, stress can worsen tension headaches or digestive symptoms. The physical symptoms are real and may have several contributing causes."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Eating disorders Eating disorders are serious conditions involving persistent disturbance in eating or related behaviours. Examples include anorexia nervosa, bulimia nervosa and binge-eating disorder. They can affect physical health and require professional assessment. Psychosomatic symptoms and conditions Psychological factors such as prolonged stress can trigger or worsen physical symptoms. For example, stress can worsen tension headaches or digestive symptoms. The physical symptoms are real and may have several contributing causes.",
+      "externalReferences": [
+        {
+          "title": "NIMH · Eating disorders",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "title": "OpenStax · Stress and illness",
+          "url": "https://openstax.org/books/psychology-2e/pages/14-3-stress-and-illness"
+        },
+        {
+          "title": "APA · Stress effects on the body",
+          "url": "https://www.apa.org/topics/stress/body"
+        }
+      ]
+    },
+    "psychology-2024-12-06-q3c-answer": {
+      "title": "Give four observations of socially disruptive behaviour that may occur under stress.",
+      "sections": [
+        {
+          "title": "Four examples",
+          "paragraphs": [],
+          "bullets": [
+            "A student under heavy pressure may snap at classmates during routine group work.",
+            "Someone facing repeated deadlines may withdraw from team activities or stop communicating with friends.",
+            "A frustrated person may argue more often or react sharply to small delays.",
+            "Some people may cope through excessive drinking, which can disrupt relationships or responsibilities."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Interpretation",
+          "paragraphs": [
+            "These are possible responses. Their causes depend on the person and situation. One observation is insufficient to diagnose any condition."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Four examples A student under heavy pressure may snap at classmates during routine group work. Someone facing repeated deadlines may withdraw from team activities or stop communicating with friends. A frustrated person may argue more often or react sharply to small delays. Some people may cope through excessive drinking, which can disrupt relationships or responsibilities. Interpretation These are possible responses. Their causes depend on the person and situation. One observation is insufficient to diagnose any condition.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · What is stress?",
+          "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress"
+        },
+        {
+          "title": "OpenStax · Stress and illness",
+          "url": "https://openstax.org/books/psychology-2e/pages/14-3-stress-and-illness"
+        },
+        {
+          "title": "APA · Stress effects on the body",
+          "url": "https://www.apa.org/topics/stress/body"
+        }
+      ]
+    }
+  },
+  "diagrams": {},
+  "uploadCount": 1,
+  "sourceNote": "Additional scans: 3rd sem.pdf."
+}

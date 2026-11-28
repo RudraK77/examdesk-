@@ -1,0 +1,2262 @@
+{
+  "version": "2.0",
+  "subject": "Basics of Mechanical Engineering",
+  "course": "MEESC1006 · First year",
+  "academicYear": 1,
+  "uploadCount": 2,
+  "papers": [
+    {
+      "id": "mechanical-ct1",
+      "name": "ISE-I / CT1 · 2024",
+      "type": "CT1",
+      "year": 2024,
+      "date": null,
+      "marks": 10,
+      "files": [
+        "mechanical/2023-30.jpg"
+      ],
+      "instructions": "Choose two in Q1 and one in Q2.",
+      "note": "The scan has no visible exam date."
+    },
+    {
+      "id": "mechanical-ct2",
+      "name": "ISE-II / CT2 · 2024",
+      "type": "CT2",
+      "year": 2024,
+      "date": null,
+      "marks": 10,
+      "files": [
+        "mechanical/2023-31.jpg"
+      ],
+      "instructions": "Choose two in Q1 and one in Q2.",
+      "note": "The scan has no visible exam date."
+    },
+    {
+      "id": "mechanical-end",
+      "name": "End Semester · 15 May 2024",
+      "type": "End Semester",
+      "year": 2024,
+      "date": "2024-05-15",
+      "marks": 30,
+      "files": [
+        "mechanical/2023-32.jpg"
+      ],
+      "instructions": "Choose one option in each of Q1–Q4.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "mechanical-2025-03-21",
+      "name": "CT1 · 2025-03-21",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "year": 2025,
+      "date": "2025-03-21",
+      "marks": 10,
+      "files": [
+        "mechanical/2025-03-21-1.jpg"
+      ],
+      "instructions": "Choose one option in each of Q1, Q2 and Q3.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 10.",
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "id": "mechanical-2025-04-17",
+      "name": "CT2 · 2025-04-17",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "year": 2025,
+      "date": "2025-04-17",
+      "marks": 10,
+      "files": [
+        "mechanical/2025-04-17-1.jpg"
+      ],
+      "instructions": "Choose any four of the six options. The paper prints 10 marks for the group.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 9.",
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "mechanical-2025-05-17",
+      "name": "End Semester · 2025-05-17",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2025,
+      "date": "2025-05-17",
+      "marks": 30,
+      "files": [
+        "mechanical/2025-05-17-1.jpg"
+      ],
+      "instructions": "Choose any two of the three options in each question.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 15.",
+      "sourcePages": [
+        15
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "mechanical-q01",
+      "paper": "mechanical-ct1",
+      "ref": "Q1(A)",
+      "marks": 3,
+      "answers": [
+        "second-law"
+      ],
+      "title": "State and explain the second law of thermodynamics.",
+      "original": "State and explain the second law of thermodynamics.",
+      "topic": "Thermodynamics",
+      "page": 30,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-second-law"
+    },
+    {
+      "id": "mechanical-q02",
+      "paper": "mechanical-ct1",
+      "ref": "Q1(B)",
+      "marks": 3,
+      "answers": [
+        "convection"
+      ],
+      "title": "State and explain the law governing convective heat transfer.",
+      "original": "State and explain the law governing convective heat transfer.",
+      "topic": "Heat transfer",
+      "page": 30,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-convection"
+    },
+    {
+      "id": "mechanical-q03",
+      "paper": "mechanical-ct1",
+      "ref": "Q1(C)",
+      "marks": 3,
+      "answers": [
+        "compression"
+      ],
+      "title": "During compression the fluid rejects 50 kJ/kg and receives 100 kJ/kg of work. Find its internal-energy change and state gain or loss.",
+      "original": "During compression the fluid rejects 50 kJ/kg and receives 100 kJ/kg of work. Find its internal-energy change and state gain or loss.",
+      "topic": "Thermodynamics",
+      "page": 30,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-compression"
+    },
+    {
+      "id": "mechanical-q04",
+      "paper": "mechanical-ct1",
+      "ref": "Q2(A)",
+      "marks": 4,
+      "answers": [
+        "cycle"
+      ],
+      "title": "Complete the Q, W and internal-energy table for the 1–2–3–4–1 cycle.",
+      "original": "Complete the Q, W and internal-energy table for the 1–2–3–4–1 cycle.",
+      "topic": "Thermodynamics",
+      "page": 30,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-cycle"
+    },
+    {
+      "id": "mechanical-q05",
+      "paper": "mechanical-ct1",
+      "ref": "Q2(B)",
+      "marks": 4,
+      "answers": [
+        "overall"
+      ],
+      "title": "Derive the expression for overall heat transfer coefficient.",
+      "original": "Derive the expression for overall heat transfer coefficient.",
+      "topic": "Heat transfer",
+      "page": 30,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-overall"
+    },
+    {
+      "id": "mechanical-q06",
+      "paper": "mechanical-ct2",
+      "ref": "Q1(A)",
+      "marks": 3,
+      "answers": [
+        "boiler"
+      ],
+      "title": "What are boiler mountings and accessories?",
+      "original": "What are boiler mountings and accessories?",
+      "topic": "Thermal systems",
+      "page": 31,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-boiler"
+    },
+    {
+      "id": "mechanical-q07",
+      "paper": "mechanical-ct2",
+      "ref": "Q1(B)",
+      "marks": 3,
+      "answers": [
+        "valves"
+      ],
+      "title": "State the function and location of the steam stop valve, blow-off valve and fusible plug.",
+      "original": "State the function and location of the steam stop valve, blow-off valve and fusible plug.",
+      "topic": "Thermal systems",
+      "page": 31,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-valves"
+    },
+    {
+      "id": "mechanical-q08",
+      "paper": "mechanical-ct2",
+      "ref": "Q1(C)",
+      "marks": 3,
+      "answers": [
+        "refrigeration"
+      ],
+      "title": "Define refrigeration, state its unit and give its COP.",
+      "original": "Define refrigeration, state its unit and give its COP.",
+      "topic": "Thermal systems",
+      "page": 31,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-refrigeration"
+    },
+    {
+      "id": "mechanical-q09",
+      "paper": "mechanical-ct2",
+      "ref": "Q2(A)",
+      "marks": 4,
+      "answers": [
+        "steam"
+      ],
+      "title": "Explain the working of a steam power plant.",
+      "original": "Explain the working of a steam power plant.",
+      "topic": "Thermal systems",
+      "page": 31,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-steam"
+    },
+    {
+      "id": "mechanical-q10",
+      "paper": "mechanical-ct2",
+      "ref": "Q2(B)",
+      "marks": 4,
+      "answers": [
+        "strokes"
+      ],
+      "title": "Explain the working of a four-stroke petrol engine with a neat sketch.",
+      "original": "Explain the working of a four-stroke petrol engine with a neat sketch.",
+      "topic": "Engines",
+      "page": 31,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-strokes"
+    },
+    {
+      "id": "mechanical-q11",
+      "paper": "mechanical-end",
+      "ref": "Q1(A)",
+      "marks": 7.5,
+      "answers": [
+        "pressure"
+      ],
+      "title": "Define absolute, gauge and vacuum pressure, list measuring devices and explain a Bourdon tube gauge.",
+      "original": "Define absolute, gauge and vacuum pressure, list measuring devices and explain a Bourdon tube gauge.",
+      "topic": "Thermodynamics",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-pressure"
+    },
+    {
+      "id": "mechanical-q12",
+      "paper": "mechanical-end",
+      "ref": "Q1(B)",
+      "marks": 7.5,
+      "answers": [
+        "plate"
+      ],
+      "title": "Derive overall heat transfer coefficient and calculate convection from a 1 m × 1.5 m plate at 300 °C to air at 20 °C with h = 20 W/(m² K).",
+      "original": "Derive overall heat transfer coefficient and calculate convection from a 1 m × 1.5 m plate at 300 °C to air at 20 °C with h = 20 W/(m² K).",
+      "topic": "Heat transfer",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-plate"
+    },
+    {
+      "id": "mechanical-q13",
+      "paper": "mechanical-end",
+      "ref": "Q2(A)",
+      "marks": 7.5,
+      "answers": [
+        "vcr"
+      ],
+      "title": "Define refrigeration, state its unit and COP, and explain the vapour-compression refrigeration cycle with a sketch.",
+      "original": "Define refrigeration, state its unit and COP, and explain the vapour-compression refrigeration cycle with a sketch.",
+      "topic": "Thermal systems",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-vcr"
+    },
+    {
+      "id": "mechanical-q14",
+      "paper": "mechanical-end",
+      "ref": "Q2(B)",
+      "marks": 7.5,
+      "answers": [
+        "engineparts"
+      ],
+      "title": "Define engine, explain any five parts of a four-stroke petrol engine with a sketch, and distinguish SI and CI engines.",
+      "original": "Define engine, explain any five parts of a four-stroke petrol engine with a sketch, and distinguish SI and CI engines.",
+      "topic": "Engines",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-engineparts"
+    },
+    {
+      "id": "mechanical-q15",
+      "paper": "mechanical-end",
+      "ref": "Q3(A)",
+      "marks": 7.5,
+      "answers": [
+        "mechanisms"
+      ],
+      "title": "Explain with sketches the slider-crank, pendulum pump, oscillating cylinder engine and Whitworth quick-return mechanism.",
+      "original": "Explain with sketches the slider-crank, pendulum pump, oscillating cylinder engine and Whitworth quick-return mechanism.",
+      "topic": "Mechanisms",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-mechanisms"
+    },
+    {
+      "id": "mechanical-q16",
+      "paper": "mechanical-end",
+      "ref": "Q3(B)",
+      "marks": 7.5,
+      "answers": [
+        "couplings"
+      ],
+      "title": "Explain different types of shaft couplings with neat diagrams.",
+      "original": "Explain different types of shaft couplings with neat diagrams.",
+      "topic": "Mechanisms",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-couplings"
+    },
+    {
+      "id": "mechanical-q17",
+      "paper": "mechanical-end",
+      "ref": "Q4(A)",
+      "marks": 7.5,
+      "answers": [
+        "weld"
+      ],
+      "title": "Explain arc welding. Draw and explain different welding symbols.",
+      "original": "Explain arc welding. Draw and explain different welding symbols.",
+      "topic": "Manufacturing",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-weld"
+    },
+    {
+      "id": "mechanical-q18",
+      "paper": "mechanical-end",
+      "ref": "Q4(B)",
+      "marks": 7.5,
+      "answers": [
+        "casting"
+      ],
+      "title": "Explain any five casting terms with a neat sketch.",
+      "original": "Explain any five casting terms with a neat sketch.",
+      "topic": "Manufacturing",
+      "page": 32,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-casting"
+    },
+    {
+      "id": "mechanical-2025-03-21-q1a",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q1(A)",
+      "marks": 3,
+      "title": "Define a heat engine, refrigerator and heat pump, with sketches.",
+      "original": "Define a heat engine, refrigerator and heat pump, with sketches.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-03-21-q1a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q1a"
+    },
+    {
+      "id": "mechanical-2025-03-21-q1b",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q1(B)",
+      "marks": 3,
+      "title": "Define pressure and explain one pressure-measuring instrument.",
+      "original": "Define pressure and explain one pressure-measuring instrument.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-03-21-q1b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q1b"
+    },
+    {
+      "id": "mechanical-2025-03-21-q2a",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q2(A)",
+      "marks": 3,
+      "title": "Define energy and explain its types.",
+      "original": "Define energy and explain its types.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-03-21-q2a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q2a"
+    },
+    {
+      "id": "mechanical-2025-03-21-q2b",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q2(B)",
+      "marks": 3,
+      "title": "Compare intensive and extensive properties.",
+      "original": "Compare intensive and extensive properties.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-03-21-q2b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q2b"
+    },
+    {
+      "id": "mechanical-2025-03-21-q3a",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q3(A)",
+      "marks": 4,
+      "title": "Explain internal combustion engine construction with a labelled sketch.",
+      "original": "Explain internal combustion engine construction with a labelled sketch.",
+      "topic": "Engines and refrigeration",
+      "answers": [
+        "mechanical-2025-03-21-q3a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q3a"
+    },
+    {
+      "id": "mechanical-2025-03-21-q3b",
+      "paper": "mechanical-2025-03-21",
+      "ref": "Q3(B)",
+      "marks": 4,
+      "title": "Draw and explain suction, compression, power and exhaust strokes of a petrol engine.",
+      "original": "Draw and explain suction, compression, power and exhaust strokes of a petrol engine.",
+      "topic": "Engines and refrigeration",
+      "answers": [
+        "mechanical-2025-03-21-q3b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-03-21-q3b"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1a",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(A)",
+      "marks": 2.5,
+      "title": "Draw and explain how a single-plate clutch works.",
+      "original": "Draw and explain how a single-plate clutch works.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1a"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1b",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(B)",
+      "marks": 2.5,
+      "title": "Compare drum brakes with disc brakes.",
+      "original": "Compare drum brakes with disc brakes.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1b"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1c",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(C)",
+      "marks": 2.5,
+      "title": "Define a rigid coupling and draw and explain a muff coupling.",
+      "original": "Define a rigid coupling and draw and explain a muff coupling.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1c"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1d",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(D)",
+      "marks": 2.5,
+      "title": "Define flexible drives and give advantages and disadvantages of belt drives.",
+      "original": "Define flexible drives and give advantages and disadvantages of belt drives.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1d-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1d"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1e",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(E)",
+      "marks": 2.5,
+      "title": "Draw a worm and worm wheel and state their uses.",
+      "original": "Draw a worm and worm wheel and state their uses.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1e-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1e"
+    },
+    {
+      "id": "mechanical-2025-04-17-q1f",
+      "paper": "mechanical-2025-04-17",
+      "ref": "Q1(F)",
+      "marks": 2.5,
+      "title": "Draw and explain the crank and slotted-lever quick-return mechanism.",
+      "original": "Draw and explain the crank and slotted-lever quick-return mechanism.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-04-17-q1f-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "mechanical-2025-04-17-q1f"
+    },
+    {
+      "id": "mechanical-2025-05-17-q1a",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Explain heat engines, refrigerators and heat pumps and give efficiency or COP for each.",
+      "original": "Explain heat engines, refrigerators and heat pumps and give efficiency or COP for each.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-05-17-q1a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q1a"
+    },
+    {
+      "id": "mechanical-2025-05-17-q1b",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Find the constant-pressure boundary work for 1 kg of CO₂ when ΔU = −30 kJ, cₚ = 840 and cᵥ = 600 J/(kg·K).",
+      "original": "Find the constant-pressure boundary work for 1 kg of CO₂ when ΔU = −30 kJ, cₚ = 840 and cᵥ = 600 J/(kg·K).",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-05-17-q1b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q1b"
+    },
+    {
+      "id": "mechanical-2025-05-17-q1c",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "State Newton’s law of cooling and the Stefan–Boltzmann law with equations.",
+      "original": "State Newton’s law of cooling and the Stefan–Boltzmann law with equations.",
+      "topic": "Thermodynamics",
+      "answers": [
+        "mechanical-2025-05-17-q1c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q1c"
+    },
+    {
+      "id": "mechanical-2025-05-17-q2a",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Compare petrol and diesel engines.",
+      "original": "Compare petrol and diesel engines.",
+      "topic": "Engines and refrigeration",
+      "answers": [
+        "mechanical-2025-05-17-q2a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q2a"
+    },
+    {
+      "id": "mechanical-2025-05-17-q2b",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Draw and explain the vapour compression refrigeration cycle.",
+      "original": "Draw and explain the vapour compression refrigeration cycle.",
+      "topic": "Engines and refrigeration",
+      "answers": [
+        "mechanical-2025-05-17-q2b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q2b"
+    },
+    {
+      "id": "mechanical-2025-05-17-q2c",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "title": "Define a gear, sketch a gear drive and state its advantages and disadvantages.",
+      "original": "Define a gear, sketch a gear drive and state its advantages and disadvantages.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-05-17-q2c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q2c"
+    },
+    {
+      "id": "mechanical-2025-05-17-q3a",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Draw and explain the beam-engine mechanism.",
+      "original": "Draw and explain the beam-engine mechanism.",
+      "topic": "Transmission and mechanisms",
+      "answers": [
+        "mechanical-2025-05-17-q3a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q3a"
+    },
+    {
+      "id": "mechanical-2025-05-17-q3b",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Draw and explain hot-chamber pressure die casting.",
+      "original": "Draw and explain hot-chamber pressure die casting.",
+      "topic": "Manufacturing",
+      "answers": [
+        "mechanical-2025-05-17-q3b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q3b"
+    },
+    {
+      "id": "mechanical-2025-05-17-q3c",
+      "paper": "mechanical-2025-05-17",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "title": "Explain GTAW or TIG construction and operation with a sketch and state disadvantages.",
+      "original": "Explain GTAW or TIG construction and operation with a sketch and state disadvantages.",
+      "topic": "Manufacturing",
+      "answers": [
+        "mechanical-2025-05-17-q3c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "mechanical-2025-05-17-q3c"
+    }
+  ],
+  "answers": {
+    "second-law": {
+      "title": "State and explain the second law of thermodynamics.",
+      "sections": [
+        {
+          "title": "Two equivalent statements",
+          "paragraphs": [],
+          "bullets": [
+            "Kelvin–Planck: a heat engine operating in a cycle cannot take heat from only one reservoir and convert all of it into work. Some heat must be rejected.",
+            "Clausius: a cyclic device cannot move heat from a cold reservoir to a hot one as its sole effect. A refrigerator needs work input."
+          ]
+        },
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Heat flows naturally from hot to cold. The second law gives the direction of possible processes and limits heat-engine efficiency. The total entropy change of an isolated system is never negative."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "State and explain the second law of thermodynamics.\nTwo equivalent statements\nKelvin–Planck: a heat engine operating in a cycle cannot take heat from only one reservoir and convert all of it into work. Some heat must be rejected.\nClausius: a cyclic device cannot move heat from a cold reservoir to a hot one as its sole effect. A refrigerator needs work input.\n\nMeaning\nHeat flows naturally from hot to cold. The second law gives the direction of possible processes and limits heat-engine efficiency. The total entropy change of an isolated system is never negative.\n",
+      "externalReferences": [
+        {
+          "title": "OpenStax, second law",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics"
+        }
+      ]
+    },
+    "convection": {
+      "title": "State and explain the law governing convective heat transfer.",
+      "sections": [
+        {
+          "title": "Newton’s law of cooling",
+          "paragraphs": [],
+          "bullets": [
+            "Q̇ = hA(Tₛ − T∞) for heat flow from a hotter surface to the fluid. Use the magnitude of the temperature difference for the heat-transfer rate.",
+            "h is the convection coefficient in W/(m² K), A is surface area, Tₛ is surface temperature, and T∞ is bulk fluid temperature.",
+            "A larger area or temperature difference increases the heat-transfer rate for the same h. Fluid motion and properties influence h."
+          ]
+        }
+      ],
+      "text": "State and explain the law governing convective heat transfer.\nNewton’s law of cooling\nQ̇ = hA(Tₛ − T∞) for heat flow from a hotter surface to the fluid. Use the magnitude of the temperature difference for the heat-transfer rate.\nh is the convection coefficient in W/(m² K), A is surface area, Tₛ is surface temperature, and T∞ is bulk fluid temperature.\nA larger area or temperature difference increases the heat-transfer rate for the same h. Fluid motion and properties influence h.\n",
+      "externalReferences": []
+    },
+    "compression": {
+      "title": "During compression the fluid rejects 50 kJ/kg and receives 100 kJ/kg of work. Find its internal-energy change and state gain or loss.",
+      "sections": [
+        {
+          "title": "Use the first law",
+          "paragraphs": [],
+          "bullets": [
+            "Take heat into the fluid and work done by the fluid as positive. Here q = −50 kJ/kg and w = −100 kJ/kg.",
+            "Neglect changes in kinetic and potential energy. Δu = q − w = −50 − (−100) = +50 kJ/kg.",
+            "The internal energy gains 50 kJ/kg."
+          ],
+          "result": true
+        }
+      ],
+      "text": "During compression the fluid rejects 50 kJ/kg and receives 100 kJ/kg of work. Find its internal-energy change and state gain or loss.\nUse the first law\nTake heat into the fluid and work done by the fluid as positive. Here q = −50 kJ/kg and w = −100 kJ/kg.\nNeglect changes in kinetic and potential energy. Δu = q − w = −50 − (−100) = +50 kJ/kg.\nThe internal energy gains 50 kJ/kg.\n",
+      "externalReferences": []
+    },
+    "cycle": {
+      "title": "Complete the Q, W and internal-energy table for the 1–2–3–4–1 cycle.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [],
+          "bullets": [
+            "Use ΔU = Q − W with W positive for work by the system. State 2 is the end of 1–2 and the start of 2–3. The return to state 1 gives U₁ = 0 again.",
+            "1–2 gives U₂ = 0 − (−170) = 170 kJ. 2–3 gives U₃ = 170 + 100 = 270 kJ.",
+            "3–4 gives W = Q − ΔU = 0 − (70 − 270) = 200 kJ. 4–1 gives Q = ΔU + W = 0 − 70 + 0 = −70 kJ."
+          ]
+        },
+        {
+          "title": "Completed table in kJ",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Process",
+              "Q",
+              "W",
+              "U initial",
+              "U final"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "0",
+                "−170",
+                "0",
+                "170"
+              ],
+              [
+                "2–3",
+                "100",
+                "0",
+                "170",
+                "270"
+              ],
+              [
+                "3–4",
+                "0",
+                "200",
+                "270",
+                "70"
+              ],
+              [
+                "4–1",
+                "−70",
+                "0",
+                "70",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Cycle check",
+          "paragraphs": [],
+          "bullets": [
+            "ΣQ = 30 kJ, ΣW = 30 kJ and ΣΔU = 0."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Complete the Q, W and internal-energy table for the 1–2–3–4–1 cycle.\nMethod\nUse ΔU = Q − W with W positive for work by the system. State 2 is the end of 1–2 and the start of 2–3. The return to state 1 gives U₁ = 0 again.\n1–2 gives U₂ = 0 − (−170) = 170 kJ. 2–3 gives U₃ = 170 + 100 = 270 kJ.\n3–4 gives W = Q − ΔU = 0 − (70 − 270) = 200 kJ. 4–1 gives Q = ΔU + W = 0 − 70 + 0 = −70 kJ.\n\nCompleted table in kJ\n{'headers': ['Process', 'Q', 'W', 'U initial', 'U final'], 'rows': [['1–2', '0', '−170', '0', '170'], ['2–3', '100', '0', '170', '270'], ['3–4', '0', '200', '270', '70'], ['4–1', '−70', '0', '70', '0']]}\nCycle check\nΣQ = 30 kJ, ΣW = 30 kJ and ΣΔU = 0.\n",
+      "externalReferences": []
+    },
+    "overall": {
+      "title": "Derive the expression for overall heat transfer coefficient.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "Take a flat wall of thickness L, conductivity k and constant area A. Hot and cold fluids have bulk temperatures Tₕ and T𝒸. At steady state the same heat rate passes through each surface film and the wall."
+          ],
+          "bullets": [],
+          "diagram": "thermal"
+        },
+        {
+          "title": "Derivation",
+          "paragraphs": [],
+          "bullets": [
+            "Hot-side convection gives ΔT₁ = Q̇/(hₕ A).",
+            "Wall conduction gives ΔT₂ = Q̇L/(kA). Cold-side convection gives ΔT₃ = Q̇/(h𝒸 A).",
+            "Add the drops: Tₕ − T𝒸 = Q̇[1/(hₕA) + L/(kA) + 1/(h𝒸A)].",
+            "Define Q̇ = UA(Tₕ − T𝒸). Thus 1/U = 1/hₕ + L/k + 1/h𝒸. U is in W/(m² K). Sum Lᵢ/kᵢ for a multilayer plane wall."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Derive the expression for overall heat transfer coefficient.\nModel\nTake a flat wall of thickness L, conductivity k and constant area A. Hot and cold fluids have bulk temperatures Tₕ and T𝒸. At steady state the same heat rate passes through each surface film and the wall.\n\nDerivation\nHot-side convection gives ΔT₁ = Q̇/(hₕ A).\nWall conduction gives ΔT₂ = Q̇L/(kA). Cold-side convection gives ΔT₃ = Q̇/(h𝒸 A).\nAdd the drops: Tₕ − T𝒸 = Q̇[1/(hₕA) + L/(kA) + 1/(h𝒸A)].\nDefine Q̇ = UA(Tₕ − T𝒸). Thus 1/U = 1/hₕ + L/k + 1/h𝒸. U is in W/(m² K). Sum Lᵢ/kᵢ for a multilayer plane wall.\n",
+      "externalReferences": []
+    },
+    "boiler": {
+      "title": "What are boiler mountings and accessories?",
+      "sections": [
+        {
+          "title": "Purpose and examples",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Group",
+              "Purpose",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Mountings",
+                "Essential fittings for control and safe operation.",
+                "Safety valve, water-level indicator, pressure gauge, steam stop valve, blow-off valve."
+              ],
+              [
+                "Accessories",
+                "Auxiliary equipment that improves performance or helps operation.",
+                "Economiser heats feedwater, superheater raises steam temperature, air preheater heats combustion air."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "What are boiler mountings and accessories?\nPurpose and examples\n{'headers': ['Group', 'Purpose', 'Examples'], 'rows': [['Mountings', 'Essential fittings for control and safe operation.', 'Safety valve, water-level indicator, pressure gauge, steam stop valve, blow-off valve.'], ['Accessories', 'Auxiliary equipment that improves performance or helps operation.', 'Economiser heats feedwater, superheater raises steam temperature, air preheater heats combustion air.']]}",
+      "externalReferences": []
+    },
+    "valves": {
+      "title": "State the function and location of the steam stop valve, blow-off valve and fusible plug.",
+      "sections": [
+        {
+          "title": "Three mountings",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Mounting",
+              "Typical location",
+              "Function"
+            ],
+            "rows": [
+              [
+                "Steam stop valve",
+                "Steam outlet at the top of the boiler",
+                "Controls or isolates steam flow to the main steam line."
+              ],
+              [
+                "Blow-off valve",
+                "Lowest water space or bottom outlet",
+                "Discharges sludge and allows draining."
+              ],
+              [
+                "Fusible plug",
+                "Furnace crown in boilers designed for this mounting",
+                "With low water, loss of cooling overheats the plug. Its fusible material melts and steam or water enters the furnace to suppress the fire."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "State the function and location of the steam stop valve, blow-off valve and fusible plug.\nThree mountings\n{'headers': ['Mounting', 'Typical location', 'Function'], 'rows': [['Steam stop valve', 'Steam outlet at the top of the boiler', 'Controls or isolates steam flow to the main steam line.'], ['Blow-off valve', 'Lowest water space or bottom outlet', 'Discharges sludge and allows draining.'], ['Fusible plug', 'Furnace crown in boilers designed for this mounting', 'With low water, loss of cooling overheats the plug. Its fusible material melts and steam or water enters the furnace to suppress the fire.']]}",
+      "externalReferences": []
+    },
+    "refrigeration": {
+      "title": "Define refrigeration, state its unit and give its COP.",
+      "sections": [
+        {
+          "title": "Meaning and unit",
+          "paragraphs": [
+            "Refrigeration removes heat from a colder space and rejects it to a warmer surrounding. Its capacity is the rate of heat removal, measured in kW. One tonne of refrigeration (TR) is about 3.517 kW."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Coefficient of performance",
+          "paragraphs": [],
+          "bullets": [
+            "COPᵣ = Qᴸ/Wᵢₙ. Here Qᴸ is heat removed from the cold space and Wᵢₙ is work input. COP has no unit."
+          ]
+        }
+      ],
+      "text": "Define refrigeration, state its unit and give its COP.\nMeaning and unit\nRefrigeration removes heat from a colder space and rejects it to a warmer surrounding. Its capacity is the rate of heat removal, measured in kW. One tonne of refrigeration (TR) is about 3.517 kW.\n\nCoefficient of performance\nCOPᵣ = Qᴸ/Wᵢₙ. Here Qᴸ is heat removed from the cold space and Wᵢₙ is work input. COP has no unit.\n",
+      "externalReferences": []
+    },
+    "steam": {
+      "title": "Explain the working of a steam power plant.",
+      "sections": [
+        {
+          "title": "Main circuit",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "rankine"
+        },
+        {
+          "title": "Working",
+          "paragraphs": [],
+          "bullets": [
+            "A feed pump raises the pressure of water and sends it to the boiler.",
+            "The boiler supplies heat and produces high-pressure steam, often superheated.",
+            "Steam expands through the turbine. The turbine shaft drives an electrical generator.",
+            "The condenser removes heat from the exhaust steam and turns it back into water. The pump returns this water to the boiler. Cooling water normally circulates in a separate circuit."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Explain the working of a steam power plant.\nMain circuit\n\nWorking\nA feed pump raises the pressure of water and sends it to the boiler.\nThe boiler supplies heat and produces high-pressure steam, often superheated.\nSteam expands through the turbine. The turbine shaft drives an electrical generator.\nThe condenser removes heat from the exhaust steam and turns it back into water. The pump returns this water to the boiler. Cooling water normally circulates in a separate circuit.\n",
+      "externalReferences": []
+    },
+    "strokes": {
+      "title": "Explain the working of a four-stroke petrol engine with a neat sketch.",
+      "sections": [
+        {
+          "title": "Main parts",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "engine"
+        },
+        {
+          "title": "Four strokes",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Stroke",
+              "Piston travels",
+              "Valve and gas action"
+            ],
+            "rows": [
+              [
+                "Intake",
+                "TDC → BDC",
+                "Intake open. Fresh air–fuel mixture enters in the conventional port-fed engine."
+              ],
+              [
+                "Compression",
+                "BDC → TDC",
+                "Both valves closed. Charge is compressed. Spark occurs near the end."
+              ],
+              [
+                "Power",
+                "TDC → BDC",
+                "Both valves closed through most of the stroke. Expanding gases push the piston down."
+              ],
+              [
+                "Exhaust",
+                "BDC → TDC",
+                "Exhaust open. The piston pushes out burnt gases."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Cycle",
+          "paragraphs": [],
+          "bullets": [
+            "One cycle takes two crankshaft revolutions and gives one power stroke per cylinder. TDC is the upper end of travel and BDC is the lower end."
+          ]
+        }
+      ],
+      "text": "Explain the working of a four-stroke petrol engine with a neat sketch.\nMain parts\n\nFour strokes\n{'headers': ['Stroke', 'Piston travels', 'Valve and gas action'], 'rows': [['Intake', 'TDC → BDC', 'Intake open. Fresh air–fuel mixture enters in the conventional port-fed engine.'], ['Compression', 'BDC → TDC', 'Both valves closed. Charge is compressed. Spark occurs near the end.'], ['Power', 'TDC → BDC', 'Both valves closed through most of the stroke. Expanding gases push the piston down.'], ['Exhaust', 'BDC → TDC', 'Exhaust open. The piston pushes out burnt gases.']]}\nCycle\nOne cycle takes two crankshaft revolutions and gives one power stroke per cylinder. TDC is the upper end of travel and BDC is the lower end.\n",
+      "externalReferences": []
+    },
+    "pressure": {
+      "title": "Define absolute, gauge and vacuum pressure, list measuring devices and explain a Bourdon tube gauge.",
+      "sections": [
+        {
+          "title": "Pressure definitions",
+          "paragraphs": [],
+          "bullets": [
+            "Absolute pressure is measured from a perfect vacuum.",
+            "Gauge pressure is measured relative to local atmospheric pressure. p_g = p_abs − p_atm.",
+            "Vacuum pressure is the amount below atmospheric pressure. For p_abs < p_atm, p_vac = p_atm − p_abs."
+          ]
+        },
+        {
+          "title": "Measuring devices",
+          "paragraphs": [],
+          "bullets": [
+            "Piezometer and U-tube manometer use liquid head. A barometer measures atmospheric pressure. Bourdon, diaphragm and electronic gauges cover other ranges."
+          ]
+        },
+        {
+          "title": "Construction and working of a Bourdon gauge",
+          "paragraphs": [],
+          "bullets": [
+            "One end of a flattened C-shaped tube connects to the pressure inlet. The other end is sealed and can move.",
+            "Pressure tends to round the tube’s cross-section and straighten its curve. The tip moves. A link and gear mechanism turns a pointer against a calibrated dial.",
+            "An ordinary gauge reads pressure relative to the surrounding atmosphere. A Bourdon gauge is commonly used on boilers and compressed-air systems."
+          ],
+          "diagram": "bourdon"
+        }
+      ],
+      "text": "Define absolute, gauge and vacuum pressure, list measuring devices and explain a Bourdon tube gauge.\nPressure definitions\nAbsolute pressure is measured from a perfect vacuum.\nGauge pressure is measured relative to local atmospheric pressure. p_g = p_abs − p_atm.\nVacuum pressure is the amount below atmospheric pressure. For p_abs < p_atm, p_vac = p_atm − p_abs.\n\nMeasuring devices\nPiezometer and U-tube manometer use liquid head. A barometer measures atmospheric pressure. Bourdon, diaphragm and electronic gauges cover other ranges.\n\nConstruction and working of a Bourdon gauge\nOne end of a flattened C-shaped tube connects to the pressure inlet. The other end is sealed and can move.\nPressure tends to round the tube’s cross-section and straighten its curve. The tip moves. A link and gear mechanism turns a pointer against a calibrated dial.\nAn ordinary gauge reads pressure relative to the surrounding atmosphere. A Bourdon gauge is commonly used on boilers and compressed-air systems.\n",
+      "externalReferences": []
+    },
+    "plate": {
+      "title": "Derive overall heat transfer coefficient and calculate convection from a 1 m × 1.5 m plate at 300 °C to air at 20 °C with h = 20 W/(m² K).",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "Take a flat wall of thickness L, conductivity k and constant area A. Hot and cold fluids have bulk temperatures Tₕ and T𝒸. At steady state the same heat rate passes through each surface film and the wall."
+          ],
+          "bullets": [],
+          "diagram": "thermal"
+        },
+        {
+          "title": "Derivation",
+          "paragraphs": [],
+          "bullets": [
+            "Hot-side convection gives ΔT₁ = Q̇/(hₕ A).",
+            "Wall conduction gives ΔT₂ = Q̇L/(kA). Cold-side convection gives ΔT₃ = Q̇/(h𝒸 A).",
+            "Add the drops: Tₕ − T𝒸 = Q̇[1/(hₕA) + L/(kA) + 1/(h𝒸A)].",
+            "Define Q̇ = UA(Tₕ − T𝒸). Thus 1/U = 1/hₕ + L/k + 1/h𝒸. U is in W/(m² K). Sum Lᵢ/kᵢ for a multilayer plane wall."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Numerical",
+          "paragraphs": [],
+          "bullets": [
+            "For the exposed face, A = 1 × 1.5 = 1.5 m². ΔT = 300 − 20 = 280 K.",
+            "Use convection only: Q̇ = hAΔT = 20 × 1.5 × 280 = 8,400 W = 8.4 kW.",
+            "Heat flows from plate to air. The calculation treats the stated face as exposed. If two faces are equally exposed, the rate doubles."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Derive overall heat transfer coefficient and calculate convection from a 1 m × 1.5 m plate at 300 °C to air at 20 °C with h = 20 W/(m² K).\nModel\nTake a flat wall of thickness L, conductivity k and constant area A. Hot and cold fluids have bulk temperatures Tₕ and T𝒸. At steady state the same heat rate passes through each surface film and the wall.\n\nDerivation\nHot-side convection gives ΔT₁ = Q̇/(hₕ A).\nWall conduction gives ΔT₂ = Q̇L/(kA). Cold-side convection gives ΔT₃ = Q̇/(h𝒸 A).\nAdd the drops: Tₕ − T𝒸 = Q̇[1/(hₕA) + L/(kA) + 1/(h𝒸A)].\nDefine Q̇ = UA(Tₕ − T𝒸). Thus 1/U = 1/hₕ + L/k + 1/h𝒸. U is in W/(m² K). Sum Lᵢ/kᵢ for a multilayer plane wall.\n\nNumerical\nFor the exposed face, A = 1 × 1.5 = 1.5 m². ΔT = 300 − 20 = 280 K.\nUse convection only: Q̇ = hAΔT = 20 × 1.5 × 280 = 8,400 W = 8.4 kW.\nHeat flows from plate to air. The calculation treats the stated face as exposed. If two faces are equally exposed, the rate doubles.\n",
+      "externalReferences": []
+    },
+    "vcr": {
+      "title": "Define refrigeration, state its unit and COP, and explain the vapour-compression refrigeration cycle with a sketch.",
+      "sections": [
+        {
+          "title": "Meaning and unit",
+          "paragraphs": [
+            "Refrigeration removes heat from a colder space and rejects it to a warmer surrounding. Its capacity is the rate of heat removal, measured in kW. One tonne of refrigeration (TR) is about 3.517 kW."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Coefficient of performance",
+          "paragraphs": [],
+          "bullets": [
+            "COPᵣ = Qᴸ/Wᵢₙ. Here Qᴸ is heat removed from the cold space and Wᵢₙ is work input. COP has no unit."
+          ]
+        },
+        {
+          "title": "Refrigerant circuit",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "vcr"
+        },
+        {
+          "title": "Four processes",
+          "paragraphs": [],
+          "bullets": [
+            "Compressor takes in low-pressure vapour and raises its pressure and temperature. It requires work.",
+            "Condenser rejects heat to the surroundings. The refrigerant becomes high-pressure liquid.",
+            "Expansion valve drops pressure by throttling. Enthalpy is approximately constant and part of the liquid evaporates.",
+            "Evaporator absorbs heat from the cold space. The refrigerant boils and leaves as low-pressure vapour for the compressor."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "COP from state enthalpies",
+          "paragraphs": [],
+          "bullets": [
+            "Take states 1 at compressor inlet, 2 at compressor outlet, 3 at condenser outlet and 4 at valve outlet. Then COPᵣ = (h₁ − h₄)/(h₂ − h₁), with h₃ ≈ h₄."
+          ]
+        }
+      ],
+      "text": "Define refrigeration, state its unit and COP, and explain the vapour-compression refrigeration cycle with a sketch.\nMeaning and unit\nRefrigeration removes heat from a colder space and rejects it to a warmer surrounding. Its capacity is the rate of heat removal, measured in kW. One tonne of refrigeration (TR) is about 3.517 kW.\n\nCoefficient of performance\nCOPᵣ = Qᴸ/Wᵢₙ. Here Qᴸ is heat removed from the cold space and Wᵢₙ is work input. COP has no unit.\n\nRefrigerant circuit\n\nFour processes\nCompressor takes in low-pressure vapour and raises its pressure and temperature. It requires work.\nCondenser rejects heat to the surroundings. The refrigerant becomes high-pressure liquid.\nExpansion valve drops pressure by throttling. Enthalpy is approximately constant and part of the liquid evaporates.\nEvaporator absorbs heat from the cold space. The refrigerant boils and leaves as low-pressure vapour for the compressor.\n\nCOP from state enthalpies\nTake states 1 at compressor inlet, 2 at compressor outlet, 3 at condenser outlet and 4 at valve outlet. Then COPᵣ = (h₁ − h₄)/(h₂ − h₁), with h₃ ≈ h₄.\n",
+      "externalReferences": []
+    },
+    "engineparts": {
+      "title": "Define engine, explain any five parts of a four-stroke petrol engine with a sketch, and distinguish SI and CI engines.",
+      "sections": [
+        {
+          "title": "Engine",
+          "paragraphs": [
+            "A heat engine converts part of the energy supplied as heat into mechanical work. A petrol internal combustion engine releases fuel energy inside its cylinder."
+          ],
+          "bullets": [],
+          "diagram": "engine"
+        },
+        {
+          "title": "Five parts",
+          "paragraphs": [],
+          "bullets": [
+            "Cylinder guides the piston and contains the working gases.",
+            "Piston receives gas pressure and moves up and down. Rings seal the gap with the cylinder wall.",
+            "Connecting rod transmits force between the piston and crankshaft.",
+            "Crankshaft turns the piston’s reciprocating motion into rotation.",
+            "Spark plug provides an electrical spark to start combustion near the end of compression. Intake and exhaust valves admit fresh charge and release burnt gas."
+          ]
+        },
+        {
+          "title": "SI and CI comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Spark ignition (typical petrol)",
+              "Compression ignition (typical diesel)"
+            ],
+            "rows": [
+              [
+                "Intake and fuel",
+                "Usually a prepared mixture in port-injected engines. Some SI engines inject directly.",
+                "Air enters. Fuel is injected into hot compressed air."
+              ],
+              [
+                "Ignition",
+                "Electrical spark",
+                "Self-ignition from high air temperature after compression"
+              ],
+              [
+                "Compression ratio",
+                "Generally lower",
+                "Generally higher"
+              ],
+              [
+                "Load control",
+                "Usually varies the inducted air and fuel",
+                "Mainly varies injected fuel quantity"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Define engine, explain any five parts of a four-stroke petrol engine with a sketch, and distinguish SI and CI engines.\nEngine\nA heat engine converts part of the energy supplied as heat into mechanical work. A petrol internal combustion engine releases fuel energy inside its cylinder.\n\nFive parts\nCylinder guides the piston and contains the working gases.\nPiston receives gas pressure and moves up and down. Rings seal the gap with the cylinder wall.\nConnecting rod transmits force between the piston and crankshaft.\nCrankshaft turns the piston’s reciprocating motion into rotation.\nSpark plug provides an electrical spark to start combustion near the end of compression. Intake and exhaust valves admit fresh charge and release burnt gas.\n\nSI and CI comparison\n{'headers': ['Feature', 'Spark ignition (typical petrol)', 'Compression ignition (typical diesel)'], 'rows': [['Intake and fuel', 'Usually a prepared mixture in port-injected engines. Some SI engines inject directly.', 'Air enters. Fuel is injected into hot compressed air.'], ['Ignition', 'Electrical spark', 'Self-ignition from high air temperature after compression'], ['Compression ratio', 'Generally lower', 'Generally higher'], ['Load control', 'Usually varies the inducted air and fuel', 'Mainly varies injected fuel quantity']]}",
+      "externalReferences": []
+    },
+    "mechanisms": {
+      "title": "Explain with sketches the slider-crank, pendulum pump, oscillating cylinder engine and Whitworth quick-return mechanism.",
+      "sections": [
+        {
+          "title": "1. Slider-crank",
+          "paragraphs": [],
+          "bullets": [
+            "A fixed guide, crank, connecting rod and slider form one sliding pair and three turning pairs.",
+            "The crank moves the connecting rod and pushes the slider back and forth. A piston engine uses the mechanism in reverse to turn the crankshaft."
+          ],
+          "diagram": "slider"
+        },
+        {
+          "title": "2. Pendulum pump",
+          "paragraphs": [],
+          "bullets": [
+            "Fix the sliding member as the vertical guide. A link swings about a fixed pivot like a pendulum. Its connecting link drives the piston rod straight up and down.",
+            "The piston draws liquid in on one stroke and sends it out on the other through suitable valves."
+          ],
+          "diagram": "pendulum"
+        },
+        {
+          "title": "3. Oscillating cylinder engine",
+          "paragraphs": [],
+          "bullets": [
+            "The cylinder is hinged at a fixed pivot. Its piston rod is pinned to a crank. As the piston moves, the cylinder rocks to follow the crank pin.",
+            "A working fluid can push the piston and produce rotation. The fixed link joins the crank and cylinder pivots."
+          ],
+          "diagram": "oscillating"
+        },
+        {
+          "title": "4. Whitworth quick return",
+          "paragraphs": [],
+          "bullets": [
+            "The driving crank turns at uniform speed. Its pin carries a block that slides in the slotted link. An output link takes the motion to a guided ram.",
+            "The crank turns through a larger angle for the cutting stroke and a smaller angle for return. Time ratio = cutting angle ÷ return angle. A shaping machine uses this to shorten the idle return."
+          ],
+          "diagram": "whitworth"
+        }
+      ],
+      "text": "Explain with sketches the slider-crank, pendulum pump, oscillating cylinder engine and Whitworth quick-return mechanism.\n1. Slider-crank\nA fixed guide, crank, connecting rod and slider form one sliding pair and three turning pairs.\nThe crank moves the connecting rod and pushes the slider back and forth. A piston engine uses the mechanism in reverse to turn the crankshaft.\n\n2. Pendulum pump\nFix the sliding member as the vertical guide. A link swings about a fixed pivot like a pendulum. Its connecting link drives the piston rod straight up and down.\nThe piston draws liquid in on one stroke and sends it out on the other through suitable valves.\n\n3. Oscillating cylinder engine\nThe cylinder is hinged at a fixed pivot. Its piston rod is pinned to a crank. As the piston moves, the cylinder rocks to follow the crank pin.\nA working fluid can push the piston and produce rotation. The fixed link joins the crank and cylinder pivots.\n\n4. Whitworth quick return\nThe driving crank turns at uniform speed. Its pin carries a block that slides in the slotted link. An output link takes the motion to a guided ram.\nThe crank turns through a larger angle for the cutting stroke and a smaller angle for return. Time ratio = cutting angle ÷ return angle. A shaping machine uses this to shorten the idle return.\n",
+      "externalReferences": [
+        {
+          "title": "Tezpur University course notes, slider-crank inversions",
+          "url": "https://www.tezu.ernet.in/dmech/people/New_Faculty_Details/ZK/notes/kinematics/Unit-1.pdf"
+        }
+      ]
+    },
+    "couplings": {
+      "title": "Explain different types of shaft couplings with neat diagrams.",
+      "sections": [
+        {
+          "title": "Purpose",
+          "paragraphs": [
+            "A coupling connects two shafts to transmit torque. Select it based on alignment, torque and shock or vibration."
+          ],
+          "bullets": [],
+          "diagram": "couplings"
+        },
+        {
+          "title": "Rigid couplings",
+          "paragraphs": [],
+          "bullets": [
+            "Sleeve or muff: one sleeve fits over the two aligned shaft ends. Keys transmit torque.",
+            "Flange: each shaft has a keyed flange. Bolts connect the two flanges. Use it where alignment is good and a detachable connection is needed."
+          ]
+        },
+        {
+          "title": "Flexible and misalignment couplings",
+          "paragraphs": [],
+          "bullets": [
+            "Bushed-pin: rubber or similar bushes around connecting pins permit small misalignment and cushion shock.",
+            "Oldham: a centre disc has two tongues or slots at right angles. It slides against the two outer members and transmits rotation between parallel shafts with a small offset.",
+            "Universal joint: two yokes and a cross transmit motion between shafts at an angle. A single joint at a nonzero angle generally gives uneven output speed."
+          ]
+        }
+      ],
+      "text": "Explain different types of shaft couplings with neat diagrams.\nPurpose\nA coupling connects two shafts to transmit torque. Select it based on alignment, torque and shock or vibration.\n\nRigid couplings\nSleeve or muff: one sleeve fits over the two aligned shaft ends. Keys transmit torque.\nFlange: each shaft has a keyed flange. Bolts connect the two flanges. Use it where alignment is good and a detachable connection is needed.\n\nFlexible and misalignment couplings\nBushed-pin: rubber or similar bushes around connecting pins permit small misalignment and cushion shock.\nOldham: a centre disc has two tongues or slots at right angles. It slides against the two outer members and transmits rotation between parallel shafts with a small offset.\nUniversal joint: two yokes and a cross transmit motion between shafts at an angle. A single joint at a nonzero angle generally gives uneven output speed.\n",
+      "externalReferences": []
+    },
+    "weld": {
+      "title": "Explain arc welding. Draw and explain different welding symbols.",
+      "sections": [
+        {
+          "title": "Arc welding principle",
+          "paragraphs": [
+            "An electric arc provides heat to melt the joint edges. In shielded metal arc welding, a coated consumable electrode supplies filler metal."
+          ],
+          "bullets": [],
+          "diagram": "arc"
+        },
+        {
+          "title": "Working",
+          "paragraphs": [],
+          "bullets": [
+            "Connect the work return and electrode to a suitable supply. Strike an arc across the small gap.",
+            "Arc heat forms a weld pool. Drops from the consumable electrode enter the pool. The coating produces a gas shield and slag.",
+            "Move the electrode along the joint. The pool solidifies as a bead. Remove slag after cooling to inspect the weld."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Weld symbols",
+          "paragraphs": [],
+          "bullets": [
+            "The arrow points to the joint. The reference line carries the basic symbol and dimensions. A tail can carry a process reference.",
+            "Fillet uses a triangle. Square groove has two parallel lines. V groove indicates both edges prepared for a V. Bevel groove indicates one edge prepared.",
+            "State the drawing convention. In the single-reference-line AWS convention, the symbol below the line denotes the arrow side and above denotes the other side."
+          ],
+          "diagram": "symbols"
+        }
+      ],
+      "text": "Explain arc welding. Draw and explain different welding symbols.\nArc welding principle\nAn electric arc provides heat to melt the joint edges. In shielded metal arc welding, a coated consumable electrode supplies filler metal.\n\nWorking\nConnect the work return and electrode to a suitable supply. Strike an arc across the small gap.\nArc heat forms a weld pool. Drops from the consumable electrode enter the pool. The coating produces a gas shield and slag.\nMove the electrode along the joint. The pool solidifies as a bead. Remove slag after cooling to inspect the weld.\n\nWeld symbols\nThe arrow points to the joint. The reference line carries the basic symbol and dimensions. A tail can carry a process reference.\nFillet uses a triangle. Square groove has two parallel lines. V groove indicates both edges prepared for a V. Bevel groove indicates one edge prepared.\nState the drawing convention. In the single-reference-line AWS convention, the symbol below the line denotes the arrow side and above denotes the other side.\n",
+      "externalReferences": []
+    },
+    "casting": {
+      "title": "Explain any five casting terms with a neat sketch.",
+      "sections": [
+        {
+          "title": "Sand mould section",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "casting"
+        },
+        {
+          "title": "Five terms",
+          "paragraphs": [],
+          "bullets": [
+            "Pouring basin receives molten metal and feeds it into the sprue.",
+            "Sprue is the vertical passage taking metal down into the gating system.",
+            "Runner is the horizontal passage carrying metal towards the mould cavity. The ingate is its opening into the cavity.",
+            "Mould cavity is the space shaped by the pattern. Molten metal fills this space and forms the casting as it solidifies.",
+            "Riser holds extra liquid metal and feeds the casting as it shrinks during solidification."
+          ]
+        }
+      ],
+      "text": "Explain any five casting terms with a neat sketch.\nSand mould section\n\nFive terms\nPouring basin receives molten metal and feeds it into the sprue.\nSprue is the vertical passage taking metal down into the gating system.\nRunner is the horizontal passage carrying metal towards the mould cavity. The ingate is its opening into the cavity.\nMould cavity is the space shaped by the pattern. Molten metal fills this space and forms the casting as it solidifies.\nRiser holds extra liquid metal and feeds the casting as it shrinks during solidification.\n",
+      "externalReferences": []
+    },
+    "mechanical-2025-03-21-q1a-answer": {
+      "title": "Define a heat engine, refrigerator and heat pump, with sketches.",
+      "sections": [
+        {
+          "title": "Heat engine, refrigerator and heat pump",
+          "paragraphs": [],
+          "bullets": [
+            "Heat engine: it absorbs Q_H from a hot source, produces net work W and rejects Q_L to a colder sink. W = Q_H − Q_L.",
+            "Refrigerator: it uses work to remove Q_L from a cold space and rejects Q_H to warmer surroundings.",
+            "Heat pump: it uses the same cycle as a refrigerator. The desired output is the heat Q_H delivered to the warm space."
+          ],
+          "diagram": "heat-devices25"
+        }
+      ],
+      "text": "Heat engine, refrigerator and heat pump Heat engine: it absorbs Q_H from a hot source, produces net work W and rejects Q_L to a colder sink. W = Q_H − Q_L. Refrigerator: it uses work to remove Q_L from a cold space and rejects Q_H to warmer surroundings. Heat pump: it uses the same cycle as a refrigerator. The desired output is the heat Q_H delivered to the warm space.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-03-21-q1b-answer": {
+      "title": "Define pressure and explain one pressure-measuring instrument.",
+      "sections": [
+        {
+          "title": "Pressure and Bourdon gauge",
+          "paragraphs": [],
+          "bullets": [
+            "Pressure is normal force per unit area. p = F/A and the SI unit is the pascal.",
+            "Fluid pressure enters a curved tube with a sealed tip. The tube tends to straighten as its internal pressure rises.",
+            "A linkage magnifies the motion and rotates a pointer across a calibrated scale. The gauge normally reads pressure relative to the atmosphere."
+          ],
+          "diagram": "bourdon"
+        }
+      ],
+      "text": "Pressure and Bourdon gauge Pressure is normal force per unit area. p = F/A and the SI unit is the pascal. Fluid pressure enters a curved tube with a sealed tip. The tube tends to straighten as its internal pressure rises. A linkage magnifies the motion and rotates a pointer across a calibrated scale. The gauge normally reads pressure relative to the atmosphere.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-03-21-q2a-answer": {
+      "title": "Define energy and explain its types.",
+      "sections": [
+        {
+          "title": "Energy",
+          "paragraphs": [],
+          "bullets": [
+            "Energy is the capacity to do work. In thermodynamics it is measured in joules.",
+            "Kinetic energy is due to motion, KE = mv²/2. Potential energy is due to position, PE = mgz for gravity near Earth.",
+            "Internal energy includes microscopic motion and interactions within the material. Chemical and thermal contributions can be part of it.",
+            "Heat and work describe energy crossing a system boundary."
+          ]
+        }
+      ],
+      "text": "Energy Energy is the capacity to do work. In thermodynamics it is measured in joules. Kinetic energy is due to motion, KE = mv²/2. Potential energy is due to position, PE = mgz for gravity near Earth. Internal energy includes microscopic motion and interactions within the material. Chemical and thermal contributions can be part of it. Heat and work describe energy crossing a system boundary.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-03-21-q2b-answer": {
+      "title": "Compare intensive and extensive properties.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Intensive",
+              "Extensive"
+            ],
+            "rows": [
+              [
+                "Depends on system size",
+                "No",
+                "Yes"
+              ],
+              [
+                "Combine identical samples",
+                "The value remains the same",
+                "Values add"
+              ],
+              [
+                "Examples",
+                "Temperature, pressure, density",
+                "Mass, volume, internal energy"
+              ],
+              [
+                "Related property",
+                "Specific volume v = V/m",
+                "Total volume V"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Depends on system size No Yes Combine identical samples The value remains the same Values add Examples Temperature, pressure, density Mass, volume, internal energy Related property Specific volume v = V/m Total volume V",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-03-21-q3a-answer": {
+      "title": "Explain internal combustion engine construction with a labelled sketch.",
+      "sections": [
+        {
+          "title": "Main parts of a four-stroke petrol engine",
+          "paragraphs": [],
+          "bullets": [
+            "Combustion takes place inside a cylinder. The cylinder head carries inlet and exhaust valves and a spark plug.",
+            "The piston slides in the cylinder. Piston rings seal against gas leakage and help control oil on the cylinder wall.",
+            "A connecting rod links the piston to the crankshaft, converting reciprocation into rotation. A camshaft controls the valves and a flywheel smooths the output."
+          ],
+          "diagram": "engine"
+        }
+      ],
+      "text": "Main parts of a four-stroke petrol engine Combustion takes place inside a cylinder. The cylinder head carries inlet and exhaust valves and a spark plug. The piston slides in the cylinder. Piston rings seal against gas leakage and help control oil on the cylinder wall. A connecting rod links the piston to the crankshaft, converting reciprocation into rotation. A camshaft controls the valves and a flywheel smooths the output.",
+      "externalReferences": [
+        {
+          "title": "MIT · Internal combustion engine lecture notes",
+          "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        },
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        }
+      ]
+    },
+    "mechanical-2025-03-21-q3b-answer": {
+      "title": "Draw and explain suction, compression, power and exhaust strokes of a petrol engine.",
+      "sections": [
+        {
+          "title": "Four strokes",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Stroke",
+              "Piston",
+              "Valves",
+              "What happens"
+            ],
+            "rows": [
+              [
+                "Suction",
+                "TDC → BDC",
+                "Inlet open",
+                "Air–fuel charge enters in a conventional premixed engine."
+              ],
+              [
+                "Compression",
+                "BDC → TDC",
+                "Both closed",
+                "Charge compresses. Spark occurs near the end."
+              ],
+              [
+                "Power",
+                "TDC → BDC",
+                "Both closed",
+                "Burning gases expand and drive the piston."
+              ],
+              [
+                "Exhaust",
+                "BDC → TDC",
+                "Exhaust open",
+                "Spent gases leave the cylinder."
+              ]
+            ]
+          },
+          "diagram": "strokes25"
+        },
+        {
+          "title": "Cycle",
+          "paragraphs": [
+            "The crankshaft makes two revolutions per cycle, with one power stroke. TDC and BDC mean top and bottom dead centre."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Four strokes Suction TDC → BDC Inlet open Air–fuel charge enters in a conventional premixed engine. Compression BDC → TDC Both closed Charge compresses. Spark occurs near the end. Power TDC → BDC Both closed Burning gases expand and drive the piston. Exhaust BDC → TDC Exhaust open Spent gases leave the cylinder. Cycle The crankshaft makes two revolutions per cycle, with one power stroke. TDC and BDC mean top and bottom dead centre.",
+      "externalReferences": [
+        {
+          "title": "MIT · Internal combustion engine lecture notes",
+          "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        },
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1a-answer": {
+      "title": "Draw and explain how a single-plate clutch works.",
+      "sections": [
+        {
+          "title": "Single-plate clutch",
+          "paragraphs": [],
+          "bullets": [
+            "The friction plate is splined to the gearbox input shaft and sits between the flywheel and pressure plate.",
+            "With the pedal released, springs clamp the plate and friction carries torque to the gearbox.",
+            "With the pedal pressed, the release mechanism relieves the clamp. The plate can slip or disengage so gears can be changed."
+          ],
+          "diagram": "clutch25"
+        }
+      ],
+      "text": "Single-plate clutch The friction plate is splined to the gearbox input shaft and sits between the flywheel and pressure plate. With the pedal released, springs clamp the plate and friction carries torque to the gearbox. With the pedal pressed, the release mechanism relieves the clamp. The plate can slip or disengage so gears can be changed.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1b-answer": {
+      "title": "Compare drum brakes with disc brakes.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Drum brake",
+              "Disc brake"
+            ],
+            "rows": [
+              [
+                "Friction pair",
+                "Shoes push against the inside of a drum",
+                "Caliper presses pads against both sides of a disc"
+              ],
+              [
+                "Cooling",
+                "Enclosed, generally retains more heat",
+                "Exposed surfaces shed heat more readily"
+              ],
+              [
+                "Repeated heavy braking",
+                "More prone to heat fade",
+                "Typically more consistent"
+              ],
+              [
+                "Actuation and use",
+                "Self-energising action can reduce pedal force and suit parking brakes",
+                "Usually needs higher clamping force for a given torque and is common on front wheels"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Friction pair Shoes push against the inside of a drum Caliper presses pads against both sides of a disc Cooling Enclosed, generally retains more heat Exposed surfaces shed heat more readily Repeated heavy braking More prone to heat fade Typically more consistent Actuation and use Self-energising action can reduce pedal force and suit parking brakes Usually needs higher clamping force for a given torque and is common on front wheels",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1c-answer": {
+      "title": "Define a rigid coupling and draw and explain a muff coupling.",
+      "sections": [
+        {
+          "title": "Muff or sleeve coupling",
+          "paragraphs": [],
+          "bullets": [
+            "A rigid coupling joins shafts that must stay aligned. It transmits torque without intentional flexibility.",
+            "A hollow sleeve fits over the two coaxial shaft ends. Keys lock the sleeve to each shaft.",
+            "Torque goes from the driving shaft through its key, through the sleeve, then through the other key to the driven shaft."
+          ],
+          "diagram": "muff25"
+        }
+      ],
+      "text": "Muff or sleeve coupling A rigid coupling joins shafts that must stay aligned. It transmits torque without intentional flexibility. A hollow sleeve fits over the two coaxial shaft ends. Keys lock the sleeve to each shaft. Torque goes from the driving shaft through its key, through the sleeve, then through the other key to the driven shaft.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1d-answer": {
+      "title": "Define flexible drives and give advantages and disadvantages of belt drives.",
+      "sections": [
+        {
+          "title": "Belt drive",
+          "paragraphs": [],
+          "bullets": [
+            "A flexible element such as a belt or chain transmits motion between pulleys or sprockets. A friction belt grips its pulleys under tension.",
+            "Advantages: simple and quiet, suitable for shafts far apart, cushions shocks.",
+            "Disadvantages: slip and creep can vary the speed ratio, belt tension loads the bearings, and belts wear or stretch. A toothed timing belt provides a positive drive."
+          ]
+        }
+      ],
+      "text": "Belt drive A flexible element such as a belt or chain transmits motion between pulleys or sprockets. A friction belt grips its pulleys under tension. Advantages: simple and quiet, suitable for shafts far apart, cushions shocks. Disadvantages: slip and creep can vary the speed ratio, belt tension loads the bearings, and belts wear or stretch. A toothed timing belt provides a positive drive.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1e-answer": {
+      "title": "Draw a worm and worm wheel and state their uses.",
+      "sections": [
+        {
+          "title": "Worm gear",
+          "paragraphs": [],
+          "bullets": [
+            "A screw-like worm meshes with a toothed wheel on crossed shafts, usually at 90°. One worm revolution advances the wheel by the number of worm starts.",
+            "Reduction ratio = wheel teeth ÷ worm starts. The pair gives a large reduction in a small space. Sliding contact can cause heat and efficiency loss.",
+            "Uses include indexing tables, compact speed reducers and some lifting drives."
+          ],
+          "diagram": "worm25"
+        }
+      ],
+      "text": "Worm gear A screw-like worm meshes with a toothed wheel on crossed shafts, usually at 90°. One worm revolution advances the wheel by the number of worm starts. Reduction ratio = wheel teeth ÷ worm starts. The pair gives a large reduction in a small space. Sliding contact can cause heat and efficiency loss. Uses include indexing tables, compact speed reducers and some lifting drives.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-04-17-q1f-answer": {
+      "title": "Draw and explain the crank and slotted-lever quick-return mechanism.",
+      "sections": [
+        {
+          "title": "Quick-return motion",
+          "paragraphs": [],
+          "bullets": [
+            "A rotating crank carries a block that slides along a slotted lever pivoted to the frame. A link connects the rocking lever to the ram.",
+            "For equal crank speed, the crank turns through a larger angle on the cutting stroke than on the return stroke. The return therefore takes less time.",
+            "The mechanism is used on shapers and related machines."
+          ],
+          "diagram": "quick25"
+        }
+      ],
+      "text": "Quick-return motion A rotating crank carries a block that slides along a slotted lever pivoted to the frame. A link connects the rocking lever to the ram. For equal crank speed, the crank turns through a larger angle on the cutting stroke than on the return stroke. The return therefore takes less time. The mechanism is used on shapers and related machines.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q1a-answer": {
+      "title": "Explain heat engines, refrigerators and heat pumps and give efficiency or COP for each.",
+      "sections": [
+        {
+          "title": "Heat engine, refrigerator and heat pump",
+          "paragraphs": [],
+          "bullets": [
+            "Heat engine: it absorbs Q_H from a hot source, produces net work W and rejects Q_L to a colder sink. W = Q_H − Q_L.",
+            "Refrigerator: it uses work to remove Q_L from a cold space and rejects Q_H to warmer surroundings.",
+            "Heat pump: it uses the same cycle as a refrigerator. The desired output is the heat Q_H delivered to the warm space."
+          ],
+          "diagram": "heat-devices25"
+        },
+        {
+          "title": "Performance equations",
+          "paragraphs": [],
+          "bullets": [
+            "Heat engine: η = W/Q_H = 1 − Q_L/Q_H.",
+            "Refrigerator: COP_R = Q_L/W = Q_L/(Q_H − Q_L).",
+            "Heat pump: COP_HP = Q_H/W = Q_H/(Q_H − Q_L) = COP_R + 1."
+          ]
+        }
+      ],
+      "text": "Heat engine, refrigerator and heat pump Heat engine: it absorbs Q_H from a hot source, produces net work W and rejects Q_L to a colder sink. W = Q_H − Q_L. Refrigerator: it uses work to remove Q_L from a cold space and rejects Q_H to warmer surroundings. Heat pump: it uses the same cycle as a refrigerator. The desired output is the heat Q_H delivered to the warm space. Performance equations Heat engine: η = W/Q_H = 1 − Q_L/Q_H. Refrigerator: COP_R = Q_L/W = Q_L/(Q_H − Q_L). Heat pump: COP_HP = Q_H/W = Q_H/(Q_H − Q_L) = COP_R + 1.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q1b-answer": {
+      "title": "Find the constant-pressure boundary work for 1 kg of CO₂ when ΔU = −30 kJ, cₚ = 840 and cᵥ = 600 J/(kg·K).",
+      "sections": [
+        {
+          "title": "Calculation",
+          "paragraphs": [],
+          "bullets": [
+            "Model CO₂ as an ideal gas with the supplied constant heat capacities. ΔU = m cᵥ ΔT, so ΔT = −30,000/(1 × 600) = −50 K.",
+            "R = cₚ − cᵥ = 240 J/(kg·K). For a reversible constant-pressure process, W_by = p(V₂ − V₁) = mRΔT.",
+            "W_by = 1 × 240 × (−50) = −12,000 J. The gas contracts, so 12 kJ of work is done on the gas."
+          ],
+          "ordered": true,
+          "result": true
+        }
+      ],
+      "text": "Calculation Model CO₂ as an ideal gas with the supplied constant heat capacities. ΔU = m cᵥ ΔT, so ΔT = −30,000/(1 × 600) = −50 K. R = cₚ − cᵥ = 240 J/(kg·K). For a reversible constant-pressure process, W_by = p(V₂ − V₁) = mRΔT. W_by = 1 × 240 × (−50) = −12,000 J. The gas contracts, so 12 kJ of work is done on the gas.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q1c-answer": {
+      "title": "State Newton’s law of cooling and the Stefan–Boltzmann law with equations.",
+      "sections": [
+        {
+          "title": "Convection",
+          "paragraphs": [
+            "Newton’s law of cooling gives the convective heat-transfer rate Q̇ = hA(T_s − T_∞). Here h is the convection coefficient, A is surface area, and the temperatures refer to the surface and surrounding fluid."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Radiation",
+          "paragraphs": [
+            "Blackbody emission per unit area is E_b = σT⁴, with T in kelvin and σ = 5.670 × 10⁻⁸ W/(m²·K⁴). For a small grey surface facing large isothermal surroundings, net heat radiation is Q̇ = εσA(T_s⁴ − T_sur⁴), where ε is emissivity."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Convection Newton’s law of cooling gives the convective heat-transfer rate Q̇ = hA(T_s − T_∞). Here h is the convection coefficient, A is surface area, and the temperatures refer to the surface and surrounding fluid. Radiation Blackbody emission per unit area is E_b = σT⁴, with T in kelvin and σ = 5.670 × 10⁻⁸ W/(m²·K⁴). For a small grey surface facing large isothermal surroundings, net heat radiation is Q̇ = εσA(T_s⁴ − T_sur⁴), where ε is emissivity.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q2a-answer": {
+      "title": "Compare petrol and diesel engines.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Petrol engine",
+              "Diesel engine"
+            ],
+            "rows": [
+              [
+                "Ignition",
+                "Spark plug",
+                "Fuel ignites after injection into hot compressed air"
+              ],
+              [
+                "Intake and compression",
+                "Air and fuel may be mixed before or in the cylinder",
+                "Typically compresses air before fuel injection near the end"
+              ],
+              [
+                "Compression ratio",
+                "Typically lower",
+                "Typically higher"
+              ],
+              [
+                "Ideal reference cycle",
+                "Otto cycle",
+                "Diesel cycle or a dual cycle"
+              ],
+              [
+                "Load control",
+                "Often throttles intake air",
+                "Mainly varies injected fuel"
+              ],
+              [
+                "Common use",
+                "Passenger vehicles and light equipment",
+                "Trucks, heavy equipment and generator sets"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Ignition Spark plug Fuel ignites after injection into hot compressed air Intake and compression Air and fuel may be mixed before or in the cylinder Typically compresses air before fuel injection near the end Compression ratio Typically lower Typically higher Ideal reference cycle Otto cycle Diesel cycle or a dual cycle Load control Often throttles intake air Mainly varies injected fuel Common use Passenger vehicles and light equipment Trucks, heavy equipment and generator sets",
+      "externalReferences": [
+        {
+          "title": "MIT · Internal combustion engine lecture notes",
+          "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        },
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q2b-answer": {
+      "title": "Draw and explain the vapour compression refrigeration cycle.",
+      "sections": [
+        {
+          "title": "Four stages",
+          "paragraphs": [],
+          "bullets": [
+            "Compressor: low-pressure vapour becomes high-pressure, higher-temperature vapour.",
+            "Condenser: refrigerant releases heat and condenses into a high-pressure liquid.",
+            "Expansion valve: throttling drops the pressure at approximately constant enthalpy. Some liquid flashes to vapour.",
+            "Evaporator: low-pressure refrigerant absorbs heat from the cooled region and leaves as vapour."
+          ],
+          "diagram": "vcr",
+          "ordered": true
+        }
+      ],
+      "text": "Four stages Compressor: low-pressure vapour becomes high-pressure, higher-temperature vapour. Condenser: refrigerant releases heat and condenses into a high-pressure liquid. Expansion valve: throttling drops the pressure at approximately constant enthalpy. Some liquid flashes to vapour. Evaporator: low-pressure refrigerant absorbs heat from the cooled region and leaves as vapour.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Heat engines, heat pumps and refrigerators",
+          "url": "https://openstax.org/books/physics/pages/12-4-applications-of-thermodynamics-heat-engines-heat-pumps-and-refrigerators"
+        },
+        {
+          "title": "OpenStax · Heat transfer mechanisms",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-7-mechanisms-of-heat-transfer"
+        },
+        {
+          "title": "OpenStax · First law of thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q2c-answer": {
+      "title": "Define a gear, sketch a gear drive and state its advantages and disadvantages.",
+      "sections": [
+        {
+          "title": "Gear drive",
+          "paragraphs": [],
+          "bullets": [
+            "A gear is a toothed wheel. In a gear drive, teeth engage directly and transmit motion and torque.",
+            "Two external gears rotate in opposite directions. For driver 1 and driven gear 2, n₁/n₂ = Z₂/Z₁, where n is speed and Z is tooth count.",
+            "Advantages: positive drive, exact speed ratio, compact transmission and high load capacity.",
+            "Disadvantages: needs accurate alignment and lubrication, can be noisy at high speed and costs more to manufacture than a simple belt drive."
+          ],
+          "diagram": "gear25"
+        }
+      ],
+      "text": "Gear drive A gear is a toothed wheel. In a gear drive, teeth engage directly and transmit motion and torque. Two external gears rotate in opposite directions. For driver 1 and driven gear 2, n₁/n₂ = Z₂/Z₁, where n is speed and Z is tooth count. Advantages: positive drive, exact speed ratio, compact transmission and high load capacity. Disadvantages: needs accurate alignment and lubrication, can be noisy at high speed and costs more to manufacture than a simple belt drive.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q3a-answer": {
+      "title": "Draw and explain the beam-engine mechanism.",
+      "sections": [
+        {
+          "title": "Beam engine",
+          "paragraphs": [],
+          "bullets": [
+            "It is a crank-and-lever form of the four-bar mechanism. The frame carries two fixed pivots, one for the crank and one for the rocking beam.",
+            "The connecting link carries movement from one end of the beam to the crank. The piston rod is connected to the opposite end, so piston motion rocks the beam and turns the crank.",
+            "The crank can also drive the beam and move a pump rod back and forth. The flywheel helps maintain rotation across dead centres."
+          ],
+          "diagram": "beam25"
+        }
+      ],
+      "text": "Beam engine It is a crank-and-lever form of the four-bar mechanism. The frame carries two fixed pivots, one for the crank and one for the rocking beam. The connecting link carries movement from one end of the beam to the crank. The piston rod is connected to the opposite end, so piston motion rocks the beam and turns the crank. The crank can also drive the beam and move a pump rod back and forth. The flywheel helps maintain rotation across dead centres.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Design of mechanical transmission systems",
+          "url": "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_me62"
+        },
+        {
+          "title": "NPTEL · Clutches",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/116102012/clutches/clutches.html"
+        },
+        {
+          "title": "NPTEL · Reciprocating mechanisms",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112101096/Mod%204/Lec1/4.1_2.html"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q3b-answer": {
+      "title": "Draw and explain hot-chamber pressure die casting.",
+      "sections": [
+        {
+          "title": "Hot-chamber die casting",
+          "paragraphs": [],
+          "bullets": [
+            "Close the two metal die halves. The injection chamber and gooseneck are immersed in a heated bath of metal.",
+            "With the plunger retracted, molten metal flows into the chamber through an inlet port.",
+            "The plunger closes the port and pushes metal through the gooseneck and nozzle under pressure into the die cavity.",
+            "Hold pressure while the casting solidifies. Retract the plunger, open the die and eject the part.",
+            "This short-cycle process suits zinc and other compatible low-melting alloys."
+          ],
+          "diagram": "die25",
+          "ordered": true
+        }
+      ],
+      "text": "Hot-chamber die casting Close the two metal die halves. The injection chamber and gooseneck are immersed in a heated bath of metal. With the plunger retracted, molten metal flows into the chamber through an inlet port. The plunger closes the port and pushes metal through the gooseneck and nozzle under pressure into the die cavity. Hold pressure while the casting solidifies. Retract the plunger, open the die and eject the part. This short-cycle process suits zinc and other compatible low-melting alloys.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Die casting",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/107103012/module2/lec3.pdf"
+        },
+        {
+          "title": "NPTEL · Advanced metal casting processes",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112107084/module9/lecture6/lecture6.pdf"
+        },
+        {
+          "title": "MIT · Design and manufacturing",
+          "url": "https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/"
+        }
+      ]
+    },
+    "mechanical-2025-05-17-q3c-answer": {
+      "title": "Explain GTAW or TIG construction and operation with a sketch and state disadvantages.",
+      "sections": [
+        {
+          "title": "Setup and working",
+          "paragraphs": [],
+          "bullets": [
+            "A power supply makes an arc between a non-consumable tungsten electrode and the workpiece. An argon or helium shield flows through the torch nozzle.",
+            "The arc melts the edges into a weld pool. Add separate filler metal if required. The shielding gas keeps air away from the hot metal.",
+            "Disadvantages include low deposition rate, need for operator skill, higher equipment and gas costs, and sensitivity to drafts and surface contamination."
+          ],
+          "diagram": "tig25"
+        }
+      ],
+      "text": "Setup and working A power supply makes an arc between a non-consumable tungsten electrode and the workpiece. An argon or helium shield flows through the torch nozzle. The arc melts the edges into a weld pool. Add separate filler metal if required. The shielding gas keeps air away from the hot metal. Disadvantages include low deposition rate, need for operator skill, higher equipment and gas costs, and sensitivity to drafts and surface contamination.",
+      "externalReferences": [
+        {
+          "title": "NPTEL · Welding",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112107144/welding/lecture10.htm"
+        },
+        {
+          "title": "NASA · Manual arc welding process specification",
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/03/prc-0002-current.pdf"
+        },
+        {
+          "title": "MIT · Design and manufacturing",
+          "url": "https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "rankine": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 245\" role=\"img\" aria-label=\"Water and steam circulate through the plant. The turbine drives the generator.\"><defs><marker id=\"arrow-rankine\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"245\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"30\" y=\"50\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"38\" y=\"77.0\" fill=\"#18364b\" stroke=\"none\">Feed pump</text><rect x=\"388\" y=\"50\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"396\" y=\"77.0\" fill=\"#18364b\" stroke=\"none\">Boiler</text><rect x=\"388\" y=\"173\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"396\" y=\"200.0\" fill=\"#18364b\" stroke=\"none\">Steam turbine</text><rect x=\"30\" y=\"173\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"38\" y=\"200.0\" fill=\"#18364b\" stroke=\"none\">Condenser</text><polyline points=\"198,72 388,72\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-rankine)\"/><polyline points=\"472,94 472,173\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-rankine)\"/><polyline points=\"388,195 198,195\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-rankine)\"/><polyline points=\"114,173 114,94\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-rankine)\"/><text x=\"208\" y=\"63\" fill=\"#18364b\" stroke=\"none\">High-pressure water</text><text x=\"209\" y=\"226\" fill=\"#18364b\" stroke=\"none\">Exhaust steam</text></g></svg>",
+      "caption": "Water and steam circulate through the plant. The turbine drives the generator."
+    },
+    "vcr": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 245\" role=\"img\" aria-label=\"Refrigerant absorbs heat in the evaporator and rejects heat in the condenser.\"><defs><marker id=\"arrow-vcr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"245\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"30\" y=\"50\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"38\" y=\"77.0\" fill=\"#18364b\" stroke=\"none\">Compressor</text><rect x=\"388\" y=\"50\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"396\" y=\"77.0\" fill=\"#18364b\" stroke=\"none\">Condenser</text><rect x=\"388\" y=\"173\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"396\" y=\"200.0\" fill=\"#18364b\" stroke=\"none\">Expansion valve</text><rect x=\"30\" y=\"173\" width=\"168\" height=\"44\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"38\" y=\"200.0\" fill=\"#18364b\" stroke=\"none\">Evaporator</text><polyline points=\"198,72 388,72\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-vcr)\"/><polyline points=\"472,94 472,173\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-vcr)\"/><polyline points=\"388,195 198,195\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-vcr)\"/><polyline points=\"114,173 114,94\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-vcr)\"/><text x=\"208\" y=\"63\" fill=\"#18364b\" stroke=\"none\">High-pressure vapour</text><text x=\"209\" y=\"226\" fill=\"#18364b\" stroke=\"none\">Cold liquid–vapour mix</text></g></svg>",
+      "caption": "Refrigerant absorbs heat in the evaporator and rejects heat in the condenser."
+    },
+    "engine": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 291\" role=\"img\" aria-label=\"Section of a four-stroke spark-ignition engine. Valve motion is controlled by the camshaft.\"><defs><marker id=\"arrow-engine\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"291\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"90\" y=\"39\" width=\"167\" height=\"141\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"98\" y=\"114.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"104\" y=\"112\" width=\"140\" height=\"22\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"112\" y=\"128.0\" fill=\"#18364b\" stroke=\"none\">Piston</text><polyline points=\"176,134 204,212 172,250\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"172\" cy=\"250\" r=\"32\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"250\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"204\" cy=\"212\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"241\" y=\"220\" fill=\"#18364b\" stroke=\"none\">Connecting rod</text><text x=\"221\" y=\"266\" fill=\"#18364b\" stroke=\"none\">Crankshaft</text><polyline points=\"110,27 110,65 131,65\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"231,27 231,65 210,65\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"175,18 175,70\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"18\" y=\"24\" fill=\"#18364b\" stroke=\"none\">Intake</text><text x=\"227\" y=\"24\" fill=\"#18364b\" stroke=\"none\">Exhaust</text><text x=\"267\" y=\"59\" fill=\"#18364b\" stroke=\"none\">Spark plug</text><polyline points=\"264,54 176,54\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"275\" y=\"113\" fill=\"#18364b\" stroke=\"none\">Cylinder</text><polyline points=\"271,108 257,108\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/></g></svg>",
+      "caption": "Section of a four-stroke spark-ignition engine. Valve motion is controlled by the camshaft."
+    },
+    "thermal": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 269\" role=\"img\" aria-label=\"Films and the wall act as thermal resistances in series at steady state.\"><defs><marker id=\"arrow-thermal\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"269\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"76\" y=\"29\" width=\"110\" height=\"222\" fill=\"#f4f6f7\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"145.0\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"97\" y=\"48\" fill=\"#18364b\" stroke=\"none\">Wall</text><polyline points=\"186,29 186,251\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"20\" y=\"14\" fill=\"#18364b\" stroke=\"none\">Hot fluid</text><text x=\"201\" y=\"14\" fill=\"#18364b\" stroke=\"none\">Cold fluid</text><polyline points=\"36,66 76,94 186,174 237,205\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-thermal)\"/><text x=\"21\" y=\"64\" fill=\"#18364b\" stroke=\"none\">Tₕ</text><text x=\"240\" y=\"212\" fill=\"#18364b\" stroke=\"none\">T𝒸</text><text x=\"100\" y=\"233\" fill=\"#18364b\" stroke=\"none\">L, k</text><text x=\"19\" y=\"111\" fill=\"#18364b\" stroke=\"none\">hₕ</text><text x=\"214\" y=\"157\" fill=\"#18364b\" stroke=\"none\">h𝒸</text><text x=\"293\" y=\"86\" fill=\"#18364b\" stroke=\"none\">Same heat rate through all layers</text><text x=\"293\" y=\"127\" fill=\"#18364b\" stroke=\"none\">R = 1/(hₕA) + L/(kA) + 1/(h𝒸A)</text><text x=\"293\" y=\"168\" fill=\"#18364b\" stroke=\"none\">Q̇ = ΔT/R = UAΔT</text></g></svg>",
+      "caption": "Films and the wall act as thermal resistances in series at steady state."
+    },
+    "bourdon": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 288\" role=\"img\" aria-label=\"Pressure moves the sealed free end. The linkage turns the pointer.\"><defs><marker id=\"arrow-bourdon\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"288\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><path d=\"M108 236 C55 170 137 66 229 68 C286 69 310 102 308 131\" fill=\"none\" stroke=\"#2d7094\" stroke-width=\"12\"/><polyline points=\"108,270 108,236\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bourdon)\"/><text x=\"120\" y=\"269\" fill=\"#18364b\" stroke=\"none\">Pressure inlet</text><text x=\"124\" y=\"122\" fill=\"#18364b\" stroke=\"none\">Flattened C tube</text><polyline points=\"308,131 364,169 389,145\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"308\" cy=\"131\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"364\" cy=\"169\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"389\" cy=\"145\" r=\"24\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"287\" y=\"218\" fill=\"#18364b\" stroke=\"none\">Link and sector gear</text><polyline points=\"413,146 453,146\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"492\" cy=\"140\" r=\"44\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"492,140 515,116\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-bourdon)\"/><text x=\"449\" y=\"225\" fill=\"#18364b\" stroke=\"none\">Pointer and dial</text><text x=\"233\" y=\"102\" fill=\"#18364b\" stroke=\"none\">Free end</text></g></svg>",
+      "caption": "Pressure moves the sealed free end. The linkage turns the pointer."
+    },
+    "slider": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 224\" role=\"img\" aria-label=\"The fixed frame holds the crank bearing and the slider guide.\"><defs><marker id=\"arrow-slider\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"224\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"63,170 180,170\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><circle cx=\"98\" cy=\"135\" r=\"37\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"135\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"98,135 125,109 363,138\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"125\" cy=\"109\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><rect x=\"340\" y=\"116\" width=\"57\" height=\"46\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"348\" y=\"144.0\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"329,113 494,113\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"329,164 494,164\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"363\" cy=\"138\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"24\" y=\"85\" fill=\"#18364b\" stroke=\"none\">Crank</text><text x=\"175\" y=\"103\" fill=\"#18364b\" stroke=\"none\">Connecting rod</text><text x=\"340\" y=\"195\" fill=\"#18364b\" stroke=\"none\">Slider and fixed guide</text></g></svg>",
+      "caption": "The fixed frame holds the crank bearing and the slider guide."
+    },
+    "oscillating": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 279\" role=\"img\" aria-label=\"The piston rod lies on the cylinder axis. The cylinder pivots as the crank pin moves.\"><defs><marker id=\"arrow-oscillating\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"279\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"94,62 269,186\" fill=\"none\" stroke=\"#6a9cb3\" stroke-width=\"2.5\"/><polyline points=\"106,46 281,170\" fill=\"none\" stroke=\"#6a9cb3\" stroke-width=\"2.5\"/><polyline points=\"100,54 380,252\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"235,133 220,154\" fill=\"none\" stroke=\"#97573a\" stroke-width=\"2.5\"/><polyline points=\"100,54 410,54\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><polyline points=\"380,252 410,54\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"100\" cy=\"54\" r=\"6\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"410\" cy=\"54\" r=\"6\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"252\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"29\" y=\"33\" fill=\"#18364b\" stroke=\"none\">Cylinder pivot</text><text x=\"96\" y=\"151\" fill=\"#18364b\" stroke=\"none\">Pivoted cylinder</text><text x=\"266\" y=\"209\" fill=\"#18364b\" stroke=\"none\">Piston rod</text><text x=\"432\" y=\"67\" fill=\"#18364b\" stroke=\"none\">Crank pivot</text><text x=\"232\" y=\"42\" fill=\"#18364b\" stroke=\"none\">Fixed link</text><text x=\"413\" y=\"223\" fill=\"#18364b\" stroke=\"none\">Crank</text></g></svg>",
+      "caption": "The piston rod lies on the cylinder axis. The cylinder pivots as the crank pin moves."
+    },
+    "pendulum": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 267\" role=\"img\" aria-label=\"The rocking link drives the piston rod up and down in the fixed guide.\"><defs><marker id=\"arrow-pendulum\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"267\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"181,42 181,244 275,244 275,42\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><rect x=\"195\" y=\"151\" width=\"65\" height=\"61\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"203\" y=\"186.5\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"228,189 228,110 328,79 419,34\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"228\" cy=\"110\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"328\" cy=\"79\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"419\" cy=\"34\" r=\"6\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"432\" y=\"37\" fill=\"#18364b\" stroke=\"none\">Fixed pivot</text><text x=\"349\" y=\"108\" fill=\"#18364b\" stroke=\"none\">Rocking link</text><text x=\"33\" y=\"211\" fill=\"#18364b\" stroke=\"none\">Fixed pump guide</text><text x=\"39\" y=\"150\" fill=\"#18364b\" stroke=\"none\">Piston rod</text><text x=\"229\" y=\"65\" fill=\"#18364b\" stroke=\"none\">Connecting link</text><polyline points=\"284,160 284,225\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-pendulum)\"/></g></svg>",
+      "caption": "The rocking link drives the piston rod up and down in the fixed guide."
+    },
+    "whitworth": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 298\" role=\"img\" aria-label=\"Whitworth quick return. A block on crank CA slides in the member pivoted at D. Link PR drives the ram.\"><defs><marker id=\"arrow-whitworth\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"298\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><circle cx=\"201\" cy=\"109\" r=\"82\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"109\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"174\" r=\"5\" fill=\"white\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"201,109 255,171\" fill=\"none\" stroke=\"#97573a\" stroke-width=\"2.5\"/><polyline points=\"201,109 201,174\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><polyline points=\"107,185 298,174\" fill=\"none\" stroke=\"#2d7094\" stroke-width=\"2.5\"/><polyline points=\"106,173 298,162\" fill=\"none\" stroke=\"#2d7094\" stroke-width=\"2.5\"/><circle cx=\"108\" cy=\"179\" r=\"4\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><rect x=\"246\" y=\"161\" width=\"18\" height=\"17\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"254\" y=\"174.5\" fill=\"#18364b\" stroke=\"none\"></text><circle cx=\"255\" cy=\"170\" r=\"3\" fill=\"#274d68\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"108,179 374,192\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><rect x=\"374\" y=\"169\" width=\"124\" height=\"45\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"382\" y=\"196.5\" fill=\"#18364b\" stroke=\"none\">Ram</text><polyline points=\"361,155 533,155\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"361,227 533,227\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"23\" y=\"103\" fill=\"#18364b\" stroke=\"none\">Drive centre C</text><polyline points=\"139,107 193,109\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"87\" y=\"257\" fill=\"#18364b\" stroke=\"none\">Output rod PR</text><polyline points=\"164,236 174,184\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"235\" y=\"98\" fill=\"#18364b\" stroke=\"none\">Driving crank CA</text><text x=\"274\" y=\"147\" fill=\"#18364b\" stroke=\"none\">Sliding block A</text><polyline points=\"277,151 264,163\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"219\" y=\"221\" fill=\"#18364b\" stroke=\"none\">Fixed pivot D</text><polyline points=\"221,208 204,180\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"48\" y=\"164\" fill=\"#18364b\" stroke=\"none\">P</text><text x=\"25\" y=\"281\" fill=\"#18364b\" stroke=\"none\">C and D are fixed. The crank radius is greater than CD.</text></g></svg>",
+      "caption": "Whitworth quick return. A block on crank CA slides in the member pivoted at D. Link PR drives the ram."
+    },
+    "couplings": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 485\" role=\"img\" aria-label=\"Rigid flanges, flexible bushes and the three parts of an Oldham coupling.\"><defs><marker id=\"arrow-couplings\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"485\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><text x=\"32\" y=\"34\" fill=\"#18364b\" stroke=\"none\">Rigid flange</text><rect x=\"35\" y=\"75\" width=\"150\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"43\" y=\"96.0\" fill=\"#18364b\" stroke=\"none\">Shaft</text><rect x=\"252\" y=\"75\" width=\"122\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"260\" y=\"96.0\" fill=\"#18364b\" stroke=\"none\">Shaft</text><rect x=\"184\" y=\"51\" width=\"34\" height=\"82\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"192\" y=\"97.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"218\" y=\"51\" width=\"34\" height=\"82\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"226\" y=\"97.0\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"167,61 269,61\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"167,124 269,124\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"389\" y=\"94\" fill=\"#18364b\" stroke=\"none\">Bolted flanges</text><text x=\"32\" y=\"181\" fill=\"#18364b\" stroke=\"none\">Flexible bushed pin</text><rect x=\"35\" y=\"218\" width=\"150\" height=\"30\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"43\" y=\"238.0\" fill=\"#18364b\" stroke=\"none\">Shaft</text><rect x=\"255\" y=\"218\" width=\"122\" height=\"30\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"263\" y=\"238.0\" fill=\"#18364b\" stroke=\"none\">Shaft</text><rect x=\"184\" y=\"193\" width=\"30\" height=\"80\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"192\" y=\"238.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"225\" y=\"193\" width=\"30\" height=\"80\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"233\" y=\"238.0\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"171,204 267,204\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"171,262 267,262\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><circle cx=\"240\" cy=\"204\" r=\"8\" fill=\"#eed89e\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"262\" r=\"8\" fill=\"#eed89e\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"389\" y=\"233\" fill=\"#18364b\" stroke=\"none\">Pins in rubber bushes</text><text x=\"32\" y=\"320\" fill=\"#18364b\" stroke=\"none\">Oldham coupling</text><circle cx=\"124\" cy=\"381\" r=\"57\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"381\" r=\"57\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><circle cx=\"476\" cy=\"381\" r=\"57\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><polyline points=\"83,381 165,381\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"260,381 340,381\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"300,341 300,421\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"476,341 476,421\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"58\" y=\"466\" fill=\"#18364b\" stroke=\"none\">Slotted flange</text><text x=\"244\" y=\"466\" fill=\"#18364b\" stroke=\"none\">Middle disc</text><text x=\"412\" y=\"466\" fill=\"#18364b\" stroke=\"none\">Slotted flange</text></g></svg>",
+      "caption": "Rigid flanges, flexible bushes and the three parts of an Oldham coupling."
+    },
+    "arc": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 267\" role=\"img\" aria-label=\"The power source feeds the electrode and workpiece through a complete circuit.\"><defs><marker id=\"arrow-arc\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"267\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"24\" y=\"55\" width=\"145\" height=\"43\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"32\" y=\"81.5\" fill=\"#18364b\" stroke=\"none\">Power source</text><polyline points=\"169,75 225,75 225,31 354,31 354,83\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"98,98 98,196 207,196\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><rect x=\"207\" y=\"186\" width=\"315\" height=\"31\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"215\" y=\"206.5\" fill=\"#18364b\" stroke=\"none\">Workpieces</text><polyline points=\"354,83 315,146\" fill=\"none\" stroke=\"#7d5739\" stroke-width=\"2.5\"/><text x=\"360\" y=\"94\" fill=\"#18364b\" stroke=\"none\">Electrode</text><text x=\"83\" y=\"224\" fill=\"#18364b\" stroke=\"none\">Return clamp</text><path d=\"M315 146 Q301 159 314 166 Q323 172 312 185\" fill=\"none\" stroke=\"#bd5024\" stroke-width=\"3\"/><text x=\"354\" y=\"157\" fill=\"#18364b\" stroke=\"none\">Arc</text><polyline points=\"352,149 324,158\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"366\" y=\"245\" fill=\"#18364b\" stroke=\"none\">Weld pool</text><polyline points=\"364,232 327,185\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-arc)\"/></g></svg>",
+      "caption": "The power source feeds the electrode and workpiece through a complete circuit."
+    },
+    "symbols": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 305\" role=\"img\" aria-label=\"The lower row shows elementary weld symbols. Place the selected one on the reference line according to the drawing convention.\"><defs><marker id=\"arrow-symbols\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"305\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><polyline points=\"42,75 545,75\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"115,75 240,172\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-symbols)\"/><text x=\"44\" y=\"52\" fill=\"#18364b\" stroke=\"none\">Reference line</text><text x=\"160\" y=\"142\" fill=\"#18364b\" stroke=\"none\">Arrow</text><polyline points=\"380,75 412,54\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"380,75 412,96\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"420\" y=\"56\" fill=\"#18364b\" stroke=\"none\">Optional tail</text><polyline points=\"50,249 50,214 88,249 50,249\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"40\" y=\"280\" fill=\"#18364b\" stroke=\"none\">Fillet</text><polyline points=\"197,214 197,249 218,249 218,214\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"183\" y=\"280\" fill=\"#18364b\" stroke=\"none\">Square groove</text><polyline points=\"339,214 361,249 383,214\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"335\" y=\"280\" fill=\"#18364b\" stroke=\"none\">V groove</text><polyline points=\"484,214 484,249 521,214\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"472\" y=\"280\" fill=\"#18364b\" stroke=\"none\">Bevel groove</text></g></svg>",
+      "caption": "The lower row shows elementary weld symbols. Place the selected one on the reference line according to the drawing convention."
+    },
+    "casting": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 273\" role=\"img\" aria-label=\"The sprue and runner feed the cavity. The riser feeds metal as the casting solidifies.\"><defs><marker id=\"arrow-casting\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"273\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"72\" y=\"52\" width=\"446\" height=\"194\" fill=\"#f5e4bc\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"80\" y=\"154.0\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"72,150 518,150\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><rect x=\"165\" y=\"100\" width=\"33\" height=\"104\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"173\" y=\"157.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"198\" y=\"170\" width=\"94\" height=\"34\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"206\" y=\"192.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"292\" y=\"111\" width=\"117\" height=\"93\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"300\" y=\"162.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"369\" y=\"69\" width=\"40\" height=\"43\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"377\" y=\"95.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"140\" y=\"79\" width=\"84\" height=\"23\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"148\" y=\"95.5\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"79\" y=\"38\" fill=\"#18364b\" stroke=\"none\">Pouring basin</text><polyline points=\"144,42 170,79\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-casting)\"/><text x=\"83\" y=\"119\" fill=\"#18364b\" stroke=\"none\">Sprue</text><text x=\"206\" y=\"224\" fill=\"#18364b\" stroke=\"none\">Runner</text><text x=\"327\" y=\"166\" fill=\"#18364b\" stroke=\"none\">Mould cavity</text><text x=\"418\" y=\"91\" fill=\"#18364b\" stroke=\"none\">Riser</text><text x=\"80\" y=\"171\" fill=\"#18364b\" stroke=\"none\">Parting line</text><text x=\"440\" y=\"234\" fill=\"#18364b\" stroke=\"none\">Sand</text></g></svg>",
+      "caption": "The sprue and runner feed the cavity. The riser feeds metal as the casting solidifies."
+    },
+    "heat-devices25": {
+      "caption": "Heat and work flows for an engine and a reversed cycle",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 238\" role=\"img\" aria-label=\"Heat and work flows for an engine and a reversed cycle\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"99\" y=\"84\" width=\"133\" height=\"55\"/><rect x=\"408\" y=\"84\" width=\"133\" height=\"55\"/><path d=\"M166 45L166 83l-5.00 -8.66m5.00 8.66l5.00 -8.66\"/><path d=\"M166 141L166 193l-5.00 -8.66m5.00 8.66l5.00 -8.66\"/><path d=\"M233 112L286 112l-8.66 5.00m8.66 -5.00l-8.66 -5.00\"/><path d=\"M476 83L476 45l5.00 8.66m-5.00 -8.66l-5.00 8.66\"/><path d=\"M476 193L476 141l5.00 8.66m-5.00 -8.66l-5.00 8.66\"/><path d=\"M589 112L546 112l8.66 -5.00m-8.66 5.00l8.66 5.00\"/><text x=\"126\" y=\"117\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Engine</text><text x=\"421\" y=\"117\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Reversed cycle</text><text x=\"115\" y=\"33\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Hot source</text><text x=\"427\" y=\"33\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Warm space</text><text x=\"117\" y=\"215\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Cold sink</text><text x=\"429\" y=\"215\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Cold space</text><text x=\"174\" y=\"67\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">QH</text><text x=\"174\" y=\"169\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">QL</text><text x=\"256\" y=\"99\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">W</text><text x=\"487\" y=\"66\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">QH</text><text x=\"487\" y=\"169\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">QL</text><text x=\"562\" y=\"99\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">W</text></g></svg>"
+    },
+    "strokes25": {
+      "caption": "Piston direction and intake or exhaust flow during four strokes",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 190\" role=\"img\" aria-label=\"Piston direction and intake or exhaust flow during four strokes\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M43 49v96m88-96v96m-88-96h88\"/><path stroke=\"#287ba0\" d=\"M43 100h88\"/><path d=\"M88 56L88 86l-5.00 -8.66m5.00 8.66l5.00 -8.66\"/><text x=\"40\" y=\"175\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Suction</text><path d=\"M21 33L64 52l-9.94 1.07m9.94 -1.07l-5.90 -8.07\"/><path d=\"M203 49v96m88-96v96m-88-96h88\"/><path stroke=\"#287ba0\" d=\"M203 72h88\"/><path d=\"M248 115L248 82l5.00 8.66m-5.00 -8.66l-5.00 8.66\"/><text x=\"200\" y=\"175\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Compression</text><path d=\"M363 49v96m88-96v96m-88-96h88\"/><path stroke=\"#cb6848\" d=\"M363 100h88\"/><path d=\"M408 56L408 86l-5.00 -8.66m5.00 8.66l5.00 -8.66\"/><text x=\"360\" y=\"175\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Power</text><path d=\"M523 49v96m88-96v96m-88-96h88\"/><path stroke=\"#cb6848\" d=\"M523 72h88\"/><path d=\"M568 115L568 82l5.00 8.66m-5.00 -8.66l-5.00 8.66\"/><text x=\"520\" y=\"175\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Exhaust</text><path d=\"M591 52L633 33l-5.83 8.13m5.83 -8.13l-9.95 -0.99\"/></g></svg>"
+    },
+    "clutch25": {
+      "caption": "Single-plate clutch showing the friction plate between flywheel and pressure plate",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 200\" role=\"img\" aria-label=\"Single-plate clutch showing the friction plate between flywheel and pressure plate\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M72 103h120m105 0h264M196 45v115m34-93v72m27-83v94m20-78h90v60h-90m90-30h42\"/><path d=\"M280 76l8 9 8-9 8 9 8-9m-32 52l8-9 8 9 8-9 8 9\"/><text x=\"115\" y=\"29\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Flywheel</text><text x=\"110\" y=\"186\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Engine side</text><text x=\"207\" y=\"56\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Plate</text><text x=\"251\" y=\"41\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Pressure plate</text><text x=\"333\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Spring cover</text><text x=\"427\" y=\"93\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Gearbox shaft</text></g></svg>"
+    },
+    "muff25": {
+      "caption": "Section through two keyed shafts and their rigid sleeve",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 192\" role=\"img\" aria-label=\"Section through two keyed shafts and their rigid sleeve\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"147\" y=\"48\" width=\"344\" height=\"101\"/><rect x=\"41\" y=\"77\" width=\"278\" height=\"45\" fill=\"white\"/><rect x=\"319\" y=\"77\" width=\"279\" height=\"45\" fill=\"white\"/><rect x=\"161\" y=\"68\" width=\"148\" height=\"16\" fill=\"#a1d5e4\"/><rect x=\"328\" y=\"68\" width=\"148\" height=\"16\" fill=\"#a1d5e4\"/><text x=\"294\" y=\"33\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Sleeve</text><text x=\"164\" y=\"65\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Key</text><text x=\"437\" y=\"65\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Key</text><text x=\"42\" y=\"168\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Driving shaft</text><text x=\"493\" y=\"168\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Driven shaft</text></g></svg>"
+    },
+    "worm25": {
+      "caption": "Worm and toothed wheel on crossed shafts",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 635 215\" role=\"img\" aria-label=\"Worm and toothed wheel on crossed shafts\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><circle cx=\"330\" cy=\"140\" r=\"58\"/><circle cx=\"330\" cy=\"140\" r=\"28\"/><path d=\"M330 112v57m-26-29h52\"/><path d=\"M140 59h84m206 0h88\"/><rect x=\"224\" y=\"38\" width=\"206\" height=\"42\" rx=\"7\"/><path d=\"M231 77l28-37m2 37 28-37m2 37 28-37m2 37 28-37m2 37 28-37m2 37 28-37m2 37 16-21\"/><text x=\"283\" y=\"26\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Worm</text><text x=\"405\" y=\"153\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Worm wheel</text></g></svg>"
+    },
+    "gear25": {
+      "caption": "External gear pair rotating in opposite directions",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 216\" role=\"img\" aria-label=\"External gear pair rotating in opposite directions\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><circle cx=\"177\" cy=\"100\" r=\"52\"/><circle cx=\"319\" cy=\"100\" r=\"90\"/><circle cx=\"177\" cy=\"100\" r=\"9\"/><circle cx=\"319\" cy=\"100\" r=\"9\"/><path d=\"M140 58q35-27 70 0m0 0h-10m10 0v-10M370 157q-42 46-94 8m0 0h12m-12 0v11\"/><text x=\"135\" y=\"181\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Driver Z₁</text><text x=\"311\" y=\"207\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Driven Z₂</text></g></svg>"
+    },
+    "beam25": {
+      "caption": "Piston rod, rocking beam and crank in a beam engine",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 235\" role=\"img\" aria-label=\"Piston rod, rocking beam and crank in a beam engine\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M135 52l307 21M285 63l-25 61h49zM135 52v98m307-77 65 73m0 0 46 25\"/><circle cx=\"285\" cy=\"63\" r=\"5\"/><circle cx=\"553\" cy=\"171\" r=\"39\"/><circle cx=\"553\" cy=\"171\" r=\"5\"/><rect x=\"98\" y=\"113\" width=\"74\" height=\"88\"/><path d=\"M99 151h73\"/><text x=\"32\" y=\"100\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Piston rod</text><text x=\"201\" y=\"40\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Rocking beam</text><text x=\"235\" y=\"147\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Fixed pivot</text><text x=\"452\" y=\"106\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Link</text><text x=\"553\" y=\"224\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Crank</text></g></svg>"
+    },
+    "quick25": {
+      "caption": "Crank, sliding block, slotted lever and ram in a quick-return mechanism",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 235\" role=\"img\" aria-label=\"Crank, sliding block, slotted lever and ram in a quick-return mechanism\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M110 197h470M248 186L380 41m-120 148 132-145M386 43l116 37\"/><circle cx=\"248\" cy=\"188\" r=\"8\"/><circle cx=\"263\" cy=\"111\" r=\"47\" stroke-dasharray=\"4 4\"/><circle cx=\"263\" cy=\"111\" r=\"5\"/><path d=\"M263 111l47 6\"/><rect x=\"302\" y=\"108\" width=\"18\" height=\"18\"/><rect x=\"502\" y=\"66\" width=\"93\" height=\"30\"/><text x=\"86\" y=\"110\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Crank centre</text><text x=\"319\" y=\"138\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Sliding block</text><text x=\"301\" y=\"42\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Slotted lever</text><text x=\"526\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Ram</text><text x=\"128\" y=\"220\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Fixed lever pivot</text></g></svg>"
+    },
+    "die25": {
+      "caption": "Hot-chamber die casting with an immersed gooseneck",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 250\" role=\"img\" aria-label=\"Hot-chamber die casting with an immersed gooseneck\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M38 102v118h268V102M38 132h267M109 146V71m0 75v47h105v-51h59V85h144\"/><path d=\"M129 146v-75m0 75v23h63v-47h64V64h161\"/><rect x=\"113\" y=\"25\" width=\"11\" height=\"71\"/><rect x=\"417\" y=\"49\" width=\"56\" height=\"145\"/><rect x=\"473\" y=\"49\" width=\"56\" height=\"145\"/><path d=\"M417 74h56m0-2h16v36h-27V88h-45\"/><text x=\"65\" y=\"19\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Plunger</text><text x=\"48\" y=\"120\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Metal bath</text><text x=\"127\" y=\"207\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Gooseneck</text><text x=\"333\" y=\"58\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Nozzle</text><text x=\"538\" y=\"119\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Die halves</text></g></svg>"
+    },
+    "tig25": {
+      "caption": "Gas-shielded arc between tungsten and the workpiece",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 645 220\" role=\"img\" aria-label=\"Gas-shielded arc between tungsten and the workpiece\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><path d=\"M269 37h112l-17 79h-78z\"/><path d=\"M317 22h15v103l-7 12-8-12z\"/><path d=\"M325 139q-16 13 0 25q12-14 0-25\" stroke=\"#287ba0\"/><path d=\"M73 172h494m-494 23h494M200 84l105 80\" /><path d=\"M302 172q23 18 46 0\" fill=\"#f2a660\"/><path d=\"M290 101L292 151l-5.34 -8.45m5.34 8.45l4.65 -8.85\"/><path d=\"M360 101L356 151l-4.29 -9.03m4.29 9.03l5.67 -8.23\"/><text x=\"368\" y=\"25\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Tungsten</text><text x=\"384\" y=\"101\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Shielding gas</text><text x=\"109\" y=\"79\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Optional filler</text><text x=\"378\" y=\"165\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Weld pool</text><text x=\"448\" y=\"213\" stroke=\"none\" fill=\"#17283c\" font-size=\"15\">Workpiece</text></g></svg>"
+    }
+  },
+  "sourceNote": "Based on the supplied first-year B.Tech. papers. All printed options are included. Marks marked with * are inferred from the paper. Additional scans: DocScanner 18-Apr-2026 8-28 pm.pdf."
+}

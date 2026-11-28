@@ -1,0 +1,1949 @@
+{
+  "version": "2.0",
+  "subject": "Database Management Systems",
+  "course": "CSPCC2007",
+  "academicYear": 2,
+  "uploadCount": 3,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, sem4endsem (1).pdf, 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "dbms-s4-26ct1",
+      "name": "CT1 · 2026-03-07",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CSPCC2007",
+      "semester": 4,
+      "date": "2026-03-07",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        7
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "dbms/s4-ct1-07.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 7.",
+      "instructions": "Solve Q1 and any two options in Q2."
+    },
+    {
+      "id": "dbms-s4-25ct2",
+      "name": "CT2 · 2025-04-04",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "printedCourse": "CSPCC2007",
+      "semester": 4,
+      "date": "2025-04-04",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        9
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "dbms/s4-mix-09.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 9.",
+      "instructions": "Attempt any three."
+    },
+    {
+      "id": "dbms-s4-25end",
+      "name": "End Semester · 2025-05-10",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC2007",
+      "semester": 4,
+      "date": "2025-05-10",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        12,
+        13
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "dbms/s4-mix-12.jpg",
+        "dbms/s4-mix-13.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, pages 12–13.",
+      "instructions": "Attempt any two options in each of Q1–Q5."
+    },
+    {
+      "id": "dbms-s4-26end",
+      "name": "End Semester · 2026-06-05",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC2007",
+      "semester": 4,
+      "date": "2026-06-05",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        8,
+        9
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "dbms/s4-end-08.jpg",
+        "dbms/s4-end-09.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, pages 8–9.",
+      "instructions": "Answer all parts in Q1. Attempt any two options per group in Q2–Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dbms-s4-26ct1-q1",
+      "paper": "dbms-s4-26ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Define data/database, schema/instance, relation/attribute, tuple/domain and strong/weak entities.",
+      "original": "Define data/database, schema/instance, relation/attribute, tuple/domain and strong/weak entities.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26ct1-q1-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26ct1-q21",
+      "paper": "dbms-s4-26ct1",
+      "ref": "Q2(1)",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Draw the hospital ER model and record tests for each patient.",
+      "original": "Draw the hospital ER model and record tests for each patient.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26ct1-q21-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26ct1-q22",
+      "paper": "dbms-s4-26ct1",
+      "ref": "Q2(2)",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Explain generalisation, specialisation and aggregation.",
+      "original": "Explain generalisation, specialisation and aggregation.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26ct1-q22-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26ct1-q23",
+      "paper": "dbms-s4-26ct1",
+      "ref": "Q2(3)",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Explain DDL, DML, DCL and TCL with examples.",
+      "original": "Explain DDL, DML, DCL and TCL with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26ct1-q23-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25ct2-q1",
+      "paper": "dbms-s4-25ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Define hash indexing and compare static and dynamic hashing.",
+      "original": "Define hash indexing and compare static and dynamic hashing.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25ct2-q1-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25ct2-q2",
+      "paper": "dbms-s4-25ct2",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Explain informal relation-schema design guidelines.",
+      "original": "Explain informal relation-schema design guidelines.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25ct2-q2-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25ct2-q3",
+      "paper": "dbms-s4-25ct2",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Test EMP_DEPT for 3NF and decompose it if necessary.",
+      "original": "Test EMP_DEPT for 3NF and decompose it if necessary.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25ct2-q3-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25ct2-q4",
+      "paper": "dbms-s4-25ct2",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Database systems",
+      "title": "Define an ordered index and explain single- and multilevel indexes.",
+      "original": "Define an ordered index and explain single- and multilevel indexes.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25ct2-q4-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q1a",
+      "paper": "dbms-s4-25end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain specialisation, generalisation, mapping constraints and aggregation in EER.",
+      "original": "Explain specialisation, generalisation, mapping constraints and aggregation in EER.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q1a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q1b",
+      "paper": "dbms-s4-25end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Draw an ER diagram for a railway reservation system.",
+      "original": "Draw an ER diagram for a railway reservation system.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q1b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q1c",
+      "paper": "dbms-s4-25end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Compare database and file systems, and entity and referential integrity.",
+      "original": "Compare database and file systems, and entity and referential integrity.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q1c-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q2a",
+      "paper": "dbms-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Write the three employee queries in relational algebra.",
+      "original": "Write the three employee queries in relational algebra.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q2a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q2b",
+      "paper": "dbms-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Write the DDL and constraints for the printed student/course schema.",
+      "original": "Write the DDL and constraints for the printed student/course schema.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q2b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q2c",
+      "paper": "dbms-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain mapping EER model to relational algebra.",
+      "original": "Explain mapping EER model to relational algebra.",
+      "wordingNormalized": true,
+      "answers": [],
+      "page": 13,
+      "note": "",
+      "pending": "The paper prints “relational algebra”. Please confirm whether the intended target is relational tables (relational schema) or a relational algebra expression."
+    },
+    {
+      "id": "dbms-s4-25end-q3a",
+      "paper": "dbms-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain 4NF and 5NF with examples.",
+      "original": "Explain 4NF and 5NF with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q3a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q3b",
+      "paper": "dbms-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Test LOTS and show a progression to 3NF using the printed dependencies.",
+      "original": "Check whether LOTS is in a normal form. Justify your answer and convert it to 1NF, 2NF and 3NF as needed.\n\nLOTS(Property_id, County_name, Lots, Area, Price, Tax_rate)\n\nPrinted functional dependencies\nProperty_id → County_name, Lots, Area, Price, Tax_rate\n(Country_name, Lots) → Property_id, Area, Price, Tax_rate\nCountry_name → Tax_rate\nArea → Price",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q3b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": "The schema prints County_name, while several dependencies print Country_name. The example is conditional on these names referring to the same column."
+    },
+    {
+      "id": "dbms-s4-25end-q3c",
+      "paper": "dbms-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain insertion, deletion and modification anomalies with an example.",
+      "original": "Explain insertion, deletion and modification anomalies with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q3c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q4a",
+      "paper": "dbms-s4-25end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain multilevel and secondary indexes with a diagram.",
+      "original": "Explain multilevel and secondary indexes with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q4a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q4b",
+      "paper": "dbms-s4-25end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Define ordered, clustering, non-clustering and dense indexes.",
+      "original": "Define ordered, clustering, non-clustering and dense indexes.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q4b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q4c",
+      "paper": "dbms-s4-25end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain dynamic hash indexing with advantages and disadvantages.",
+      "original": "Explain dynamic hash indexing with advantages and disadvantages.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q4c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q5a",
+      "paper": "dbms-s4-25end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain serializability, with examples and uses.",
+      "original": "Explain serializability, with examples and uses.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q5a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q5b",
+      "paper": "dbms-s4-25end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain basic and strict timestamp ordering.",
+      "original": "Explain basic and strict timestamp ordering.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q5b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-25end-q5c",
+      "paper": "dbms-s4-25end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Compare binary locks and shared/exclusive locks.",
+      "original": "Compare binary locks and shared/exclusive locks.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-25end-q5c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1a",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Define DBMS.",
+      "original": "Define DBMS.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1b",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Define a database instance.",
+      "original": "Define a database instance.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1c",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Define relation and tuple.",
+      "original": "Define relation and tuple.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1c-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1d",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(D)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Explain the three levels of DBMS architecture.",
+      "original": "Explain the three levels of DBMS architecture.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1d-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1e",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(E)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Define attribute with an example.",
+      "original": "Define attribute with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1e-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q1f",
+      "paper": "dbms-s4-26end",
+      "ref": "Q1(F)",
+      "marks": 2,
+      "topic": "Database systems",
+      "title": "Define strong and weak entities.",
+      "original": "Define strong and weak entities.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q1f-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q2a",
+      "paper": "dbms-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain ER-to-relational mapping with an example.",
+      "original": "Explain ER-to-relational mapping with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q2a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q2b",
+      "paper": "dbms-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain serializability with an example.",
+      "original": "Explain serializability with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q2b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q2c",
+      "paper": "dbms-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Compare tuple and domain relational calculus with an example.",
+      "original": "Compare tuple and domain relational calculus with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q2c-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q3a",
+      "paper": "dbms-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Draw the ER model for cricket team statistics.",
+      "original": "Draw the ER model for cricket team statistics.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q3a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q3b",
+      "paper": "dbms-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain data independence and compare a DBMS with file-based organisation.",
+      "original": "Explain data independence and compare a DBMS with file-based organisation.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q3b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q3c",
+      "paper": "dbms-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Define primary, candidate, foreign, super and composite keys.",
+      "original": "Define primary, candidate, foreign, super and composite keys.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q3c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q4a",
+      "paper": "dbms-s4-26end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain BCNF with a worked example.",
+      "original": "Explain BCNF with a worked example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q4a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q4b",
+      "paper": "dbms-s4-26end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain hashing techniques in databases.",
+      "original": "Explain hashing techniques in databases.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q4b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q4c",
+      "paper": "dbms-s4-26end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Create Student, insert and delete a row, revoke INSERT and roll back.",
+      "original": "Create Student, insert and delete a row, revoke INSERT and roll back.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q4c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q5a",
+      "paper": "dbms-s4-26end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain file organisation techniques.",
+      "original": "Explain file organisation techniques.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q5a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q5b",
+      "paper": "dbms-s4-26end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Explain ACID and transaction concurrency.",
+      "original": "Explain ACID and transaction concurrency.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q5b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dbms-s4-26end-q5c",
+      "paper": "dbms-s4-26end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Database systems",
+      "title": "Draw an ER diagram for cricket team statistics.",
+      "original": "Draw an ER diagram for cricket team statistics.",
+      "wordingNormalized": true,
+      "answers": [
+        "dbms-s4-26end-q5c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "dbms-s4-26ct1-q1-answer": {
+      "title": "Define data/database, schema/instance, relation/attribute, tuple/domain and strong/weak entities.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Data are recorded facts, such as 81 marks. A database is an organised collection of related data, such as student records.",
+            "A schema defines the structure. An instance is the current set of values.",
+            "A relation is a set of tuples. An attribute is a named column, a tuple is one row, and a domain is the allowed set of values of a column. Example: Student(RollNo, Marks), row (4,81), Marks domain 0–100.",
+            "A strong entity has its own key. A weak entity depends on an owner key plus its partial key, as Dependent uses EmployeeID and DependentName."
+          ]
+        }
+      ],
+      "text": "Data are recorded facts, such as 81 marks. A database is an organised collection of related data, such as student records. A schema defines the structure. An instance is the current set of values. A relation is a set of tuples. An attribute is a named column, a tuple is one row, and a domain is the allowed set of values of a column. Example: Student(RollNo, Marks), row (4,81), Marks domain 0–100. A strong entity has its own key. A weak entity depends on an owner key plus its partial key, as Dependent uses EmployeeID and DependentName.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26ct1-q21-answer": {
+      "title": "Draw the hospital ER model and record tests for each patient.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "PATIENT keeps Name, Insurance, DateAdmitted and DateCheckOut. DOCTOR keeps DoctorName and Specialization. TEST_LOG stores TestID, TestName, Date, Time and Result with references to the patient and performing doctor.",
+            "Use separate identifiers because names can repeat. Each log entry belongs to one patient and records its performing doctor. Multiple entries can be recorded over time. The diagram shows the links."
+          ],
+          "diagram": "s4-hospital"
+        }
+      ],
+      "text": "PATIENT keeps Name, Insurance, DateAdmitted and DateCheckOut. DOCTOR keeps DoctorName and Specialization. TEST_LOG stores TestID, TestName, Date, Time and Result with references to the patient and performing doctor. Use separate identifiers because names can repeat. Each log entry belongs to one patient and records its performing doctor. Multiple entries can be recorded over time. The diagram shows the links.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26ct1-q22-answer": {
+      "title": "Explain generalisation, specialisation and aggregation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Specialisation divides a supertype into subtypes, e.g. Employee into Engineer and Clerk. Generalisation combines types with shared attributes into a supertype. Subtypes inherit the key and common attributes.",
+            "Disjoint subtypes permit one membership, overlapping subtypes permit several. Total participation requires every supertype occurrence to belong to a subtype. Partial participation does not.",
+            "Aggregation treats a relationship as a unit in another relationship. Example: Manager monitors the Employee–Project assignment."
+          ]
+        }
+      ],
+      "text": "Specialisation divides a supertype into subtypes, e.g. Employee into Engineer and Clerk. Generalisation combines types with shared attributes into a supertype. Subtypes inherit the key and common attributes. Disjoint subtypes permit one membership, overlapping subtypes permit several. Total participation requires every supertype occurrence to belong to a subtype. Partial participation does not. Aggregation treats a relationship as a unit in another relationship. Example: Manager monitors the Employee–Project assignment.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26ct1-q23-answer": {
+      "title": "Explain DDL, DML, DCL and TCL with examples.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "DDL defines schema, DML changes rows, DCL controls privileges and TCL manages transactions."
+          ]
+        },
+        {
+          "title": "Example statements",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "CREATE TABLE Student (RollNo integer PRIMARY KEY); -- DDL\nBEGIN;\nINSERT INTO Student VALUES (1); -- DML\nCOMMIT; -- TCL\nGRANT SELECT ON Student TO reader; -- DCL (existing role)"
+        }
+      ],
+      "text": "DDL defines schema, DML changes rows, DCL controls privileges and TCL manages transactions. CREATE TABLE Student (RollNo integer PRIMARY KEY); -- DDL\nBEGIN;\nINSERT INTO Student VALUES (1); -- DML\nCOMMIT; -- TCL\nGRANT SELECT ON Student TO reader; -- DCL (existing role)",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25ct2-q1-answer": {
+      "title": "Define hash indexing and compare static and dynamic hashing.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure.",
+            "Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively.",
+            "Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better."
+          ]
+        }
+      ],
+      "text": "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure. Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively. Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25ct2-q2-answer": {
+      "title": "Explain informal relation-schema design guidelines.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Keep one clear meaning per relation. Avoid repeated facts, which cause insert, update and delete anomalies. Reduce frequent nulls by putting optional information in suitable relations. Use lossless decomposition to avoid spurious rows and preserve dependencies where practical.",
+            "For example, store department names once in Department, and refer to its key from Employee."
+          ]
+        }
+      ],
+      "text": "Keep one clear meaning per relation. Avoid repeated facts, which cause insert, update and delete anomalies. Reduce frequent nulls by putting optional information in suitable relations. Use lossless decomposition to avoid spurious rows and preserve dependencies where practical. For example, store department names once in Department, and refer to its key from Employee.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25ct2-q3-answer": {
+      "title": "Test EMP_DEPT for 3NF and decompose it if necessary.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ssn determines employee attributes and Dnumber. Dnumber determines Dname and Dmgr_ssn. Thus Ssn determines every attribute and is the key.",
+            "Dnumber is not a superkey, and Dname and Dmgr_ssn are non-prime. Their dependency violates 3NF.",
+            "Use Employee(Ssn PK, Ename, Bdate, Address, Dnumber FK) and Department(Dnumber PK, Dname, Dmgr_ssn). The join on Dnumber is lossless because it is the Department key, and both dependency groups are preserved."
+          ]
+        }
+      ],
+      "text": "Ssn determines employee attributes and Dnumber. Dnumber determines Dname and Dmgr_ssn. Thus Ssn determines every attribute and is the key. Dnumber is not a superkey, and Dname and Dmgr_ssn are non-prime. Their dependency violates 3NF. Use Employee(Ssn PK, Ename, Bdate, Address, Dnumber FK) and Department(Dnumber PK, Dname, Dmgr_ssn). The join on Dnumber is lossless because it is the Department key, and both dependency groups are preserved.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25ct2-q4-answer": {
+      "title": "Define an ordered index and explain single- and multilevel indexes.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced.",
+            "A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block."
+          ]
+        }
+      ],
+      "text": "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced. A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q1a-answer": {
+      "title": "Explain specialisation, generalisation, mapping constraints and aggregation in EER.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Specialisation divides a supertype into subtypes, e.g. Employee into Engineer and Clerk. Generalisation combines types with shared attributes into a supertype. Subtypes inherit the key and common attributes.",
+            "Disjoint subtypes permit one membership, overlapping subtypes permit several. Total participation requires every supertype occurrence to belong to a subtype. Partial participation does not.",
+            "Aggregation treats a relationship as a unit in another relationship. Example: Manager monitors the Employee–Project assignment.",
+            "Example EER sketch: Employee → {Engineer, Clerk}; each subtype inherits EmployeeID. For participation/cardinality, Department 1–N Employee means many employees may be associated with one department."
+          ],
+          "diagram": "s4-eer"
+        }
+      ],
+      "text": "Specialisation divides a supertype into subtypes, e.g. Employee into Engineer and Clerk. Generalisation combines types with shared attributes into a supertype. Subtypes inherit the key and common attributes. Disjoint subtypes permit one membership, overlapping subtypes permit several. Total participation requires every supertype occurrence to belong to a subtype. Partial participation does not. Aggregation treats a relationship as a unit in another relationship. Example: Manager monitors the Employee–Project assignment. Example EER sketch: Employee → {Engineer, Clerk}; each subtype inherits EmployeeID. For participation/cardinality, Department 1–N Employee means many employees may be associated with one department.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q1b-answer": {
+      "title": "Draw an ER diagram for a railway reservation system.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "TRAIN has TrainID and Name. TRAIN_RUN has RunID, TrainID and TravelDate. PASSENGER has PassengerID and contact details. RESERVATION has PNR, PassengerID, RunID, Class and SeatNo.",
+            "Each train has many runs and each run has many bookings. Each passenger can make several bookings. Enforce unique seats within a run in a simplified end-to-end model."
+          ],
+          "diagram": "s4-rail"
+        }
+      ],
+      "text": "TRAIN has TrainID and Name. TRAIN_RUN has RunID, TrainID and TravelDate. PASSENGER has PassengerID and contact details. RESERVATION has PNR, PassengerID, RunID, Class and SeatNo. Each train has many runs and each run has many bookings. Each passenger can make several bookings. Enforce unique seats within a run in a simplified end-to-end model.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q1c-answer": {
+      "title": "Compare database and file systems, and entity and referential integrity.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A file system stores application-managed files. Changing file formats and checking consistency may require changes in multiple programs. A DBMS gives shared schemas, declarative queries, constraints, transactions and controlled access. Example: a foreign key prevents a sale from naming a nonexistent product.",
+            "Entity integrity requires a unique, non-null primary key. Referential integrity requires each non-null foreign key to match a referenced key."
+          ]
+        }
+      ],
+      "text": "A file system stores application-managed files. Changing file formats and checking consistency may require changes in multiple programs. A DBMS gives shared schemas, declarative queries, constraints, transactions and controlled access. Example: a foreign key prevents a sale from naming a nonexistent product. Entity integrity requires a unique, non-null primary key. Referential integrity requires each non-null foreign key to match a referenced key.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q2a-answer": {
+      "title": "Write the three employee queries in relational algebra.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Use Super_Ssn for direct supervision. Join with Department for department name. Join with WORKS_ON for projects. Let E = EMPLOYEE and D = DEPARTMENT. The printed department key is Dnumber."
+          ]
+        },
+        {
+          "title": "Example statements",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "(i) σ[Super_Ssn='123456'](EMPLOYEE)\n(ii) π[E.Fname,E.Minit,E.Lname](σ[D.Dname='Administration' ∧ E.Salary>20000](E ⋈[E.Dno=D.Dnumber] D))\n(iii) π[all EMPLOYEE attributes](EMPLOYEE ⋈[Ssn=Essn] σ[Pno=5](WORKS_ON))"
+        }
+      ],
+      "text": "Use Super_Ssn for direct supervision. Join with Department for department name. Join with WORKS_ON for projects. Let E = EMPLOYEE and D = DEPARTMENT. The printed department key is Dnumber. (i) σ[Super_Ssn='123456'](EMPLOYEE)\n(ii) π[E.Fname,E.Minit,E.Lname](σ[D.Dname='Administration' ∧ E.Salary>20000](E ⋈[E.Dno=D.Dnumber] D))\n(iii) π[all EMPLOYEE attributes](EMPLOYEE ⋈[Ssn=Essn] σ[Pno=5](WORKS_ON))",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q2b-answer": {
+      "title": "Write the DDL and constraints for the printed student/course schema.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Each identifier names one row. GRADE_REPORT uses the two fields actually given as a composite key. PREREQUISITE uses two course references."
+          ]
+        },
+        {
+          "title": "Example statements",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "CREATE TABLE Student (Student_number integer PRIMARY KEY,\n  Name varchar(100) NOT NULL, Class varchar(30), Major varchar(60));\nCREATE TABLE Course (Course_number varchar(20) PRIMARY KEY,\n  Course_name varchar(100) NOT NULL, Credit_hours integer CHECK (Credit_hours > 0),\n  Department varchar(60));\nCREATE TABLE Section (Section_identifier integer PRIMARY KEY,\n  Course_number varchar(20) NOT NULL REFERENCES Course,\n  Semester varchar(20), Year integer, Instructor varchar(100));\nCREATE TABLE Grade_Report (Student_number integer REFERENCES Student,\n  Section_number integer REFERENCES Section(Section_identifier),\n  PRIMARY KEY (Student_number, Section_number));\nCREATE TABLE Prerequisite (Course_number varchar(20) REFERENCES Course,\n  Prerequisite_number varchar(20) REFERENCES Course,\n  PRIMARY KEY (Course_number, Prerequisite_number),\n  CHECK (Course_number <> Prerequisite_number));"
+        }
+      ],
+      "text": "Each identifier names one row. GRADE_REPORT uses the two fields actually given as a composite key. PREREQUISITE uses two course references. CREATE TABLE Student (Student_number integer PRIMARY KEY,\n  Name varchar(100) NOT NULL, Class varchar(30), Major varchar(60));\nCREATE TABLE Course (Course_number varchar(20) PRIMARY KEY,\n  Course_name varchar(100) NOT NULL, Credit_hours integer CHECK (Credit_hours > 0),\n  Department varchar(60));\nCREATE TABLE Section (Section_identifier integer PRIMARY KEY,\n  Course_number varchar(20) NOT NULL REFERENCES Course,\n  Semester varchar(20), Year integer, Instructor varchar(100));\nCREATE TABLE Grade_Report (Student_number integer REFERENCES Student,\n  Section_number integer REFERENCES Section(Section_identifier),\n  PRIMARY KEY (Student_number, Section_number));\nCREATE TABLE Prerequisite (Course_number varchar(20) REFERENCES Course,\n  Prerequisite_number varchar(20) REFERENCES Course,\n  PRIMARY KEY (Course_number, Prerequisite_number),\n  CHECK (Course_number <> Prerequisite_number));",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q3a-answer": {
+      "title": "Explain 4NF and 5NF with examples.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "4NF requires every nontrivial multivalued dependency to have a superkey determinant. If Student independently has multiple Skills and Languages, decompose StudentInfo(Student, Skill, Language) into StudentSkill and StudentLanguage.",
+            "5NF requires every nontrivial join dependency to follow from candidate keys. If valid Supplier–Part–Project triples are exactly the join of the three permitted pair sets, store those pairs. That split is safe only when the stated join dependency holds."
+          ]
+        }
+      ],
+      "text": "4NF requires every nontrivial multivalued dependency to have a superkey determinant. If Student independently has multiple Skills and Languages, decompose StudentInfo(Student, Skill, Language) into StudentSkill and StudentLanguage. 5NF requires every nontrivial join dependency to follow from candidate keys. If valid Supplier–Part–Project triples are exactly the join of the three permitted pair sets, store those pairs. That split is safe only when the stated join dependency holds.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q3b-answer": {
+      "title": "Test LOTS and show a progression to 3NF using the printed dependencies.",
+      "sections": [
+        {
+          "title": "1. Check 1NF and find the keys",
+          "paragraphs": [],
+          "bullets": [
+            "The scan uses County_name in the schema and Country_name in the dependencies. The following solution treats both as the same attribute.",
+            "Assuming each field stores one value, LOTS is in 1NF.",
+            "The candidate keys are Property_id and (County_name, Lots). Each determines the whole record."
+          ]
+        },
+        {
+          "title": "2. Remove the partial dependency for 2NF",
+          "paragraphs": [],
+          "bullets": [
+            "County_name alone determines Tax_rate, even though County_name is only one part of the key (County_name, Lots). This is a partial dependency, so the original relation is not in 2NF.",
+            "Use CountyTax(County_name, Tax_rate), with County_name as its primary key.",
+            "Keep Property2(Property_id, County_name, Lots, Area, Price), with Property_id as its primary key and (County_name, Lots) as an alternate key."
+          ]
+        },
+        {
+          "title": "3. Remove the transitive dependency for 3NF",
+          "paragraphs": [],
+          "bullets": [
+            "In Property2, a property determines its Area, and Area determines Price. Price therefore depends on the property key through Area.",
+            "Use AreaPrice(Area, Price), with Area as its primary key.",
+            "Keep Property(Property_id, County_name, Lots, Area) with its existing keys. County_name references CountyTax, and Area references AreaPrice.",
+            "Both joins are lossless because each shared column is the key of its lookup table."
+          ]
+        }
+      ],
+      "text": "1. Check 1NF and find the keys\nThe scan uses County_name in the schema and Country_name in the dependencies. The following solution treats both as the same attribute.\nAssuming each field stores one value, LOTS is in 1NF.\nThe candidate keys are Property_id and (County_name, Lots). Each determines the whole record.\n2. Remove the partial dependency for 2NF\nCounty_name alone determines Tax_rate, even though County_name is only one part of the key (County_name, Lots). This is a partial dependency, so the original relation is not in 2NF.\nUse CountyTax(County_name, Tax_rate), with County_name as its primary key.\nKeep Property2(Property_id, County_name, Lots, Area, Price), with Property_id as its primary key and (County_name, Lots) as an alternate key.\n3. Remove the transitive dependency for 3NF\nIn Property2, a property determines its Area, and Area determines Price. Price therefore depends on the property key through Area.\nUse AreaPrice(Area, Price), with Area as its primary key.\nKeep Property(Property_id, County_name, Lots, Area) with its existing keys. County_name references CountyTax, and Area references AreaPrice.\nBoth joins are lossless because each shared column is the key of its lookup table.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q3c-answer": {
+      "title": "Explain insertion, deletion and modification anomalies with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "In EmployeeDept(EmpID, DeptID, DeptName), the name repeats for every employee. Insertion anomaly: a department may need a dummy employee row. Deletion anomaly: removing its last employee loses the department information. Modification anomaly: a rename requires several changes and may leave contradictions. Separate Employee and Department."
+          ]
+        }
+      ],
+      "text": "In EmployeeDept(EmpID, DeptID, DeptName), the name repeats for every employee. Insertion anomaly: a department may need a dummy employee row. Deletion anomaly: removing its last employee loses the department information. Modification anomaly: a rename requires several changes and may leave contradictions. Separate Employee and Department.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q4a-answer": {
+      "title": "Explain multilevel and secondary indexes with a diagram.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced.",
+            "A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block."
+          ],
+          "diagram": "s4-index"
+        }
+      ],
+      "text": "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced. A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q4b-answer": {
+      "title": "Define ordered, clustering, non-clustering and dense indexes.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced.",
+            "A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block."
+          ]
+        }
+      ],
+      "text": "An ordered index stores search keys in sorted order. A single-level index maps keys or key ranges to records or blocks. A multilevel index indexes the lower index pages, so a lookup descends through levels. B+ trees keep that hierarchy balanced. A clustering index follows the data file’s physical order for its key. A secondary index supports another order. A dense index represents every search-key value, with pointers to all matching records. A sparse index keeps fewer entries, commonly one per ordered data block.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q4c-answer": {
+      "title": "Explain dynamic hash indexing with advantages and disadvantages.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure.",
+            "Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively.",
+            "Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better."
+          ]
+        }
+      ],
+      "text": "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure. Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively. Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q5a-answer": {
+      "title": "Explain serializability, with examples and uses.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A schedule preserves each transaction’s internal order. It is serializable if its effect is equivalent to running the same transactions one at a time in some order. Matching only the final stored values is insufficient if transactions read different values.",
+            "For conflict serializability, add an edge Ti → Tj when a conflicting access (same item and at least one write) in Ti precedes one in Tj. The schedule is conflict-serializable exactly when this graph is acyclic.",
+            "Example: r1(X), w1(X), r2(X), w2(X) gives only T1 → T2. If there is also r2(Y), w2(Y), then r1(Y), the opposite edge creates a cycle. Serializability prevents harmful interleaving while permitting concurrent work."
+          ]
+        }
+      ],
+      "text": "A schedule preserves each transaction’s internal order. It is serializable if its effect is equivalent to running the same transactions one at a time in some order. Matching only the final stored values is insufficient if transactions read different values. For conflict serializability, add an edge Ti → Tj when a conflicting access (same item and at least one write) in Ti precedes one in Tj. The schedule is conflict-serializable exactly when this graph is acyclic. Example: r1(X), w1(X), r2(X), w2(X) gives only T1 → T2. If there is also r2(Y), w2(Y), then r1(Y), the opposite edge creates a cycle. Serializability prevents harmful interleaving while permitting concurrent work.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q5b-answer": {
+      "title": "Explain basic and strict timestamp ordering.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Each transaction has a timestamp. Each item records the largest read and write timestamps. A read older than an already recorded write violates the order. A write older than a later recorded read or write also violates basic timestamp ordering, so the violating transaction aborts and retries.",
+            "Strict timestamp ordering additionally delays an otherwise valid read/write if the latest writer is still uncommitted. This avoids reading or overwriting uncommitted writes and simplifies recovery."
+          ]
+        }
+      ],
+      "text": "Each transaction has a timestamp. Each item records the largest read and write timestamps. A read older than an already recorded write violates the order. A write older than a later recorded read or write also violates basic timestamp ordering, so the violating transaction aborts and retries. Strict timestamp ordering additionally delays an otherwise valid read/write if the latest writer is still uncommitted. This avoids reading or overwriting uncommitted writes and simplifies recovery.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-25end-q5c-answer": {
+      "title": "Compare binary locks and shared/exclusive locks.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A binary lock is locked or unlocked and does not distinguish a read from a write. Shared locks allow concurrent readers of one item. An exclusive lock excludes other shared and exclusive locks.",
+            "Example: two queries can read Stock at once, but an UPDATE needs an exclusive lock. Shared/exclusive locking improves read concurrency."
+          ]
+        }
+      ],
+      "text": "A binary lock is locked or unlocked and does not distinguish a read from a write. Shared locks allow concurrent readers of one item. An exclusive lock excludes other shared and exclusive locks. Example: two queries can read Stock at once, but an UPDATE needs an exclusive lock. Shared/exclusive locking improves read concurrency.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1a-answer": {
+      "title": "Define DBMS.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A database management system is software that defines, stores, queries and administers databases. It manages access and consistency."
+          ]
+        }
+      ],
+      "text": "A database management system is software that defines, stores, queries and administers databases. It manages access and consistency.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1b-answer": {
+      "title": "Define a database instance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A database instance is the actual data held at a point in time. Inserting one row changes the instance while the schema can stay the same."
+          ]
+        }
+      ],
+      "text": "A database instance is the actual data held at a point in time. Inserting one row changes the instance while the schema can stay the same.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1c-answer": {
+      "title": "Define relation and tuple.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A relation is a set of rows with the same named attributes. A tuple is one of those rows, such as (42, Ana) in Student(ID, Name)."
+          ]
+        }
+      ],
+      "text": "A relation is a set of rows with the same named attributes. A tuple is one of those rows, such as (42, Ana) in Student(ID, Name).",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1d-answer": {
+      "title": "Explain the three levels of DBMS architecture.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "External: user-specific views. Conceptual: the global logical structure. Internal: storage layouts, files and indexes."
+          ]
+        }
+      ],
+      "text": "External: user-specific views. Conceptual: the global logical structure. Internal: storage layouts, files and indexes.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1e-answer": {
+      "title": "Define attribute with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An attribute is a named property of a relation. Marks is an attribute of Student(RollNo, Marks)."
+          ]
+        }
+      ],
+      "text": "An attribute is a named property of a relation. Marks is an attribute of Student(RollNo, Marks).",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q1f-answer": {
+      "title": "Define strong and weak entities.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A strong entity has its own identifying key. A weak entity needs its owner’s key together with a partial key, such as EmployeeID plus DependentName."
+          ]
+        }
+      ],
+      "text": "A strong entity has its own identifying key. A weak entity needs its owner’s key together with a partial key, such as EmployeeID plus DependentName.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q2a-answer": {
+      "title": "Explain ER-to-relational mapping with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Map each strong entity to a table with its key. Map a weak entity using its owner key plus partial key. For 1:N put the foreign key on the N side. For N:M add a junction table with both keys and relationship attributes. For multivalued attributes create a separate table.",
+            "Example: Student(SID), Course(CID), Enrolment(SID FK, CID FK, Grade) with composite key (SID,CID)."
+          ]
+        }
+      ],
+      "text": "Map each strong entity to a table with its key. Map a weak entity using its owner key plus partial key. For 1:N put the foreign key on the N side. For N:M add a junction table with both keys and relationship attributes. For multivalued attributes create a separate table. Example: Student(SID), Course(CID), Enrolment(SID FK, CID FK, Grade) with composite key (SID,CID).",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q2b-answer": {
+      "title": "Explain serializability with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A schedule preserves each transaction’s internal order. It is serializable if its effect is equivalent to running the same transactions one at a time in some order. Matching only the final stored values is insufficient if transactions read different values.",
+            "For conflict serializability, add an edge Ti → Tj when a conflicting access (same item and at least one write) in Ti precedes one in Tj. The schedule is conflict-serializable exactly when this graph is acyclic.",
+            "Example: r1(X), w1(X), r2(X), w2(X) gives only T1 → T2. If there is also r2(Y), w2(Y), then r1(Y), the opposite edge creates a cycle. Serializability prevents harmful interleaving while permitting concurrent work."
+          ]
+        }
+      ],
+      "text": "A schedule preserves each transaction’s internal order. It is serializable if its effect is equivalent to running the same transactions one at a time in some order. Matching only the final stored values is insufficient if transactions read different values. For conflict serializability, add an edge Ti → Tj when a conflicting access (same item and at least one write) in Ti precedes one in Tj. The schedule is conflict-serializable exactly when this graph is acyclic. Example: r1(X), w1(X), r2(X), w2(X) gives only T1 → T2. If there is also r2(Y), w2(Y), then r1(Y), the opposite edge creates a cycle. Serializability prevents harmful interleaving while permitting concurrent work.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q2c-answer": {
+      "title": "Compare tuple and domain relational calculus with an example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Both describe what values to retrieve. TRC variables range over complete tuples. DRC variables range over individual values. Student has fields ID, Name, Marks."
+          ]
+        },
+        {
+          "title": "Example statements",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "TRC: { s.Name | Student(s) ∧ s.Marks > 80 }\nDRC: { <n> | ∃i ∃m (Student(i,n,m) ∧ m > 80) }"
+        }
+      ],
+      "text": "Both describe what values to retrieve. TRC variables range over complete tuples. DRC variables range over individual values. Student has fields ID, Name, Marks. TRC: { s.Name | Student(s) ∧ s.Marks > 80 }\nDRC: { <n> | ∃i ∃m (Student(i,n,m) ∧ m > 80) }",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q3a-answer": {
+      "title": "Draw the ER model for cricket team statistics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "TEAM(TeamID, TeamName, Ranking) has many PLAYER(PlayerID, Name, Age, TeamID). MATCH(MatchID, Stadium, MatchDate) is identified by MatchID.",
+            "PLAYED(PlayerID, MatchID, Score) represents the many-to-many relationship between players and matches. Its composite key identifies one score record per player per match. Team scores can be derived by grouping players’ scores if the recorded score definition permits."
+          ],
+          "diagram": "s4-cricket"
+        }
+      ],
+      "text": "TEAM(TeamID, TeamName, Ranking) has many PLAYER(PlayerID, Name, Age, TeamID). MATCH(MatchID, Stadium, MatchDate) is identified by MatchID. PLAYED(PlayerID, MatchID, Score) represents the many-to-many relationship between players and matches. Its composite key identifies one score record per player per match. Team scores can be derived by grouping players’ scores if the recorded score definition permits.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q3b-answer": {
+      "title": "Explain data independence and compare a DBMS with file-based organisation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Physical data independence allows storage changes, such as adding an index, without changing the logical schema. Logical data independence lets existing views survive some schema changes, such as adding a field.",
+            "A file system stores application-managed files. Changing file formats and checking consistency may require changes in multiple programs. A DBMS gives shared schemas, declarative queries, constraints, transactions and controlled access. Example: a foreign key prevents a sale from naming a nonexistent product.",
+            "Entity integrity requires a unique, non-null primary key. Referential integrity requires each non-null foreign key to match a referenced key."
+          ]
+        }
+      ],
+      "text": "Physical data independence allows storage changes, such as adding an index, without changing the logical schema. Logical data independence lets existing views survive some schema changes, such as adding a field. A file system stores application-managed files. Changing file formats and checking consistency may require changes in multiple programs. A DBMS gives shared schemas, declarative queries, constraints, transactions and controlled access. Example: a foreign key prevents a sale from naming a nonexistent product. Entity integrity requires a unique, non-null primary key. Referential integrity requires each non-null foreign key to match a referenced key.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q3c-answer": {
+      "title": "Define primary, candidate, foreign, super and composite keys.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A superkey is any identifying set of attributes. A candidate key is a minimal superkey. The primary key is the chosen candidate key. A foreign key refers to a candidate or primary key in a referenced table. A composite key contains more than one attribute.",
+            "Example: Student.ID and Student.Email can be candidate keys, (ID,Name) a superkey, and Enrolment(StudentID,CourseID) a composite primary key whose two fields are foreign keys."
+          ]
+        }
+      ],
+      "text": "A superkey is any identifying set of attributes. A candidate key is a minimal superkey. The primary key is the chosen candidate key. A foreign key refers to a candidate or primary key in a referenced table. A composite key contains more than one attribute. Example: Student.ID and Student.Email can be candidate keys, (ID,Name) a superkey, and Enrolment(StudentID,CourseID) a composite primary key whose two fields are foreign keys.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q4a-answer": {
+      "title": "Explain BCNF with a worked example.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Every nontrivial functional dependency X → Y must have a superkey determinant X. In Class(Student, Course, Instructor) with (Student,Course) → Instructor and Instructor → Course, Instructor is not a superkey, so BCNF is violated.",
+            "Use InstructorCourse(Instructor,Course) and StudentInstructor(Student,Instructor). The join is lossless on Instructor. The original (Student,Course) → Instructor might need additional enforcement."
+          ]
+        }
+      ],
+      "text": "Every nontrivial functional dependency X → Y must have a superkey determinant X. In Class(Student, Course, Instructor) with (Student,Course) → Instructor and Instructor → Course, Instructor is not a superkey, so BCNF is violated. Use InstructorCourse(Instructor,Course) and StudentInstructor(Student,Instructor). The join is lossless on Instructor. The original (Student,Course) → Instructor might need additional enforcement.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q4b-answer": {
+      "title": "Explain hashing techniques in databases.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure.",
+            "Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively.",
+            "Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better."
+          ]
+        }
+      ],
+      "text": "Hash indexing applies a hash function to the search key to choose a bucket. It is suitable for equality searches. Collisions go into the same bucket or an overflow structure. Static hashing fixes the bucket count, so growth may make overflow chains expensive. Extendible hashing uses a directory of hash prefixes, local bucket depths and a global directory depth. On overflow split a bucket and, if necessary, double the directory. Linear hashing expands buckets progressively. Dynamic hashing adapts to growth but adds split and directory overhead. Ordered range queries suit a tree index better.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q4c-answer": {
+      "title": "Create Student, insert and delete a row, revoke INSERT and roll back.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Example uses an existing role student_user in PostgreSQL. Roll back the deletion within an explicit transaction."
+          ]
+        },
+        {
+          "title": "Example statements",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "CREATE TABLE Student (RollNo integer PRIMARY KEY,\n  Name varchar(100) NOT NULL, Marks integer);\nINSERT INTO Student VALUES (2, 'Asha', 86);\nBEGIN;\nDELETE FROM Student WHERE RollNo = 2;\nROLLBACK;\nREVOKE INSERT ON Student FROM student_user;"
+        }
+      ],
+      "text": "Example uses an existing role student_user in PostgreSQL. Roll back the deletion within an explicit transaction. CREATE TABLE Student (RollNo integer PRIMARY KEY,\n  Name varchar(100) NOT NULL, Marks integer);\nINSERT INTO Student VALUES (2, 'Asha', 86);\nBEGIN;\nDELETE FROM Student WHERE RollNo = 2;\nROLLBACK;\nREVOKE INSERT ON Student FROM student_user;",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q5a-answer": {
+      "title": "Explain file organisation techniques.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Heap: append rows easily, but scans can be needed for lookups. Sorted: organised by key for efficient sequential and range access, with more expensive insertion. Hash: maps equality keys to buckets. Clustered: keeps related rows or key ranges close together, improving locality. A secondary index can provide another lookup path without reordering the file."
+          ]
+        }
+      ],
+      "text": "Heap: append rows easily, but scans can be needed for lookups. Sorted: organised by key for efficient sequential and range access, with more expensive insertion. Hash: maps equality keys to buckets. Clustered: keeps related rows or key ranges close together, improving locality. A secondary index can provide another lookup path without reordering the file.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q5b-answer": {
+      "title": "Explain ACID and transaction concurrency.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Atomicity: a transaction succeeds as a unit or rolls back. Consistency: it preserves declared rules. Isolation: concurrent actions are controlled to avoid invalid interference. Durability: committed results survive failures.",
+            "A bank transfer illustrates these: debit and credit commit together, constraints hold, concurrent users see a permitted state, and the committed transfer survives a restart. Locks, MVCC and isolation levels manage concurrent access."
+          ]
+        }
+      ],
+      "text": "Atomicity: a transaction succeeds as a unit or rolls back. Consistency: it preserves declared rules. Isolation: concurrent actions are controlled to avoid invalid interference. Durability: committed results survive failures. A bank transfer illustrates these: debit and credit commit together, constraints hold, concurrent users see a permitted state, and the committed transfer survives a restart. Locks, MVCC and isolation levels manage concurrent access.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    },
+    "dbms-s4-26end-q5c-answer": {
+      "title": "Draw an ER diagram for cricket team statistics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "TEAM(TeamID, TeamName, Ranking) has many PLAYER(PlayerID, Name, Age, TeamID). MATCH(MatchID, Stadium, MatchDate) is identified by MatchID.",
+            "PLAYED(PlayerID, MatchID, Score) represents the many-to-many relationship between players and matches. Its composite key identifies one score record per player per match. Team scores can be derived by grouping players’ scores if the recorded score definition permits."
+          ],
+          "diagram": "s4-cricket"
+        }
+      ],
+      "text": "TEAM(TeamID, TeamName, Ranking) has many PLAYER(PlayerID, Name, Age, TeamID). MATCH(MatchID, Stadium, MatchDate) is identified by MatchID. PLAYED(PlayerID, MatchID, Score) represents the many-to-many relationship between players and matches. Its composite key identifies one score record per player per match. Team scores can be derived by grouping players’ scores if the recorded score definition permits.",
+      "externalReferences": [
+        {
+          "title": "CMU · Relational model and algebra",
+          "url": "https://15445.courses.cs.cmu.edu/spring2026/slides/01-relationalmodel.pdf"
+        },
+        {
+          "title": "CMU · Concurrency control",
+          "url": "https://15445.courses.cs.cmu.edu/fall2025/notes/17-concurrencycontrol.pdf"
+        },
+        {
+          "title": "PostgreSQL · SQL commands",
+          "url": "https://www.postgresql.org/docs/current/sql-commands.html"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "s4-hospital": {
+      "caption": "ER model: one patient can have many test entries; one doctor can perform many entries",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 139\" role=\"img\" aria-label=\"ER model: one patient can have many test entries; one doctor can perform many entries\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"15\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"110\" y=\"65\">PATIENT</text><text x=\"110\" y=\"90\" font-size=\"12\">PK PatientID</text></g><path d=\"M205 72h25\"/><rect x=\"230\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"325\" y=\"65\">TEST LOG</text><text x=\"325\" y=\"90\" font-size=\"12\">PK LogID · FK PatientID, DoctorID</text></g><path d=\"M420 72h25\"/><rect x=\"445\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"540\" y=\"65\">DOCTOR</text><text x=\"540\" y=\"90\" font-size=\"12\">PK DoctorID</text></g></g></svg>"
+    },
+    "s4-cricket": {
+      "caption": "ER model: each score connects one player with one match",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 870 139\" role=\"img\" aria-label=\"ER model: each score connects one player with one match\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"15\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"110\" y=\"65\">TEAM</text><text x=\"110\" y=\"90\" font-size=\"12\">PK TeamID</text></g><path d=\"M205 72h25\"/><rect x=\"230\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"325\" y=\"65\">PLAYER</text><text x=\"325\" y=\"90\" font-size=\"12\">PK PlayerID · FK TeamID</text></g><path d=\"M420 72h25\"/><rect x=\"445\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"540\" y=\"65\">PLAYED</text><text x=\"540\" y=\"90\" font-size=\"12\">PK PlayerID + MatchID · Score</text></g><path d=\"M635 72h25\"/><rect x=\"660\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"755\" y=\"65\">MATCH</text><text x=\"755\" y=\"90\" font-size=\"12\">PK MatchID</text></g></g></svg>"
+    },
+    "s4-rail": {
+      "caption": "Reservation connects each passenger to a scheduled train run",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 870 139\" role=\"img\" aria-label=\"Reservation connects each passenger to a scheduled train run\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"15\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"110\" y=\"65\">PASSENGER</text><text x=\"110\" y=\"90\" font-size=\"12\">PK PassengerID</text></g><path d=\"M205 72h25\"/><rect x=\"230\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"325\" y=\"65\">RESERVATION</text><text x=\"325\" y=\"90\" font-size=\"12\">PK PNR · FK PassengerID, RunID</text></g><path d=\"M420 72h25\"/><rect x=\"445\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"540\" y=\"65\">TRAIN RUN</text><text x=\"540\" y=\"90\" font-size=\"12\">PK RunID · FK TrainID</text></g><path d=\"M635 72h25\"/><rect x=\"660\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"755\" y=\"65\">TRAIN</text><text x=\"755\" y=\"90\" font-size=\"12\">PK TrainID</text></g></g></svg>"
+    },
+    "s4-index": {
+      "caption": "Multilevel index: the top level points to lower index pages, then to data blocks",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 655 139\" role=\"img\" aria-label=\"Multilevel index: the top level points to lower index pages, then to data blocks\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"15\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"110\" y=\"65\">TOP INDEX</text><text x=\"110\" y=\"90\" font-size=\"12\">Key range → index page</text></g><path d=\"M205 72h25\"/><rect x=\"230\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"325\" y=\"65\">LOWER INDEX</text><text x=\"325\" y=\"90\" font-size=\"12\">Key → record or block</text></g><path d=\"M420 72h25\"/><rect x=\"445\" y=\"36\" width=\"190\" height=\"73\"/><g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\"><text x=\"540\" y=\"65\">DATA</text><text x=\"540\" y=\"90\" font-size=\"12\">Ordered page or record</text></g></g></svg>"
+    },
+    "s4-eer": {
+      "caption": "EER examples: employee subtypes and aggregation of an assignment",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 208\" role=\"img\" aria-label=\"EER examples: employee subtypes and aggregation of an assignment\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<rect x=\"24\" y=\"24\" width=\"194\" height=\"36\"/><rect x=\"12\" y=\"127\" width=\"100\" height=\"38\"/><rect x=\"131\" y=\"127\" width=\"100\" height=\"38\"/>\n<circle cx=\"121\" cy=\"92\" r=\"13\"/><path d=\"M121 60v19M121 105v8H62v14M121 113h60v14\"/>\n<rect x=\"270\" y=\"96\" width=\"340\" height=\"84\" stroke-dasharray=\"6 4\"/><path d=\"M370 140h35m70 0h41M440 116V59\"/>\n<rect x=\"289\" y=\"121\" width=\"81\" height=\"38\"/><rect x=\"516\" y=\"121\" width=\"76\" height=\"38\"/><path d=\"M405 140l35-24 35 24-35 24z\"/>\n<rect x=\"392\" y=\"23\" width=\"96\" height=\"35\"/>\n<g stroke=\"none\" fill=\"#17283c\" text-anchor=\"middle\" font-size=\"14\"><text x=\"121\" y=\"47\">Employee</text><text x=\"121\" y=\"97\">d</text>\n<text x=\"62\" y=\"151\">Engineer</text><text x=\"181\" y=\"151\">Clerk</text><text x=\"440\" y=\"46\">Manager</text>\n<text x=\"482\" y=\"81\">Monitors</text><text x=\"329\" y=\"145\">Employee</text><text x=\"440\" y=\"145\" font-size=\"11\">Assigned</text>\n<text x=\"554\" y=\"145\">Project</text><text x=\"440\" y=\"199\">Whole assignment is aggregated</text></g></g></svg>"
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "subject": "Indian Knowledge System (IKS)",
   "course": "CSIKS1003 / ETIKS1001 · First year",
   "academicYear": 1,
-  "uploadCount": 2,
+  "uploadCount": 3,
   "papers": [
     {
       "id": "iks-ct1-2023",
@@ -76,6 +76,60 @@
         "iks/2024-3.jpg"
       ],
       "note": "CT1 2023 is labelled Civil; exact day unreadable. CT1 2024 uses ETIKS1001; other papers use varying CS/ET labels. January 2025 date follows the stamp."
+    },
+    {
+      "id": "iks-sem1-2025-11-07",
+      "name": "CT1 · 2025-11-07",
+      "date": "2025-11-07",
+      "year": 2025,
+      "type": "CT1",
+      "printedExam": "CT1",
+      "marks": 10,
+      "files": [
+        "iks/sem1-12.jpg"
+      ],
+      "sourcePages": [
+        12
+      ],
+      "instructions": "Choose any two of the three alternatives.",
+      "note": "Test Papers semester 1.pdf, page 12.",
+      "printedCourse": "CSIKS1003"
+    },
+    {
+      "id": "iks-sem1-2025-12-20",
+      "name": "CT2 · 2025-12-20",
+      "date": "2025-12-20",
+      "year": 2025,
+      "type": "CT2",
+      "printedExam": "CT2",
+      "marks": 10,
+      "files": [
+        "iks/sem1-13.jpg"
+      ],
+      "sourcePages": [
+        13
+      ],
+      "instructions": "Choose any two of the three alternatives.",
+      "note": "Test Papers semester 1.pdf, page 13.",
+      "printedCourse": "CSIKS1003"
+    },
+    {
+      "id": "iks-sem1-2026-01-09",
+      "name": "End Semester · 2026-01-09",
+      "date": "2026-01-09",
+      "year": 2026,
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "marks": 30,
+      "files": [
+        "iks/sem1-14.jpg"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "instructions": "Choose any two alternatives in each of Q1, Q2 and Q3.",
+      "note": "Test Papers semester 1.pdf, page 14. The header names the Nov–Dec 2025 exam session. The paper is stamped 9 January 2026.",
+      "printedCourse": "CSIKS1003"
     }
   ],
   "questions": [
@@ -466,7 +520,7 @@
       "ref": "Q3(A)",
       "marks": 4,
       "answers": [
-        "triangle"
+        "knowledge-triangle-only"
       ],
       "title": "Define knowledge and describe the knowledge triangle in IKS.",
       "original": "Define knowledge and describe the knowledge triangle in IKS.",
@@ -699,6 +753,261 @@
       "family": "iks-two-vedas",
       "marksInferred": false,
       "note": "Exam writing: begin with the definition, then use short numbered points. For a combined question, divide your answer between both parts. Use the example or diagram when it helps."
+    },
+    {
+      "id": "iks-sem1-2025-11-07-q1a",
+      "paper": "iks-sem1-2025-11-07",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Illustrate the three essential dimensions of the Knowledge Triangle.",
+      "original": "Illustrate the three essential dimensions of the Knowledge Triangle.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2025-11-07-q1a-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-11-07-q1a"
+    },
+    {
+      "id": "iks-sem1-2025-11-07-q1b",
+      "paper": "iks-sem1-2025-11-07",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Define the Indian Knowledge System and explain the significance of ancient knowledge.",
+      "original": "Define the Indian Knowledge System and explain the significance of ancient knowledge.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2025-11-07-q1b-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-11-07-q1b"
+    },
+    {
+      "id": "iks-sem1-2025-11-07-q1c",
+      "paper": "iks-sem1-2025-11-07",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "Classify and explain the framework of Indian Knowledge Systems.",
+      "original": "Classify and explain the framework of Indian Knowledge Systems.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2025-11-07-q1c-answer"
+      ],
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-11-07-q1c"
+    },
+    {
+      "id": "iks-sem1-2025-12-20-q1a",
+      "paper": "iks-sem1-2025-12-20",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Describe the main characteristics of the Indian numeral system.",
+      "original": "Describe the main characteristics of the Indian numeral system.",
+      "topic": "Mathematics",
+      "answers": [
+        "iks-sem1-2025-12-20-q1a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-12-20-q1a"
+    },
+    {
+      "id": "iks-sem1-2025-12-20-q1b",
+      "paper": "iks-sem1-2025-12-20",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Describe the development and significance of zero.",
+      "original": "Describe the development and significance of zero.",
+      "topic": "Mathematics",
+      "answers": [
+        "iks-sem1-2025-12-20-q1b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-12-20-q1b"
+    },
+    {
+      "id": "iks-sem1-2025-12-20-q1c",
+      "paper": "iks-sem1-2025-12-20",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "Describe distinctive Indian methods of representing numbers.",
+      "original": "Describe distinctive Indian methods of representing numbers.",
+      "topic": "Mathematics",
+      "answers": [
+        "iks-sem1-2025-12-20-q1c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2025-12-20-q1c"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q1a",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Explain how the Knowledge Triangle integrates knowledge, scientific understanding and wisdom.",
+      "original": "Explain how the Knowledge Triangle integrates knowledge, scientific understanding and wisdom.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2026-01-09-q1a-answer"
+      ],
+      "page": 14,
+      "note": "The three technical corners are the knower, object and means of knowing. The answer connects those terms to the exam’s wording about knowledge, understanding and wisdom.",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q1a"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q1b",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Describe ancient knowledge domains and their modern applications.",
+      "original": "Describe ancient knowledge domains and their modern applications.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2026-01-09-q1b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q1b"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q1c",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "Describe the structure and framework of Indian Knowledge Systems.",
+      "original": "Describe the structure and framework of Indian Knowledge Systems.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2026-01-09-q1c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q1c"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q2a",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Explain decimal representation with suitable examples.",
+      "original": "Explain decimal representation with suitable examples.",
+      "topic": "Mathematics",
+      "answers": [
+        "iks-sem1-2026-01-09-q2a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q2a"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q2b",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Describe significant contributions made by ancient scholars in different fields.",
+      "original": "Describe significant contributions made by ancient scholars in different fields.",
+      "topic": "IKS foundations",
+      "answers": [
+        "iks-sem1-2026-01-09-q2b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q2b"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q2c",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "title": "Describe notable Indian mathematicians and their contributions.",
+      "original": "Describe notable Indian mathematicians and their contributions.",
+      "topic": "Mathematics",
+      "answers": [
+        "iks-sem1-2026-01-09-q2c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q2c"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q3a",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Explain phonetics in Sanskrit, with examples of how sounds are grouped.",
+      "original": "Explain phonetics in Sanskrit, with examples of how sounds are grouped.",
+      "topic": "Language",
+      "answers": [
+        "iks-sem1-2026-01-09-q3a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q3a"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q3b",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Explain the celestial coordinate system and astronomical terminology.",
+      "original": "Explain the celestial coordinate system and astronomical terminology.",
+      "topic": "Calendar and astronomy",
+      "answers": [
+        "iks-sem1-2026-01-09-q3b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q3b"
+    },
+    {
+      "id": "iks-sem1-2026-01-09-q3c",
+      "paper": "iks-sem1-2026-01-09",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "title": "Compare movable and fixed zodiacs and explain the elements of the Indian calendar.",
+      "original": "Compare movable and fixed zodiacs and explain the elements of the Indian calendar.",
+      "topic": "Calendar and astronomy",
+      "answers": [
+        "iks-sem1-2026-01-09-q3c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "iks-sem1-2026-01-09-q3c"
     }
   ],
   "answers": {
@@ -937,16 +1246,18 @@
           "ordered": false
         },
         {
-          "title": "Diagram",
+          "title": "The three corners",
           "paragraphs": [],
           "bullets": [],
-          "diagram": "triangle"
+          "diagram": "triangle",
+          "ordered": false
         },
         {
-          "title": "Diagram",
+          "title": "Buddhi classification",
           "paragraphs": [],
           "bullets": [],
-          "diagram": "buddhi"
+          "diagram": "buddhi",
+          "ordered": false
         },
         {
           "title": "Quick revision",
@@ -966,7 +1277,7 @@
           "url": "https://egyankosh.ac.in/bitstream/123456789/8235/1/Unit-3.pdf"
         }
       ],
-      "text": "Knowledge triangle and Buddhi\nDefinition\nThe knowledge triangle explains three things needed for knowing: the learner, the thing being studied and the way of learning.\n\n\nKey points\nPramata — the knower: the person who wants to learn.\nPrameya — the object: the thing about which knowledge is gained.\nPramana — the method: the way knowledge is gained, such as seeing or reasoning.\nPrama — the result: correct knowledge obtained through the process.\nBuddhi means cognition, or awareness. It can be memory of an earlier experience (Smriti) or fresh awareness (Anubhava).\nFresh awareness may be correct, doubtful or mistaken. Only correct awareness establishes valid knowledge. A memory may be true, but it recalls earlier knowledge.\n\n\nExample\nA student looks at a flower. Student = knower; flower = object; sight = method. Recognizing it correctly is the result.\n\n\nDiagram\n\n\nDiagram\n\n\nQuick revision\nWho knows?\nWhat is known?\nHow is it known?\nThese are the three corners.\n\n"
+      "text": "Knowledge triangle and Buddhi\nDefinition\nThe knowledge triangle explains three things needed for knowing: the learner, the thing being studied and the way of learning.\n\n\nKey points\nPramata — the knower: the person who wants to learn.\nPrameya — the object: the thing about which knowledge is gained.\nPramana — the method: the way knowledge is gained, such as seeing or reasoning.\nPrama — the result: correct knowledge obtained through the process.\nBuddhi means cognition, or awareness. It can be memory of an earlier experience (Smriti) or fresh awareness (Anubhava).\nFresh awareness may be correct, doubtful or mistaken. Only correct awareness establishes valid knowledge. A memory may be true, but it recalls earlier knowledge.\n\n\nExample\nA student looks at a flower. Student = knower; flower = object; sight = method. Recognizing it correctly is the result.\n\n\nThe three corners\n\n\nBuddhi classification\n\n\nQuick revision\nWho knows?\nWhat is known?\nHow is it known?\nThese are the three corners.\n\n"
     },
     "fallacies": {
       "title": "Logic and errors in reasoning",
@@ -1052,7 +1363,8 @@
           "title": "Diagram",
           "paragraphs": [],
           "bullets": [],
-          "diagram": "corpus-map"
+          "diagram": "corpus-map",
+          "ordered": false
         },
         {
           "title": "Quick revision",
@@ -1291,15 +1603,6 @@
           "ordered": true
         },
         {
-          "title": "Example",
-          "paragraphs": [],
-          "bullets": [
-            "Write three points under Aryabhata and three under Bhaskara II.",
-            "Bhaskara II should not be confused with the earlier Bhaskara I."
-          ],
-          "ordered": true
-        },
-        {
           "title": "Quick revision",
           "paragraphs": [],
           "bullets": [
@@ -1315,7 +1618,7 @@
           "url": "https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Kim_Plofkar_Maths_in_India.pdf"
         }
       ],
-      "text": "Aryabhata and Bhaskara II\nDefinition\nAryabhata and Bhaskara II were important Indian scholars who worked on both mathematics and astronomy.\n\n\nKey points\nAryabhata (born 476 CE) wrote the Aryabhatiya, a work on mathematics and astronomy.\nHe gave a close value of pi, prepared sine tables and worked on equations.\nHe explained daily sky motion through Earth’s rotation and explained eclipses using shadows.\nBhaskara II (born 1114 CE) wrote the Siddhanta Shiromani. Its mathematical parts include Lilavati and Bijaganita.\nHe explained arithmetic, algebra and methods for equations with whole-number solutions.\nHe studied planetary motion and ideas about motion at a particular instant.\n\n\nExample\nWrite three points under Aryabhata and three under Bhaskara II.\nBhaskara II should not be confused with the earlier Bhaskara I.\n\n\nQuick revision\nAryabhata: Aryabhatiya, pi, sine tables, rotation.\nBhaskara II: Lilavati, Bijaganita, equations, motion.\n\n"
+      "text": "Aryabhata and Bhaskara II\nDefinition\nAryabhata and Bhaskara II were important Indian scholars who worked on both mathematics and astronomy.\n\n\nKey points\nAryabhata (born 476 CE) wrote the Aryabhatiya, a work on mathematics and astronomy.\nHe gave a close value of pi, prepared sine tables and worked on equations.\nHe explained daily sky motion through Earth’s rotation and explained eclipses using shadows.\nBhaskara II (born 1114 CE) wrote the Siddhanta Shiromani. Its mathematical parts include Lilavati and Bijaganita.\nHe explained arithmetic, algebra and methods for equations with whole-number solutions.\nHe studied planetary motion and ideas about motion at a particular instant.\n\n\nQuick revision\nAryabhata: Aryabhatiya, pi, sine tables, rotation.\nBhaskara II: Lilavati, Bijaganita, equations, motion.\n\n"
     },
     "binary": {
       "title": "Binary patterns and magic squares",
@@ -1386,7 +1689,8 @@
                 "4"
               ]
             ]
-          }
+          },
+          "ordered": false
         },
         {
           "title": "Quick revision",
@@ -1473,7 +1777,7 @@
           "bullets": [
             "The Sun’s apparent yearly path is called the ecliptic.",
             "The ecliptic and celestial equator cross at two points, called equinoctial points.",
-            "The Sun passes these points near the March and September equinoxes. Day and night are then approximately equal.",
+            "The Sun passes these points near the March and September equinoxes. Day and night are then about equal.",
             "Earth’s axis slowly changes its direction, rather like the slow wobble of a spinning top. This is called precession.",
             "The pull of the Moon and Sun on Earth’s equatorial bulge mainly causes this motion. One cycle takes about 26,000 years.",
             "Precession slowly shifts the equinoctial points against the stars. It matters when comparing calendars and sky positions over long periods."
@@ -1503,7 +1807,7 @@
           "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/"
         }
       ],
-      "text": "Equinoxes and their precession\nDefinition\nAn equinox occurs when the Sun crosses the celestial equator.\nThe celestial equator is Earth’s equator imagined as a circle in the sky.\n\n\nKey points\nThe Sun’s apparent yearly path is called the ecliptic.\nThe ecliptic and celestial equator cross at two points, called equinoctial points.\nThe Sun passes these points near the March and September equinoxes. Day and night are then approximately equal.\nEarth’s axis slowly changes its direction, rather like the slow wobble of a spinning top. This is called precession.\nThe pull of the Moon and Sun on Earth’s equatorial bulge mainly causes this motion. One cycle takes about 26,000 years.\nPrecession slowly shifts the equinoctial points against the stars. It matters when comparing calendars and sky positions over long periods.\n\n\nExample\nThink of three different motions: Earth spins daily, goes around the Sun yearly, and its axis changes direction very slowly.\n\n\nQuick revision\nEquinox = Sun crosses sky equator. Precession = slow change in the axis direction.\n\n"
+      "text": "Equinoxes and their precession\nDefinition\nAn equinox occurs when the Sun crosses the celestial equator.\nThe celestial equator is Earth’s equator imagined as a circle in the sky.\n\n\nKey points\nThe Sun’s apparent yearly path is called the ecliptic.\nThe ecliptic and celestial equator cross at two points, called equinoctial points.\nThe Sun passes these points near the March and September equinoxes. Day and night are then about equal.\nEarth’s axis slowly changes its direction, rather like the slow wobble of a spinning top. This is called precession.\nThe pull of the Moon and Sun on Earth’s equatorial bulge mainly causes this motion. One cycle takes about 26,000 years.\nPrecession slowly shifts the equinoctial points against the stars. It matters when comparing calendars and sky positions over long periods.\n\n\nExample\nThink of three different motions: Earth spins daily, goes around the Sun yearly, and its axis changes direction very slowly.\n\n\nQuick revision\nEquinox = Sun crosses sky equator. Precession = slow change in the axis direction.\n\n"
     },
     "astronomy": {
       "title": "Historical development of astronomy in India",
@@ -1764,44 +2068,18 @@
       "title": "Atharvaveda and Yajurveda",
       "sections": [
         {
-          "title": "Definition",
-          "paragraphs": [],
-          "bullets": [
-            "Atharvaveda and Yajurveda are two of the four Vedas.",
-            "They have different main areas of interest."
+          "title": "Atharvaveda",
+          "paragraphs": [
+            "The Atharvaveda contains hymns and formulas connected with everyday life, health, protection and household practices. Some sections also reflect on society and the nature of the world. It helps us study Vedic beliefs and practices."
           ],
-          "ordered": true
+          "bullets": []
         },
         {
-          "title": "Key points",
-          "paragraphs": [],
-          "bullets": [
-            "Atharvaveda — daily life: includes hymns about household life, well-being and protection.",
-            "Atharvaveda — ideas: also discusses society, the world and philosophical questions.",
-            "Atharvaveda — importance: helps us understand the beliefs and concerns of people in the Vedic tradition.",
-            "Yajurveda — ritual use: contains formulas spoken during rituals and instructions for performing them.",
-            "Yajurveda — divisions: Shukla Yajurveda and Krishna Yajurveda differ in how formulas and explanations are arranged.",
-            "Yajurveda — importance: helps us understand ritual procedures and the link between spoken words and ritual actions."
+          "title": "Yajurveda",
+          "paragraphs": [
+            "The Yajurveda contains formulas spoken during rituals and instructions connected with those rituals. Its Shukla and Krishna traditions differ in how formulas and explanatory material are arranged. It shows how spoken formulas accompanied ritual actions."
           ],
-          "ordered": true
-        },
-        {
-          "title": "Example",
-          "paragraphs": [],
-          "bullets": [
-            "Write two small headings in the exam: Atharvaveda and Yajurveda.",
-            "Give three points under each.",
-            "Historical healing hymns describe beliefs and practices, not proof of modern medical effectiveness."
-          ],
-          "ordered": true
-        },
-        {
-          "title": "Quick revision",
-          "paragraphs": [],
-          "bullets": [
-            "Atharva = daily life and well-being. Yajur = ritual words and actions."
-          ],
-          "ordered": false
+          "bullets": []
         }
       ],
       "externalReferences": [
@@ -1810,7 +2088,7 @@
           "url": "https://vedicheritage.gov.in/introduction/"
         }
       ],
-      "text": "Atharvaveda and Yajurveda\nDefinition\nAtharvaveda and Yajurveda are two of the four Vedas.\nThey have different main areas of interest.\n\n\nKey points\nAtharvaveda — daily life: includes hymns about household life, well-being and protection.\nAtharvaveda — ideas: also discusses society, the world and philosophical questions.\nAtharvaveda — importance: helps us understand the beliefs and concerns of people in the Vedic tradition.\nYajurveda — ritual use: contains formulas spoken during rituals and instructions for performing them.\nYajurveda — divisions: Shukla Yajurveda and Krishna Yajurveda differ in how formulas and explanations are arranged.\nYajurveda — importance: helps us understand ritual procedures and the link between spoken words and ritual actions.\n\n\nExample\nWrite two small headings in the exam: Atharvaveda and Yajurveda.\nGive three points under each.\nHistorical healing hymns describe beliefs and practices, not proof of modern medical effectiveness.\n\n\nQuick revision\nAtharva = daily life and well-being. Yajur = ritual words and actions.\n\n"
+      "text": "Atharvaveda and Yajurveda\nAtharvaveda\nThe Atharvaveda contains hymns and formulas connected with everyday life, health, protection and household practices. Some sections also reflect on society and the nature of the world. It helps us study Vedic beliefs and practices.\n\n\nYajurveda\nThe Yajurveda contains formulas spoken during rituals and instructions connected with those rituals. Its Shukla and Krishna traditions differ in how formulas and explanatory material are arranged. It shows how spoken formulas accompanied ritual actions.\n\n"
     },
     "mc23a": {
       "title": "CT1 answers",
@@ -1907,6 +2185,752 @@
       ],
       "externalReferences": [],
       "text": "CT2 answers\nCorrect answers\nWrite the correct option and its name.\n\n\nAnswers with simple reasons\n1) d. All of these — Aryabhata, Brahmagupta and Bhaskara II contributed to mathematics.\n2) c. Siddhantas — astronomical treatises with methods for planetary motion and eclipse calculation.\n\n"
+    },
+    "knowledge-triangle-only": {
+      "title": "Knowledge triangle and Buddhi",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [],
+          "bullets": [
+            "The knowledge triangle explains three things needed for knowing: the learner, the thing being studied and the way of learning."
+          ],
+          "ordered": false
+        },
+        {
+          "title": "Key points",
+          "paragraphs": [],
+          "bullets": [
+            "Pramata — the knower: the person who wants to learn.",
+            "Prameya — the object: the thing about which knowledge is gained.",
+            "Pramana — the method: the way knowledge is gained, such as seeing or reasoning.",
+            "Prama — the result: correct knowledge obtained through the process."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example",
+          "paragraphs": [],
+          "bullets": [
+            "A student looks at a flower. Student = knower; flower = object; sight = method. Recognizing it correctly is the result."
+          ],
+          "ordered": false
+        },
+        {
+          "title": "The three corners",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "triangle",
+          "ordered": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "IGNOU: Knowledge and its classification",
+          "url": "https://egyankosh.ac.in/bitstream/123456789/8235/1/Unit-3.pdf"
+        }
+      ],
+      "text": "Knowledge triangle and Buddhi\nDefinition\nThe knowledge triangle explains three things needed for knowing: the learner, the thing being studied and the way of learning.\n\n\nKey points\nPramata — the knower: the person who wants to learn.\nPrameya — the object: the thing about which knowledge is gained.\nPramana — the method: the way knowledge is gained, such as seeing or reasoning.\nPrama — the result: correct knowledge obtained through the process.\n\n\nExample\nA student looks at a flower. Student = knower; flower = object; sight = method. Recognizing it correctly is the result.\n\n\nThe three corners\n\n"
+    },
+    "iks-sem1-2025-11-07-q1a-answer": {
+      "title": "Illustrate the three essential dimensions of the Knowledge Triangle.",
+      "sections": [
+        {
+          "title": "The three corners",
+          "paragraphs": [],
+          "bullets": [
+            "Pramātā is the knower, the person who is studying something.",
+            "Prameya is the object being studied or the question to be settled.",
+            "Pramāṇa is a reliable means of knowing, such as direct perception (pratyakṣa) or inference (anumāna).",
+            "Pramā is the valid knowledge that results. A student looking at a flower is the knower, the flower is the object, and sight is the means."
+          ],
+          "diagram": "triangle"
+        }
+      ],
+      "text": "The three corners Pramātā is the knower, the person who is studying something. Prameya is the object being studied or the question to be settled. Pramāṇa is a reliable means of knowing, such as direct perception (pratyakṣa) or inference (anumāna). Pramā is the valid knowledge that results. A student looking at a flower is the knower, the flower is the object, and sight is the means.",
+      "externalReferences": [
+        {
+          "title": "Indian Knowledge Systems Division · Saṃvādasamgrahaḥ",
+          "url": "https://bharatiya-jnana-sarita.info/pdfs/Final_Samvadsangrahah_IKSD.pdf"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        }
+      ]
+    },
+    "iks-sem1-2025-11-07-q1b-answer": {
+      "title": "Define the Indian Knowledge System and explain the significance of ancient knowledge.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Indian Knowledge Systems (IKS) are diverse bodies of knowledge, skill and practice developed and transmitted in the Indian subcontinent. They are found in texts, oral traditions, artefacts and everyday practice."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Significance",
+          "paragraphs": [],
+          "bullets": [
+            "They preserve methods, observations and ways of thinking from different periods and communities.",
+            "Ideas about numbers, language and calendar calculation remain relevant in the classroom today.",
+            "Examples such as traditional water storage and craft knowledge provide ideas to investigate for local problems. Their modern use should be checked with evidence and present-day standards."
+          ]
+        }
+      ],
+      "text": "Meaning Indian Knowledge Systems (IKS) are diverse bodies of knowledge, skill and practice developed and transmitted in the Indian subcontinent. They are found in texts, oral traditions, artefacts and everyday practice. Significance They preserve methods, observations and ways of thinking from different periods and communities. Ideas about numbers, language and calendar calculation remain relevant in the classroom today. Examples such as traditional water storage and craft knowledge provide ideas to investigate for local problems. Their modern use should be checked with evidence and present-day standards.",
+      "externalReferences": [
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        }
+      ]
+    },
+    "iks-sem1-2025-11-07-q1c-answer": {
+      "title": "Classify and explain the framework of Indian Knowledge Systems.",
+      "sections": [
+        {
+          "title": "A framework for study",
+          "paragraphs": [],
+          "bullets": [
+            "Foundational literature includes the Vedas and explanatory literature. The six Vedāṅgas support interpretation or practice through pronunciation, grammar, metre, etymology, ritual procedure and calendrical knowledge.",
+            "Philosophical traditions ask how knowledge is gained and how one should live. Examples include Nyāya, Yoga and Buddhist and Jain traditions.",
+            "Applied disciplines include mathematics, astronomy, language, health traditions, architecture, agriculture and arts. Texts, oral teaching, observation and practice all helped preserve and develop them.",
+            "The fourteen traditional seats of learning, or caturdaśa vidyāsthānas, group the four Vedas, six Vedāṅgas and four other fields (Purāṇa, Nyāya, Mīmāṃsā and Dharmaśāstra). The broader IKS corpus includes more fields."
+          ],
+          "diagram": "corpus-map"
+        }
+      ],
+      "text": "A framework for study Foundational literature includes the Vedas and explanatory literature. The six Vedāṅgas support interpretation or practice through pronunciation, grammar, metre, etymology, ritual procedure and calendrical knowledge. Philosophical traditions ask how knowledge is gained and how one should live. Examples include Nyāya, Yoga and Buddhist and Jain traditions. Applied disciplines include mathematics, astronomy, language, health traditions, architecture, agriculture and arts. Texts, oral teaching, observation and practice all helped preserve and develop them. The fourteen traditional seats of learning, or caturdaśa vidyāsthānas, group the four Vedas, six Vedāṅgas and four other fields (Purāṇa, Nyāya, Mīmāṃsā and Dharmaśāstra). The broader IKS corpus includes more fields.",
+      "externalReferences": [
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        }
+      ]
+    },
+    "iks-sem1-2025-12-20-q1a-answer": {
+      "title": "Describe the main characteristics of the Indian numeral system.",
+      "sections": [
+        {
+          "title": "Main characteristics",
+          "paragraphs": [],
+          "bullets": [
+            "The familiar Hindu–Arabic system is decimal and uses ten digits, 0 through 9.",
+            "It is positional: the same digit can stand for units, tens, hundreds or another power of ten.",
+            "Zero records an empty place and is also a number in its own right.",
+            "For example, 303 means 3 hundreds, 0 tens and 3 units. Its two 3s have different values.",
+            "The place-value structure makes written arithmetic systematic. The numerals and calculation methods later spread through Arabic scholarship to other regions."
+          ]
+        }
+      ],
+      "text": "Main characteristics The familiar Hindu–Arabic system is decimal and uses ten digits, 0 through 9. It is positional: the same digit can stand for units, tens, hundreds or another power of ten. Zero records an empty place and is also a number in its own right. For example, 303 means 3 hundreds, 0 tens and 3 units. Its two 3s have different values. The place-value structure makes written arithmetic systematic. The numerals and calculation methods later spread through Arabic scholarship to other regions.",
+      "externalReferences": [
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        },
+        {
+          "title": "Indian mathematics studies · Kha in ancient Indian mathematics",
+          "url": "https://www.ms.uky.edu/~sohum/ma330/files/amartya_zero.pdf"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        }
+      ]
+    },
+    "iks-sem1-2025-12-20-q1b-answer": {
+      "title": "Describe the development and significance of zero.",
+      "sections": [
+        {
+          "title": "Development",
+          "paragraphs": [],
+          "bullets": [
+            "A placeholder marks an empty position. Treating zero as a number lets it take part in arithmetic.",
+            "The notation developed over time. In his seventh-century Brahmasphuṭasiddhānta, Brahmagupta stated arithmetic rules involving zero, positive quantities and negative quantities.",
+            "For example a − a = 0 and a + 0 = a. Modern arithmetic leaves division by zero undefined."
+          ]
+        },
+        {
+          "title": "Significance",
+          "paragraphs": [
+            "Zero distinguishes 205 from 25, makes the decimal place-value system practical, and is central to arithmetic, algebra and computation."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Development A placeholder marks an empty position. Treating zero as a number lets it take part in arithmetic. The notation developed over time. In his seventh-century Brahmasphuṭasiddhānta, Brahmagupta stated arithmetic rules involving zero, positive quantities and negative quantities. For example a − a = 0 and a + 0 = a. Modern arithmetic leaves division by zero undefined. Significance Zero distinguishes 205 from 25, makes the decimal place-value system practical, and is central to arithmetic, algebra and computation.",
+      "externalReferences": [
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        },
+        {
+          "title": "Indian mathematics studies · Kha in ancient Indian mathematics",
+          "url": "https://www.ms.uky.edu/~sohum/ma330/files/amartya_zero.pdf"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        }
+      ]
+    },
+    "iks-sem1-2025-12-20-q1c-answer": {
+      "title": "Describe distinctive Indian methods of representing numbers.",
+      "sections": [
+        {
+          "title": "Three methods",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Method",
+              "How it works",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Decimal place value",
+                "The position of each digit determines its value. Zero fills empty places.",
+                "205 = 2 hundreds + 0 tens + 5 units."
+              ],
+              [
+                "Bhūta-saṃkhyā",
+                "Use words for objects conventionally associated with a number. In many texts the units word comes first.",
+                "“Eyes” can encode 2 and “Vedas” can encode 4."
+              ],
+              [
+                "Kaṭapayādi",
+                "Groups of consonants represent digits. Vowels make it possible to form pronounceable words.",
+                "ka can stand for 1 and ta for 6 under the traditional mapping."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Why encode numbers?",
+          "paragraphs": [
+            "Putting digits into words or verse helped people memorise number tables and astronomical values. Read the order according to the specific convention used."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Three methods Decimal place value The position of each digit determines its value. Zero fills empty places. 205 = 2 hundreds + 0 tens + 5 units. Bhūta-saṃkhyā Use words for objects conventionally associated with a number. In many texts the units word comes first. “Eyes” can encode 2 and “Vedas” can encode 4. Kaṭapayādi Groups of consonants represent digits. Vowels make it possible to form pronounceable words. ka can stand for 1 and ta for 6 under the traditional mapping. Why encode numbers? Putting digits into words or verse helped people memorise number tables and astronomical values. Read the order according to the specific convention used.",
+      "externalReferences": [
+        {
+          "title": "Amrita Vishwa Vidyapeetham · Traditional number encoding",
+          "url": "https://www.amrita.edu/publication/a-study-on-the-encoding-systems-in-vedic-era-and-modern-era/"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        },
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q1a-answer": {
+      "title": "Explain how the Knowledge Triangle integrates knowledge, scientific understanding and wisdom.",
+      "sections": [
+        {
+          "title": "The three corners",
+          "paragraphs": [],
+          "bullets": [
+            "Pramātā is the knower, the person who is studying something.",
+            "Prameya is the object being studied or the question to be settled.",
+            "Pramāṇa is a reliable means of knowing, such as direct perception (pratyakṣa) or inference (anumāna).",
+            "Pramā is the valid knowledge that results. A student looking at a flower is the knower, the flower is the object, and sight is the means."
+          ],
+          "diagram": "triangle"
+        },
+        {
+          "title": "Apply it to the three ideas in the question",
+          "paragraphs": [],
+          "bullets": [
+            "Knowledge starts with a learner knowing a fact about an object.",
+            "Scientific understanding asks how that fact was established. Check the evidence by observation, measurement or reasoning and look for alternative explanations.",
+            "Wisdom applies what has been learned with judgement. For example, a student can observe a village tank, measure its seasonal water levels, then use that evidence to plan responsible water use."
+          ]
+        }
+      ],
+      "text": "The three corners Pramātā is the knower, the person who is studying something. Prameya is the object being studied or the question to be settled. Pramāṇa is a reliable means of knowing, such as direct perception (pratyakṣa) or inference (anumāna). Pramā is the valid knowledge that results. A student looking at a flower is the knower, the flower is the object, and sight is the means. Apply it to the three ideas in the question Knowledge starts with a learner knowing a fact about an object. Scientific understanding asks how that fact was established. Check the evidence by observation, measurement or reasoning and look for alternative explanations. Wisdom applies what has been learned with judgement. For example, a student can observe a village tank, measure its seasonal water levels, then use that evidence to plan responsible water use.",
+      "externalReferences": [
+        {
+          "title": "Indian Knowledge Systems Division · Saṃvādasamgrahaḥ",
+          "url": "https://bharatiya-jnana-sarita.info/pdfs/Final_Samvadsangrahah_IKSD.pdf"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q1b-answer": {
+      "title": "Describe ancient knowledge domains and their modern applications.",
+      "sections": [
+        {
+          "title": "Domains and uses",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Domain",
+              "Historical example",
+              "Modern connection"
+            ],
+            "rows": [
+              [
+                "Mathematics",
+                "Decimal place value and methods for calculation",
+                "Number notation and teaching arithmetic"
+              ],
+              [
+                "Astronomy",
+                "Tables and models to calculate celestial positions",
+                "Study of calendars and history of measurement"
+              ],
+              [
+                "Language",
+                "Pāṇini’s systematic description of Sanskrit",
+                "Study of formal grammar and rule-based language analysis"
+              ],
+              [
+                "Metallurgy",
+                "Wrought iron and high-carbon crucible steel traditions",
+                "Materials research and conservation of historic objects"
+              ],
+              [
+                "Water and agriculture",
+                "Tanks, stepwells and local water management",
+                "Ideas for context-specific rainwater harvesting and heritage restoration"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Applying historical knowledge",
+          "paragraphs": [
+            "Study the setting and evidence for each practice, then check whether it suits the modern site, purpose and standards."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Domains and uses Mathematics Decimal place value and methods for calculation Number notation and teaching arithmetic Astronomy Tables and models to calculate celestial positions Study of calendars and history of measurement Language Pāṇini’s systematic description of Sanskrit Study of formal grammar and rule-based language analysis Metallurgy Wrought iron and high-carbon crucible steel traditions Materials research and conservation of historic objects Water and agriculture Tanks, stepwells and local water management Ideas for context-specific rainwater harvesting and heritage restoration Applying historical knowledge Study the setting and evidence for each practice, then check whether it suits the modern site, purpose and standards.",
+      "externalReferences": [
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        },
+        {
+          "title": "University of Illinois · Metallurgical heritage of India",
+          "url": "https://dtrinkle.matse.illinois.edu/MatSE584/articles/metallurg_heritage_india/metallurgical_heritage_india.html"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q1c-answer": {
+      "title": "Describe the structure and framework of Indian Knowledge Systems.",
+      "sections": [
+        {
+          "title": "A framework for study",
+          "paragraphs": [],
+          "bullets": [
+            "Foundational literature includes the Vedas and explanatory literature. The six Vedāṅgas support interpretation or practice through pronunciation, grammar, metre, etymology, ritual procedure and calendrical knowledge.",
+            "Philosophical traditions ask how knowledge is gained and how one should live. Examples include Nyāya, Yoga and Buddhist and Jain traditions.",
+            "Applied disciplines include mathematics, astronomy, language, health traditions, architecture, agriculture and arts. Texts, oral teaching, observation and practice all helped preserve and develop them.",
+            "The fourteen traditional seats of learning, or caturdaśa vidyāsthānas, group the four Vedas, six Vedāṅgas and four other fields (Purāṇa, Nyāya, Mīmāṃsā and Dharmaśāstra). The broader IKS corpus includes more fields."
+          ],
+          "diagram": "corpus-map"
+        }
+      ],
+      "text": "A framework for study Foundational literature includes the Vedas and explanatory literature. The six Vedāṅgas support interpretation or practice through pronunciation, grammar, metre, etymology, ritual procedure and calendrical knowledge. Philosophical traditions ask how knowledge is gained and how one should live. Examples include Nyāya, Yoga and Buddhist and Jain traditions. Applied disciplines include mathematics, astronomy, language, health traditions, architecture, agriculture and arts. Texts, oral teaching, observation and practice all helped preserve and develop them. The fourteen traditional seats of learning, or caturdaśa vidyāsthānas, group the four Vedas, six Vedāṅgas and four other fields (Purāṇa, Nyāya, Mīmāṃsā and Dharmaśāstra). The broader IKS corpus includes more fields.",
+      "externalReferences": [
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        },
+        {
+          "title": "IIM Bangalore · Concepts and applications of IKS",
+          "url": "https://www.iimb.ac.in/node/11633"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q2a-answer": {
+      "title": "Explain decimal representation with suitable examples.",
+      "sections": [
+        {
+          "title": "How decimal representation works",
+          "paragraphs": [],
+          "bullets": [
+            "The system uses the ten digits 0–9. Each position has a weight that is a power of ten. From the units place, moving one place left multiplies the place value by ten.",
+            "For 4,052, the value is 4 × 10³ + 0 × 10² + 5 × 10 + 2. The zero keeps the hundreds place empty. Removing it changes the number to 452.",
+            "The first place to the right of the decimal point is tenths. The next is hundredths. For example, 3.07 = 3 + 0/10 + 7/100.",
+            "A fixed set of symbols can represent very large and small numbers. Consistent place values make carrying and borrowing systematic."
+          ]
+        }
+      ],
+      "text": "How decimal representation works The system uses the ten digits 0–9. Each position has a weight that is a power of ten. From the units place, moving one place left multiplies the place value by ten. For 4,052, the value is 4 × 10³ + 0 × 10² + 5 × 10 + 2. The zero keeps the hundreds place empty. Removing it changes the number to 452. The first place to the right of the decimal point is tenths. The next is hundredths. For example, 3.07 = 3 + 0/10 + 7/100. A fixed set of symbols can represent very large and small numbers. Consistent place values make carrying and borrowing systematic.",
+      "externalReferences": [
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        },
+        {
+          "title": "Indian mathematics studies · Kha in ancient Indian mathematics",
+          "url": "https://www.ms.uky.edu/~sohum/ma330/files/amartya_zero.pdf"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q2b-answer": {
+      "title": "Describe significant contributions made by ancient scholars in different fields.",
+      "sections": [
+        {
+          "title": "Examples across fields",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Scholar or textual tradition",
+              "Field",
+              "Contribution"
+            ],
+            "rows": [
+              [
+                "Pāṇini",
+                "Linguistics",
+                "The Aṣṭādhyāyī gives a rule-based description of Sanskrit forms."
+              ],
+              [
+                "Āryabhaṭa",
+                "Astronomy and mathematics",
+                "The Āryabhaṭīya presents astronomical calculations, a sine table and an approximation to π."
+              ],
+              [
+                "Brahmagupta",
+                "Arithmetic and algebra",
+                "Stated arithmetic rules for signed quantities and zero and worked on algebraic equations."
+              ],
+              [
+                "Caraka tradition",
+                "Medicine",
+                "The Caraka Saṃhitā records classical medical theory, diagnosis and treatment practices."
+              ],
+              [
+                "Suśruta tradition",
+                "Surgery",
+                "The Suśruta Saṃhitā describes surgical instruments, methods and training within its historical medical tradition."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Examples across fields Pāṇini Linguistics The Aṣṭādhyāyī gives a rule-based description of Sanskrit forms. Āryabhaṭa Astronomy and mathematics The Āryabhaṭīya presents astronomical calculations, a sine table and an approximation to π. Brahmagupta Arithmetic and algebra Stated arithmetic rules for signed quantities and zero and worked on algebraic equations. Caraka tradition Medicine The Caraka Saṃhitā records classical medical theory, diagnosis and treatment practices. Suśruta tradition Surgery The Suśruta Saṃhitā describes surgical instruments, methods and training within its historical medical tradition.",
+      "externalReferences": [
+        {
+          "title": "University of Texas · Introduction to Ancient Sanskrit",
+          "url": "https://lrc.la.utexas.edu/eieol/vedol/0"
+        },
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        },
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q2c-answer": {
+      "title": "Describe notable Indian mathematicians and their contributions.",
+      "sections": [
+        {
+          "title": "Mathematicians and contributions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Mathematician",
+              "Contribution"
+            ],
+            "rows": [
+              [
+                "Āryabhaṭa (5th–6th century)",
+                "Used sine tables in astronomy, gave a close value for π and described the kuṭṭaka procedure for certain integer equations."
+              ],
+              [
+                "Brahmagupta (7th century)",
+                "Gave arithmetic rules for zero and signed numbers, and the area formula for a cyclic quadrilateral."
+              ],
+              [
+                "Bhāskara II (12th century)",
+                "Wrote Līlāvatī on arithmetic and Bījagaṇita on algebra, and treated equations with integer solutions."
+              ],
+              [
+                "Mādhava (14th–15th century)",
+                "The Kerala school attributes to him infinite-series methods for π and trigonometric functions."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Exam tip",
+          "paragraphs": [
+            "Pair every name with one named work, method or result."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Mathematicians and contributions Āryabhaṭa (5th–6th century) Used sine tables in astronomy, gave a close value for π and described the kuṭṭaka procedure for certain integer equations. Brahmagupta (7th century) Gave arithmetic rules for zero and signed numbers, and the area formula for a cyclic quadrilateral. Bhāskara II (12th century) Wrote Līlāvatī on arithmetic and Bījagaṇita on algebra, and treated equations with integer solutions. Mādhava (14th–15th century) The Kerala school attributes to him infinite-series methods for π and trigonometric functions. Exam tip Pair every name with one named work, method or result.",
+      "externalReferences": [
+        {
+          "title": "University of St Andrews · Indian mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+        },
+        {
+          "title": "University of St Andrews · Bhāskara II",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+        },
+        {
+          "title": "Princeton University Press · Mathematics in India",
+          "url": "https://press.princeton.edu/books/ebook/9781400834075/mathematics-in-india-pdf"
+        },
+        {
+          "title": "Indian mathematics studies · Kha in ancient Indian mathematics",
+          "url": "https://www.ms.uky.edu/~sohum/ma330/files/amartya_zero.pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q3a-answer": {
+      "title": "Explain phonetics in Sanskrit, with examples of how sounds are grouped.",
+      "sections": [
+        {
+          "title": "Śikṣā and the sound system",
+          "paragraphs": [],
+          "bullets": [
+            "Śikṣā is the study of correct pronunciation and recitation. It describes the place and manner of articulation, duration and accent.",
+            "The stop consonants form five groups (vargas), each named after its first consonant. Within each group the pattern is voiceless, voiceless aspirated, voiced, voiced aspirated, nasal.",
+            "Vowels can be short or long. For example a and ā differ in duration. Vedic recitation also distinguishes accent patterns."
+          ]
+        },
+        {
+          "title": "Five places of articulation",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Place",
+              "Example series"
+            ],
+            "rows": [
+              [
+                "Velar, at the back of the tongue",
+                "ka, kha, ga, gha, ṅa"
+              ],
+              [
+                "Palatal, near the hard palate",
+                "ca, cha, ja, jha, ña"
+              ],
+              [
+                "Retroflex, with tongue curled back",
+                "ṭa, ṭha, ḍa, ḍha, ṇa"
+              ],
+              [
+                "Dental, with tongue at the teeth",
+                "ta, tha, da, dha, na"
+              ],
+              [
+                "Labial, with the lips",
+                "pa, pha, ba, bha, ma"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Śikṣā and the sound system Śikṣā is the study of correct pronunciation and recitation. It describes the place and manner of articulation, duration and accent. The stop consonants form five groups (vargas), each named after its first consonant. Within each group the pattern is voiceless, voiceless aspirated, voiced, voiced aspirated, nasal. Vowels can be short or long. For example a and ā differ in duration. Vedic recitation also distinguishes accent patterns. Five places of articulation Velar, at the back of the tongue ka, kha, ga, gha, ṅa Palatal, near the hard palate ca, cha, ja, jha, ña Retroflex, with tongue curled back ṭa, ṭha, ḍa, ḍha, ṇa Dental, with tongue at the teeth ta, tha, da, dha, na Labial, with the lips pa, pha, ba, bha, ma",
+      "externalReferences": [
+        {
+          "title": "University of Texas · Introduction to Ancient Sanskrit",
+          "url": "https://lrc.la.utexas.edu/eieol/vedol/0"
+        },
+        {
+          "title": "DBATU · Knowledge framework syllabus",
+          "url": "https://dbatu.ac.in/wp-content/uploads/2024/08/M-Tech-Syllabus_Digital-Communication_for-affiliated-colleges-as-per-NEP_2024-25.pdf"
+        },
+        {
+          "title": "IIT Gandhinagar · Indian Knowledge Systems readings",
+          "url": "https://iks.iitgn.ac.in/wp-content/uploads/2020/06/Indian_Knowledge_Systems-Kapil-Kapoor.pdf"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q3b-answer": {
+      "title": "Explain the celestial coordinate system and astronomical terminology.",
+      "sections": [
+        {
+          "title": "Reference terms",
+          "paragraphs": [],
+          "bullets": [
+            "The celestial sphere is an imaginary sphere on which we mark the directions of objects in the sky.",
+            "The celestial poles are where Earth’s rotation axis meets that sphere. The celestial equator is Earth’s equator projected onto it.",
+            "The zenith is directly above the observer. The horizon separates the visible half of the sky from the half below it. The ecliptic is the Sun’s apparent annual path."
+          ]
+        },
+        {
+          "title": "Coordinate systems",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "System",
+              "Coordinates and meaning"
+            ],
+            "rows": [
+              [
+                "Equatorial",
+                "Right ascension is measured eastward from the March equinox along the celestial equator, normally in hours. Declination is the angle north (+) or south (−) of that equator."
+              ],
+              [
+                "Horizontal",
+                "Altitude is the angle above the local horizon. Azimuth is direction around the horizon, commonly measured clockwise from north. These change with place and time."
+              ],
+              [
+                "Ecliptic",
+                "Ecliptic longitude is measured along the ecliptic from a chosen origin. Ecliptic latitude measures north or south of that plane."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Reference terms The celestial sphere is an imaginary sphere on which we mark the directions of objects in the sky. The celestial poles are where Earth’s rotation axis meets that sphere. The celestial equator is Earth’s equator projected onto it. The zenith is directly above the observer. The horizon separates the visible half of the sky from the half below it. The ecliptic is the Sun’s apparent annual path. Coordinate systems Equatorial Right ascension is measured eastward from the March equinox along the celestial equator, normally in hours. Declination is the angle north (+) or south (−) of that equator. Horizontal Altitude is the angle above the local horizon. Azimuth is direction around the horizon, commonly measured clockwise from north. These change with place and time. Ecliptic Ecliptic longitude is measured along the ecliptic from a chosen origin. Ecliptic latitude measures north or south of that plane.",
+      "externalReferences": [
+        {
+          "title": "University of Nebraska · Celestial equatorial coordinates",
+          "url": "https://astro.unl.edu/naap/motion1/cec_units.html"
+        },
+        {
+          "title": "New Mexico State University · Celestial sphere",
+          "url": "https://astronomy.nmsu.edu/geas/lectures/lecture08/slide01.html"
+        },
+        {
+          "title": "IMD · Rashtriya Panchanga explanation",
+          "url": "https://packolkata.imd.gov.in/panchang/en/explanation"
+        }
+      ]
+    },
+    "iks-sem1-2026-01-09-q3c-answer": {
+      "title": "Compare movable and fixed zodiacs and explain the elements of the Indian calendar.",
+      "sections": [
+        {
+          "title": "Two zodiac reference frames",
+          "paragraphs": [],
+          "bullets": [
+            "Both divide the ecliptic into twelve 30° signs.",
+            "Sāyana, or tropical (movable), takes the March equinox as the first point. That origin moves slowly relative to the stars because of precession.",
+            "Nirayana, or sidereal (fixed), takes a conventional star-based origin. The offset between tropical and sidereal longitudes is called ayanāṃśa."
+          ]
+        },
+        {
+          "title": "Five elements of a Pañcāṅga",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Element",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Vāra",
+                "Weekday."
+              ],
+              [
+                "Tithi",
+                "Each 12° increase in the Moon–Sun longitude difference. A lunar cycle has 30 tithis."
+              ],
+              [
+                "Nakṣatra",
+                "The lunar division containing the Moon, usually one of 27 equal arcs of 13°20′."
+              ],
+              [
+                "Yoga",
+                "One of 27 divisions calculated from the sum of the Sun’s and Moon’s longitudes."
+              ],
+              [
+                "Karaṇa",
+                "Half a tithi, corresponding to 6° of relative longitude."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Months and seasons",
+          "paragraphs": [
+            "In lunisolar calendars, a lunar month contains a waxing and a waning half. An extra month (adhika māsa) is inserted when required to keep lunar months aligned with the solar year."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Two zodiac reference frames Both divide the ecliptic into twelve 30° signs. Sāyana, or tropical (movable), takes the March equinox as the first point. That origin moves slowly relative to the stars because of precession. Nirayana, or sidereal (fixed), takes a conventional star-based origin. The offset between tropical and sidereal longitudes is called ayanāṃśa. Five elements of a Pañcāṅga Vāra Weekday. Tithi Each 12° increase in the Moon–Sun longitude difference. A lunar cycle has 30 tithis. Nakṣatra The lunar division containing the Moon, usually one of 27 equal arcs of 13°20′. Yoga One of 27 divisions calculated from the sum of the Sun’s and Moon’s longitudes. Karaṇa Half a tithi, corresponding to 6° of relative longitude. Months and seasons In lunisolar calendars, a lunar month contains a waxing and a waning half. An extra month (adhika māsa) is inserted when required to keep lunar months aligned with the solar year.",
+      "externalReferences": [
+        {
+          "title": "IMD · Rashtriya Panchanga explanation",
+          "url": "https://packolkata.imd.gov.in/panchang/en/explanation"
+        },
+        {
+          "title": "IMD · Indian calendar reference",
+          "url": "https://packolkata.gov.in/INDIAN_CALADAR_PAC.pdf"
+        },
+        {
+          "title": "IMD · Sidereal longitudes",
+          "url": "https://packolkata.imd.gov.in/download/nirlon/nlongitude.htm"
+        }
+      ]
     }
   },
   "diagrams": {
@@ -1915,13 +2939,13 @@
       "caption": "Traditional fourteen branches — simplified study map."
     },
     "buddhi": {
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 430\" role=\"img\" aria-label=\"Classification of cognition (Buddhi)\"><text x=\"310\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\">Classification of cognition (Buddhi)</text><rect x=\"20\" y=\"50\" width=\"580\" height=\"66\" rx=\"8\" fill=\"#e2f1ed\" stroke=\"#183c44\"/><text x=\"310\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\">Buddhi: cognition</text><text x=\"310\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\">Includes awareness that may or may not establish truth</text><path d=\"M310 116v22m-5 -5l5 5 5 -5\" stroke=\"#183c44\" fill=\"none\"/><rect x=\"20\" y=\"140\" width=\"580\" height=\"66\" rx=\"8\" fill=\"#e2f1ed\" stroke=\"#183c44\"/><text x=\"310\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\">Smriti / Anubhava</text><text x=\"310\" y=\"189\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\">Remembered cognition / fresh cognition</text><path d=\"M310 206v22m-5 -5l5 5 5 -5\" stroke=\"#183c44\" fill=\"none\"/><rect x=\"20\" y=\"230\" width=\"580\" height=\"66\" rx=\"8\" fill=\"#e2f1ed\" stroke=\"#183c44\"/><text x=\"310\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\">Anubhava: valid or non-valid</text><text x=\"310\" y=\"279\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\">Prama establishes knowledge; doubt and error do not</text><path d=\"M310 296v22m-5 -5l5 5 5 -5\" stroke=\"#183c44\" fill=\"none\"/><rect x=\"20\" y=\"320\" width=\"580\" height=\"66\" rx=\"8\" fill=\"#e2f1ed\" stroke=\"#183c44\"/><text x=\"310\" y=\"345\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\">Valid means in Nyaya</text><text x=\"310\" y=\"369\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\">Perception • Inference • Comparison • Reliable testimony</text></svg>",
-      "caption": "Classification of cognition (Buddhi) — simplified study map."
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 281\" role=\"img\" aria-label=\"Memory recalls an earlier experience. Fresh cognition may be correct, doubtful or mistaken.\"><defs><marker id=\"arrow-buddhi\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"281\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"213\" y=\"21\" width=\"177\" height=\"46\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"221\" y=\"49.0\" fill=\"#18364b\" stroke=\"none\">Buddhi (cognition)</text><rect x=\"32\" y=\"116\" width=\"198\" height=\"47\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"40\" y=\"144.5\" fill=\"#18364b\" stroke=\"none\">Smṛti (memory)</text><rect x=\"308\" y=\"116\" width=\"248\" height=\"47\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"316\" y=\"144.5\" fill=\"#18364b\" stroke=\"none\">Anubhava (experience)</text><polyline points=\"299,67 299,91 132,91 132,116\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-buddhi)\"/><polyline points=\"299,91 428,91 428,116\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-buddhi)\"/><rect x=\"216\" y=\"222\" width=\"103\" height=\"43\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"224\" y=\"248.5\" fill=\"#18364b\" stroke=\"none\">Correct</text><polyline points=\"428,163 428,189 267,189 267,222\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-buddhi)\"/><rect x=\"348\" y=\"222\" width=\"103\" height=\"43\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"356\" y=\"248.5\" fill=\"#18364b\" stroke=\"none\">Doubtful</text><polyline points=\"428,163 428,189 399,189 399,222\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-buddhi)\"/><rect x=\"488\" y=\"222\" width=\"103\" height=\"43\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"496\" y=\"248.5\" fill=\"#18364b\" stroke=\"none\">Mistaken</text><polyline points=\"428,163 428,189 539,189 539,222\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-buddhi)\"/></g></svg>",
+      "caption": "Memory recalls an earlier experience. Fresh cognition may be correct, doubtful or mistaken."
     },
     "triangle": {
       "caption": "Three factors of knowing; valid knowledge is the result.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 350\" role=\"img\" aria-label=\"Knowledge triangle\"><path d=\"M300 65L100 250H500Z\" fill=\"#e2f1ed\" stroke=\"#183c44\" stroke-width=\"3\"/><g font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#183c44\"><text x=\"300\" y=\"30\" font-size=\"21\">Pramata: knower</text><text x=\"110\" y=\"285\" font-size=\"20\">Prameya</text><text x=\"110\" y=\"311\" font-size=\"17\">Object studied</text><text x=\"490\" y=\"285\" font-size=\"20\">Pramana</text><text x=\"490\" y=\"311\" font-size=\"17\">Means of knowing</text><text x=\"300\" y=\"180\" font-size=\"19\">Prama</text><text x=\"300\" y=\"208\" font-size=\"17\">Valid knowledge</text></g></svg>"
     }
   },
-  "sourceNote": "Six IKS papers from the two FY collections. Course and branch labels vary on the source sheets. All optional questions are included. No IKS class notes or official answer key were supplied; terminology and historical claims are checked against educational sources. Older CT marks are inferred where the right margin is unreadable. Answers revised into plain-language definitions, numbered explanations, examples and quick-revision lines."
+  "sourceNote": "Six IKS papers from the two FY collections. Course and branch labels vary on the source sheets. All optional questions are included. No IKS class notes or official answer key were supplied; terminology and historical claims are checked against educational sources. Older CT marks are inferred where the right margin is unreadable. Answers revised into plain-language definitions, numbered explanations, examples and quick-revision lines. Additional 2025–26 scans from Test Papers semester 1.pdf."
 }

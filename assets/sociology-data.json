@@ -1,0 +1,760 @@
+{
+  "version": "2.0",
+  "subject": "Introduction to Sociology",
+  "course": "INMDM2002",
+  "academicYear": 2,
+  "uploadCount": 2,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, sem4endsem (1).pdf.",
+  "papers": [
+    {
+      "id": "sociology-s4-26ct1",
+      "name": "CT1 · Date unverified",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "INMDM2002",
+      "semester": 4,
+      "date": null,
+      "year": null,
+      "marks": 15,
+      "sourcePages": [
+        4
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "sociology/s4-ct1-04.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 4. Date of Examination is blank on the scan. It was supplied in the March 2026 set.",
+      "instructions": "Attempt any three."
+    },
+    {
+      "id": "sociology-s4-26end",
+      "name": "End Semester · 2026-05-26",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "INMDM2002",
+      "semester": 4,
+      "date": "2026-05-26",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        4
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "sociology/s4-end-04.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, page 4.",
+      "instructions": "Attempt any two options in each of Q1–Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sociology-s4-26ct1-q1",
+      "paper": "sociology-s4-26ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Society and stratification",
+      "title": "Explain the subject matter of sociology.",
+      "original": "Explain the subject matter of sociology.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26ct1-q1-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26ct1-q2",
+      "paper": "sociology-s4-26ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Society and stratification",
+      "title": "Give three definitions of sociology and explain its emergence in India.",
+      "original": "Give three definitions of sociology and explain its emergence in India.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26ct1-q2-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26ct1-q3",
+      "paper": "sociology-s4-26ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Society and stratification",
+      "title": "Define a social group and give three characteristics.",
+      "original": "Define a social group and give three characteristics.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26ct1-q3-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26ct1-q4",
+      "paper": "sociology-s4-26ct1",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Society and stratification",
+      "title": "Give two definitions of caste and explain whether it can be changed, using its characteristics.",
+      "original": "Give two definitions of caste and explain whether it can be changed, using its characteristics.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26ct1-q4-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q1a",
+      "paper": "sociology-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define sociology and discuss its subject matter.",
+      "original": "Define sociology and discuss its subject matter.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q1a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q1b",
+      "paper": "sociology-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain the role of intellectual ideas in the emergence of sociology.",
+      "original": "Explain the role of intellectual ideas in the emergence of sociology.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q1b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q1c",
+      "paper": "sociology-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain the importance of studying sociology.",
+      "original": "Explain the importance of studying sociology.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q1c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q2a",
+      "paper": "sociology-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define social group and explain its characteristics.",
+      "original": "Define social group and explain its characteristics.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q2a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q2b",
+      "paper": "sociology-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define social class and explain its characteristics.",
+      "original": "Define social class and explain its characteristics.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q2b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q2c",
+      "paper": "sociology-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Write short notes on norms and values.",
+      "original": "Write short notes on norms and values.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q2c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q3a",
+      "paper": "sociology-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain the characteristics of a nuclear family.",
+      "original": "Explain the characteristics of a nuclear family.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q3a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q3b",
+      "paper": "sociology-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain possible negative roles of religion in society.",
+      "original": "Explain possible negative roles of religion in society.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q3b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q3c",
+      "paper": "sociology-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "State causes of changes in marriage as a social institution.",
+      "original": "State causes of changes in marriage as a social institution.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q3c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q4a",
+      "paper": "sociology-s4-26end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define social change and explain how demographic factors influence it.",
+      "original": "Define social change and explain how demographic factors influence it.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q4a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q4b",
+      "paper": "sociology-s4-26end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain obstacles to social change.",
+      "original": "Explain obstacles to social change.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q4b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q4c",
+      "paper": "sociology-s4-26end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Analyse major factors responsible for social change.",
+      "original": "Analyse major factors responsible for social change.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q4c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q5a",
+      "paper": "sociology-s4-26end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define personality development and show a personal SWOC analysis.",
+      "original": "Define personality development and show a personal SWOC analysis.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q5a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q5b",
+      "paper": "sociology-s4-26end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Explain the nature of cinematic sociology.",
+      "original": "Explain the nature of cinematic sociology.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q5b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "sociology-s4-26end-q5c",
+      "paper": "sociology-s4-26end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Social institutions and change",
+      "title": "Define gender and explain the role of family in gender socialisation.",
+      "original": "Define gender and explain the role of family in gender socialisation.",
+      "wordingNormalized": true,
+      "answers": [
+        "sociology-s4-26end-q5c-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "sociology-s4-26ct1-q1-answer": {
+      "title": "Explain the subject matter of sociology.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Sociology is the systematic study of society, social relationships and social interaction.",
+            "It studies small-scale interaction and large-scale structures. Topics include culture and norms, groups, socialisation, family, education, religion, inequality, gender and social change.",
+            "For example, a sociologist may study how household resources affect participation in higher education."
+          ]
+        }
+      ],
+      "text": "Sociology is the systematic study of society, social relationships and social interaction. It studies small-scale interaction and large-scale structures. Topics include culture and norms, groups, socialisation, family, education, religion, inequality, gender and social change. For example, a sociologist may study how household resources affect participation in higher education.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        },
+        {
+          "title": "University of Mumbai · Department of Sociology",
+          "url": "https://mu.ac.in/old/department-of-sociology/"
+        }
+      ]
+    },
+    "sociology-s4-26ct1-q2-answer": {
+      "title": "Give three definitions of sociology and explain its emergence in India.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Society-focused definition: sociology is the systematic study of society. Relationship-focused definition: it studies social relationships and institutions. Action-focused definition: it studies social action and the meanings people attach to it.",
+            "In India, early work drew on studies of communities, religion, caste and social reform. Universities institutionalised teaching in the early twentieth century, including Bombay in 1919. G. S. Ghurye helped develop the discipline there. Indian researchers later expanded empirical studies of villages, urbanisation, kinship and inequality."
+          ]
+        }
+      ],
+      "text": "Society-focused definition: sociology is the systematic study of society. Relationship-focused definition: it studies social relationships and institutions. Action-focused definition: it studies social action and the meanings people attach to it. In India, early work drew on studies of communities, religion, caste and social reform. Universities institutionalised teaching in the early twentieth century, including Bombay in 1919. G. S. Ghurye helped develop the discipline there. Indian researchers later expanded empirical studies of villages, urbanisation, kinship and inequality.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        },
+        {
+          "title": "University of Mumbai · Department of Sociology",
+          "url": "https://mu.ac.in/old/department-of-sociology/"
+        }
+      ]
+    },
+    "sociology-s4-26ct1-q3-answer": {
+      "title": "Define a social group and give three characteristics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A social group consists of people who interact, share some identity or purpose and recognise a connection to one another.",
+            "Three characteristics are interaction, a sense of membership, and shared norms or aims. Groups often develop roles, such as a captain or coordinator.",
+            "A team is a group. People waiting independently at the same bus stop are an aggregate unless continuing interaction and shared identity develop."
+          ]
+        }
+      ],
+      "text": "A social group consists of people who interact, share some identity or purpose and recognise a connection to one another. Three characteristics are interaction, a sense of membership, and shared norms or aims. Groups often develop roles, such as a captain or coordinator. A team is a group. People waiting independently at the same bus stop are an aggregate unless continuing interaction and shared identity develop.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        },
+        {
+          "title": "University of Mumbai · Department of Sociology",
+          "url": "https://mu.ac.in/old/department-of-sociology/"
+        }
+      ]
+    },
+    "sociology-s4-26ct1-q4-answer": {
+      "title": "Give two definitions of caste and explain whether it can be changed, using its characteristics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Structural definition: caste is a system of hereditary social stratification. Group definition: a caste or jāti is a usually birth-ascribed community historically associated with marriage rules, social ranking and sometimes traditional occupations.",
+            "Key features include birth-based membership, endogamy, hierarchy and social boundaries. Individual education, work or wealth can change, but these changes do not automatically change birth-ascribed membership. Group standing and practices can change over time, and caste-based exclusion is not justified by these descriptions."
+          ]
+        }
+      ],
+      "text": "Structural definition: caste is a system of hereditary social stratification. Group definition: a caste or jāti is a usually birth-ascribed community historically associated with marriage rules, social ranking and sometimes traditional occupations. Key features include birth-based membership, endogamy, hierarchy and social boundaries. Individual education, work or wealth can change, but these changes do not automatically change birth-ascribed membership. Group standing and practices can change over time, and caste-based exclusion is not justified by these descriptions.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        },
+        {
+          "title": "University of Mumbai · Department of Sociology",
+          "url": "https://mu.ac.in/old/department-of-sociology/"
+        }
+      ]
+    },
+    "sociology-s4-26end-q1a-answer": {
+      "title": "Define sociology and discuss its subject matter.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Sociology is the systematic study of society, social relationships and social interaction.",
+            "It studies small-scale interaction and large-scale structures. Topics include culture and norms, groups, socialisation, family, education, religion, inequality, gender and social change.",
+            "For example, a sociologist may study how household resources affect participation in higher education."
+          ]
+        }
+      ],
+      "text": "Sociology is the systematic study of society, social relationships and social interaction. It studies small-scale interaction and large-scale structures. Topics include culture and norms, groups, socialisation, family, education, religion, inequality, gender and social change. For example, a sociologist may study how household resources affect participation in higher education.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q1b-answer": {
+      "title": "Explain the role of intellectual ideas in the emergence of sociology.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The Enlightenment encouraged observation, reason and questioning inherited authority. Political revolutions raised questions about order, citizenship and social change, while industrialisation made new inequalities and urban conditions visible.",
+            "Comte argued for systematic social study. Marx analysed class conflict, Durkheim studied social facts and collective life, and Weber examined meanings, authority and rationalisation."
+          ]
+        }
+      ],
+      "text": "The Enlightenment encouraged observation, reason and questioning inherited authority. Political revolutions raised questions about order, citizenship and social change, while industrialisation made new inequalities and urban conditions visible. Comte argued for systematic social study. Marx analysed class conflict, Durkheim studied social facts and collective life, and Weber examined meanings, authority and rationalisation.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q1c-answer": {
+      "title": "Explain the importance of studying sociology.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "It connects personal experiences to public issues, such as unemployment and economic change.",
+            "It teaches us to evaluate evidence about inequality and institutions. It helps organisations and policymakers understand diverse groups and evaluate responses to social problems."
+          ]
+        }
+      ],
+      "text": "It connects personal experiences to public issues, such as unemployment and economic change. It teaches us to evaluate evidence about inequality and institutions. It helps organisations and policymakers understand diverse groups and evaluate responses to social problems.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q2a-answer": {
+      "title": "Define social group and explain its characteristics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A social group consists of people who interact, share some identity or purpose and recognise a connection to one another.",
+            "Three characteristics are interaction, a sense of membership, and shared norms or aims. Groups often develop roles, such as a captain or coordinator.",
+            "A team is a group. People waiting independently at the same bus stop are an aggregate unless continuing interaction and shared identity develop."
+          ]
+        }
+      ],
+      "text": "A social group consists of people who interact, share some identity or purpose and recognise a connection to one another. Three characteristics are interaction, a sense of membership, and shared norms or aims. Groups often develop roles, such as a captain or coordinator. A team is a group. People waiting independently at the same bus stop are an aggregate unless continuing interaction and shared identity develop.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q2b-answer": {
+      "title": "Define social class and explain its characteristics.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A social class is a broad grouping based on economic and social position, often measured through income, wealth, occupation and education.",
+            "Classes differ in resources, opportunities and lifestyles. Their boundaries can be gradual and intergenerational mobility can occur, although unequal access limits it. Class position can influence housing, education and health."
+          ]
+        }
+      ],
+      "text": "A social class is a broad grouping based on economic and social position, often measured through income, wealth, occupation and education. Classes differ in resources, opportunities and lifestyles. Their boundaries can be gradual and intergenerational mobility can occur, although unequal access limits it. Class position can influence housing, education and health.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q2c-answer": {
+      "title": "Write short notes on norms and values.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Values are shared beliefs about what is desirable, such as fairness or responsibility. Norms are rules or expectations for behaviour.",
+            "Some norms are formal, such as rules against plagiarism, and some informal, such as taking turns speaking. Norms can put values into practice and may be reinforced by rewards or sanctions."
+          ]
+        }
+      ],
+      "text": "Values are shared beliefs about what is desirable, such as fairness or responsibility. Norms are rules or expectations for behaviour. Some norms are formal, such as rules against plagiarism, and some informal, such as taking turns speaking. Norms can put values into practice and may be reinforced by rewards or sanctions.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q3a-answer": {
+      "title": "Explain the characteristics of a nuclear family.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A nuclear family commonly consists of a parent or parents and their dependent children. It forms a relatively small household unit and usually shares care, resources and everyday decisions.",
+            "It can give members privacy and mobility. Childcare and eldercare burdens may be harder to manage without nearby relatives. The wider kin network can still provide support."
+          ]
+        }
+      ],
+      "text": "A nuclear family commonly consists of a parent or parents and their dependent children. It forms a relatively small household unit and usually shares care, resources and everyday decisions. It can give members privacy and mobility. Childcare and eldercare burdens may be harder to manage without nearby relatives. The wider kin network can still provide support.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q3b-answer": {
+      "title": "Explain possible negative roles of religion in society.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Religious boundaries can be used to exclude outsiders or justify unequal treatment. Conflict can intensify when political actors mobilise rival identities.",
+            "Certain interpretations may resist reform or maintain unequal gender or group roles. Religious authority can also be used to discourage criticism. These effects depend on context and how institutions and beliefs are used."
+          ]
+        }
+      ],
+      "text": "Religious boundaries can be used to exclude outsiders or justify unequal treatment. Conflict can intensify when political actors mobilise rival identities. Certain interpretations may resist reform or maintain unequal gender or group roles. Religious authority can also be used to discourage criticism. These effects depend on context and how institutions and beliefs are used.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q3c-answer": {
+      "title": "State causes of changes in marriage as a social institution.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Education, urban migration and paid work change when and how people marry. Changing gender roles and greater individual choice alter expectations of partners.",
+            "Legal reforms, media, technology and changing attitudes to divorce or remarriage affect marriage patterns. Housing, employment and care costs can also affect timing."
+          ]
+        }
+      ],
+      "text": "Education, urban migration and paid work change when and how people marry. Changing gender roles and greater individual choice alter expectations of partners. Legal reforms, media, technology and changing attitudes to divorce or remarriage affect marriage patterns. Housing, employment and care costs can also affect timing.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q4a-answer": {
+      "title": "Define social change and explain how demographic factors influence it.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Social change is a sustained alteration in social relationships, institutions or norms. Birth and death rates change age structure and demand for schools or care. Migration changes settlement, labour markets and communities.",
+            "An ageing population can increase demand for healthcare. A rapidly growing town may need more housing. Policy, culture and technology influence how these demographic changes play out."
+          ]
+        }
+      ],
+      "text": "Social change is a sustained alteration in social relationships, institutions or norms. Birth and death rates change age structure and demand for schools or care. Migration changes settlement, labour markets and communities. An ageing population can increase demand for healthcare. A rapidly growing town may need more housing. Policy, culture and technology influence how these demographic changes play out.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q4b-answer": {
+      "title": "Explain obstacles to social change.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "People may resist when change threatens identity, status or income. Established beliefs, institutional routines and unequal power can slow reforms.",
+            "Lack of money, education, infrastructure or trust limits participation. Weak coordination may prevent a policy from becoming practice."
+          ]
+        }
+      ],
+      "text": "People may resist when change threatens identity, status or income. Established beliefs, institutional routines and unequal power can slow reforms. Lack of money, education, infrastructure or trust limits participation. Weak coordination may prevent a policy from becoming practice.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q4c-answer": {
+      "title": "Analyse major factors responsible for social change.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Technology changes work and communication. Economic change and migration alter jobs and households. Education, social movements and policy can change norms and rights.",
+            "Demography, environmental pressures and cultural exchange also matter. For example, urban jobs can attract migrants and change housing, transport and family arrangements."
+          ]
+        }
+      ],
+      "text": "Technology changes work and communication. Economic change and migration alter jobs and households. Education, social movements and policy can change norms and rights. Demography, environmental pressures and cultural exchange also matter. For example, urban jobs can attract migrants and change housing, transport and family arrangements.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q5a-answer": {
+      "title": "Define personality development and show a personal SWOC analysis.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Personality development is the growth of habits, skills, attitudes and ways of relating to others. SWOC means strengths, weaknesses, opportunities and challenges.",
+            "Example: strength — reliable in group work. Weakness — nervous when presenting. Opportunity — a college speaking club. Challenge — limited time during exams.",
+            "Action: schedule one short practice presentation weekly. Replace the example with your own details."
+          ]
+        }
+      ],
+      "text": "Personality development is the growth of habits, skills, attitudes and ways of relating to others. SWOC means strengths, weaknesses, opportunities and challenges. Example: strength — reliable in group work. Weakness — nervous when presenting. Opportunity — a college speaking club. Challenge — limited time during exams. Action: schedule one short practice presentation weekly. Replace the example with your own details.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q5b-answer": {
+      "title": "Explain the nature of cinematic sociology.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Cinematic sociology studies film as a social institution and as a way society is represented. It examines how films depict class, gender, caste, work and family, and whose experiences are made visible.",
+            "It also studies production, audiences and influence. For example, compare a film’s depiction of migrant workers with research and ask which voices the story includes."
+          ]
+        }
+      ],
+      "text": "Cinematic sociology studies film as a social institution and as a way society is represented. It examines how films depict class, gender, caste, work and family, and whose experiences are made visible. It also studies production, audiences and influence. For example, compare a film’s depiction of migrant workers with research and ask which voices the story includes.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    },
+    "sociology-s4-26end-q5c-answer": {
+      "title": "Define gender and explain the role of family in gender socialisation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Gender refers to socially shaped roles, expectations and identities. Gender socialisation is how people learn those expectations.",
+            "Families influence it through toys, chores, praise, restrictions and the behaviour adults model. Assigning children different tasks by gender can reinforce stereotypes. Sharing chores and encouraging interests equally gives children a wider range of possibilities."
+          ]
+        }
+      ],
+      "text": "Gender refers to socially shaped roles, expectations and identities. Gender socialisation is how people learn those expectations. Families influence it through toys, chores, praise, restrictions and the behaviour adults model. Assigning children different tasks by gender can reinforce stereotypes. Sharing chores and encouraging interests equally gives children a wider range of possibilities.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Introduction to Sociology",
+          "url": "https://openstax.org/details/books/introduction-sociology-3e"
+        }
+      ]
+    }
+  },
+  "diagrams": {}
+}

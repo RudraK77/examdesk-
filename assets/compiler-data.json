@@ -1,0 +1,964 @@
+{
+  "version": "2.0",
+  "subject": "Principles of Compiler Design",
+  "course": "CSPCC3006",
+  "academicYear": 3,
+  "uploadCount": 1,
+  "sourceNote": "Semester 6 scans from Adobe Scan 17 Nov 2026.pdf. Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "compiler-s6-ct1",
+      "name": "Class Test I · 2026-03-07",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPCC3006",
+      "semester": 6,
+      "date": "2026-03-07",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        2
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "compiler/s6-adobe-02.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 2.",
+      "instructions": "Four 5-mark questions are printed. The maximum is 15, but the scan does not specify the choice rule."
+    },
+    {
+      "id": "compiler-s6-ct2",
+      "name": "Class Test II · 2026-04-15",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSPCC3006",
+      "semester": 6,
+      "date": "2026-04-15",
+      "year": 2026,
+      "marks": 15,
+      "sourcePages": [
+        9
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "compiler/s6-adobe-09.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, page 9.",
+      "instructions": "Attempt any three questions."
+    },
+    {
+      "id": "compiler-s6-end",
+      "name": "End Semester · 2026-05-30",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC3006",
+      "semester": 6,
+      "date": "2026-05-30",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        19,
+        20
+      ],
+      "sourceDocument": "Adobe Scan 17 Nov 2026.pdf",
+      "files": [
+        "compiler/s6-adobe-19.jpg",
+        "compiler/s6-adobe-20.jpg"
+      ],
+      "note": "Adobe Scan 17 Nov 2026.pdf, pages 19, 20.",
+      "instructions": "Q1 and Q3: attempt all. Q2, Q4 and Q5: attempt any two per section."
+    }
+  ],
+  "questions": [
+    {
+      "id": "compiler-s6-ct1-q1",
+      "paper": "compiler-s6-ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Compiler phases",
+      "title": "Define a compiler and explain its structure and phases with a diagram.",
+      "original": "Define a compiler and explain its structure and phases with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q1-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct1-q1"
+    },
+    {
+      "id": "compiler-s6-ct1-q2",
+      "paper": "compiler-s6-ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Compiler phases",
+      "title": "Explain translation of position := initial + rate * 60 with a diagram.",
+      "original": "Explain translation of position := initial + rate * 60 with a diagram.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q2-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-ct1-q3",
+      "paper": "compiler-s6-ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Predictive parsing",
+      "title": "Find FIRST and FOLLOW for E→TE′, E′→+TE′∣ε, T→FT′, T′→*FT′∣ε, F→(E)∣id.",
+      "original": "Find FIRST and FOLLOW for E→TE′, E′→+TE′∣ε, T→FT′, T′→*FT′∣ε, F→(E)∣id.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q3-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct1-q3"
+    },
+    {
+      "id": "compiler-s6-ct1-q4",
+      "paper": "compiler-s6-ct1",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Parser generators",
+      "title": "Write the structure and grammar rules of a YACC program for a simple calculator.",
+      "original": "Write the structure and grammar rules of a YACC program for a simple calculator.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q4-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-ct2-q1",
+      "paper": "compiler-s6-ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Syntax-directed translation",
+      "title": "Define syntax-directed translation and differentiate it from syntax-directed definition with examples.",
+      "original": "Define syntax-directed translation and differentiate it from syntax-directed definition with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q1-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q1"
+    },
+    {
+      "id": "compiler-s6-ct2-q2",
+      "paper": "compiler-s6-ct2",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Intermediate code",
+      "title": "Construct a syntax tree and DAG for a = b * −c + b * −c and explain the optimization.",
+      "original": "Construct a syntax tree and DAG for a = b * −c + b * −c and explain the optimization.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q2-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q2"
+    },
+    {
+      "id": "compiler-s6-ct2-q3",
+      "paper": "compiler-s6-ct2",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Intermediate code",
+      "title": "Define three-address code and discuss its statement types.",
+      "original": "Define three-address code and discuss its statement types.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q3-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q3"
+    },
+    {
+      "id": "compiler-s6-ct2-q4",
+      "paper": "compiler-s6-ct2",
+      "ref": "Q4",
+      "marks": 5,
+      "topic": "Syntax-directed translation",
+      "title": "Show the annotated parse tree for (3 * 4) + 5 under the printed SDD.",
+      "original": "Show the annotated parse tree for (3 * 4) + 5 under the printed SDD.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q4-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q1a",
+      "paper": "compiler-s6-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Compiler phases",
+      "title": "Explain the phases of a compiler with a neat diagram and the role of each phase.",
+      "original": "Explain the phases of a compiler with a neat diagram and the role of each phase.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q1-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct1-q1"
+    },
+    {
+      "id": "compiler-s6-end-q1b",
+      "paper": "compiler-s6-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Lexical analysis",
+      "title": "Explain lexical analysis and define token, lexeme and pattern with examples.",
+      "original": "Explain lexical analysis and define token, lexeme and pattern with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q1b-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q2a",
+      "paper": "compiler-s6-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Predictive parsing",
+      "title": "Compute FIRST and FOLLOW for the printed expression grammar.",
+      "original": "Compute FIRST and FOLLOW for the printed expression grammar.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct1-q3-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct1-q3"
+    },
+    {
+      "id": "compiler-s6-end-q2b",
+      "paper": "compiler-s6-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Predictive parsing",
+      "title": "Construct the LL(1) table for S→AB, A→aA∣ε, B→bB∣ε and test whether the grammar is LL(1).",
+      "original": "Construct the LL(1) table for S→AB, A→aA∣ε, B→bB∣ε and test whether the grammar is LL(1).",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q2b-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q2c",
+      "paper": "compiler-s6-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Bottom-up parsing",
+      "title": "Trace shift-reduce parsing for id + id * id under E→E+E∣E*E∣id.",
+      "original": "Trace shift-reduce parsing for id + id * id under E→E+E∣E*E∣id.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q2c-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q3a",
+      "paper": "compiler-s6-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Syntax-directed translation",
+      "title": "Compare synthesized and inherited attributes with examples.",
+      "original": "Compare synthesized and inherited attributes with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q3a-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q3b",
+      "paper": "compiler-s6-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Syntax-directed translation",
+      "title": "Define SDT and distinguish it from SDD with examples.",
+      "original": "Define SDT and distinguish it from SDD with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q1-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q1"
+    },
+    {
+      "id": "compiler-s6-end-q4a",
+      "paper": "compiler-s6-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Intermediate code",
+      "title": "Construct a syntax tree and DAG for a=b*−c+b*−c and explain common subexpression elimination.",
+      "original": "Construct a syntax tree and DAG for a=b*−c+b*−c and explain common subexpression elimination.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q2-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q2"
+    },
+    {
+      "id": "compiler-s6-end-q4b",
+      "paper": "compiler-s6-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Intermediate code",
+      "title": "Define three-address code and explain its statement types.",
+      "original": "Define three-address code and explain its statement types.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-ct2-q3-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": "",
+      "family": "compiler-s6-ct2-q3"
+    },
+    {
+      "id": "compiler-s6-end-q4c",
+      "paper": "compiler-s6-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Intermediate code",
+      "title": "Explain the role of intermediate code generation, syntax trees, postfix and three-address code.",
+      "original": "Explain the role of intermediate code generation, syntax trees, postfix and three-address code.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q4c-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q5a",
+      "paper": "compiler-s6-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Code generation",
+      "title": "Discuss code-generation design issues, register allocation, instruction selection and evaluation order.",
+      "original": "Discuss code-generation design issues, register allocation, instruction selection and evaluation order.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q5a-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q5b",
+      "paper": "compiler-s6-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Runtime storage",
+      "title": "Explain activation records, compare static and stack allocation, and show how recursion works.",
+      "original": "Explain activation records, compare static and stack allocation, and show how recursion works.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q5b-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "compiler-s6-end-q5c",
+      "paper": "compiler-s6-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Optimization",
+      "title": "Explain peephole optimization with examples and the role of DAG in optimization.",
+      "original": "Explain peephole optimization with examples and the role of DAG in optimization.",
+      "wordingNormalized": true,
+      "answers": [
+        "compiler-s6-end-q5c-answer"
+      ],
+      "page": 20,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "compiler-s6-ct1-q1-answer": {
+      "title": "Define a compiler and explain its structure and phases with a diagram.",
+      "text": "A compiler translates source code into another form, such as machine code or intermediate bytecode, while preserving its intended behaviour and reporting errors. Main phases of a compiler. The symbol table and diagnostics support multiple phases. The front end recognizes tokens, checks grammar and verifies types and declarations. The middle end generates or transforms intermediate code, for example by folding constant expressions. The back end chooses instructions, registers and storage locations for the target. The symbol table tracks names, scopes and types.",
+      "sections": [
+        {
+          "title": "Definition and diagram",
+          "paragraphs": [
+            "A compiler translates source code into another form, such as machine code or intermediate bytecode, while preserving its intended behaviour and reporting errors."
+          ],
+          "bullets": [],
+          "diagram": "compiler-s6-ct1-q1-diagram-1"
+        },
+        {
+          "title": "Phase roles",
+          "paragraphs": [],
+          "bullets": [
+            "The front end recognizes tokens, checks grammar and verifies types and declarations.",
+            "The middle end generates or transforms intermediate code, for example by folding constant expressions.",
+            "The back end chooses instructions, registers and storage locations for the target. The symbol table tracks names, scopes and types."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct1-q2-answer": {
+      "title": "Explain translation of position := initial + rate * 60 with a diagram.",
+      "text": "Key stages for the assignment. Assume rate, initial and position are real. Convert 60 to the real constant 60.0 during semantic processing or fold the conversion during optimization. The assignment root has position as its destination and a plus node on its right. The plus node has initial and the product as operands. t1 = rate * 60.0\nt2 = initial + t1\nposition = t2",
+      "sections": [
+        {
+          "title": "Translation path",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "compiler-s6-ct1-q2-diagram-1"
+        },
+        {
+          "title": "Example intermediate code",
+          "paragraphs": [
+            "Assume rate, initial and position are real. Convert 60 to the real constant 60.0 during semantic processing or fold the conversion during optimization.",
+            "The assignment root has position as its destination and a plus node on its right. The plus node has initial and the product as operands."
+          ],
+          "bullets": [],
+          "code": "t1 = rate * 60.0\nt2 = initial + t1\nposition = t2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct1-q3-answer": {
+      "title": "Find FIRST and FOLLOW for E→TE′, E′→+TE′∣ε, T→FT′, T′→*FT′∣ε, F→(E)∣id.",
+      "text": "FIRST is the set of possible first terminals and includes ε when the symbol is nullable. FOLLOW is the set of terminals that can come directly after the nonterminal. Put end marker $ in FOLLOW(E); the rule F→(E) adds ). E {(, id} {), $} E′ {+, ε} {), $} T {(, id} {+, ), $} T′ {*, ε} {+, ), $} F {(, id} {*, +, ), $} E→TE′ adds + to FOLLOW(T); because E′ is nullable, it also passes FOLLOW(E) to T. T→FT′ works similarly for * and FOLLOW(T). A nullable suffix at the end passes the parent's FOLLOW to that suffix.",
+      "sections": [
+        {
+          "title": "Rules",
+          "paragraphs": [
+            "FIRST is the set of possible first terminals and includes ε when the symbol is nullable. FOLLOW is the set of terminals that can come directly after the nonterminal. Put end marker $ in FOLLOW(E); the rule F→(E) adds )."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Nonterminal",
+              "FIRST",
+              "FOLLOW"
+            ],
+            "rows": [
+              [
+                "E",
+                "{(, id}",
+                "{), $}"
+              ],
+              [
+                "E′",
+                "{+, ε}",
+                "{), $}"
+              ],
+              [
+                "T",
+                "{(, id}",
+                "{+, ), $}"
+              ],
+              [
+                "T′",
+                "{*, ε}",
+                "{+, ), $}"
+              ],
+              [
+                "F",
+                "{(, id}",
+                "{*, +, ), $}"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Derivation check",
+          "paragraphs": [
+            "E→TE′ adds + to FOLLOW(T); because E′ is nullable, it also passes FOLLOW(E) to T. T→FT′ works similarly for * and FOLLOW(T). A nullable suffix at the end passes the parent's FOLLOW to that suffix."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct1-q4-answer": {
+      "title": "Write the structure and grammar rules of a YACC program for a simple calculator.",
+      "text": "The declaration section sets operator precedence. Grammar rules assign computed values to $$. The lexer returns NUMBER with yylval set, and returns operator, parenthesis and newline characters as tokens. %{\n#include <stdio.h>\nint yylex(void);\nvoid yyerror(const char *message);\n%}\n%token NUMBER\n%left '+' '-'\n%left '*' '/'\n%%\ninput : /* empty */ | input expr '\\n' { printf(\"%d\\n\", $2); } ;\nexpr  : NUMBER          { $$ = $1; }\n      | '(' expr ')'    { $$ = $2; }\n      | expr '+' expr   { $$ = $1 + $3; }\n      | expr '-' expr   { $$ = $1 - $3; }\n      | expr '*' expr   { $$ = $1 * $3; }\n      | expr '/' expr   { if (!$3) { yyerror(\"division by zero\"); YYERROR; }\n                           $$ = $1 / $3; }\n      ;\n%%\nint main(void) { return yyparse(); }\nvoid yyerror(const char *message) { fprintf(stderr, \"%s\\n\", message); } With a lexer for integer tokens, input 2+3*4 prints 14. The second %left line has higher precedence. Integer division is used here.",
+      "sections": [
+        {
+          "title": "YACC declarations, grammar and C driver",
+          "paragraphs": [
+            "The declaration section sets operator precedence. Grammar rules assign computed values to $$. The lexer returns NUMBER with yylval set, and returns operator, parenthesis and newline characters as tokens."
+          ],
+          "bullets": [],
+          "code": "%{\n#include <stdio.h>\nint yylex(void);\nvoid yyerror(const char *message);\n%}\n%token NUMBER\n%left '+' '-'\n%left '*' '/'\n%%\ninput : /* empty */ | input expr '\\n' { printf(\"%d\\n\", $2); } ;\nexpr  : NUMBER          { $$ = $1; }\n      | '(' expr ')'    { $$ = $2; }\n      | expr '+' expr   { $$ = $1 + $3; }\n      | expr '-' expr   { $$ = $1 - $3; }\n      | expr '*' expr   { $$ = $1 * $3; }\n      | expr '/' expr   { if (!$3) { yyerror(\"division by zero\"); YYERROR; }\n                           $$ = $1 / $3; }\n      ;\n%%\nint main(void) { return yyparse(); }\nvoid yyerror(const char *message) { fprintf(stderr, \"%s\\n\", message); }"
+        },
+        {
+          "title": "Test",
+          "paragraphs": [
+            "With a lexer for integer tokens, input 2+3*4 prints 14. The second %left line has higher precedence. Integer division is used here."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "GNU Bison · Semantic actions",
+          "url": "https://www.gnu.org/software/bison/manual/html_node/Semantic-Actions.html"
+        }
+      ]
+    },
+    "compiler-s6-ct2-q1-answer": {
+      "title": "Define syntax-directed translation and differentiate it from syntax-directed definition with examples.",
+      "text": "A syntax-directed definition attaches attributes and semantic equations to grammar productions, for example E→E₁+T with E.val=E₁.val+T.val. The equations specify what values depend on, and evaluation must respect those dependencies. A syntax-directed translation scheme embeds actions at particular places in a production. Example E→E₁+T {emit(\"+\")}, with operand emission on earlier rules. Placing the action after T emits the operator after both operands, giving postfix. Action placement controls when side effects occur during parsing.",
+      "sections": [
+        {
+          "title": "SDD",
+          "paragraphs": [
+            "A syntax-directed definition attaches attributes and semantic equations to grammar productions, for example E→E₁+T with E.val=E₁.val+T.val. The equations specify what values depend on, and evaluation must respect those dependencies."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "SDT",
+          "paragraphs": [
+            "A syntax-directed translation scheme embeds actions at particular places in a production. Example E→E₁+T {emit(\"+\")}, with operand emission on earlier rules. Placing the action after T emits the operator after both operands, giving postfix. Action placement controls when side effects occur during parsing."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct2-q2-answer": {
+      "title": "Construct a syntax tree and DAG for a = b * −c + b * −c and explain the optimization.",
+      "text": "In the syntax tree, the products and unary negations are separate occurrences. In the DAG both incoming operands of + refer to the same product node n2, which itself refers to the one negation node. The syntax tree repeats the right-hand product. In the DAG both inputs to addition share it. The share is valid while b and c are unchanged and the expressions have no side effects. t1 = -c\nt2 = b * t1\na = t2 + t2",
+      "sections": [
+        {
+          "title": "Syntax tree and DAG",
+          "paragraphs": [
+            "In the syntax tree, the products and unary negations are separate occurrences. In the DAG both incoming operands of + refer to the same product node n2, which itself refers to the one negation node."
+          ],
+          "bullets": [],
+          "diagram": "compiler-s6-ct2-q2-diagram-1"
+        },
+        {
+          "title": "Optimized three-address code",
+          "paragraphs": [
+            "The share is valid while b and c are unchanged and the expressions have no side effects."
+          ],
+          "bullets": [],
+          "code": "t1 = -c\nt2 = b * t1\na = t2 + t2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct2-q3-answer": {
+      "title": "Define three-address code and discuss its statement types.",
+      "text": "Three-address code (3AC) expresses a program with simple instructions, usually with one destination and at most two source operands. Large expressions are decomposed with temporaries. Quadruples can store an operation, two arguments and a result. Empty fields are unused. Binary and unary t = a + b; t = -a Copy and conversion x = t; t = intToFloat(i) Jump and branch goto L; if x < y goto L Parameter, call and return param x; t = call p,1; return t Array or memory x = A[i]; A[i] = x; x = *p; *p = x",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Three-address code (3AC) expresses a program with simple instructions, usually with one destination and at most two source operands. Large expressions are decomposed with temporaries.",
+            "Quadruples can store an operation, two arguments and a result. Empty fields are unused."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Type",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Binary and unary",
+                "t = a + b; t = -a"
+              ],
+              [
+                "Copy and conversion",
+                "x = t; t = intToFloat(i)"
+              ],
+              [
+                "Jump and branch",
+                "goto L; if x < y goto L"
+              ],
+              [
+                "Parameter, call and return",
+                "param x; t = call p,1; return t"
+              ],
+              [
+                "Array or memory",
+                "x = A[i]; A[i] = x; x = *p; *p = x"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-ct2-q4-answer": {
+      "title": "Show the annotated parse tree for (3 * 4) + 5 under the printed SDD.",
+      "text": "A digit supplies its lexical value. A single-child production copies the value. The inner product computes 3×4=12, parentheses preserve 12, and the outer sum computes 12+5=17. E.val=17\n├── E.val=12 → T.val=12 → F.val=12 → ( E.val=12 )\n│                                    └── T.val=12\n│                                        ├── T.val=3 → F.val=3 → digit(3)\n│                                        ├── *\n│                                        └── F.val=4 → digit(4)\n├── +\n└── T.val=5 → F.val=5 → digit(5)",
+      "sections": [
+        {
+          "title": "Attribute values",
+          "paragraphs": [
+            "A digit supplies its lexical value. A single-child production copies the value. The inner product computes 3×4=12, parentheses preserve 12, and the outer sum computes 12+5=17."
+          ],
+          "bullets": [],
+          "code": "E.val=17\n├── E.val=12 → T.val=12 → F.val=12 → ( E.val=12 )\n│                                    └── T.val=12\n│                                        ├── T.val=3 → F.val=3 → digit(3)\n│                                        ├── *\n│                                        └── F.val=4 → digit(4)\n├── +\n└── T.val=5 → F.val=5 → digit(5)"
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q1b-answer": {
+      "title": "Explain lexical analysis and define token, lexeme and pattern with examples.",
+      "text": "A lexical analyzer reads characters, groups them into lexemes and passes tokens with attributes to the parser. It typically skips whitespace and comments, tracks positions, handles illegal characters and may enter identifiers in a symbol table. A longest-match rule can recognize == as one token before individual = tokens. Keyword lookup can distinguish if from an ordinary identifier. Token Syntactic category IDENTIFIER or INTEGER Lexeme Actual source text count or 42 Pattern Rule describing valid lexemes [A-Za-z_][A-Za-z0-9_]* or [0-9]+",
+      "sections": [
+        {
+          "title": "Role",
+          "paragraphs": [
+            "A lexical analyzer reads characters, groups them into lexemes and passes tokens with attributes to the parser. It typically skips whitespace and comments, tracks positions, handles illegal characters and may enter identifiers in a symbol table."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A longest-match rule can recognize == as one token before individual = tokens. Keyword lookup can distinguish if from an ordinary identifier."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Term",
+              "Meaning",
+              "Example from count = 42"
+            ],
+            "rows": [
+              [
+                "Token",
+                "Syntactic category",
+                "IDENTIFIER or INTEGER"
+              ],
+              [
+                "Lexeme",
+                "Actual source text",
+                "count or 42"
+              ],
+              [
+                "Pattern",
+                "Rule describing valid lexemes",
+                "[A-Za-z_][A-Za-z0-9_]* or [0-9]+"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q2b-answer": {
+      "title": "Construct the LL(1) table for S→AB, A→aA∣ε, B→bB∣ε and test whether the grammar is LL(1).",
+      "text": "FIRST(A)={a,ε}, FIRST(B)={b,ε}, FIRST(S)={a,b,ε}. FOLLOW(S)={$}, FOLLOW(A)={b,$}, FOLLOW(B)={$}. Insert an ε-production in the columns of its FOLLOW symbols. S S→AB S→AB S→AB A A→aA A→ε A→ε B error B→bB B→ε No cell has two distinct rules. It is LL(1) and accepts strings aⁱbʲ where i,j≥0.",
+      "sections": [
+        {
+          "title": "Sets",
+          "paragraphs": [
+            "FIRST(A)={a,ε}, FIRST(B)={b,ε}, FIRST(S)={a,b,ε}. FOLLOW(S)={$}, FOLLOW(A)={b,$}, FOLLOW(B)={$}. Insert an ε-production in the columns of its FOLLOW symbols."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Nonterminal",
+              "a",
+              "b",
+              "$"
+            ],
+            "rows": [
+              [
+                "S",
+                "S→AB",
+                "S→AB",
+                "S→AB"
+              ],
+              [
+                "A",
+                "A→aA",
+                "A→ε",
+                "A→ε"
+              ],
+              [
+                "B",
+                "error",
+                "B→bB",
+                "B→ε"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "No cell has two distinct rules. It is LL(1) and accepts strings aⁱbʲ where i,j≥0."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q2c-answer": {
+      "title": "Trace shift-reduce parsing for id + id * id under E→E+E∣E*E∣id.",
+      "text": "Shift puts the next token on the stack. Reduce replaces a handle by the production's left side. This grammar is ambiguous. Use customary * precedence over + to choose shift at the conflict in step 6. $ id + id * id $ Shift id $ id + id * id $ Reduce id→E $ E + id * id $ Shift + $ E + id * id $ Shift id $ E + id * id $ Reduce id→E $ E + E * id $ Shift * by precedence $ E + E * id $ Shift id $ E + E * id $ Reduce id→E $ E + E * E $ Reduce E*E→E $ E + E $ Reduce E+E→E $ E $ Accept",
+      "sections": [
+        {
+          "title": "Strategy",
+          "paragraphs": [
+            "Shift puts the next token on the stack. Reduce replaces a handle by the production's left side. This grammar is ambiguous. Use customary * precedence over + to choose shift at the conflict in step 6."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Stack",
+              "Remaining input",
+              "Next action"
+            ],
+            "rows": [
+              [
+                "$",
+                "id + id * id $",
+                "Shift id"
+              ],
+              [
+                "$ id",
+                "+ id * id $",
+                "Reduce id→E"
+              ],
+              [
+                "$ E",
+                "+ id * id $",
+                "Shift +"
+              ],
+              [
+                "$ E +",
+                "id * id $",
+                "Shift id"
+              ],
+              [
+                "$ E + id",
+                "* id $",
+                "Reduce id→E"
+              ],
+              [
+                "$ E + E",
+                "* id $",
+                "Shift * by precedence"
+              ],
+              [
+                "$ E + E *",
+                "id $",
+                "Shift id"
+              ],
+              [
+                "$ E + E * id",
+                "$",
+                "Reduce id→E"
+              ],
+              [
+                "$ E + E * E",
+                "$",
+                "Reduce E*E→E"
+              ],
+              [
+                "$ E + E",
+                "$",
+                "Reduce E+E→E"
+              ],
+              [
+                "$ E",
+                "$",
+                "Accept"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q3a-answer": {
+      "title": "Compare synthesized and inherited attributes with examples.",
+      "text": "A node computes a value from attributes of its children or lexical data. For E→E₁+T, compute E.val from E₁.val and T.val. The result flows upwards. An S-attributed definition contains only synthesized attributes. A node receives information from a parent or siblings according to semantic rules. For D→T L, use L.inType=T.type so that an identifier list receives the declaration type. In an L-attributed definition, inherited attributes may depend on the parent's inherited attributes and left siblings, with appropriate ordering.",
+      "sections": [
+        {
+          "title": "Synthesized",
+          "paragraphs": [
+            "A node computes a value from attributes of its children or lexical data. For E→E₁+T, compute E.val from E₁.val and T.val. The result flows upwards. An S-attributed definition contains only synthesized attributes."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Inherited",
+          "paragraphs": [
+            "A node receives information from a parent or siblings according to semantic rules. For D→T L, use L.inType=T.type so that an identifier list receives the declaration type. In an L-attributed definition, inherited attributes may depend on the parent's inherited attributes and left siblings, with appropriate ordering."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q4c-answer": {
+      "title": "Explain the role of intermediate code generation, syntax trees, postfix and three-address code.",
+      "text": "Intermediate representation separates the source-language front end from target-code generation. It preserves program meaning while making analysis and optimizations convenient. Abstract syntax tree +(a, *(b,c)) Preserve operators and structure Postfix notation a b c * + Evaluate with an operand stack Three-address code t1=b*c; t2=a+t1 Explicit temporaries and simple instructions for optimization",
+      "sections": [
+        {
+          "title": "Role",
+          "paragraphs": [
+            "Intermediate representation separates the source-language front end from target-code generation. It preserves program meaning while making analysis and optimizations convenient."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Representation",
+              "Example for a + b*c",
+              "Key use"
+            ],
+            "rows": [
+              [
+                "Abstract syntax tree",
+                "+(a, *(b,c))",
+                "Preserve operators and structure"
+              ],
+              [
+                "Postfix notation",
+                "a b c * +",
+                "Evaluate with an operand stack"
+              ],
+              [
+                "Three-address code",
+                "t1=b*c; t2=a+t1",
+                "Explicit temporaries and simple instructions for optimization"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q5a-answer": {
+      "title": "Discuss code-generation design issues, register allocation, instruction selection and evaluation order.",
+      "text": "Inputs include intermediate code and symbol information. Outputs can be assembly or machine code. Correctness, ABI rules, instruction cost, code size and compile time guide choices. Instruction selection maps IR operations onto efficient target instructions and addressing modes. Register allocation chooses values to keep in a limited set of registers. Register assignment chooses actual registers. Spill remaining live values to memory. Choose a safe evaluation order. Evaluate a high-register-pressure subtree first when semantics allow. Preserve dependencies and observable side effects. A target with a fused multiply-add can implement a suitable operation directly if its arithmetic semantics are allowed. Otherwise use separate multiply and add instructions.",
+      "sections": [
+        {
+          "title": "Design constraints",
+          "paragraphs": [
+            "Inputs include intermediate code and symbol information. Outputs can be assembly or machine code. Correctness, ABI rules, instruction cost, code size and compile time guide choices."
+          ],
+          "bullets": [
+            "Instruction selection maps IR operations onto efficient target instructions and addressing modes.",
+            "Register allocation chooses values to keep in a limited set of registers. Register assignment chooses actual registers. Spill remaining live values to memory.",
+            "Choose a safe evaluation order. Evaluate a high-register-pressure subtree first when semantics allow. Preserve dependencies and observable side effects."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "A target with a fused multiply-add can implement a suitable operation directly if its arithmetic semantics are allowed. Otherwise use separate multiply and add instructions."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q5b-answer": {
+      "title": "Explain activation records, compare static and stack allocation, and show how recursion works.",
+      "text": "A call frame can contain parameters, return address, saved registers, local variables, temporaries and a caller/frame link. Exact layout depends on the target calling convention. A statically allocated fixed frame gives one location per routine; overlapping recursive calls would overwrite it. Stack allocation pushes a new frame per invocation and pops it on return. For factorial(3), calls for 3, 2 and 1 have separate saved values and return addresses; returns compute 1, then 2, then 6.",
+      "sections": [
+        {
+          "title": "Activation record",
+          "paragraphs": [
+            "A call frame can contain parameters, return address, saved registers, local variables, temporaries and a caller/frame link. Exact layout depends on the target calling convention."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Allocation and recursion",
+          "paragraphs": [
+            "A statically allocated fixed frame gives one location per routine; overlapping recursive calls would overwrite it. Stack allocation pushes a new frame per invocation and pops it on return. For factorial(3), calls for 3, 2 and 1 have separate saved values and return addresses; returns compute 1, then 2, then 6."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "compiler-s6-end-q5c-answer": {
+      "title": "Explain peephole optimization with examples and the role of DAG in optimization.",
+      "text": "Inspect a small window of instructions and replace it by equivalent code. Remove a redundant move R1→R1 or a branch to the immediately following label. Replacing an addition of zero is valid only when flags and other observable effects are preserved. Within a basic block a DAG represents dependencies and can share repeated expressions. For t1=b+c and t2=b+c with unchanged b and c, both results can use one node. Dead computations may be removed if their values are unused and they have no side effects. DAG analysis works at expression level, while peephole typically rewrites local instruction sequences.",
+      "sections": [
+        {
+          "title": "Peephole",
+          "paragraphs": [
+            "Inspect a small window of instructions and replace it by equivalent code. Remove a redundant move R1→R1 or a branch to the immediately following label. Replacing an addition of zero is valid only when flags and other observable effects are preserved."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "DAG",
+          "paragraphs": [
+            "Within a basic block a DAG represents dependencies and can share repeated expressions. For t1=b+c and t2=b+c with unchanged b and c, both results can use one node. Dead computations may be removed if their values are unused and they have no side effects. DAG analysis works at expression level, while peephole typically rewrites local instruction sequences."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "compiler-s6-ct1-q1-diagram-1": {
+      "caption": "Main phases of a compiler. The symbol table and diagnostics support multiple phases.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 386\" role=\"img\" aria-label=\"Main phases of a compiler. The symbol table and diagnostics support multiple phases.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Source program</text><path d=\"M189.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Lexical analysis: characters to tokens</text><path d=\"M189.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Syntax analysis: tokens to parse tree or AST</text><path d=\"M189.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Semantic analysis: types and declarations</text><path d=\"M189.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Intermediate representation generation</text><path d=\"M189.0 266v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"283\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Optimization: improve the IR</text><path d=\"M189.0 322v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"339\" width=\"374\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"189.0\" y=\"364\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Code generation: target instructions</text></g></svg>"
+    },
+    "compiler-s6-ct1-q2-diagram-1": {
+      "caption": "Key stages for the assignment.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 274\" role=\"img\" aria-label=\"Key stages for the assignment.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"350\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"177.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Read identifiers, :=, +, * and integer 60</text><path d=\"M177.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"350\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"177.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Parse multiplication before addition</text><path d=\"M177.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"350\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"177.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Check operand types and assignment type</text><path d=\"M177.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"350\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"177.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Generate temporaries and store result</text><path d=\"M177.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"350\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"177.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Emit target multiply, add and store</text></g></svg>"
+    },
+    "compiler-s6-ct2-q2-diagram-1": {
+      "caption": "The syntax tree repeats the right-hand product. In the DAG both inputs to addition share it.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 413\" role=\"img\" aria-label=\"Syntax tree with two product branches compared to DAG with one shared product\" class=\"diagram-fit\" style=\"background:white\">\n<defs><marker id=\"compiler-dag-arrow\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path fill=\"#234450\" d=\"M0 0L8 4 0 8Z\"/></marker></defs>\n<g fill=\"none\" stroke=\"#234450\" stroke-width=\"1.8\">\n<path d=\"M170 56L92 83M170 56L248 83M92 107L53 130M92 107L130 130M248 107L209 130M248 107L286 130M130 154V172M286 154V172\"/>\n<path d=\"M26 207H314\" stroke-dasharray=\"4 5\"/>\n<path d=\"M170 260Q136 274 151 281M170 260Q204 274 189 281\" marker-end=\"url(#compiler-dag-arrow)\"/>\n<path d=\"M170 309L116 328M170 309L224 328M224 352V368\"/>\n</g>\n<g fill=\"#eef6f2\" stroke=\"#234450\">\n<circle cx=\"170\" cy=\"45\" r=\"12\"/><circle cx=\"92\" cy=\"95\" r=\"12\"/><circle cx=\"248\" cy=\"95\" r=\"12\"/>\n<circle cx=\"53\" cy=\"142\" r=\"12\"/><circle cx=\"130\" cy=\"142\" r=\"12\"/><circle cx=\"209\" cy=\"142\" r=\"12\"/><circle cx=\"286\" cy=\"142\" r=\"12\"/>\n<circle cx=\"130\" cy=\"184\" r=\"12\"/><circle cx=\"286\" cy=\"184\" r=\"12\"/>\n<circle cx=\"170\" cy=\"249\" r=\"12\"/><rect x=\"147\" y=\"282\" width=\"46\" height=\"27\" rx=\"7\"/><circle cx=\"116\" cy=\"340\" r=\"12\"/><circle cx=\"224\" cy=\"340\" r=\"12\"/><circle cx=\"224\" cy=\"380\" r=\"12\"/>\n</g>\n<g font-family=\"system-ui,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#17283c\">\n<text x=\"170\" y=\"19\" font-weight=\"700\">Syntax tree</text><text x=\"170\" y=\"227\" font-weight=\"700\">DAG with shared product</text>\n<text x=\"170\" y=\"50\">+</text><text x=\"92\" y=\"100\">×</text><text x=\"248\" y=\"100\">×</text>\n<text x=\"53\" y=\"147\">b</text><text x=\"130\" y=\"147\">−</text><text x=\"209\" y=\"147\">b</text><text x=\"286\" y=\"147\">−</text>\n<text x=\"130\" y=\"189\">c</text><text x=\"286\" y=\"189\">c</text>\n<text x=\"170\" y=\"254\">+</text><text x=\"170\" y=\"301\">×</text><text x=\"116\" y=\"345\">b</text><text x=\"224\" y=\"345\">−</text><text x=\"224\" y=\"385\">c</text>\n<text x=\"170\" y=\"405\" font-size=\"12\">Assign the result of + to a.</text></g></svg>"
+    }
+  }
+}

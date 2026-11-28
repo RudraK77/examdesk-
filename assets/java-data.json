@@ -1,0 +1,1631 @@
+{
+  "version": "2.0",
+  "subject": "Object-Oriented Programming (Java)",
+  "course": "CSPCC2008",
+  "academicYear": 2,
+  "uploadCount": 2,
+  "sourceNote": "Semester 4 papers from sem4endsem (1).pdf, 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "java-s4-25ct1",
+      "name": "CT1 · February 2025",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CSPC2011",
+      "semester": 4,
+      "date": null,
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        2
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "java/s4-mix-02.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 2. The header prints a month rather than an exact day.",
+      "instructions": "Answer Q1 and any two in Q2."
+    },
+    {
+      "id": "java-s4-25ct2",
+      "name": "CT2 · April 2025",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "printedCourse": "CSPCC2008",
+      "semester": 4,
+      "date": null,
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        1
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "java/s4-mix-01.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 1.",
+      "instructions": "Answer Q1 and any two in Q2."
+    },
+    {
+      "id": "java-s4-25end",
+      "name": "End Semester · 2025-05-16",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC2008",
+      "semester": 4,
+      "date": "2025-05-16",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        15,
+        16
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "java/s4-mix-15.jpg",
+        "java/s4-mix-16.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, pages 15–16.",
+      "instructions": "Answer Q1 and Q5 in full and attempt two options in each of Q2–Q4."
+    },
+    {
+      "id": "java-s4-26end",
+      "name": "End Semester · 2026-06-08",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPCC2008",
+      "semester": 4,
+      "date": "2026-06-08",
+      "year": 2026,
+      "marks": 60,
+      "sourcePages": [
+        10,
+        11
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "java/s4-end-10.jpg",
+        "java/s4-end-11.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, pages 10–11.",
+      "instructions": "Attempt any two options in each of Q1–Q4. Answer both parts of Q5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "java-s4-25ct1-q1a12",
+      "paper": "java-s4-25ct1",
+      "ref": "Q1(A)(1–2)",
+      "marks": null,
+      "topic": "Java programming",
+      "title": "Fill the gaps about platform neutrality and the low-priority background thread.",
+      "original": "1. The architecture-neutral and portable language platform of Java technology is known as the ___. 2. During high performance the ___ runs as a low-priority background thread.",
+      "wordingNormalized": false,
+      "answers": [],
+      "page": 2,
+      "note": "",
+      "pending": "The wording does not clearly identify whether item 1 expects JVM or bytecode. Item 2 lacks the process name and describes a thread priority that Java does not guarantee. Please share the expected terms from class notes."
+    },
+    {
+      "id": "java-s4-25ct1-q1a35",
+      "paper": "java-s4-25ct1",
+      "ref": "Q1(A)(3–5)",
+      "marks": null,
+      "topic": "Java programming",
+      "title": "Complete the object, kind-of relationship and data-hiding terms.",
+      "original": "Complete the object, kind-of relationship and data-hiding terms.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct1-q1a35-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct1-q2a",
+      "paper": "java-s4-25ct1",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Define runtime polymorphism using Animal and Lion.",
+      "original": "Define runtime polymorphism using Animal and Lion.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct1-q2a-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct1-q2b",
+      "paper": "java-s4-25ct1",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Compare classes and objects.",
+      "original": "Compare classes and objects.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct1-q2b-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct1-q2c",
+      "paper": "java-s4-25ct1",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Explain the use of Java bytecode.",
+      "original": "Explain the use of Java bytecode.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct1-q2c-answer"
+      ],
+      "page": 2,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct2-q1",
+      "paper": "java-s4-25ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Can interfaces declare methods with the same signature? Provide a program.",
+      "original": "Can interfaces declare methods with the same signature? Provide a program.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct2-q1-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct2-q2a",
+      "paper": "java-s4-25ct2",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Compare single and multiple inheritance.",
+      "original": "Compare single and multiple inheritance.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct2-q2a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct2-q2b",
+      "paper": "java-s4-25ct2",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Define instantiation and demonstrate an abstract banking class.",
+      "original": "Define instantiation and demonstrate an abstract banking class.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct2-q2b-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25ct2-q2c",
+      "paper": "java-s4-25ct2",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Java programming",
+      "title": "Explain packages with an example.",
+      "original": "Explain packages with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25ct2-q2c-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q1a",
+      "paper": "java-s4-25end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Read two integers and print sum, difference, product, average, distance, maximum and minimum.",
+      "original": "Read two integers and print sum, difference, product, average, distance, maximum and minimum.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q1a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q1b",
+      "paper": "java-s4-25end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain Java WORA with an example.",
+      "original": "Explain Java WORA with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q1b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q2a",
+      "paper": "java-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Can a final class be extended? Show an example.",
+      "original": "Can a final class be extended? Show an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q2a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q2b",
+      "paper": "java-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "List Java variable types and demonstrate a static variable.",
+      "original": "List Java variable types and demonstrate a static variable.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q2b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q2c",
+      "paper": "java-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Write a Rectangle class to calculate area and perimeter.",
+      "original": "Write a Rectangle class to calculate area and perimeter.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q2c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q3a",
+      "paper": "java-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Write a Java program for aggregation.",
+      "original": "Write a Java program for aggregation.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q3a-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q3b",
+      "paper": "java-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Demonstrate multiple inheritance of type using interfaces.",
+      "original": "Demonstrate multiple inheritance of type using interfaces.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q3b-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q3c",
+      "paper": "java-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Compare method overloading and overriding.",
+      "original": "Compare method overloading and overriding.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q3c-answer"
+      ],
+      "page": 15,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q4a",
+      "paper": "java-s4-25end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Define threads and demonstrate Thread.sleep().",
+      "original": "Define threads and demonstrate Thread.sleep().",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q4a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q4b",
+      "paper": "java-s4-25end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Compare multiprocessing and multithreading.",
+      "original": "Compare multiprocessing and multithreading.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q4b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q4c",
+      "paper": "java-s4-25end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Write a Java program using a package.",
+      "original": "Write a Java program using a package.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q4c-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q5a",
+      "paper": "java-s4-25end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain Java I/O classes and OutputStream.",
+      "original": "Explain Java I/O classes and OutputStream.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q5a-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-25end-q5b",
+      "paper": "java-s4-25end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Define a stream and explain FileOutputStream.",
+      "original": "Define a stream and explain FileOutputStream.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-25end-q5b-answer"
+      ],
+      "page": 16,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q1a",
+      "paper": "java-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain OOP principles and distinguish abstraction and encapsulation.",
+      "original": "Explain OOP principles and distinguish abstraction and encapsulation.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q1a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q1b",
+      "paper": "java-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain JVM, bytecode and platform independence.",
+      "original": "Explain JVM, bytecode and platform independence.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q1b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q1c",
+      "paper": "java-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Write a Student class and display the highest marks among N students.",
+      "original": "Write a Student class and display the highest marks among N students.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q1c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q2a",
+      "paper": "java-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Demonstrate constructor overloading and this.",
+      "original": "Demonstrate constructor overloading and this.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q2a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q2b",
+      "paper": "java-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Compare method overloading and overriding with examples.",
+      "original": "Compare method overloading and overriding with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q2b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q2c",
+      "paper": "java-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain wrapper classes, autoboxing and unboxing with examples.",
+      "original": "Explain wrapper classes, autoboxing and unboxing with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q2c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q3a",
+      "paper": "java-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain interfaces and show multiple inheritance using interfaces.",
+      "original": "Explain interfaces and show multiple inheritance using interfaces.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q3a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q3b",
+      "paper": "java-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Demonstrate multilevel inheritance, super and method overriding.",
+      "original": "Demonstrate multilevel inheritance, super and method overriding.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q3b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q3c",
+      "paper": "java-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain packages and show how to create and use one.",
+      "original": "Explain packages and show how to create and use one.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q3c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q4a",
+      "paper": "java-s4-26end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Demonstrate try, multiple catch blocks, finally and throw.",
+      "original": "Demonstrate try, multiple catch blocks, finally and throw.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q4a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q4b",
+      "paper": "java-s4-26end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Draw the Java thread life cycle and distinguish a process and a thread.",
+      "original": "Draw the Java thread life cycle and distinguish a process and a thread.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q4b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q4c",
+      "paper": "java-s4-26end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Demonstrate a user-defined invalid-age exception with try, catch, throw and finally.",
+      "original": "Demonstrate a user-defined invalid-age exception with try, catch, throw and finally.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q4c-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q5a",
+      "paper": "java-s4-26end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Read and write a file using FileInputStream and FileOutputStream.",
+      "original": "Read and write a file using FileInputStream and FileOutputStream.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q5a-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "java-s4-26end-q5b",
+      "paper": "java-s4-26end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Java programming",
+      "title": "Explain File, directory handling and FilenameFilter with an example.",
+      "original": "Explain File, directory handling and FilenameFilter with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "java-s4-26end-q5b-answer"
+      ],
+      "page": 11,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "java-s4-25ct1-q1a35-answer": {
+      "title": "Complete the object, kind-of relationship and data-hiding terms.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "3. An object is an instance of a class. 4. A “kind-of” or “is-a” relationship is inheritance. 5. Encapsulation restricts direct access to internal data, commonly with private fields."
+          ]
+        }
+      ],
+      "text": "3. An object is an instance of a class. 4. A “kind-of” or “is-a” relationship is inheritance. 5. Encapsulation restricts direct access to internal data, commonly with private fields.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct1-q2a-answer": {
+      "title": "Define runtime polymorphism using Animal and Lion.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "A superclass reference can refer to a subclass instance. Overridden instance methods use the actual object at runtime."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "class Animal { void sound() { System.out.println(\"Animal sound\"); } }\nclass Lion extends Animal {\n    @Override void sound() { System.out.println(\"Roar\"); }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Animal animal = new Lion();\n        animal.sound();\n    }\n}"
+        }
+      ],
+      "text": "A superclass reference can refer to a subclass instance. Overridden instance methods use the actual object at runtime. class Animal { void sound() { System.out.println(\"Animal sound\"); } }\nclass Lion extends Animal {\n    @Override void sound() { System.out.println(\"Roar\"); }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Animal animal = new Lion();\n        animal.sound();\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct1-q2b-answer": {
+      "title": "Compare classes and objects.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "A class declares the fields, methods and constructors that define a type. An object is one runtime instance with its own identity and instance field values.",
+            "For example Student is a class. Two calls to new Student() can create separate instances. Static fields belong to the class and are shared."
+          ]
+        }
+      ],
+      "text": "A class declares the fields, methods and constructors that define a type. An object is one runtime instance with its own identity and instance field values. For example Student is a class. Two calls to new Student() can create separate instances. Static fields belong to the class and are shared.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct1-q2c-answer": {
+      "title": "Explain the use of Java bytecode.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability.",
+            "Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed."
+          ]
+        }
+      ],
+      "text": "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability. Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct2-q1-answer": {
+      "title": "Can interfaces declare methods with the same signature? Provide a program.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}"
+        }
+      ],
+      "text": "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes. interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct2-q2a-answer": {
+      "title": "Compare single and multiple inheritance.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes.",
+            "Single inheritance gives a class one direct superclass. Multiple inheritance describes inheriting from more than one parent. For example Lion extends Animal, while a class can provide both Printable and Displayable behaviours."
+          ]
+        }
+      ],
+      "text": "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes. Single inheritance gives a class one direct superclass. Multiple inheritance describes inheriting from more than one parent. For example Lion extends Animal, while a class can provide both Printable and Displayable behaviours.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct2-q2b-answer": {
+      "title": "Define instantiation and demonstrate an abstract banking class.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Instantiation creates an object. An abstract class cannot be instantiated directly. Instantiate its concrete subclass and use the parent type if useful."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "abstract class Account {\n    abstract int fee();\n}\nclass Savings extends Account {\n    @Override int fee() { return 0; }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Account account = new Savings();\n        System.out.println(account.fee());\n    }\n}"
+        }
+      ],
+      "text": "Instantiation creates an object. An abstract class cannot be instantiated directly. Instantiate its concrete subclass and use the parent type if useful. abstract class Account {\n    abstract int fee();\n}\nclass Savings extends Account {\n    @Override int fee() { return 0; }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Account account = new Savings();\n        System.out.println(account.fee());\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25ct2-q2c-answer": {
+      "title": "Explain packages with an example.",
+      "sections": [
+        {
+          "title": "Packages",
+          "paragraphs": [
+            "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Files and commands",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "// tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo"
+        }
+      ],
+      "text": "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath. // tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q1a-answer": {
+      "title": "Read two integers and print sum, difference, product, average, distance, maximum and minimum.",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [
+            "Read the two integers.",
+            "Promote them to long before subtracting or multiplying. The distance is the absolute difference.",
+            "Divide the sum by 2.0 for a fractional average. Print all seven values."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "import java.util.Scanner;\npublic class Demo {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        long a = in.nextInt(), b = in.nextInt();\n        System.out.printf(\"Sum=%d Difference=%d Product=%d Average=%.2f Distance=%d Max=%d Min=%d%n\",\n            a+b, a-b, a*b, (a+b)/2.0, Math.abs(a-b), Math.max(a,b), Math.min(a,b));\n    }\n}"
+        }
+      ],
+      "text": "Read the two integers. Promote them to long before subtracting or multiplying. The distance is the absolute difference. Divide the sum by 2.0 for a fractional average. Print all seven values. import java.util.Scanner;\npublic class Demo {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        long a = in.nextInt(), b = in.nextInt();\n        System.out.printf(\"Sum=%d Difference=%d Product=%d Average=%.2f Distance=%d Max=%d Min=%d%n\",\n            a+b, a-b, a*b, (a+b)/2.0, Math.abs(a-b), Math.max(a,b), Math.min(a,b));\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q1b-answer": {
+      "title": "Explain Java WORA with an example.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability.",
+            "Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed."
+          ]
+        }
+      ],
+      "text": "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability. Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q2a-answer": {
+      "title": "Can a final class be extended? Show an example.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "A final class cannot be subclassed. Use composition or a shared interface when reuse is needed."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "final class Token {}\npublic class Demo {\n    public static void main(String[] args) {\n        Token token = new Token();\n        System.out.println(token.getClass().getSimpleName());\n    }\n}\n// Uncommenting this gives a compile-time error:\n// class CustomToken extends Token {}"
+        }
+      ],
+      "text": "A final class cannot be subclassed. Use composition or a shared interface when reuse is needed. final class Token {}\npublic class Demo {\n    public static void main(String[] args) {\n        Token token = new Token();\n        System.out.println(token.getClass().getSimpleName());\n    }\n}\n// Uncommenting this gives a compile-time error:\n// class CustomToken extends Token {}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q2b-answer": {
+      "title": "List Java variable types and demonstrate a static variable.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "An instance field is per object. A static field belongs to the class. A local variable belongs to its block. Parameters receive values at a call."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "public class Demo {\n    private static int count;\n    public Demo() { count++; }\n    public static void main(String[] args) {\n        new Demo();\n        new Demo();\n        System.out.println(Demo.count); // 2\n    }\n}"
+        }
+      ],
+      "text": "An instance field is per object. A static field belongs to the class. A local variable belongs to its block. Parameters receive values at a call. public class Demo {\n    private static int count;\n    public Demo() { count++; }\n    public static void main(String[] args) {\n        new Demo();\n        new Demo();\n        System.out.println(Demo.count); // 2\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q2c-answer": {
+      "title": "Write a Rectangle class to calculate area and perimeter.",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [
+            "Store width and height in the object.",
+            "Return width × height for area and 2 × (width + height) for perimeter."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "public class Demo {\n    static class Rectangle {\n        private final double width, height;\n        Rectangle(double width, double height) {\n            this.width = width;\n            this.height = height;\n        }\n        double area() { return width * height; }\n        double perimeter() { return 2 * (width + height); }\n    }\n    public static void main(String[] args) {\n        Rectangle rect = new Rectangle(5, 3);\n        System.out.println(rect.area() + \" \" + rect.perimeter());\n    }\n}"
+        }
+      ],
+      "text": "Store width and height in the object. Return width × height for area and 2 × (width + height) for perimeter. public class Demo {\n    static class Rectangle {\n        private final double width, height;\n        Rectangle(double width, double height) {\n            this.width = width;\n            this.height = height;\n        }\n        double area() { return width * height; }\n        double perimeter() { return 2 * (width + height); }\n    }\n    public static void main(String[] args) {\n        Rectangle rect = new Rectangle(5, 3);\n        System.out.println(rect.area() + \" \" + rect.perimeter());\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q3a-answer": {
+      "title": "Write a Java program for aggregation.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Aggregation is a has-a relation in which the referenced object can exist independently. Create a Teacher first and pass it to a Department."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "record Teacher(String name) {}\nrecord Department(String name, Teacher teacher) {}\npublic class Demo {\n    public static void main(String[] args) {\n        Teacher teacher = new Teacher(\"Meera\");\n        Department department = new Department(\"CSE\", teacher);\n        System.out.println(department.teacher().name());\n    }\n}"
+        }
+      ],
+      "text": "Aggregation is a has-a relation in which the referenced object can exist independently. Create a Teacher first and pass it to a Department. record Teacher(String name) {}\nrecord Department(String name, Teacher teacher) {}\npublic class Demo {\n    public static void main(String[] args) {\n        Teacher teacher = new Teacher(\"Meera\");\n        Department department = new Department(\"CSE\", teacher);\n        System.out.println(department.teacher().name());\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q3b-answer": {
+      "title": "Demonstrate multiple inheritance of type using interfaces.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}"
+        }
+      ],
+      "text": "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes. interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q3c-answer": {
+      "title": "Compare method overloading and overriding.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Overloading gives methods the same name but different parameter lists. The compiler picks a signature using the declared types. A different return type alone cannot overload a method.",
+            "Overriding replaces an inherited instance method with a compatible declaration. The runtime chooses the implementation for the actual object. Use @Override to catch signature mistakes. Static methods are hidden and final methods cannot be overridden."
+          ]
+        }
+      ],
+      "text": "Overloading gives methods the same name but different parameter lists. The compiler picks a signature using the declared types. A different return type alone cannot overload a method. Overriding replaces an inherited instance method with a compatible declaration. The runtime chooses the implementation for the actual object. Use @Override to catch signature mistakes. Static methods are hidden and final methods cannot be overridden.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q4a-answer": {
+      "title": "Define threads and demonstrate Thread.sleep().",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "A thread is a path of execution within a process. Thread.sleep pauses the current thread temporarily. It can throw InterruptedException and does not release monitor locks."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "public class Demo {\n    public static void main(String[] args) throws InterruptedException {\n        Thread worker = new Thread(() -> {\n            try {\n                Thread.sleep(100);\n                System.out.println(\"Worker finished\");\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        worker.start();\n        worker.join();\n    }\n}"
+        }
+      ],
+      "text": "A thread is a path of execution within a process. Thread.sleep pauses the current thread temporarily. It can throw InterruptedException and does not release monitor locks. public class Demo {\n    public static void main(String[] args) throws InterruptedException {\n        Thread worker = new Thread(() -> {\n            try {\n                Thread.sleep(100);\n                System.out.println(\"Worker finished\");\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        worker.start();\n        worker.join();\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q4b-answer": {
+      "title": "Compare multiprocessing and multithreading.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Processes generally have separate address spaces and communicate through mechanisms such as pipes or sockets. Threads in one process share heap memory while keeping separate stacks.",
+            "Threads can share data quickly but require coordination for shared writes. Processes give stronger isolation and usually require more overhead for communication."
+          ]
+        }
+      ],
+      "text": "Processes generally have separate address spaces and communicate through mechanisms such as pipes or sockets. Threads in one process share heap memory while keeping separate stacks. Threads can share data quickly but require coordination for shared writes. Processes give stronger isolation and usually require more overhead for communication.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q4c-answer": {
+      "title": "Write a Java program using a package.",
+      "sections": [
+        {
+          "title": "Packages",
+          "paragraphs": [
+            "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Files and commands",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "// tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo"
+        }
+      ],
+      "text": "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath. // tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q5a-answer": {
+      "title": "Explain Java I/O classes and OutputStream.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Java I/O classes transfer data between a program and files, devices or memory. InputStream and OutputStream handle bytes, and Reader and Writer handle characters.",
+            "OutputStream provides write(int) and write(byte[]), plus flush and close. BufferedOutputStream buffers writes before passing bytes onward."
+          ]
+        }
+      ],
+      "text": "Java I/O classes transfer data between a program and files, devices or memory. InputStream and OutputStream handle bytes, and Reader and Writer handle characters. OutputStream provides write(int) and write(byte[]), plus flush and close. BufferedOutputStream buffers writes before passing bytes onward.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-25end-q5b-answer": {
+      "title": "Define a stream and explain FileOutputStream.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "A stream is a sequence of data moving to or from a program. FileOutputStream writes bytes to a file, and can append when constructed with the append flag. Use try-with-resources so the stream closes on success or failure. For text, encode it or use a character writer."
+          ]
+        }
+      ],
+      "text": "A stream is a sequence of data moving to or from a program. FileOutputStream writes bytes to a file, and can append when constructed with the append flag. Use try-with-resources so the stream closes on success or failure. For text, encode it or use a character writer.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q1a-answer": {
+      "title": "Explain OOP principles and distinguish abstraction and encapsulation.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Abstraction exposes essential behaviour, e.g. Account.withdraw(amount) without showing its implementation. Encapsulation keeps state with its methods and protects its validity, e.g. private balance changed only through validated operations.",
+            "Inheritance lets SavingsAccount reuse or extend Account behaviour. Polymorphism lets one Account reference call the appropriate overridden method for different account implementations."
+          ]
+        }
+      ],
+      "text": "Abstraction exposes essential behaviour, e.g. Account.withdraw(amount) without showing its implementation. Encapsulation keeps state with its methods and protects its validity, e.g. private balance changed only through validated operations. Inheritance lets SavingsAccount reuse or extend Account behaviour. Polymorphism lets one Account reference call the appropriate overridden method for different account implementations.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q1b-answer": {
+      "title": "Explain JVM, bytecode and platform independence.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability.",
+            "Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed."
+          ]
+        }
+      ],
+      "text": "javac compiles Java source to JVM bytecode in .class files. A JVM for the host interprets the bytecode or compiles hot code with a JIT compiler. The same class files can run on compatible JVMs across platforms. Native libraries and platform-specific assumptions can limit portability. Example: compile Hello.java once with javac Hello.java, then run java Hello wherever a compatible Java runtime and any dependencies are installed.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q1c-answer": {
+      "title": "Write a Student class and display the highest marks among N students.",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [
+            "Read the number of students and require N > 0.",
+            "Read a name and mark per student, create each object, and keep the object with the largest marks.",
+            "Print that student and mark. The first student wins a tie in this example."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "import java.util.Scanner;\npublic class Demo {\n    static class Student {\n        final String name;\n        final int marks;\n        Student(String name, int marks) {\n            this.name = name;\n            this.marks = marks;\n        }\n    }\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        if (n <= 0) return;\n        Student best = null;\n        for (int i = 0; i < n; i++) {\n            Student current = new Student(in.next(), in.nextInt());\n            if (best == null || current.marks > best.marks) best = current;\n        }\n        System.out.println(best.name + \" \" + best.marks);\n    }\n}"
+        }
+      ],
+      "text": "Read the number of students and require N > 0. Read a name and mark per student, create each object, and keep the object with the largest marks. Print that student and mark. The first student wins a tie in this example. import java.util.Scanner;\npublic class Demo {\n    static class Student {\n        final String name;\n        final int marks;\n        Student(String name, int marks) {\n            this.name = name;\n            this.marks = marks;\n        }\n    }\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        if (n <= 0) return;\n        Student best = null;\n        for (int i = 0; i < n; i++) {\n            Student current = new Student(in.next(), in.nextInt());\n            if (best == null || current.marks > best.marks) best = current;\n        }\n        System.out.println(best.name + \" \" + best.marks);\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q2a-answer": {
+      "title": "Demonstrate constructor overloading and this.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Constructors initialise objects and have no return type. this.name refers to a field of the current object. this(...) calls another constructor as shown."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "public class Demo {\n    private final String name;\n    Demo() { this(\"Unknown\"); }\n    Demo(String name) { this.name = name; }\n    public static void main(String[] args) {\n        System.out.println(new Demo().name);\n        System.out.println(new Demo(\"Asha\").name);\n    }\n}"
+        }
+      ],
+      "text": "Constructors initialise objects and have no return type. this.name refers to a field of the current object. this(...) calls another constructor as shown. public class Demo {\n    private final String name;\n    Demo() { this(\"Unknown\"); }\n    Demo(String name) { this.name = name; }\n    public static void main(String[] args) {\n        System.out.println(new Demo().name);\n        System.out.println(new Demo(\"Asha\").name);\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q2b-answer": {
+      "title": "Compare method overloading and overriding with examples.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Overloading gives methods the same name but different parameter lists. The compiler picks a signature using the declared types. A different return type alone cannot overload a method.",
+            "Overriding replaces an inherited instance method with a compatible declaration. The runtime chooses the implementation for the actual object. Use @Override to catch signature mistakes. Static methods are hidden and final methods cannot be overridden.",
+            "Examples: print(int) and print(String) overload print. Lion.sound() overrides Animal.sound() when both declare the same compatible signature."
+          ]
+        }
+      ],
+      "text": "Overloading gives methods the same name but different parameter lists. The compiler picks a signature using the declared types. A different return type alone cannot overload a method. Overriding replaces an inherited instance method with a compatible declaration. The runtime chooses the implementation for the actual object. Use @Override to catch signature mistakes. Static methods are hidden and final methods cannot be overridden. Examples: print(int) and print(String) overload print. Lion.sound() overrides Animal.sound() when both declare the same compatible signature.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q2c-answer": {
+      "title": "Explain wrapper classes, autoboxing and unboxing with examples.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Wrapper classes such as Integer, Double and Boolean represent primitive values as objects. Generic collections use objects, so a List<Integer> can store boxed int values.",
+            "Integer item = 7 performs autoboxing. int n = item performs unboxing. Unboxing a null wrapper throws NullPointerException. Compare wrapper values with equals rather than using identity comparison."
+          ]
+        }
+      ],
+      "text": "Wrapper classes such as Integer, Double and Boolean represent primitive values as objects. Generic collections use objects, so a List<Integer> can store boxed int values. Integer item = 7 performs autoboxing. int n = item performs unboxing. Unboxing a null wrapper throws NullPointerException. Compare wrapper values with equals rather than using identity comparison.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q3a-answer": {
+      "title": "Explain interfaces and show multiple inheritance using interfaces.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}"
+        }
+      ],
+      "text": "Java classes can extend one class and implement multiple interfaces. A shared abstract signature can be implemented once if the return types are compatible. Conflicting default methods require an explicit override. A class cannot extend two classes. interface Printable { void show(); }\ninterface Displayable { void show(); }\npublic class Demo implements Printable, Displayable {\n    @Override public void show() { System.out.println(\"One implementation\"); }\n    public static void main(String[] args) {\n        Demo object = new Demo();\n        Printable first = object;\n        Displayable second = object;\n        first.show();\n        second.show();\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q3b-answer": {
+      "title": "Demonstrate multilevel inheritance, super and method overriding.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Animal → Cat → HouseCat is multilevel inheritance. super.sound() calls the inherited implementation in the immediate superclass."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "class Animal { String sound() { return \"sound\"; } }\nclass Cat extends Animal {\n    @Override String sound() { return super.sound() + \": meow\"; }\n}\nclass HouseCat extends Cat {\n    @Override String sound() { return super.sound() + \" at home\"; }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Animal pet = new HouseCat();\n        System.out.println(pet.sound());\n    }\n}"
+        }
+      ],
+      "text": "Animal → Cat → HouseCat is multilevel inheritance. super.sound() calls the inherited implementation in the immediate superclass. class Animal { String sound() { return \"sound\"; } }\nclass Cat extends Animal {\n    @Override String sound() { return super.sound() + \": meow\"; }\n}\nclass HouseCat extends Cat {\n    @Override String sound() { return super.sound() + \" at home\"; }\n}\npublic class Demo {\n    public static void main(String[] args) {\n        Animal pet = new HouseCat();\n        System.out.println(pet.sound());\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q3c-answer": {
+      "title": "Explain packages and show how to create and use one.",
+      "sections": [
+        {
+          "title": "Packages",
+          "paragraphs": [
+            "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Files and commands",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "// tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo"
+        }
+      ],
+      "text": "A package groups related types, gives them qualified names and affects accessibility. Put each class in the matching folder, declare its package, then import the class where used. Compile from the common source root and run with the output directory on the classpath. // tools/Message.java\npackage tools;\npublic class Message {\n    public static String greet() { return \"Hello\"; }\n}\n\n// Demo.java\nimport tools.Message;\npublic class Demo {\n    public static void main(String[] args) {\n        System.out.println(Message.greet());\n    }\n}\n\n// Terminal, from source root:\n// javac -d out tools/Message.java Demo.java\n// java -cp out Demo",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q4a-answer": {
+      "title": "Demonstrate try, multiple catch blocks, finally and throw.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Check the input, throw for an invalid value, then catch each relevant type. finally runs when normal exception processing leaves the block."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "public class Demo {\n    public static void main(String[] args) {\n        try {\n            if (args.length == 0) throw new IllegalArgumentException(\"Missing input\");\n            int number = Integer.parseInt(args[0]);\n            if (number < 0) throw new IllegalArgumentException(\"Negative input\");\n            System.out.println(number);\n        } catch (NumberFormatException e) {\n            System.out.println(\"Enter an integer.\");\n        } catch (IllegalArgumentException e) {\n            System.out.println(e.getMessage());\n        } finally {\n            System.out.println(\"Done\");\n        }\n    }\n}"
+        }
+      ],
+      "text": "Check the input, throw for an invalid value, then catch each relevant type. finally runs when normal exception processing leaves the block. public class Demo {\n    public static void main(String[] args) {\n        try {\n            if (args.length == 0) throw new IllegalArgumentException(\"Missing input\");\n            int number = Integer.parseInt(args[0]);\n            if (number < 0) throw new IllegalArgumentException(\"Negative input\");\n            System.out.println(number);\n        } catch (NumberFormatException e) {\n            System.out.println(\"Enter an integer.\");\n        } catch (IllegalArgumentException e) {\n            System.out.println(e.getMessage());\n        } finally {\n            System.out.println(\"Done\");\n        }\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q4b-answer": {
+      "title": "Draw the Java thread life cycle and distinguish a process and a thread.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "NEW precedes start. RUNNABLE includes ready or executing. A thread can move to BLOCKED for a monitor, WAITING for an untimed wait, or TIMED_WAITING during sleep or a timed wait. It can become RUNNABLE again when the monitor is acquired or the wait ends. When run completes the state is TERMINATED.",
+            "A process has its own address space. Threads share the process heap but have separate execution stacks. Two editor processes are isolated, while one editor can use an interface thread and a background worker."
+          ],
+          "diagram": "s4-thread"
+        }
+      ],
+      "text": "NEW precedes start. RUNNABLE includes ready or executing. A thread can move to BLOCKED for a monitor, WAITING for an untimed wait, or TIMED_WAITING during sleep or a timed wait. It can become RUNNABLE again when the monitor is acquired or the wait ends. When run completes the state is TERMINATED. A process has its own address space. Threads share the process heap but have separate execution stacks. Two editor processes are isolated, while one editor can use an interface thread and a background worker.",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q4c-answer": {
+      "title": "Demonstrate a user-defined invalid-age exception with try, catch, throw and finally.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "For this example, the eligibility rule is age at least 18. A custom checked exception signals an invalid age."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "class InvalidAgeException extends Exception {\n    InvalidAgeException(String message) { super(message); }\n}\npublic class Demo {\n    static void check(int age) throws InvalidAgeException {\n        if (age < 18) throw new InvalidAgeException(\"Age must be at least 18\");\n    }\n    public static void main(String[] args) {\n        try {\n            check(16);\n            System.out.println(\"Accepted\");\n        } catch (InvalidAgeException e) {\n            System.out.println(e.getMessage());\n        } finally {\n            System.out.println(\"Check complete\");\n        }\n    }\n}"
+        }
+      ],
+      "text": "For this example, the eligibility rule is age at least 18. A custom checked exception signals an invalid age. class InvalidAgeException extends Exception {\n    InvalidAgeException(String message) { super(message); }\n}\npublic class Demo {\n    static void check(int age) throws InvalidAgeException {\n        if (age < 18) throw new InvalidAgeException(\"Age must be at least 18\");\n    }\n    public static void main(String[] args) {\n        try {\n            check(16);\n            System.out.println(\"Accepted\");\n        } catch (InvalidAgeException e) {\n            System.out.println(e.getMessage());\n        } finally {\n            System.out.println(\"Check complete\");\n        }\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q5a-answer": {
+      "title": "Read and write a file using FileInputStream and FileOutputStream.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "Use try-with-resources to close the streams. Write UTF-8 bytes then read them back. readAllBytes is appropriate here because the known output is small."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "import java.io.*;\nimport java.nio.charset.StandardCharsets;\npublic class Demo {\n    public static void main(String[] args) throws IOException {\n        try (FileOutputStream out = new FileOutputStream(\"sample.txt\")) {\n            out.write(\"Exam Desk\".getBytes(StandardCharsets.UTF_8));\n        }\n        try (FileInputStream in = new FileInputStream(\"sample.txt\")) {\n            System.out.println(new String(in.readAllBytes(), StandardCharsets.UTF_8));\n        }\n    }\n}"
+        }
+      ],
+      "text": "Use try-with-resources to close the streams. Write UTF-8 bytes then read them back. readAllBytes is appropriate here because the known output is small. import java.io.*;\nimport java.nio.charset.StandardCharsets;\npublic class Demo {\n    public static void main(String[] args) throws IOException {\n        try (FileOutputStream out = new FileOutputStream(\"sample.txt\")) {\n            out.write(\"Exam Desk\".getBytes(StandardCharsets.UTF_8));\n        }\n        try (FileInputStream in = new FileInputStream(\"sample.txt\")) {\n            System.out.println(new String(in.readAllBytes(), StandardCharsets.UTF_8));\n        }\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    },
+    "java-s4-26end-q5b-answer": {
+      "title": "Explain File, directory handling and FilenameFilter with an example.",
+      "sections": [
+        {
+          "title": "Explanation",
+          "paragraphs": [],
+          "bullets": [
+            "File represents a path to a file or directory. Common operations include exists, isDirectory and mkdirs. list(FilenameFilter) checks name entries and can return null if the path is not a directory or listing fails."
+          ]
+        },
+        {
+          "title": "Java example",
+          "paragraphs": [],
+          "bullets": [],
+          "code": "import java.io.File;\nimport java.io.FilenameFilter;\npublic class Demo {\n    public static void main(String[] args) {\n        File directory = new File(\".\");\n        FilenameFilter textFiles = (dir, name) ->\n            name.endsWith(\".txt\") && new File(dir, name).isFile();\n        String[] names = directory.list(textFiles);\n        if (names == null) return;\n        for (String name : names) System.out.println(name);\n    }\n}"
+        }
+      ],
+      "text": "File represents a path to a file or directory. Common operations include exists, isDirectory and mkdirs. list(FilenameFilter) checks name entries and can return null if the path is not a directory or listing fails. import java.io.File;\nimport java.io.FilenameFilter;\npublic class Demo {\n    public static void main(String[] args) {\n        File directory = new File(\".\");\n        FilenameFilter textFiles = (dir, name) ->\n            name.endsWith(\".txt\") && new File(dir, name).isFile();\n        String[] names = directory.list(textFiles);\n        if (names == null) return;\n        for (String name : names) System.out.println(name);\n    }\n}",
+      "externalReferences": [
+        {
+          "title": "dev.java · Learning Java",
+          "url": "https://dev.java/learn/"
+        },
+        {
+          "title": "Oracle · Processes and threads",
+          "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/procthread.html"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "s4-thread": {
+      "caption": "Java thread states and common transitions",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 212\" role=\"img\" aria-label=\"Java thread states and common transitions\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<path d=\"M105 65h76m-7-5 7 5-7 5M335 65h132m-7-5 7 5-7 5M252 89v45m-5-7 5 7 5-7m35 7V89m-5 7 5-7 5 7\"/>\n<rect x=\"27\" y=\"42\" width=\"78\" height=\"47\"/><rect x=\"181\" y=\"42\" width=\"154\" height=\"47\"/>\n<rect x=\"467\" y=\"42\" width=\"188\" height=\"47\"/><rect x=\"151\" y=\"134\" width=\"390\" height=\"47\"/>\n<g fill=\"#17283c\" stroke=\"none\" text-anchor=\"middle\" font-size=\"16\"><text x=\"65\" y=\"71\">NEW</text>\n<text x=\"257\" y=\"71\">RUNNABLE</text><text x=\"560\" y=\"71\">TERMINATED</text>\n<text x=\"346\" y=\"163\">BLOCKED / WAITING / TIMED_WAITING</text><text x=\"143\" y=\"55\" font-size=\"12\">start</text><text x=\"401\" y=\"55\" font-size=\"12\">run ends</text></g></g></svg>"
+    }
+  }
+}

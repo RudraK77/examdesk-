@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Student usage | Exam Desk{% endblock %}
+{% block section %}OWNER VIEW{% endblock %}
+{% block body %}
+<h1>Student usage</h1>
+<dl class="usage-totals">
+  <div><dt>Registered accounts</dt><dd>{{ registered }}</dd></div>
+  <div><dt>Opened a subject</dt><dd>{{ studied }}</dd></div>
+  <div><dt>Studied in the last 30 days</dt><dd>{{ active }}</dd></div>
+</dl>
+<p>Each student account counts once per total. Opening a subject records study activity. Owner and disabled accounts are excluded.</p>
+<a href="{% url 'desk' %}">Back to Exam Desk</a>
+{% endblock %}

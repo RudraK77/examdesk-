@@ -1,0 +1,2480 @@
+{
+  "version": "2.0",
+  "subject": "Computer Organization",
+  "course": "CSPCC1004 / ITPCC1001 · First year",
+  "academicYear": 1,
+  "uploadCount": 4,
+  "papers": [
+    {
+      "id": "co-ct1",
+      "name": "CT1 · 4 Apr 2024",
+      "type": "CT1",
+      "year": 2024,
+      "date": "2024-04-04",
+      "marks": 10,
+      "files": [
+        "co/2023-17.jpg"
+      ],
+      "instructions": "Answer any two of three questions.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "co-ct2",
+      "name": "CT2 · 28 Mar 2024",
+      "type": "CT2",
+      "year": 2024,
+      "date": "2024-03-28",
+      "marks": 10,
+      "files": [
+        "co/2023-18.jpg"
+      ],
+      "instructions": "Answer any two of three questions.",
+      "note": "The test numbers and dates follow the printed headings."
+    },
+    {
+      "id": "co-2024-05-24",
+      "name": "End Semester · 2024-05-24",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2024,
+      "date": "2024-05-24",
+      "marks": 30,
+      "files": [
+        "co/2024-05-24-1.jpg"
+      ],
+      "instructions": "Choose two of the three options in each question.",
+      "note": "second sem.pdf, page 13.",
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "id": "co-2025-03-21",
+      "name": "ISE-I · 2025-03-21",
+      "type": "CT1",
+      "printedExam": "ISE-I",
+      "year": 2025,
+      "date": "2025-03-21",
+      "marks": 10,
+      "files": [
+        "co/2025-03-21-1.jpg"
+      ],
+      "instructions": "Answer any two. Q3 has two compulsory subparts if selected.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 1. The upper half of the PDF page contains this paper.",
+      "sourcePages": [
+        1
+      ]
+    },
+    {
+      "id": "co-2025-04-17",
+      "name": "ISE-II · 2025-04-17",
+      "type": "CT2",
+      "printedExam": "ISE-II",
+      "year": 2025,
+      "date": "2025-04-17",
+      "marks": 10,
+      "files": [
+        "co/2025-04-17-1.jpg"
+      ],
+      "instructions": "Answer any two. Q3 has two compulsory subparts if selected.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 1. The lower half of the PDF page contains this paper.",
+      "sourcePages": [
+        1
+      ]
+    },
+    {
+      "id": "co-2025-05-24",
+      "name": "End Semester · 2025-05-24",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "year": 2025,
+      "date": "2025-05-24",
+      "marks": 30,
+      "files": [
+        "co/2025-05-24-1.jpg"
+      ],
+      "instructions": "Choose two of the three options in each question.",
+      "note": "DocScanner 18-Apr-2026 8-28 pm.pdf, page 19.",
+      "sourcePages": [
+        19
+      ]
+    },
+    {
+      "id": "co-sem1-ct1-2026",
+      "name": "CT1 · 2026",
+      "date": null,
+      "year": 2026,
+      "type": "CT1",
+      "printedExam": "CT1",
+      "marks": 10,
+      "files": [
+        "co/sem1-03.jpg"
+      ],
+      "sourcePages": [
+        3
+      ],
+      "instructions": "Printed general instruction: “Attempt any three questions.” Q1 is marked “Compulsory.” Q2 says “Attempt any One.”",
+      "note": "Test Papers semester 1.pdf, page 3. The paper prints the year only. The three prompts each have an answer in Exam Desk.",
+      "printedCourse": "CSPCC1004"
+    },
+    {
+      "id": "co-sem1-ct2-2026",
+      "name": "CT2 · 2026",
+      "date": null,
+      "year": 2026,
+      "type": "CT2",
+      "printedExam": "CT2",
+      "marks": 10,
+      "files": [
+        "co/sem1-04.jpg"
+      ],
+      "sourcePages": [
+        4
+      ],
+      "instructions": "Printed general instruction: “Attempt any three questions.” Q1 is marked “Compulsory.” Q2 says “Attempt any One.”",
+      "note": "Test Papers semester 1.pdf, page 4. The paper prints the year only. The three prompts each have an answer in Exam Desk.",
+      "printedCourse": "CSPCC1004"
+    }
+  ],
+  "questions": [
+    {
+      "id": "co-q01",
+      "paper": "co-ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "answers": [
+        "cloud"
+      ],
+      "title": "Differentiate between SaaS, PaaS and IaaS.",
+      "original": "Differentiate between SaaS, PaaS and IaaS.",
+      "topic": "Computer systems",
+      "page": 17,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-cloud"
+    },
+    {
+      "id": "co-q02",
+      "paper": "co-ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "answers": [
+        "x86"
+      ],
+      "title": "Explain the evolution of Intel x86 architecture.",
+      "original": "Explain the evolution of Intel x86 architecture.",
+      "topic": "Computer systems",
+      "page": 17,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-x86"
+    },
+    {
+      "id": "co-q03",
+      "paper": "co-ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "answers": [
+        "bus"
+      ],
+      "title": "Describe the computer interconnection structure.",
+      "original": "Describe the computer interconnection structure.",
+      "topic": "Computer systems",
+      "page": 17,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-bus"
+    },
+    {
+      "id": "co-q04",
+      "paper": "co-ct2",
+      "ref": "Q1",
+      "marks": 5,
+      "answers": [
+        "ssd"
+      ],
+      "title": "Draw and explain solid-state drive architecture.",
+      "original": "Draw and explain solid-state drive architecture.",
+      "topic": "Memory and I/O",
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-ssd"
+    },
+    {
+      "id": "co-q05",
+      "paper": "co-ct2",
+      "ref": "Q2",
+      "marks": 5,
+      "answers": [
+        "dma"
+      ],
+      "title": "What is DMA? Draw its block diagram and explain how it transfers data from a peripheral.",
+      "original": "What is DMA? Draw its block diagram and explain how it transfers data from a peripheral.",
+      "topic": "Memory and I/O",
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-dma"
+    },
+    {
+      "id": "co-q06",
+      "paper": "co-ct2",
+      "ref": "Q3",
+      "marks": 5,
+      "answers": [
+        "interrupt"
+      ],
+      "title": "Write a short note on interrupt-driven I/O.",
+      "original": "Write a short note on interrupt-driven I/O.",
+      "topic": "Memory and I/O",
+      "page": 18,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-interrupt"
+    },
+    {
+      "id": "co-2024-05-24-q1a",
+      "paper": "co-2024-05-24",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Draw and explain the instruction cycle.",
+      "original": "Draw and explain the instruction cycle.",
+      "topic": "Processor and instruction set",
+      "answers": [
+        "co-2024-05-24-q1a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q1a"
+    },
+    {
+      "id": "co-2024-05-24-q1b",
+      "paper": "co-2024-05-24",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Explain cache memory and its principles.",
+      "original": "Explain cache memory and its principles.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2024-05-24-q1b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q1b"
+    },
+    {
+      "id": "co-2024-05-24-q1c",
+      "paper": "co-2024-05-24",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "Define a bus and explain its structure with a diagram.",
+      "original": "Define a bus and explain its structure with a diagram.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2024-05-24-q1c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q1c"
+    },
+    {
+      "id": "co-2024-05-24-q2a",
+      "paper": "co-2024-05-24",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Explain RAID and its levels.",
+      "original": "Explain RAID and its levels.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2024-05-24-q2a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q2a"
+    },
+    {
+      "id": "co-2024-05-24-q2b",
+      "paper": "co-2024-05-24",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Explain the I/O module and transfer methods.",
+      "original": "Explain the I/O module and transfer methods.",
+      "topic": "Input and output",
+      "answers": [
+        "co-2024-05-24-q2b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q2b"
+    },
+    {
+      "id": "co-2024-05-24-q2c",
+      "paper": "co-2024-05-24",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "title": "Describe flash memory and its types.",
+      "original": "Describe flash memory and its types.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2024-05-24-q2c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q2c"
+    },
+    {
+      "id": "co-2024-05-24-q3a",
+      "paper": "co-2024-05-24",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Illustrate Booth’s multiplication algorithm with an example.",
+      "original": "Illustrate Booth’s multiplication algorithm with an example.",
+      "topic": "Digital representation",
+      "answers": [
+        "co-2024-05-24-q3a-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q3a"
+    },
+    {
+      "id": "co-2024-05-24-q3b",
+      "paper": "co-2024-05-24",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Show Boolean distributive and associative laws with a truth table.",
+      "original": "Show Boolean distributive and associative laws with a truth table.",
+      "topic": "Digital representation",
+      "answers": [
+        "co-2024-05-24-q3b-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q3b"
+    },
+    {
+      "id": "co-2024-05-24-q3c",
+      "paper": "co-2024-05-24",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "title": "List and explain the main instruction-set operations.",
+      "original": "List and explain the main instruction-set operations.",
+      "topic": "Processor and instruction set",
+      "answers": [
+        "co-2024-05-24-q3c-answer"
+      ],
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2024-05-24-q3c"
+    },
+    {
+      "id": "co-2025-03-21-q1",
+      "paper": "co-2025-03-21",
+      "ref": "Q1",
+      "marks": 5,
+      "title": "Explain cloud computing and its services.",
+      "original": "Explain cloud computing and its services.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2025-03-21-q1-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-03-21-q1"
+    },
+    {
+      "id": "co-2025-03-21-q2",
+      "paper": "co-2025-03-21",
+      "ref": "Q2",
+      "marks": 5,
+      "title": "Explain the structure and functions of a computer.",
+      "original": "Explain the structure and functions of a computer.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2025-03-21-q2-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-03-21-q2"
+    },
+    {
+      "id": "co-2025-03-21-q3a",
+      "paper": "co-2025-03-21",
+      "ref": "Q3(a)",
+      "marks": 3,
+      "title": "Differentiate between RAM and ROM.",
+      "original": "Differentiate between RAM and ROM.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-03-21-q3a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-03-21-q3a"
+    },
+    {
+      "id": "co-2025-03-21-q3b",
+      "paper": "co-2025-03-21",
+      "ref": "Q3(b)",
+      "marks": 2,
+      "title": "State Amdahl’s law and Little’s law.",
+      "original": "State Amdahl’s law and Little’s law.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2025-03-21-q3b-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-03-21-q3b"
+    },
+    {
+      "id": "co-2025-04-17-q1",
+      "paper": "co-2025-04-17",
+      "ref": "Q1",
+      "marks": 5,
+      "title": "Explain semiconductor memory and its types.",
+      "original": "Explain semiconductor memory and its types.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-04-17-q1-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-04-17-q1"
+    },
+    {
+      "id": "co-2025-04-17-q2",
+      "paper": "co-2025-04-17",
+      "ref": "Q2",
+      "marks": 5,
+      "title": "Explain the working of a magnetic disk.",
+      "original": "Explain the working of a magnetic disk.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-04-17-q2-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-04-17-q2"
+    },
+    {
+      "id": "co-2025-04-17-q3a",
+      "paper": "co-2025-04-17",
+      "ref": "Q3(a)",
+      "marks": 3,
+      "title": "What is optical memory?",
+      "original": "What is optical memory?",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-04-17-q3a-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-04-17-q3a"
+    },
+    {
+      "id": "co-2025-04-17-q3b",
+      "paper": "co-2025-04-17",
+      "ref": "Q3(b)",
+      "marks": 2,
+      "title": "Describe an I/O processor.",
+      "original": "Describe an I/O processor.",
+      "topic": "Input and output",
+      "answers": [
+        "co-2025-04-17-q3b-answer"
+      ],
+      "page": 1,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-04-17-q3b"
+    },
+    {
+      "id": "co-2025-05-24-q1a",
+      "paper": "co-2025-05-24",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "title": "Explain the Intel 8086 architecture.",
+      "original": "Explain the Intel 8086 architecture.",
+      "topic": "Processor and instruction set",
+      "answers": [
+        "co-2025-05-24-q1a-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q1a"
+    },
+    {
+      "id": "co-2025-05-24-q1b",
+      "paper": "co-2025-05-24",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "title": "Explain cloud computing with IaaS, PaaS and SaaS.",
+      "original": "Explain cloud computing with IaaS, PaaS and SaaS.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2025-05-24-q1b-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q1b"
+    },
+    {
+      "id": "co-2025-05-24-q1c",
+      "paper": "co-2025-05-24",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "title": "State and explain Amdahl’s law and Little’s law.",
+      "original": "State and explain Amdahl’s law and Little’s law.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-2025-05-24-q1c-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q1c"
+    },
+    {
+      "id": "co-2025-05-24-q2a",
+      "paper": "co-2025-05-24",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Explain how a magnetic disk works with a diagram.",
+      "original": "Explain how a magnetic disk works with a diagram.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-05-24-q2a-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q2a"
+    },
+    {
+      "id": "co-2025-05-24-q2b",
+      "paper": "co-2025-05-24",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Explain semiconductor memory, PROM, EPROM and EEPROM.",
+      "original": "Explain semiconductor memory, PROM, EPROM and EEPROM.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-05-24-q2b-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q2b"
+    },
+    {
+      "id": "co-2025-05-24-q2c",
+      "paper": "co-2025-05-24",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "title": "Explain optical memory with an example.",
+      "original": "Explain optical memory with an example.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-2025-05-24-q2c-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q2c"
+    },
+    {
+      "id": "co-2025-05-24-q3a",
+      "paper": "co-2025-05-24",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "title": "Explain integer representation and give AND and XNOR truth tables.",
+      "original": "Explain integer representation and give AND and XNOR truth tables.",
+      "topic": "Digital representation",
+      "answers": [
+        "co-2025-05-24-q3a-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q3a"
+    },
+    {
+      "id": "co-2025-05-24-q3b",
+      "paper": "co-2025-05-24",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "title": "Differentiate between a CPU and a GPU.",
+      "original": "Differentiate between a CPU and a GPU.",
+      "topic": "Parallel processing",
+      "answers": [
+        "co-2025-05-24-q3b-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q3b"
+    },
+    {
+      "id": "co-2025-05-24-q3c",
+      "paper": "co-2025-05-24",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "title": "Explain NUMA architecture and parallel processing.",
+      "original": "Explain NUMA architecture and parallel processing.",
+      "topic": "Parallel processing",
+      "answers": [
+        "co-2025-05-24-q3c-answer"
+      ],
+      "page": 19,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-2025-05-24-q3c"
+    },
+    {
+      "id": "co-sem1-ct1-2026-q1",
+      "paper": "co-sem1-ct1-2026",
+      "ref": "Q1",
+      "marks": 5,
+      "title": "Define embedded system, cloud computing and bus interconnection.",
+      "original": "Define embedded system, cloud computing and bus interconnection.",
+      "topic": "Computer systems",
+      "answers": [
+        "co-sem1-ct1-2026-q1-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct1-2026-q1"
+    },
+    {
+      "id": "co-sem1-ct1-2026-q2a",
+      "paper": "co-sem1-ct1-2026",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Draw the Von Neumann architecture and explain its components.",
+      "original": "Draw the Von Neumann architecture and explain its components.",
+      "topic": "Processor and instruction set",
+      "answers": [
+        "co-sem1-ct1-2026-q2a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct1-2026-q2a"
+    },
+    {
+      "id": "co-sem1-ct1-2026-q2b",
+      "paper": "co-sem1-ct1-2026",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Explain the basic instruction cycle with a diagram.",
+      "original": "Explain the basic instruction cycle with a diagram.",
+      "topic": "Processor and instruction set",
+      "answers": [
+        "co-sem1-ct1-2026-q2b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct1-2026-q2b"
+    },
+    {
+      "id": "co-sem1-ct2-2026-q1",
+      "paper": "co-sem1-ct2-2026",
+      "ref": "Q1",
+      "marks": 5,
+      "title": "Differentiate programmed I/O and interrupt-driven I/O with flowcharts.",
+      "original": "Differentiate programmed I/O and interrupt-driven I/O with flowcharts.",
+      "topic": "Input and output",
+      "answers": [
+        "co-sem1-ct2-2026-q1-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct2-2026-q1"
+    },
+    {
+      "id": "co-sem1-ct2-2026-q2a",
+      "paper": "co-sem1-ct2-2026",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "title": "Define an I/O module, explain its functions and why it is needed.",
+      "original": "Define an I/O module, explain its functions and why it is needed.",
+      "topic": "Input and output",
+      "answers": [
+        "co-sem1-ct2-2026-q2a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct2-2026-q2a"
+    },
+    {
+      "id": "co-sem1-ct2-2026-q2b",
+      "paper": "co-sem1-ct2-2026",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "title": "Describe RAM and classify it as SRAM and DRAM.",
+      "original": "Describe RAM and classify it as SRAM and DRAM.",
+      "topic": "Memory and storage",
+      "answers": [
+        "co-sem1-ct2-2026-q2b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "co-sem1-ct2-2026-q2b"
+    }
+  ],
+  "answers": {
+    "cloud": {
+      "title": "Differentiate between SaaS, PaaS and IaaS.",
+      "sections": [
+        {
+          "title": "Cloud service models",
+          "paragraphs": [
+            "The three models differ in what the provider manages and what the customer controls."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Compare responsibilities",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Model",
+              "Provider supplies",
+              "Customer manages",
+              "Example use"
+            ],
+            "rows": [
+              [
+                "SaaS · Software as a Service",
+                "A working application and its platform",
+                "Users, settings and use of their data",
+                "Use a webmail application"
+              ],
+              [
+                "PaaS · Platform as a Service",
+                "Managed runtime and deployment platform",
+                "Application code, data and configuration",
+                "Deploy a web app to a managed runtime"
+              ],
+              [
+                "IaaS · Infrastructure as a Service",
+                "Virtual compute, storage and networking",
+                "Guest OS, installed programs and data",
+                "Set up a server on a virtual machine"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Key distinction",
+          "paragraphs": [],
+          "bullets": [
+            "As you move from SaaS to IaaS, you gain more control and take on more system management."
+          ]
+        }
+      ],
+      "text": "Differentiate between SaaS, PaaS and IaaS.\nCloud service models\nThe three models differ in what the provider manages and what the customer controls.\n\nCompare responsibilities\n{'headers': ['Model', 'Provider supplies', 'Customer manages', 'Example use'], 'rows': [['SaaS · Software as a Service', 'A working application and its platform', 'Users, settings and use of their data', 'Use a webmail application'], ['PaaS · Platform as a Service', 'Managed runtime and deployment platform', 'Application code, data and configuration', 'Deploy a web app to a managed runtime'], ['IaaS · Infrastructure as a Service', 'Virtual compute, storage and networking', 'Guest OS, installed programs and data', 'Set up a server on a virtual machine']]}\nKey distinction\nAs you move from SaaS to IaaS, you gain more control and take on more system management.\n",
+      "externalReferences": [
+        {
+          "title": "NIST SP 800-145",
+          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+        }
+      ]
+    },
+    "x86": {
+      "title": "Explain the evolution of Intel x86 architecture.",
+      "sections": [
+        {
+          "title": "What x86 means",
+          "paragraphs": [
+            "x86 is a family of instruction sets derived from Intel’s 8086. Later processors added new ways of operating while keeping support for much of the older instruction set."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Key changes",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Generation",
+              "What changed"
+            ],
+            "rows": [
+              [
+                "8086 and 8088",
+                "16-bit registers and segmented addressing. The 8088 used an 8-bit external data bus."
+              ],
+              [
+                "80286",
+                "Protected mode added hardware support for memory protection."
+              ],
+              [
+                "80386",
+                "32-bit registers and addresses, paging and improved protected-mode support."
+              ],
+              [
+                "80486",
+                "Integrated L1 cache and a pipelined design. The 486DX included an on-chip floating-point unit."
+              ],
+              [
+                "Pentium and later IA-32",
+                "Multiple instructions could begin in one cycle. Later generations added more advanced execution and instruction extensions."
+              ],
+              [
+                "Intel 64",
+                "Added 64-bit operation and more general-purpose registers in 64-bit mode. Compatibility modes support older software as allowed by the OS."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain the evolution of Intel x86 architecture.\nWhat x86 means\nx86 is a family of instruction sets derived from Intel’s 8086. Later processors added new ways of operating while keeping support for much of the older instruction set.\n\nKey changes\n{'headers': ['Generation', 'What changed'], 'rows': [['8086 and 8088', '16-bit registers and segmented addressing. The 8088 used an 8-bit external data bus.'], ['80286', 'Protected mode added hardware support for memory protection.'], ['80386', '32-bit registers and addresses, paging and improved protected-mode support.'], ['80486', 'Integrated L1 cache and a pipelined design. The 486DX included an on-chip floating-point unit.'], ['Pentium and later IA-32', 'Multiple instructions could begin in one cycle. Later generations added more advanced execution and instruction extensions.'], ['Intel 64', 'Added 64-bit operation and more general-purpose registers in 64-bit mode. Compatibility modes support older software as allowed by the OS.']]}",
+      "externalReferences": [
+        {
+          "title": "Intel architecture manual, chapter 2",
+          "url": "https://cdrdv2-public.intel.com/782149/253665-sdm-vol-1.pdf"
+        }
+      ]
+    },
+    "bus": {
+      "title": "Describe the computer interconnection structure.",
+      "sections": [
+        {
+          "title": "What it connects",
+          "paragraphs": [
+            "The interconnection structure carries requests and data among the CPU, memory and input/output controllers. A shared system bus is one way to build it."
+          ],
+          "bullets": [],
+          "diagram": "bus"
+        },
+        {
+          "title": "Signals on the bus",
+          "paragraphs": [],
+          "bullets": [
+            "Address lines select a memory location or device.",
+            "Data lines carry the value being read or written.",
+            "Control lines specify the operation and timing, such as read, write and acknowledgement. A shared bus also needs arbitration when several devices request it."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For a memory read, the CPU places an address on the bus and issues a read request. Memory returns the requested data once it is ready. With a shared bus only the selected master drives a transaction. Point-to-point links can reduce contention."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Describe the computer interconnection structure.\nWhat it connects\nThe interconnection structure carries requests and data among the CPU, memory and input/output controllers. A shared system bus is one way to build it.\n\nSignals on the bus\nAddress lines select a memory location or device.\nData lines carry the value being read or written.\nControl lines specify the operation and timing, such as read, write and acknowledgement. A shared bus also needs arbitration when several devices request it.\n\nExample\nFor a memory read, the CPU places an address on the bus and issues a read request. Memory returns the requested data once it is ready. With a shared bus only the selected master drives a transaction. Point-to-point links can reduce contention.\n",
+      "externalReferences": []
+    },
+    "ssd": {
+      "title": "Draw and explain solid-state drive architecture.",
+      "sections": [
+        {
+          "title": "Main blocks",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "ssd"
+        },
+        {
+          "title": "How it works",
+          "paragraphs": [],
+          "bullets": [
+            "Host interface receives read and write commands from the operating system.",
+            "The SSD controller maps each logical block address to a physical location in NAND flash. This mapping is part of the flash translation layer.",
+            "NAND reads and programs pages but erases larger blocks. To update data, the controller usually writes a fresh page and marks the old one invalid.",
+            "Garbage collection reclaims blocks with invalid pages. Wear levelling spreads erases, and error-correcting codes help recover bits.",
+            "A buffer may hold recent data or mapping entries. Some drives use no separate DRAM."
+          ]
+        }
+      ],
+      "text": "Draw and explain solid-state drive architecture.\nMain blocks\n\nHow it works\nHost interface receives read and write commands from the operating system.\nThe SSD controller maps each logical block address to a physical location in NAND flash. This mapping is part of the flash translation layer.\nNAND reads and programs pages but erases larger blocks. To update data, the controller usually writes a fresh page and marks the old one invalid.\nGarbage collection reclaims blocks with invalid pages. Wear levelling spreads erases, and error-correcting codes help recover bits.\nA buffer may hold recent data or mapping entries. Some drives use no separate DRAM.\n",
+      "externalReferences": []
+    },
+    "dma": {
+      "title": "What is DMA? Draw its block diagram and explain how it transfers data from a peripheral.",
+      "sections": [
+        {
+          "title": "Direct memory access",
+          "paragraphs": [
+            "DMA allows a controller to move a block between a device and main memory without the CPU copying each byte or word."
+          ],
+          "bullets": [],
+          "diagram": "dma"
+        },
+        {
+          "title": "Device-to-memory transfer",
+          "paragraphs": [],
+          "bullets": [
+            "The CPU sets the memory destination, direction and count, and starts the DMA channel.",
+            "When the device is ready, the DMA controller obtains access to the bus or interconnect.",
+            "It reads data from the device and writes it to memory. It advances the memory address and updates the remaining count.",
+            "On completion or error, it sets status and usually interrupts the CPU. The CPU can perform other work between setup and completion."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "What is DMA? Draw its block diagram and explain how it transfers data from a peripheral.\nDirect memory access\nDMA allows a controller to move a block between a device and main memory without the CPU copying each byte or word.\n\nDevice-to-memory transfer\nThe CPU sets the memory destination, direction and count, and starts the DMA channel.\nWhen the device is ready, the DMA controller obtains access to the bus or interconnect.\nIt reads data from the device and writes it to memory. It advances the memory address and updates the remaining count.\nOn completion or error, it sets status and usually interrupts the CPU. The CPU can perform other work between setup and completion.\n",
+      "externalReferences": []
+    },
+    "interrupt": {
+      "title": "Write a short note on interrupt-driven I/O.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "With interrupt-driven I/O, the CPU starts an operation and continues other work. The device requests service when ready, so the CPU need not keep testing its status."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Sequence",
+          "paragraphs": [],
+          "bullets": [
+            "The device raises an interrupt request. The processor or interrupt controller identifies the request and its priority.",
+            "The CPU saves the information required to resume and runs the interrupt service routine (ISR).",
+            "The ISR checks status, reads or writes the required data as needed, and acknowledges the event.",
+            "The return from interrupt restores the saved state. The earlier work can resume."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "When it is useful",
+          "paragraphs": [],
+          "bullets": [
+            "Interrupts suit events that arrive occasionally, such as keystrokes. A large data block often uses DMA, with an interrupt only to report completion."
+          ]
+        }
+      ],
+      "text": "Write a short note on interrupt-driven I/O.\nMeaning\nWith interrupt-driven I/O, the CPU starts an operation and continues other work. The device requests service when ready, so the CPU need not keep testing its status.\n\nSequence\nThe device raises an interrupt request. The processor or interrupt controller identifies the request and its priority.\nThe CPU saves the information required to resume and runs the interrupt service routine (ISR).\nThe ISR checks status, reads or writes the required data as needed, and acknowledges the event.\nThe return from interrupt restores the saved state. The earlier work can resume.\n\nWhen it is useful\nInterrupts suit events that arrive occasionally, such as keystrokes. A large data block often uses DMA, with an interrupt only to report completion.\n",
+      "externalReferences": []
+    },
+    "co-2024-05-24-q1a-answer": {
+      "title": "Draw and explain the instruction cycle.",
+      "sections": [
+        {
+          "title": "Stages",
+          "paragraphs": [],
+          "bullets": [
+            "Fetch the instruction at the program counter (PC) into the instruction register and advance the PC.",
+            "Decode the opcode and determine which operands are needed. Fetch operands from registers or memory as required.",
+            "Execute the operation and store its result or update the PC. Check for pending interrupts and service one if enabled."
+          ],
+          "diagram": "cycle"
+        }
+      ],
+      "text": "Stages Fetch the instruction at the program counter (PC) into the instruction register and advance the PC. Decode the opcode and determine which operands are needed. Fetch operands from registers or memory as required. Execute the operation and store its result or update the PC. Check for pending interrupts and service one if enabled.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2024-05-24-q1b-answer": {
+      "title": "Explain cache memory and its principles.",
+      "sections": [
+        {
+          "title": "Cache and locality",
+          "paragraphs": [],
+          "bullets": [
+            "A cache is a small, fast memory that keeps copies of recently used blocks from a slower memory.",
+            "Temporal locality means a recently used item is likely to be used again. Spatial locality means nearby addresses are likely to be used soon.",
+            "The cache splits an address into tag, index and block offset. A matching valid tag gives a hit. A miss fetches the block from the next level.",
+            "Mapping can be direct, fully associative or set associative. When a set is full, a policy such as LRU chooses a block to replace.",
+            "Write-through updates the next level on each write. Write-back updates it when a dirty block is evicted."
+          ]
+        }
+      ],
+      "text": "Cache and locality A cache is a small, fast memory that keeps copies of recently used blocks from a slower memory. Temporal locality means a recently used item is likely to be used again. Spatial locality means nearby addresses are likely to be used soon. The cache splits an address into tag, index and block offset. A matching valid tag gives a hit. A miss fetches the block from the next level. Mapping can be direct, fully associative or set associative. When a set is full, a policy such as LRU chooses a block to replace. Write-through updates the next level on each write. Write-back updates it when a dirty block is evicted.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        }
+      ]
+    },
+    "co-2024-05-24-q1c-answer": {
+      "title": "Define a bus and explain its structure with a diagram.",
+      "sections": [
+        {
+          "title": "System bus",
+          "paragraphs": [],
+          "bullets": [
+            "A bus provides a shared communication path for the CPU, memory and I/O controllers.",
+            "The address bus selects a memory location or I/O port. The data bus carries instructions or data. The control bus carries signals such as read, write, interrupt and clock.",
+            "For a read, the bus master puts the address on the address lines and asserts read. The selected device places the requested value on the data lines."
+          ],
+          "diagram": "bus"
+        }
+      ],
+      "text": "System bus A bus provides a shared communication path for the CPU, memory and I/O controllers. The address bus selects a memory location or I/O port. The data bus carries instructions or data. The control bus carries signals such as read, write, interrupt and clock. For a read, the bus master puts the address on the address lines and asserts read. The selected device places the requested value on the data lines.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2024-05-24-q2a-answer": {
+      "title": "Explain RAID and its levels.",
+      "sections": [
+        {
+          "title": "RAID",
+          "paragraphs": [
+            "A redundant array of independent disks combines drives for speed, capacity or fault tolerance."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Level",
+              "Layout",
+              "Drive failure tolerance"
+            ],
+            "rows": [
+              [
+                "0",
+                "Striping across drives",
+                "None"
+              ],
+              [
+                "1",
+                "Mirroring",
+                "One per mirror pair"
+              ],
+              [
+                "2",
+                "Bit striping with Hamming-code disks",
+                "Depends on code"
+              ],
+              [
+                "3",
+                "Byte striping with a dedicated parity disk",
+                "One drive"
+              ],
+              [
+                "4",
+                "Block striping with a dedicated parity disk",
+                "One drive"
+              ],
+              [
+                "5",
+                "Block striping with distributed parity",
+                "One drive"
+              ],
+              [
+                "6",
+                "Block striping with two distributed parities",
+                "Two drives"
+              ],
+              [
+                "10",
+                "Striping across mirrored pairs",
+                "One per mirror pair"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "RAID A redundant array of independent disks combines drives for speed, capacity or fault tolerance. 0 Striping across drives None 1 Mirroring One per mirror pair 2 Bit striping with Hamming-code disks Depends on code 3 Byte striping with a dedicated parity disk One drive 4 Block striping with a dedicated parity disk One drive 5 Block striping with distributed parity One drive 6 Block striping with two distributed parities Two drives 10 Striping across mirrored pairs One per mirror pair",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2024-05-24-q2b-answer": {
+      "title": "Explain the I/O module and transfer methods.",
+      "sections": [
+        {
+          "title": "I/O module and transfer methods",
+          "paragraphs": [],
+          "bullets": [
+            "The module connects a peripheral to the processor and memory. It provides control, timing, buffering, device status and error reporting.",
+            "Programmed I/O: the CPU polls the device and transfers each item.",
+            "Interrupt-driven I/O: the CPU starts an operation and can do other work until the device interrupts it.",
+            "DMA: the CPU sets up addresses and length. The DMA controller transfers a block between the peripheral and memory, then signals completion."
+          ]
+        }
+      ],
+      "text": "I/O module and transfer methods The module connects a peripheral to the processor and memory. It provides control, timing, buffering, device status and error reporting. Programmed I/O: the CPU polls the device and transfers each item. Interrupt-driven I/O: the CPU starts an operation and can do other work until the device interrupts it. DMA: the CPU sets up addresses and length. The DMA controller transfers a block between the peripheral and memory, then signals completion.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        },
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        }
+      ]
+    },
+    "co-2024-05-24-q2c-answer": {
+      "title": "Describe flash memory and its types.",
+      "sections": [
+        {
+          "title": "Flash memory",
+          "paragraphs": [],
+          "bullets": [
+            "Flash stores bits by holding charge or changing the threshold voltage of a cell. It is nonvolatile and usually erases in blocks.",
+            "NOR flash allows random reads and is common for executable firmware. NAND flash offers high density, reads and writes in pages, and is common in SSDs and memory cards.",
+            "A controller uses error correction and wear levelling because erase cycles are limited."
+          ]
+        }
+      ],
+      "text": "Flash memory Flash stores bits by holding charge or changing the threshold voltage of a cell. It is nonvolatile and usually erases in blocks. NOR flash allows random reads and is common for executable firmware. NAND flash offers high density, reads and writes in pages, and is common in SSDs and memory cards. A controller uses error correction and wear levelling because erase cycles are limited.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2024-05-24-q3a-answer": {
+      "title": "Illustrate Booth’s multiplication algorithm with an example.",
+      "sections": [
+        {
+          "title": "Algorithm",
+          "paragraphs": [],
+          "bullets": [
+            "Use n-bit two’s-complement M and Q. Start with A = 0 and Q₋₁ = 0.",
+            "Inspect (Q₀,Q₋₁). For 01 add M to A, for 10 subtract M, and for 00 or 11 leave A unchanged.",
+            "Arithmetic-right-shift the combined A, Q and Q₋₁. Repeat n times. Read the product from A followed by Q."
+          ],
+          "ordered": true
+        },
+        {
+          "title": "Example: 3 × (−2)",
+          "paragraphs": [
+            "Use 4 bits: M = 0011, Q = 1110. Sign-fill each arithmetic right shift."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Step",
+              "Pair",
+              "Operation",
+              "A after shift",
+              "Q after shift",
+              "Q₋₁"
+            ],
+            "rows": [
+              [
+                "1",
+                "00",
+                "None",
+                "0000",
+                "0111",
+                "0"
+              ],
+              [
+                "2",
+                "10",
+                "A − M",
+                "1110",
+                "1011",
+                "1"
+              ],
+              [
+                "3",
+                "11",
+                "None",
+                "1111",
+                "0101",
+                "1"
+              ],
+              [
+                "4",
+                "11",
+                "None",
+                "1111",
+                "1010",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Product",
+          "paragraphs": [
+            "11111010₂ is −6 in 8-bit two’s complement."
+          ],
+          "bullets": [],
+          "result": true
+        }
+      ],
+      "text": "Algorithm Use n-bit two’s-complement M and Q. Start with A = 0 and Q₋₁ = 0. Inspect (Q₀,Q₋₁). For 01 add M to A, for 10 subtract M, and for 00 or 11 leave A unchanged. Arithmetic-right-shift the combined A, Q and Q₋₁. Repeat n times. Read the product from A followed by Q. Example: 3 × (−2) Use 4 bits: M = 0011, Q = 1110. Sign-fill each arithmetic right shift. 1 00 None 0000 0111 0 2 10 A − M 1110 1011 1 3 11 None 1111 0101 1 4 11 None 1111 1010 1 Product 11111010₂ is −6 in 8-bit two’s complement.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2024-05-24-q3b-answer": {
+      "title": "Show Boolean distributive and associative laws with a truth table.",
+      "sections": [
+        {
+          "title": "Four laws",
+          "paragraphs": [],
+          "bullets": [
+            "A(B+C) = AB+AC.",
+            "A+BC = (A+B)(A+C).",
+            "(A+B)+C = A+(B+C).",
+            "(AB)C = A(BC)."
+          ]
+        },
+        {
+          "title": "Output of both sides of each law",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "C",
+              "AND distributes",
+              "OR distributes",
+              "OR associates",
+              "AND associates"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1",
+                "1",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "1",
+                "1",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "0",
+                "1",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Four laws A(B+C) = AB+AC. A+BC = (A+B)(A+C). (A+B)+C = A+(B+C). (AB)C = A(BC). Output of both sides of each law 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 1 0 1 1 0 1 0 0 0 1 1 0 1 0 1 1 1 1 0 1 1 0 1 1 1 0 1 1 1 1 1 1 1",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2024-05-24-q3c-answer": {
+      "title": "List and explain the main instruction-set operations.",
+      "sections": [
+        {
+          "title": "Operation groups",
+          "paragraphs": [],
+          "bullets": [
+            "Data transfer moves values between registers, memory or I/O. Examples: LOAD, STORE and MOV.",
+            "Arithmetic includes addition, subtraction and multiplication. Logic includes AND, OR, XOR and NOT.",
+            "Shift and rotate instructions move bits. Compare and test instructions update status flags.",
+            "Branch, call and return instructions change the order of execution. System instructions manage privileged operations or interrupt control."
+          ]
+        }
+      ],
+      "text": "Operation groups Data transfer moves values between registers, memory or I/O. Examples: LOAD, STORE and MOV. Arithmetic includes addition, subtraction and multiplication. Logic includes AND, OR, XOR and NOT. Shift and rotate instructions move bits. Compare and test instructions update status flags. Branch, call and return instructions change the order of execution. System instructions manage privileged operations or interrupt control.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-03-21-q1-answer": {
+      "title": "Explain cloud computing and its services.",
+      "sections": [
+        {
+          "title": "Cloud computing and service models",
+          "paragraphs": [
+            "Cloud computing gives on-demand network access to shared resources that can grow or shrink as needed."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Model",
+              "What the provider supplies",
+              "Example use"
+            ],
+            "rows": [
+              [
+                "IaaS",
+                "Virtual machines, storage and networking",
+                "Install and manage your own OS and app on a VM."
+              ],
+              [
+                "PaaS",
+                "Managed OS, runtime and deployment platform",
+                "Deploy code without maintaining the OS."
+              ],
+              [
+                "SaaS",
+                "A complete application",
+                "Use a hosted email or document editor."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Cloud computing and service models Cloud computing gives on-demand network access to shared resources that can grow or shrink as needed. IaaS Virtual machines, storage and networking Install and manage your own OS and app on a VM. PaaS Managed OS, runtime and deployment platform Deploy code without maintaining the OS. SaaS A complete application Use a hosted email or document editor.",
+      "externalReferences": [
+        {
+          "title": "NIST · Definition of cloud computing",
+          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+        },
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-2025-03-21-q2-answer": {
+      "title": "Explain the structure and functions of a computer.",
+      "sections": [
+        {
+          "title": "Structure and functions",
+          "paragraphs": [],
+          "bullets": [
+            "Structure describes how the parts connect. The CPU, main memory and I/O modules exchange information via a system interconnect."
+          ],
+          "diagram": "bus"
+        },
+        {
+          "title": "Four basic functions",
+          "paragraphs": [],
+          "bullets": [
+            "Data processing: the CPU performs arithmetic and logic.",
+            "Data storage: registers and memory hold instructions and data.",
+            "Data movement: buses and I/O controllers transfer information.",
+            "Control: the control unit coordinates execution and signals the required components."
+          ]
+        }
+      ],
+      "text": "Structure and functions Structure describes how the parts connect. The CPU, main memory and I/O modules exchange information via a system interconnect. Four basic functions Data processing: the CPU performs arithmetic and logic. Data storage: registers and memory hold instructions and data. Data movement: buses and I/O controllers transfer information. Control: the control unit coordinates execution and signals the required components.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-03-21-q3a-answer": {
+      "title": "Differentiate between RAM and ROM.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "RAM",
+              "ROM family"
+            ],
+            "rows": [
+              [
+                "Power off",
+                "Ordinary RAM loses data",
+                "Retains data"
+              ],
+              [
+                "Access",
+                "Frequent reads and writes",
+                "Mostly reads during use"
+              ],
+              [
+                "Example",
+                "DRAM for active programs",
+                "Firmware in ROM or flash"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Power off Ordinary RAM loses data Retains data Access Frequent reads and writes Mostly reads during use Example DRAM for active programs Firmware in ROM or flash",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-03-21-q3b-answer": {
+      "title": "State Amdahl’s law and Little’s law.",
+      "sections": [
+        {
+          "title": "Two performance laws",
+          "paragraphs": [],
+          "bullets": [
+            "Amdahl’s law: speedup = 1 ÷ [(1 − f) + f/s], where f is the fraction improved and s is its speedup. If 80% runs four times as fast, the total speedup is 1/(0.2 + 0.8/4) = 2.5.",
+            "Little’s law: L = λW. In a stable system, average items present = average arrival rate × average time in the system. With 20 requests per second and a 0.1 s average response time, L = 2 requests."
+          ]
+        }
+      ],
+      "text": "Two performance laws Amdahl’s law: speedup = 1 ÷ [(1 − f) + f/s], where f is the fraction improved and s is its speedup. If 80% runs four times as fast, the total speedup is 1/(0.2 + 0.8/4) = 2.5. Little’s law: L = λW. In a stable system, average items present = average arrival rate × average time in the system. With 20 requests per second and a 0.1 s average response time, L = 2 requests.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-04-17-q1-answer": {
+      "title": "Explain semiconductor memory and its types.",
+      "sections": [
+        {
+          "title": "Semiconductor memory",
+          "paragraphs": [
+            "Semiconductor memory stores bits in electronic cells on a chip. RAM is usually volatile. ROM and flash families retain data without power."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Type",
+              "How it works"
+            ],
+            "rows": [
+              [
+                "SRAM",
+                "A latch holds each bit while powered. Fast and used in caches."
+              ],
+              [
+                "DRAM",
+                "A capacitor holds each bit and needs regular refresh. Used for main memory."
+              ],
+              [
+                "PROM",
+                "Programmed once after manufacture."
+              ],
+              [
+                "EPROM",
+                "Erased with ultraviolet light, then programmed again."
+              ],
+              [
+                "EEPROM",
+                "Erased and rewritten electrically, often at byte granularity."
+              ],
+              [
+                "Flash",
+                "An EEPROM family that erases larger blocks."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Semiconductor memory Semiconductor memory stores bits in electronic cells on a chip. RAM is usually volatile. ROM and flash families retain data without power. SRAM A latch holds each bit while powered. Fast and used in caches. DRAM A capacitor holds each bit and needs regular refresh. Used for main memory. PROM Programmed once after manufacture. EPROM Erased with ultraviolet light, then programmed again. EEPROM Erased and rewritten electrically, often at byte granularity. Flash An EEPROM family that erases larger blocks.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-04-17-q2-answer": {
+      "title": "Explain the working of a magnetic disk.",
+      "sections": [
+        {
+          "title": "How a magnetic disk works",
+          "paragraphs": [],
+          "bullets": [
+            "Platters rotate at constant speed. Each surface is divided into concentric tracks and sectors. An actuator moves a head over the selected track.",
+            "To read a sector, seek to its track, wait for the sector to rotate under the head and transfer the data. The head detects changes in magnetisation. To write, the head changes magnetisation on the surface.",
+            "Access time includes seek time, rotational delay and transfer time."
+          ],
+          "diagram": "disk"
+        }
+      ],
+      "text": "How a magnetic disk works Platters rotate at constant speed. Each surface is divided into concentric tracks and sectors. An actuator moves a head over the selected track. To read a sector, seek to its track, wait for the sector to rotate under the head and transfer the data. The head detects changes in magnetisation. To write, the head changes magnetisation on the surface. Access time includes seek time, rotational delay and transfer time.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-04-17-q3a-answer": {
+      "title": "What is optical memory?",
+      "sections": [
+        {
+          "title": "Optical memory",
+          "paragraphs": [],
+          "bullets": [
+            "A drive reads a CD, DVD or Blu-ray disc with a laser. In a pressed disc, changes in reflection as the beam crosses pit and land boundaries encode information.",
+            "A photodetector converts the reflected light into an electrical signal. Writable and rewritable discs achieve readable changes with materials such as dye or phase-change layers.",
+            "Example — a DVD-ROM stores a movie and can be read repeatedly."
+          ]
+        }
+      ],
+      "text": "Optical memory A drive reads a CD, DVD or Blu-ray disc with a laser. In a pressed disc, changes in reflection as the beam crosses pit and land boundaries encode information. A photodetector converts the reflected light into an electrical signal. Writable and rewritable discs achieve readable changes with materials such as dye or phase-change layers. Example — a DVD-ROM stores a movie and can be read repeatedly.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-04-17-q3b-answer": {
+      "title": "Describe an I/O processor.",
+      "sections": [
+        {
+          "title": "I/O processor",
+          "paragraphs": [],
+          "bullets": [
+            "An I/O processor is a specialised unit that executes I/O commands independently of the CPU.",
+            "The CPU starts an I/O job. The processor controls the peripheral, transfers the data and reports status or completion, usually with an interrupt."
+          ]
+        }
+      ],
+      "text": "I/O processor An I/O processor is a specialised unit that executes I/O commands independently of the CPU. The CPU starts an I/O job. The processor controls the peripheral, transfers the data and reports status or completion, usually with an interrupt.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        },
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        }
+      ]
+    },
+    "co-2025-05-24-q1a-answer": {
+      "title": "Explain the Intel 8086 architecture.",
+      "sections": [
+        {
+          "title": "Two working units",
+          "paragraphs": [],
+          "bullets": [
+            "The Bus Interface Unit fetches instructions into a six-byte queue and handles memory and I/O transfers. It holds segment registers CS, DS, SS and ES plus the instruction pointer.",
+            "The Execution Unit pulls instructions from the queue and executes them using its decoder, ALU, general registers and FLAGS.",
+            "The BIU forms a physical address as (segment × 16) + offset. A 20-bit address bus addresses 1 MiB, and the external data path is 16 bits wide.",
+            "Instruction prefetch overlaps execution when the bus is free. A taken branch restarts fetching from the new address."
+          ],
+          "diagram": "8086"
+        }
+      ],
+      "text": "Two working units The Bus Interface Unit fetches instructions into a six-byte queue and handles memory and I/O transfers. It holds segment registers CS, DS, SS and ES plus the instruction pointer. The Execution Unit pulls instructions from the queue and executes them using its decoder, ALU, general registers and FLAGS. The BIU forms a physical address as (segment × 16) + offset. A 20-bit address bus addresses 1 MiB, and the external data path is 16 bits wide. Instruction prefetch overlaps execution when the bus is free. A taken branch restarts fetching from the new address.",
+      "externalReferences": [
+        {
+          "title": "Intel · 8086 datasheet",
+          "url": "https://userpages.cs.umbc.edu/squire/8086-datasheet.pdf"
+        },
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-2025-05-24-q1b-answer": {
+      "title": "Explain cloud computing with IaaS, PaaS and SaaS.",
+      "sections": [
+        {
+          "title": "Cloud computing and service models",
+          "paragraphs": [
+            "Cloud computing gives on-demand network access to shared resources that can grow or shrink as needed."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Model",
+              "What the provider supplies",
+              "Example use"
+            ],
+            "rows": [
+              [
+                "IaaS",
+                "Virtual machines, storage and networking",
+                "Install and manage your own OS and app on a VM."
+              ],
+              [
+                "PaaS",
+                "Managed OS, runtime and deployment platform",
+                "Deploy code without maintaining the OS."
+              ],
+              [
+                "SaaS",
+                "A complete application",
+                "Use a hosted email or document editor."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Cloud computing and service models Cloud computing gives on-demand network access to shared resources that can grow or shrink as needed. IaaS Virtual machines, storage and networking Install and manage your own OS and app on a VM. PaaS Managed OS, runtime and deployment platform Deploy code without maintaining the OS. SaaS A complete application Use a hosted email or document editor.",
+      "externalReferences": [
+        {
+          "title": "NIST · Definition of cloud computing",
+          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+        },
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-2025-05-24-q1c-answer": {
+      "title": "State and explain Amdahl’s law and Little’s law.",
+      "sections": [
+        {
+          "title": "Two performance laws",
+          "paragraphs": [],
+          "bullets": [
+            "Amdahl’s law: speedup = 1 ÷ [(1 − f) + f/s], where f is the fraction improved and s is its speedup. If 80% runs four times as fast, the total speedup is 1/(0.2 + 0.8/4) = 2.5.",
+            "Little’s law: L = λW. In a stable system, average items present = average arrival rate × average time in the system. With 20 requests per second and a 0.1 s average response time, L = 2 requests."
+          ]
+        }
+      ],
+      "text": "Two performance laws Amdahl’s law: speedup = 1 ÷ [(1 − f) + f/s], where f is the fraction improved and s is its speedup. If 80% runs four times as fast, the total speedup is 1/(0.2 + 0.8/4) = 2.5. Little’s law: L = λW. In a stable system, average items present = average arrival rate × average time in the system. With 20 requests per second and a 0.1 s average response time, L = 2 requests.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-05-24-q2a-answer": {
+      "title": "Explain how a magnetic disk works with a diagram.",
+      "sections": [
+        {
+          "title": "How a magnetic disk works",
+          "paragraphs": [],
+          "bullets": [
+            "Platters rotate at constant speed. Each surface is divided into concentric tracks and sectors. An actuator moves a head over the selected track.",
+            "To read a sector, seek to its track, wait for the sector to rotate under the head and transfer the data. The head detects changes in magnetisation. To write, the head changes magnetisation on the surface.",
+            "Access time includes seek time, rotational delay and transfer time."
+          ],
+          "diagram": "disk"
+        }
+      ],
+      "text": "How a magnetic disk works Platters rotate at constant speed. Each surface is divided into concentric tracks and sectors. An actuator moves a head over the selected track. To read a sector, seek to its track, wait for the sector to rotate under the head and transfer the data. The head detects changes in magnetisation. To write, the head changes magnetisation on the surface. Access time includes seek time, rotational delay and transfer time.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-05-24-q2b-answer": {
+      "title": "Explain semiconductor memory, PROM, EPROM and EEPROM.",
+      "sections": [
+        {
+          "title": "Semiconductor memory",
+          "paragraphs": [
+            "Semiconductor memory stores bits in electronic cells on a chip. RAM is usually volatile. ROM and flash families retain data without power."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Type",
+              "How it works"
+            ],
+            "rows": [
+              [
+                "SRAM",
+                "A latch holds each bit while powered. Fast and used in caches."
+              ],
+              [
+                "DRAM",
+                "A capacitor holds each bit and needs regular refresh. Used for main memory."
+              ],
+              [
+                "PROM",
+                "Programmed once after manufacture."
+              ],
+              [
+                "EPROM",
+                "Erased with ultraviolet light, then programmed again."
+              ],
+              [
+                "EEPROM",
+                "Erased and rewritten electrically, often at byte granularity."
+              ],
+              [
+                "Flash",
+                "An EEPROM family that erases larger blocks."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Semiconductor memory Semiconductor memory stores bits in electronic cells on a chip. RAM is usually volatile. ROM and flash families retain data without power. SRAM A latch holds each bit while powered. Fast and used in caches. DRAM A capacitor holds each bit and needs regular refresh. Used for main memory. PROM Programmed once after manufacture. EPROM Erased with ultraviolet light, then programmed again. EEPROM Erased and rewritten electrically, often at byte granularity. Flash An EEPROM family that erases larger blocks.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-05-24-q2c-answer": {
+      "title": "Explain optical memory with an example.",
+      "sections": [
+        {
+          "title": "Optical memory",
+          "paragraphs": [],
+          "bullets": [
+            "A drive reads a CD, DVD or Blu-ray disc with a laser. In a pressed disc, changes in reflection as the beam crosses pit and land boundaries encode information.",
+            "A photodetector converts the reflected light into an electrical signal. Writable and rewritable discs achieve readable changes with materials such as dye or phase-change layers.",
+            "Example — a DVD-ROM stores a movie and can be read repeatedly."
+          ]
+        }
+      ],
+      "text": "Optical memory A drive reads a CD, DVD or Blu-ray disc with a laser. In a pressed disc, changes in reflection as the beam crosses pit and land boundaries encode information. A photodetector converts the reflected light into an electrical signal. Writable and rewritable discs achieve readable changes with materials such as dye or phase-change layers. Example — a DVD-ROM stores a movie and can be read repeatedly.",
+      "externalReferences": [
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        },
+        {
+          "title": "UW–Madison · Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ]
+    },
+    "co-2025-05-24-q3a-answer": {
+      "title": "Explain integer representation and give AND and XNOR truth tables.",
+      "sections": [
+        {
+          "title": "Integer representation",
+          "paragraphs": [],
+          "bullets": [
+            "An unsigned n-bit integer ranges from 0 to 2ⁿ − 1. Signed formats include sign–magnitude, one’s complement and two’s complement.",
+            "Two’s complement ranges from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1. To encode a negative value, invert its positive bit pattern and add one. Example in 8 bits: +5 = 00000101, −5 = 11111011."
+          ]
+        },
+        {
+          "title": "Gate outputs",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "A",
+              "B",
+              "A AND B",
+              "A XNOR B"
+            ],
+            "rows": [
+              [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "1",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Integer representation An unsigned n-bit integer ranges from 0 to 2ⁿ − 1. Signed formats include sign–magnitude, one’s complement and two’s complement. Two’s complement ranges from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1. To encode a negative value, invert its positive bit pattern and add one. Example in 8 bits: +5 = 00000101, −5 = 11111011. Gate outputs 0 0 0 1 0 1 0 0 1 0 0 0 1 1 1 1",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-05-24-q3b-answer": {
+      "title": "Differentiate between a CPU and a GPU.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "CPU",
+              "GPU"
+            ],
+            "rows": [
+              [
+                "Design",
+                "Fewer complex cores, large caches",
+                "Many simpler parallel execution lanes"
+              ],
+              [
+                "Goal",
+                "Low latency for individual threads",
+                "High throughput for many similar operations"
+              ],
+              [
+                "Best suited to",
+                "Branch-heavy control, OS and general tasks",
+                "Graphics, matrix operations and data-parallel kernels"
+              ],
+              [
+                "Example",
+                "Control a compiler or web server",
+                "Multiply large matrices or render an image"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Comparison Design Fewer complex cores, large caches Many simpler parallel execution lanes Goal Low latency for individual threads High throughput for many similar operations Best suited to Branch-heavy control, OS and general tasks Graphics, matrix operations and data-parallel kernels Example Control a compiler or web server Multiply large matrices or render an image",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-2025-05-24-q3c-answer": {
+      "title": "Explain NUMA architecture and parallel processing.",
+      "sections": [
+        {
+          "title": "Organisation and operation",
+          "paragraphs": [],
+          "bullets": [
+            "Non-uniform memory access gives processors one shared address space, while each processor socket has local memory.",
+            "Access to local memory is faster. A remote access travels through an interconnect to another socket’s memory controller.",
+            "Coherent NUMA keeps a consistent view of cached memory across processors. Threads can run in parallel and share data, but frequent remote access costs time.",
+            "Place threads close to their working data. Partitioning data so each socket works mainly on its own region can reduce interconnect traffic."
+          ],
+          "diagram": "numa"
+        }
+      ],
+      "text": "Organisation and operation Non-uniform memory access gives processors one shared address space, while each processor socket has local memory. Access to local memory is faster. A remote access travels through an interconnect to another socket’s memory controller. Coherent NUMA keeps a consistent view of cached memory across processors. Threads can run in parallel and share data, but frequent remote access costs time. Place threads close to their working data. Partitioning data so each socket works mainly on its own region can reduce interconnect traffic.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "UW–Madison · Introduction to computer architecture",
+          "url": "https://ece552.ece.wisc.edu/video2.shtml"
+        }
+      ]
+    },
+    "co-sem1-ct1-2026-q1-answer": {
+      "title": "Define embedded system, cloud computing and bus interconnection.",
+      "sections": [
+        {
+          "title": "Three definitions",
+          "paragraphs": [],
+          "bullets": [
+            "An embedded system is a computing unit built into a larger product to perform a specific function. The controller in a washing machine reads sensors and controls the motor.",
+            "Cloud computing gives on-demand network access to a shared pool of configurable computing resources, such as servers, storage and applications. A provider can provision and release those resources rapidly.",
+            "A bus interconnection lets the CPU, memory and I/O modules communicate over shared lines or channels. Address signals select a device or location, data signals carry values, and control signals identify operations such as read or write."
+          ],
+          "diagram": "bus"
+        }
+      ],
+      "text": "Three definitions An embedded system is a computing unit built into a larger product to perform a specific function. The controller in a washing machine reads sensors and controls the motor. Cloud computing gives on-demand network access to a shared pool of configurable computing resources, such as servers, storage and applications. A provider can provision and release those resources rapidly. A bus interconnection lets the CPU, memory and I/O modules communicate over shared lines or channels. Address signals select a device or location, data signals carry values, and control signals identify operations such as read or write.",
+      "externalReferences": [
+        {
+          "title": "NIST · Cloud computing definition",
+          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+        },
+        {
+          "title": "Carnegie Mellon · Microcontroller primer",
+          "url": "https://www.cs.cmu.edu/Groups/AI/html/faqs/ai/microcontroller-faq/primer/faq.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-sem1-ct1-2026-q2a-answer": {
+      "title": "Draw the Von Neumann architecture and explain its components.",
+      "sections": [
+        {
+          "title": "Stored-program model",
+          "paragraphs": [
+            "In Von Neumann architecture, instructions and data share the same main memory and access path. The CPU repeatedly fetches instructions from that memory."
+          ],
+          "bullets": [],
+          "diagram": "sem1-von-neumann"
+        },
+        {
+          "title": "Components",
+          "paragraphs": [],
+          "bullets": [
+            "The control unit decodes instructions and directs how the other parts respond.",
+            "The arithmetic logic unit (ALU) performs arithmetic and logical operations.",
+            "Registers hold temporary values inside the CPU. The program counter (PC) holds the address of the next instruction and the instruction register (IR) holds the current instruction.",
+            "Main memory holds both code and data. Input devices supply data, and output devices present results. The system bus carries address, data and control information.",
+            "Instructions and data can compete for access to their shared path. This is called the Von Neumann bottleneck."
+          ]
+        }
+      ],
+      "text": "Stored-program model In Von Neumann architecture, instructions and data share the same main memory and access path. The CPU repeatedly fetches instructions from that memory. Components The control unit decodes instructions and directs how the other parts respond. The arithmetic logic unit (ALU) performs arithmetic and logical operations. Registers hold temporary values inside the CPU. The program counter (PC) holds the address of the next instruction and the instruction register (IR) holds the current instruction. Main memory holds both code and data. Input devices supply data, and output devices present results. The system bus carries address, data and control information. Instructions and data can compete for access to their shared path. This is called the Von Neumann bottleneck.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        }
+      ]
+    },
+    "co-sem1-ct1-2026-q2b-answer": {
+      "title": "Explain the basic instruction cycle with a diagram.",
+      "sections": [
+        {
+          "title": "Fetch, decode, execute",
+          "paragraphs": [],
+          "bullets": [
+            "Fetch the instruction from the memory address in the PC into the IR. Advance the PC to the next sequential instruction.",
+            "Decode the opcode and address fields. Read any required registers or memory operands.",
+            "Execute the operation. Write the result to a register or memory if required. A taken branch replaces the PC with the target address.",
+            "Check for an enabled interrupt. If one is pending, save the necessary return state and run the handler. Otherwise fetch the next instruction."
+          ],
+          "diagram": "cycle",
+          "ordered": true
+        }
+      ],
+      "text": "Fetch, decode, execute Fetch the instruction from the memory address in the PC into the IR. Advance the PC to the next sequential instruction. Decode the opcode and address fields. Read any required registers or memory operands. Execute the operation. Write the result to a register or memory if required. A taken branch replaces the PC with the target address. Check for an enabled interrupt. If one is pending, save the necessary return state and run the handler. Otherwise fetch the next instruction.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        }
+      ]
+    },
+    "co-sem1-ct2-2026-q1-answer": {
+      "title": "Differentiate programmed I/O and interrupt-driven I/O with flowcharts.",
+      "sections": [
+        {
+          "title": "How each method runs",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Programmed I/O with polling",
+              "Interrupt-driven I/O"
+            ],
+            "rows": [
+              [
+                "Device readiness",
+                "CPU repeatedly checks the status register.",
+                "Device or controller raises an interrupt when ready."
+              ],
+              [
+                "CPU while waiting",
+                "Polling uses CPU cycles.",
+                "CPU can do other work until it receives the interrupt."
+              ],
+              [
+                "Who transfers data?",
+                "The CPU reads or writes the device data register.",
+                "The interrupt handler can read or write that register."
+              ],
+              [
+                "Trade-off",
+                "Simple and useful when waits are very short.",
+                "Avoids repeated polling but has handler and context-switch overhead."
+              ]
+            ]
+          },
+          "diagram": "sem1-io-flows"
+        },
+        {
+          "title": "After an interrupt",
+          "paragraphs": [
+            "The CPU saves its return state, runs the interrupt service routine, handles or acknowledges the device event and resumes the interrupted program."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "How each method runs Device readiness CPU repeatedly checks the status register. Device or controller raises an interrupt when ready. CPU while waiting Polling uses CPU cycles. CPU can do other work until it receives the interrupt. Who transfers data? The CPU reads or writes the device data register. The interrupt handler can read or write that register. Trade-off Simple and useful when waits are very short. Avoids repeated polling but has handler and context-switch overhead. After an interrupt The CPU saves its return state, runs the interrupt service routine, handles or acknowledges the device event and resumes the interrupted program.",
+      "externalReferences": [
+        {
+          "title": "University of Washington · I/O systems",
+          "url": "https://courses.cs.washington.edu/courses/cse451/23wi/lectures/15-23wi%20IO%20System%20and%20Secondary%20Storage.pdf"
+        },
+        {
+          "title": "Yale · Input and output",
+          "url": "https://www.cs.yale.edu/homes/aspnes/pinewiki/InputOutput.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-sem1-ct2-2026-q2a-answer": {
+      "title": "Define an I/O module, explain its functions and why it is needed.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "An I/O module is the interface between the system bus and one or more peripherals. It lets a processor use devices that have different speeds, signals and data formats."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Functions",
+          "paragraphs": [],
+          "bullets": [
+            "Control and timing coordinate the device and bus operations.",
+            "Data buffering holds information temporarily when the producer and receiver work at different speeds.",
+            "Data, status and control registers let the CPU exchange values, check readiness and send commands.",
+            "Device-side logic converts electrical signals or data formats. The module can report errors and signal readiness by interrupt.",
+            "A controller may support DMA so that blocks move between device and memory with limited CPU involvement."
+          ],
+          "diagram": "sem1-io-module"
+        }
+      ],
+      "text": "Definition An I/O module is the interface between the system bus and one or more peripherals. It lets a processor use devices that have different speeds, signals and data formats. Functions Control and timing coordinate the device and bus operations. Data buffering holds information temporarily when the producer and receiver work at different speeds. Data, status and control registers let the CPU exchange values, check readiness and send commands. Device-side logic converts electrical signals or data formats. The module can report errors and signal readiness by interrupt. A controller may support DMA so that blocks move between device and memory with limited CPU involvement.",
+      "externalReferences": [
+        {
+          "title": "University of Washington · I/O systems",
+          "url": "https://courses.cs.washington.edu/courses/cse451/23wi/lectures/15-23wi%20IO%20System%20and%20Secondary%20Storage.pdf"
+        },
+        {
+          "title": "Yale · Input and output",
+          "url": "https://www.cs.yale.edu/homes/aspnes/pinewiki/InputOutput.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        }
+      ]
+    },
+    "co-sem1-ct2-2026-q2b-answer": {
+      "title": "Describe RAM and classify it as SRAM and DRAM.",
+      "sections": [
+        {
+          "title": "RAM",
+          "paragraphs": [
+            "Random-access memory lets a processor read or write an addressed location directly. Ordinary SRAM and DRAM are volatile. They lose their contents without power."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Main types",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Property",
+              "Static RAM (SRAM)",
+              "Dynamic RAM (DRAM)"
+            ],
+            "rows": [
+              [
+                "Storage cell",
+                "A bistable transistor circuit holds one bit.",
+                "A capacitor stores one bit as charge."
+              ],
+              [
+                "Refresh",
+                "No periodic refresh while powered.",
+                "Charge leaks, so the cells need regular refresh."
+              ],
+              [
+                "Typical speed and density",
+                "Fast, lower density and higher cost per bit.",
+                "Higher density and lower cost per bit, typically slower."
+              ],
+              [
+                "Typical use",
+                "CPU caches and small buffers.",
+                "Main memory. DDR SDRAM is a common form."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "RAM Random-access memory lets a processor read or write an addressed location directly. Ordinary SRAM and DRAM are volatile. They lose their contents without power. Main types Storage cell A bistable transistor circuit holds one bit. A capacitor stores one bit as charge. Refresh No periodic refresh while powered. Charge leaks, so the cells need regular refresh. Typical speed and density Fast, lower density and higher cost per bit. Higher density and lower cost per bit, typically slower. Typical use CPU caches and small buffers. Main memory. DDR SDRAM is a common form.",
+      "externalReferences": [
+        {
+          "title": "MIT · Computer system architecture",
+          "url": "https://csg.csail.mit.edu/6.5900F23/lecnotes.html"
+        },
+        {
+          "title": "Florida International University · Computer organisation",
+          "url": "https://users.cis.fiu.edu/~prabakar/cda4101/Common/notes/lecture02.html"
+        },
+        {
+          "title": "University of Iowa · Memory systems",
+          "url": "https://homepage.cs.uiowa.edu/~dwjones/assem/fall19/notes/14memory.shtml"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "bus": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"A shared bus connects the CPU, memory and I/O controller.\"><defs><marker id=\"arrow-bus\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"220\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"24\" y=\"45\" width=\"154\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"32\" y=\"74.0\" fill=\"#18364b\" stroke=\"none\">CPU</text><rect x=\"215\" y=\"45\" width=\"154\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"223\" y=\"74.0\" fill=\"#18364b\" stroke=\"none\">Main memory</text><rect x=\"416\" y=\"45\" width=\"154\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"424\" y=\"74.0\" fill=\"#18364b\" stroke=\"none\">I/O controller</text><polyline points=\"100,93 100,155\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"290,93 290,155\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"490,93 490,155\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"55,155 550,155\" fill=\"none\" stroke=\"#2d7094\" stroke-width=\"2.5\"/><text x=\"77\" y=\"193\" fill=\"#18364b\" stroke=\"none\">Shared address, data and control paths</text></g></svg>",
+      "caption": "A shared bus connects the CPU, memory and I/O controller."
+    },
+    "ssd": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 236\" role=\"img\" aria-label=\"Host commands reach the controller, which manages the flash chips and any buffer.\"><defs><marker id=\"arrow-ssd\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"236\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"20\" y=\"35\" width=\"155\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"28\" y=\"65.0\" fill=\"#18364b\" stroke=\"none\">Host (OS)</text><rect x=\"230\" y=\"35\" width=\"170\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"238\" y=\"65.0\" fill=\"#18364b\" stroke=\"none\">SSD controller</text><rect x=\"449\" y=\"35\" width=\"132\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"457\" y=\"65.0\" fill=\"#18364b\" stroke=\"none\">NAND array</text><rect x=\"230\" y=\"158\" width=\"170\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"238\" y=\"187.0\" fill=\"#18364b\" stroke=\"none\">Buffer / cache</text><polyline points=\"174,58 230,58\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ssd)\"/><polyline points=\"400,58 449,58\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ssd)\"/><polyline points=\"310,85 310,158\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-ssd)\"/><text x=\"24\" y=\"112\" fill=\"#18364b\" stroke=\"none\">SATA or PCIe/NVMe</text><text x=\"415\" y=\"112\" fill=\"#18364b\" stroke=\"none\">Flash channels</text></g></svg>",
+      "caption": "Host commands reach the controller, which manages the flash chips and any buffer."
+    },
+    "dma": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 258\" role=\"img\" aria-label=\"The CPU configures DMA. The controller moves the data block and reports completion.\"><defs><marker id=\"arrow-dma\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"258\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"26\" y=\"35\" width=\"164\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"34\" y=\"65.0\" fill=\"#18364b\" stroke=\"none\">CPU</text><rect x=\"26\" y=\"149\" width=\"164\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"34\" y=\"179.0\" fill=\"#18364b\" stroke=\"none\">Main memory</text><rect x=\"232\" y=\"149\" width=\"164\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"240\" y=\"179.0\" fill=\"#18364b\" stroke=\"none\">DMA controller</text><rect x=\"438\" y=\"149\" width=\"140\" height=\"50\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"446\" y=\"179.0\" fill=\"#18364b\" stroke=\"none\">Peripheral</text><polyline points=\"190,57 315,57 315,148\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-dma)\"/><text x=\"326\" y=\"63\" fill=\"#18364b\" stroke=\"none\">Set up transfer</text><polyline points=\"232,173 190,173\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-dma)\"/><polyline points=\"438,173 396,173\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-dma)\"/><text x=\"208\" y=\"234\" fill=\"#18364b\" stroke=\"none\">Example shows a device-to-memory transfer</text></g></svg>",
+      "caption": "The CPU configures DMA. The controller moves the data block and reports completion."
+    },
+    "cycle": {
+      "caption": "Instruction cycle with an optional interrupt service",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 160\" role=\"img\" aria-label=\"Instruction cycle with an optional interrupt service\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<path d=\"M100 50H145m95 0h40m100 0h42m95 0h49M590 70v42H62V72M420 112v22H513V112\"/>\n<rect x=\"20\" y=\"30\" width=\"80\" height=\"40\"/><rect x=\"145\" y=\"30\" width=\"95\" height=\"40\"/><rect x=\"280\" y=\"30\" width=\"100\" height=\"40\"/><rect x=\"422\" y=\"30\" width=\"95\" height=\"40\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"15\" text-anchor=\"middle\"><text x=\"60\" y=\"55\">Fetch</text><text x=\"193\" y=\"55\">Decode</text><text x=\"330\" y=\"55\">Execute</text><text x=\"469\" y=\"55\">Write back</text><text x=\"588\" y=\"50\">Check IRQ</text><text x=\"467\" y=\"153\">Service if pending</text></g>\n<path d=\"M139 45l6 5-6 5m135-10l6 5-6 5m136-10l6 5-6 5m138-10l6 5-6 5M57 79l5-7 5 7\"/>\n</g></svg>"
+    },
+    "disk": {
+      "caption": "Hard disk top view showing a track, a sector and the head",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 226\" role=\"img\" aria-label=\"Hard disk top view showing a track, a sector and the head\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<circle cx=\"205\" cy=\"110\" r=\"92\"/><circle cx=\"205\" cy=\"110\" r=\"68\"/><circle cx=\"205\" cy=\"110\" r=\"44\"/><circle cx=\"205\" cy=\"110\" r=\"11\"/>\n<path d=\"M205 110L206 18M205 110l67-63M115 48L48 32m197 25l58-33M380 168L251 130\" />\n<circle cx=\"380\" cy=\"168\" r=\"12\"/><rect x=\"243\" y=\"124\" width=\"13\" height=\"11\" fill=\"#429eaf\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"17\"><text x=\"16\" y=\"25\">Track</text><text x=\"309\" y=\"25\">Sector</text><text x=\"395\" y=\"172\">Actuator pivot</text><text x=\"271\" y=\"121\">Head</text><text x=\"181\" y=\"218\">Platter</text></g></g></svg>"
+    },
+    "8086": {
+      "caption": "8086 bus interface unit and execution unit",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 245\" role=\"img\" aria-label=\"8086 bus interface unit and execution unit\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<rect x=\"30\" y=\"38\" width=\"264\" height=\"177\"/><rect x=\"355\" y=\"38\" width=\"266\" height=\"177\"/>\n<path d=\"M295 106h60m-8-5 8 5-8 5m-52 55h60m-54-5-6 5 6 5M158 215v19\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\"><text x=\"162\" y=\"65\">Bus Interface Unit</text>\n<text x=\"162\" y=\"99\">CS, DS, SS, ES and IP</text><text x=\"162\" y=\"128\">Address generation</text><text x=\"162\" y=\"157\">6-byte instruction queue</text><text x=\"162\" y=\"184\">Memory and I/O bus control</text>\n<text x=\"488\" y=\"65\">Execution Unit</text><text x=\"488\" y=\"99\">Instruction decoder and ALU</text><text x=\"488\" y=\"128\">AX, BX, CX, DX</text><text x=\"488\" y=\"157\">SP, BP, SI, DI</text><text x=\"488\" y=\"184\">FLAGS</text></g></g></svg>"
+    },
+    "numa": {
+      "caption": "Two NUMA nodes and their memory interconnect",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Two NUMA nodes and their memory interconnect\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<rect x=\"35\" y=\"30\" width=\"190\" height=\"55\"/><rect x=\"410\" y=\"30\" width=\"190\" height=\"55\"/><rect x=\"35\" y=\"120\" width=\"190\" height=\"55\"/><rect x=\"410\" y=\"120\" width=\"190\" height=\"55\"/>\n<path d=\"M225 57h185M130 85v35m375-35v35\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"17\" text-anchor=\"middle\"><text x=\"130\" y=\"62\">Processor A</text><text x=\"505\" y=\"62\">Processor B</text><text x=\"130\" y=\"153\">Local memory A</text><text x=\"505\" y=\"153\">Local memory B</text><text x=\"317\" y=\"47\">Interconnect</text></g></g></svg>"
+    },
+    "sem1-von-neumann": {
+      "caption": "Von Neumann architecture with shared program and data memory",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 297\" role=\"img\" aria-label=\"Von Neumann architecture with shared program and data memory\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<rect x=\"190\" y=\"25\" width=\"260\" height=\"118\"/><rect x=\"202\" y=\"67\" width=\"72\" height=\"52\"/><rect x=\"284\" y=\"67\" width=\"72\" height=\"52\"/><rect x=\"366\" y=\"67\" width=\"71\" height=\"52\"/>\n<rect x=\"25\" y=\"219\" width=\"138\" height=\"50\"/><rect x=\"210\" y=\"219\" width=\"220\" height=\"50\"/><rect x=\"477\" y=\"219\" width=\"138\" height=\"50\"/>\n<path d=\"M92 187H548M92 187v32m228-76v76m228-32v32m-234-69 6-7 6 7m-12 62 6 7 6-7\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"15\" text-anchor=\"middle\">\n<text x=\"320\" y=\"50\">CPU</text><text x=\"238\" y=\"98\">Control</text><text x=\"320\" y=\"98\">ALU</text><text x=\"402\" y=\"98\">Registers</text>\n<text x=\"94\" y=\"250\">Input</text><text x=\"320\" y=\"241\">Main memory</text><text x=\"320\" y=\"260\">Instructions + data</text><text x=\"546\" y=\"250\">Output</text>\n<text x=\"475\" y=\"174\">System bus</text></g></g></svg>"
+    },
+    "sem1-io-flows": {
+      "caption": "Polling loop and interrupt-driven I/O flow",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 338\" role=\"img\" aria-label=\"Polling loop and interrupt-driven I/O flow\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<path d=\"M168 78v26m-5-6 5 6 5-6m-5 78v38m-5-6 5 6 5-6m-5 43v37m-5-6 5 6 5-6M260 140h55v-42H168m6-5-6 5 6 5\"/>\n<path d=\"M482 78v28m-5-6 5 6 5-6m-5 41v28m-5-6 5 6 5-6m-5 41v39m-5-6 5 6 5-6m-5 42v26m-5-6 5 6 5-6\"/>\n<rect x=\"64\" y=\"43\" width=\"208\" height=\"35\" rx=\"8\"/><path d=\"M168 104l92 36-92 36-92-36z\"/><rect x=\"64\" y=\"214\" width=\"208\" height=\"37\"/><rect x=\"64\" y=\"288\" width=\"208\" height=\"37\"/>\n<rect x=\"378\" y=\"43\" width=\"208\" height=\"35\" rx=\"8\"/><rect x=\"378\" y=\"106\" width=\"208\" height=\"35\"/><rect x=\"378\" y=\"169\" width=\"208\" height=\"35\"/><rect x=\"378\" y=\"243\" width=\"208\" height=\"42\"/><rect x=\"378\" y=\"311\" width=\"208\" height=\"23\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"15\" text-anchor=\"middle\">\n<text x=\"168\" y=\"24\">Programmed I/O</text><text x=\"482\" y=\"24\">Interrupt-driven I/O</text><text x=\"168\" y=\"66\">Issue I/O command</text><text x=\"168\" y=\"145\">Device ready?</text>\n<text x=\"287\" y=\"131\">No</text><text x=\"186\" y=\"200\">Yes</text><text x=\"168\" y=\"236\">CPU transfers data</text><text x=\"168\" y=\"312\">Continue program</text>\n<text x=\"482\" y=\"66\">Issue I/O command</text><text x=\"482\" y=\"128\">CPU does other work</text><text x=\"482\" y=\"191\">Device raises interrupt</text><text x=\"482\" y=\"258\">Save return state</text><text x=\"482\" y=\"275\">and service device</text><text x=\"482\" y=\"328\">Resume program</text></g></g></svg>"
+    },
+    "sem1-io-module": {
+      "caption": "An I/O module connects a fast system bus to a peripheral",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 161\" role=\"img\" aria-label=\"An I/O module connects a fast system bus to a peripheral\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\">\n<rect x=\"20\" y=\"57\" width=\"146\" height=\"55\"/><rect x=\"226\" y=\"25\" width=\"198\" height=\"112\"/><rect x=\"484\" y=\"57\" width=\"146\" height=\"55\"/>\n<path d=\"M166 84h60m-7-5 7 5-7 5m-46-10-7 5 7 5M424 84h60m-7-5 7 5-7 5m-46-10-7 5 7 5\"/>\n<g fill=\"#17283c\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\"><text x=\"93\" y=\"89\">System bus</text><text x=\"325\" y=\"52\">I/O module</text><text x=\"325\" y=\"81\">Data and status registers</text><text x=\"325\" y=\"105\">Buffer and control</text><text x=\"557\" y=\"89\">Peripheral</text></g></g></svg>"
+    }
+  },
+  "sourceNote": "Based on the supplied first-year B.Tech. papers. All printed options are included. Marks marked with * are inferred from the paper. Additional scans: second sem.pdf, DocScanner 18-Apr-2026 8-28 pm.pdf. Additional 2025–26 scans from Test Papers semester 1.pdf."
+}

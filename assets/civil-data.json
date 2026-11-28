@@ -1,0 +1,2052 @@
+{
+  "version": "2.0",
+  "subject": "Basics of Civil Engineering",
+  "course": "CEESC1001 · First year",
+  "academicYear": 1,
+  "uploadCount": 2,
+  "papers": [
+    {
+      "id": "civil-23ct1",
+      "name": "CT1 · 2023-11-28",
+      "type": "CT1",
+      "year": 2023,
+      "date": "2023-11-28",
+      "marks": 10,
+      "files": [
+        "civil/2023-12.jpg"
+      ],
+      "instructions": "Choose any two.",
+      "note": "Paper heading and date follow the scan. The total and two-choice rule imply 5 marks for each option."
+    },
+    {
+      "id": "civil-23ct2",
+      "name": "CT2 · 2023-11-28",
+      "type": "CT2",
+      "year": 2023,
+      "date": "2023-11-28",
+      "marks": 10,
+      "files": [
+        "civil/2023-11.jpg"
+      ],
+      "instructions": "Choose any two.",
+      "note": "The right edge is cropped. The two-choice layout suggests 5 marks per option, but the printed allocation is unavailable."
+    },
+    {
+      "id": "civil-23end",
+      "name": "End Semester · 2023-12-13",
+      "type": "End Semester",
+      "year": 2023,
+      "date": "2023-12-13",
+      "marks": 30,
+      "files": [
+        "civil/2023-13.jpg"
+      ],
+      "instructions": "Choose two in each group.",
+      "note": "The same December 2023 end-semester paper appears in the 2K24 collection on page 6."
+    },
+    {
+      "id": "civil-24ct1",
+      "name": "CT1 · 2024-10-24",
+      "type": "CT1",
+      "year": 2024,
+      "date": "2024-10-24",
+      "marks": 10,
+      "files": [
+        "civil/2024-04.jpg"
+      ],
+      "instructions": "Choose two in Q1 and one in Q2.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "civil-24ct2",
+      "name": "CT2 · 2024-12-24",
+      "type": "CT2",
+      "year": 2024,
+      "date": "2024-12-24",
+      "marks": 10,
+      "files": [
+        "civil/2024-05.jpg"
+      ],
+      "instructions": "Choose two in each group.",
+      "note": "Scan from the supplied FY question paper collection."
+    },
+    {
+      "id": "civil-24end",
+      "name": "End Semester · 2025-01-08",
+      "type": "End Semester",
+      "year": 2025,
+      "date": "2025-01-08",
+      "marks": 30,
+      "files": [
+        "civil/2024-25.jpg"
+      ],
+      "instructions": "Choose two in each group.",
+      "note": "The heading names the December 2024 session. The date stamp reads 8 January 2025."
+    }
+  ],
+  "questions": [
+    {
+      "id": "civil-q01",
+      "paper": "civil-23ct1",
+      "ref": "Q1(i)",
+      "marks": 5,
+      "answers": [
+        "planning-two"
+      ],
+      "title": "List the principles of building planning and explain any two in detail.",
+      "original": "List the principles of building planning and explain any two in detail.",
+      "topic": "Building planning",
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-planning-two"
+    },
+    {
+      "id": "civil-q02",
+      "paper": "civil-23ct1",
+      "ref": "Q1(ii)",
+      "marks": 5,
+      "answers": [
+        "load-compare"
+      ],
+      "title": "Differentiate between load-bearing and framed structures.",
+      "original": "Differentiate between load-bearing and framed structures.",
+      "topic": "Building planning",
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-load-compare"
+    },
+    {
+      "id": "civil-q03",
+      "paper": "civil-23ct1",
+      "ref": "Q1(iii)",
+      "marks": 5,
+      "answers": [
+        "areas-five"
+      ],
+      "title": "Define covered area, built-up area, plot, carpet area and FSI.",
+      "original": "Define covered area, built-up area, plot, carpet area and FSI.",
+      "topic": "Building planning",
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-areas-five"
+    },
+    {
+      "id": "civil-q04",
+      "paper": "civil-23ct1",
+      "ref": "Q1(iv)",
+      "marks": 5,
+      "answers": [
+        "site"
+      ],
+      "title": "List the points to consider when selecting a building site.",
+      "original": "List the points to consider when selecting a building site.",
+      "topic": "Building planning",
+      "page": 12,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-site"
+    },
+    {
+      "id": "civil-q05",
+      "paper": "civil-23ct2",
+      "ref": "Q1(i)",
+      "marks": 5,
+      "answers": [
+        "remote-short"
+      ],
+      "title": "Write a short note on remote sensing.",
+      "original": "Write a short note on remote sensing.",
+      "topic": "Surveying",
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-remote-short"
+    },
+    {
+      "id": "civil-q06",
+      "paper": "civil-23ct2",
+      "ref": "Q1(ii)",
+      "marks": 5,
+      "answers": [
+        "survey-aim"
+      ],
+      "title": "List the objectives of surveying.",
+      "original": "List the objectives of surveying.",
+      "topic": "Surveying",
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-survey-aim"
+    },
+    {
+      "id": "civil-q07",
+      "paper": "civil-23ct2",
+      "ref": "Q1(iii)",
+      "marks": 5,
+      "answers": [
+        "bearing23"
+      ],
+      "title": "Convert 56°30′, 136°, 328°30′ to RB and S 46° E, N 35° W to WCB.",
+      "original": "Convert 56°30′, 136°, 328°30′ to RB and S 46° E, N 35° W to WCB.",
+      "topic": "Surveying",
+      "page": 11,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-bearing23"
+    },
+    {
+      "id": "civil-q08",
+      "paper": "civil-23ct2",
+      "ref": "Q1(iv)",
+      "marks": 5,
+      "answers": [
+        "rl"
+      ],
+      "title": "Find reduced levels from the consecutive dumpy-level readings and give an arithmetic check. BM RL is 500 m.",
+      "original": "Find reduced levels from the consecutive dumpy-level readings and give an arithmetic check. BM RL is 500 m.",
+      "topic": "Surveying",
+      "page": 11,
+      "note": "The first digit of the first reading is clipped. The example assumes 2.515 m. The symbolic calculation works with the confirmed reading.",
+      "wordingNormalized": true,
+      "marksInferred": true,
+      "family": "civil-rl"
+    },
+    {
+      "id": "civil-q09",
+      "paper": "civil-23end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "answers": [
+        "site-split"
+      ],
+      "title": "Explain the points for selecting sites for residential and commercial buildings.",
+      "original": "Explain the points for selecting sites for residential and commercial buildings.",
+      "topic": "Building planning",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-site-split"
+    },
+    {
+      "id": "civil-q10",
+      "paper": "civil-23end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "answers": [
+        "bylaws"
+      ],
+      "title": "What are building bye-laws? Explain why they are needed.",
+      "original": "What are building bye-laws? Explain why they are needed.",
+      "topic": "Building planning",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bylaws"
+    },
+    {
+      "id": "civil-q11",
+      "paper": "civil-23end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "answers": [
+        "economy"
+      ],
+      "title": "Explain the importance of economy in building planning.",
+      "original": "Explain the importance of economy in building planning.",
+      "topic": "Building planning",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-economy"
+    },
+    {
+      "id": "civil-q12",
+      "paper": "civil-23end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "answers": [
+        "remote-long"
+      ],
+      "title": "Write in detail about remote sensing.",
+      "original": "Write in detail about remote sensing.",
+      "topic": "Surveying",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-remote-long"
+    },
+    {
+      "id": "civil-q13",
+      "paper": "civil-23end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "answers": [
+        "adjustments"
+      ],
+      "title": "Describe the temporary adjustments of a dumpy level.",
+      "original": "Describe the temporary adjustments of a dumpy level.",
+      "topic": "Surveying",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-adjustments"
+    },
+    {
+      "id": "civil-q14",
+      "paper": "civil-23end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "answers": [
+        "bearing-end23"
+      ],
+      "title": "Convert 136°, 328°30′, 56°30′, 238°30′ and 325° from WCB to RB.",
+      "original": "Convert 136°, 328°30′, 56°30′, 238°30′ and 325° from WCB to RB.",
+      "topic": "Surveying",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bearing-end23"
+    },
+    {
+      "id": "civil-q15",
+      "paper": "civil-23end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "answers": [
+        "stone"
+      ],
+      "title": "What are the properties of a good building stone?",
+      "original": "What are the properties of a good building stone?",
+      "topic": "Materials and construction",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-stone"
+    },
+    {
+      "id": "civil-q16",
+      "paper": "civil-23end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "answers": [
+        "excavation"
+      ],
+      "title": "Explain equipment used for excavation.",
+      "original": "Explain equipment used for excavation.",
+      "topic": "Materials and construction",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-excavation"
+    },
+    {
+      "id": "civil-q17",
+      "paper": "civil-23end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "answers": [
+        "watershed"
+      ],
+      "title": "Write a brief note on watershed management.",
+      "original": "Write a brief note on watershed management.",
+      "topic": "Water resources",
+      "page": 13,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-watershed"
+    },
+    {
+      "id": "civil-q18",
+      "paper": "civil-24ct1",
+      "ref": "Q1(1)",
+      "marks": 3,
+      "answers": [
+        "planning-three"
+      ],
+      "title": "What are principles of planning? Explain any three.",
+      "original": "What are principles of planning? Explain any three.",
+      "topic": "Building planning",
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-planning-three"
+    },
+    {
+      "id": "civil-q19",
+      "paper": "civil-24ct1",
+      "ref": "Q1(2)",
+      "marks": 3,
+      "answers": [
+        "areas-three"
+      ],
+      "title": "Explain carpet area, floor space index (FSI) and built-up area.",
+      "original": "Explain carpet area, floor space index (FSI) and built-up area.",
+      "topic": "Building planning",
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-areas-three"
+    },
+    {
+      "id": "civil-q20",
+      "paper": "civil-24ct1",
+      "ref": "Q1(3)",
+      "marks": 3,
+      "answers": [
+        "loads"
+      ],
+      "title": "Explain any three types of loads on buildings.",
+      "original": "Explain any three types of loads on buildings.",
+      "topic": "Building planning",
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-loads"
+    },
+    {
+      "id": "civil-q21",
+      "paper": "civil-24ct1",
+      "ref": "Q2(1)",
+      "marks": 4,
+      "answers": [
+        "structure-sketch"
+      ],
+      "title": "Explain load-bearing and framed structures with neat sketches.",
+      "original": "Explain load-bearing and framed structures with neat sketches.",
+      "topic": "Building planning",
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-structure-sketch"
+    },
+    {
+      "id": "civil-q22",
+      "paper": "civil-24ct1",
+      "ref": "Q2(2)",
+      "marks": 4,
+      "answers": [
+        "masonry"
+      ],
+      "title": "Define important masonry terms with a diagram.",
+      "original": "Define important masonry terms with a diagram.",
+      "topic": "Materials and construction",
+      "page": 4,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-masonry"
+    },
+    {
+      "id": "civil-q23",
+      "paper": "civil-24ct2",
+      "ref": "Q1(1)",
+      "marks": 3,
+      "answers": [
+        "pavement"
+      ],
+      "title": "Distinguish between rigid pavement and flexible pavement.",
+      "original": "Distinguish between rigid pavement and flexible pavement.",
+      "topic": "Transportation",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-pavement"
+    },
+    {
+      "id": "civil-q24",
+      "paper": "civil-24ct2",
+      "ref": "Q1(2)",
+      "marks": 3,
+      "answers": [
+        "rs-gis"
+      ],
+      "title": "Explain remote sensing and GIS.",
+      "original": "Explain remote sensing and GIS.",
+      "topic": "Surveying",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-rs-gis"
+    },
+    {
+      "id": "civil-q25",
+      "paper": "civil-24ct2",
+      "ref": "Q1(3)",
+      "marks": 3,
+      "answers": [
+        "brick"
+      ],
+      "title": "Explain bricks, their classification and field tests.",
+      "original": "Explain bricks, their classification and field tests.",
+      "topic": "Materials and construction",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-brick"
+    },
+    {
+      "id": "civil-q26",
+      "paper": "civil-24ct2",
+      "ref": "Q2(1)",
+      "marks": 2,
+      "answers": [
+        "bearing24"
+      ],
+      "title": "Convert 53°55′, 175°45′, 222°35′ and 305°55′ from WCB to QB/RB.",
+      "original": "Convert 53°55′, 175°45′, 222°35′ and 305°55′ from WCB to QB/RB.",
+      "topic": "Surveying",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bearing24"
+    },
+    {
+      "id": "civil-q27",
+      "paper": "civil-24ct2",
+      "ref": "Q2(2)",
+      "marks": 2,
+      "answers": [
+        "reverse24"
+      ],
+      "title": "Convert N 15°35′ E, S 36°37′ E, S 44°43′ W and N 24°56′ W to WCB.",
+      "original": "Convert N 15°35′ E, S 36°37′ E, S 44°43′ W and N 24°56′ W to WCB.",
+      "topic": "Surveying",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-reverse24"
+    },
+    {
+      "id": "civil-q28",
+      "paper": "civil-24ct2",
+      "ref": "Q2(3)",
+      "marks": 2,
+      "answers": [
+        "bridge"
+      ],
+      "title": "Explain a bridge and its classification.",
+      "original": "Explain a bridge and its classification.",
+      "topic": "Transportation",
+      "page": 5,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bridge"
+    },
+    {
+      "id": "civil-q29",
+      "paper": "civil-24end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "answers": [
+        "foundation"
+      ],
+      "title": "Define foundation, explain its functions and describe one type with a sketch.",
+      "original": "Define foundation, explain its functions and describe one type with a sketch.",
+      "topic": "Building planning",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-foundation"
+    },
+    {
+      "id": "civil-q30",
+      "paper": "civil-24end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "answers": [
+        "bonds"
+      ],
+      "title": "Distinguish between English bond and Flemish bond.",
+      "original": "Distinguish between English bond and Flemish bond.",
+      "topic": "Materials and construction",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bonds"
+    },
+    {
+      "id": "civil-q31",
+      "paper": "civil-24end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "answers": [
+        "structure-types"
+      ],
+      "title": "Explain various types of structures with neat sketches.",
+      "original": "Explain various types of structures with neat sketches.",
+      "topic": "Building planning",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-structure-types"
+    },
+    {
+      "id": "civil-q32",
+      "paper": "civil-24end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "answers": [
+        "survey-principles"
+      ],
+      "title": "Explain the principles and types of surveying.",
+      "original": "Explain the principles and types of surveying.",
+      "topic": "Surveying",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-survey-principles"
+    },
+    {
+      "id": "civil-q33",
+      "paper": "civil-24end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "answers": [
+        "modern-survey"
+      ],
+      "title": "Write detailed notes on any two modern survey instruments.",
+      "original": "Write detailed notes on any two modern survey instruments.",
+      "topic": "Surveying",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-modern-survey"
+    },
+    {
+      "id": "civil-q34",
+      "paper": "civil-24end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "answers": [
+        "bearing25"
+      ],
+      "title": "Convert AB 45°30′, BC 125°45′, CD 222°15′ and DE 320°30′ from WCB to QB/RB.",
+      "original": "Convert AB 45°30′, BC 125°45′, CD 222°15′ and DE 320°30′ from WCB to QB/RB.",
+      "topic": "Surveying",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-bearing25"
+    },
+    {
+      "id": "civil-q35",
+      "paper": "civil-24end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "answers": [
+        "cement"
+      ],
+      "title": "Define cement. Explain its properties and field tests.",
+      "original": "Define cement. Explain its properties and field tests.",
+      "topic": "Materials and construction",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-cement"
+    },
+    {
+      "id": "civil-q36",
+      "paper": "civil-24end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "answers": [
+        "superelevation"
+      ],
+      "title": "Define superelevation, explain its objectives and state design considerations.",
+      "original": "Define superelevation, explain its objectives and state design considerations.",
+      "topic": "Transportation",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-superelevation"
+    },
+    {
+      "id": "civil-q37",
+      "paper": "civil-24end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "answers": [
+        "dams"
+      ],
+      "title": "Explain classification of dams.",
+      "original": "Explain classification of dams.",
+      "topic": "Water resources",
+      "page": 25,
+      "note": "",
+      "wordingNormalized": true,
+      "marksInferred": false,
+      "family": "civil-dams"
+    }
+  ],
+  "answers": {
+    "planning-two": {
+      "title": "List the principles of building planning and explain any two in detail.",
+      "sections": [
+        {
+          "title": "Principles",
+          "paragraphs": [
+            "Aspect, prospect, orientation, privacy, grouping, roominess, circulation, sanitation, flexibility, furniture requirements, elegance and economy."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "1. Aspect",
+          "paragraphs": [
+            "Orient rooms and openings to suit light, air and local climate. For example, windows on suitable opposite sides allow cross ventilation. Use shading where direct sun would make a room too hot."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "2. Privacy",
+          "paragraphs": [
+            "Provide privacy from the street and within the building. Keep visitors’ areas near the entrance and bedrooms in a quieter part. Place doors and partitions so they avoid direct views into private rooms."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "List the principles of building planning and explain any two in detail.\nPrinciples\nAspect, prospect, orientation, privacy, grouping, roominess, circulation, sanitation, flexibility, furniture requirements, elegance and economy.\n\n1. Aspect\nOrient rooms and openings to suit light, air and local climate. For example, windows on suitable opposite sides allow cross ventilation. Use shading where direct sun would make a room too hot.\n\n2. Privacy\nProvide privacy from the street and within the building. Keep visitors’ areas near the entrance and bedrooms in a quieter part. Place doors and partitions so they avoid direct views into private rooms.\n",
+      "externalReferences": []
+    },
+    "load-compare": {
+      "title": "Differentiate between load-bearing and framed structures.",
+      "sections": [
+        {
+          "title": "Compare the load paths",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Load bearing",
+              "Framed"
+            ],
+            "rows": [
+              [
+                "Main load carrier",
+                "Masonry walls",
+                "Beams and columns"
+              ],
+              [
+                "Load path",
+                "Slab → walls → continuous footing → ground",
+                "Slab → beams → columns → footings → ground"
+              ],
+              [
+                "Room layout",
+                "Openings and wall removal are limited by structural walls.",
+                "Partitions can often be rearranged if they are non-load-bearing."
+              ],
+              [
+                "Typical use",
+                "Low-rise buildings with relatively small spans",
+                "Buildings needing larger spans, more storeys or open layouts"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Differentiate between load-bearing and framed structures.\nCompare the load paths\n{'headers': ['Feature', 'Load bearing', 'Framed'], 'rows': [['Main load carrier', 'Masonry walls', 'Beams and columns'], ['Load path', 'Slab → walls → continuous footing → ground', 'Slab → beams → columns → footings → ground'], ['Room layout', 'Openings and wall removal are limited by structural walls.', 'Partitions can often be rearranged if they are non-load-bearing.'], ['Typical use', 'Low-rise buildings with relatively small spans', 'Buildings needing larger spans, more storeys or open layouts']]}",
+      "externalReferences": []
+    },
+    "areas-five": {
+      "title": "Define covered area, built-up area, plot, carpet area and FSI.",
+      "sections": [
+        {
+          "title": "Definitions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Covered area",
+                "The area of the plot covered by the building at ground level, measured to its outer edges, subject to the applicable measurement rules."
+              ],
+              [
+                "Built-up area",
+                "The floor area measured to the outer faces of walls, including wall thickness. State whether the figure is for one floor or a sum across floors."
+              ],
+              [
+                "Plot",
+                "A defined parcel of land used or proposed for development."
+              ],
+              [
+                "Carpet area",
+                "The net usable floor area inside the unit. It excludes outside wall thickness and common circulation. Use the prescribed method where a formal area statement is required."
+              ],
+              [
+                "FSI",
+                "Floor Space Index = total floor area counted for FSI ÷ plot area. If 600 m² counts on a 400 m² plot, FSI = 1.5."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Define covered area, built-up area, plot, carpet area and FSI.\nDefinitions\n{'headers': ['Term', 'Meaning'], 'rows': [['Covered area', 'The area of the plot covered by the building at ground level, measured to its outer edges, subject to the applicable measurement rules.'], ['Built-up area', 'The floor area measured to the outer faces of walls, including wall thickness. State whether the figure is for one floor or a sum across floors.'], ['Plot', 'A defined parcel of land used or proposed for development.'], ['Carpet area', 'The net usable floor area inside the unit. It excludes outside wall thickness and common circulation. Use the prescribed method where a formal area statement is required.'], ['FSI', 'Floor Space Index = total floor area counted for FSI ÷ plot area. If 600 m² counts on a 400 m² plot, FSI = 1.5.']]}",
+      "externalReferences": []
+    },
+    "site": {
+      "title": "List the points to consider when selecting a building site.",
+      "sections": [
+        {
+          "title": "Site selection checks",
+          "paragraphs": [],
+          "bullets": [
+            "Check soil strength, settlement risk, ground slope and stormwater drainage.",
+            "Check road access, plot shape, size, orientation and future expansion.",
+            "Check water supply, electricity, sewerage and nearby services.",
+            "Check surroundings, flood exposure, permitted use and building restrictions.",
+            "Compare land cost with site preparation, foundation and utility connection costs."
+          ]
+        }
+      ],
+      "text": "List the points to consider when selecting a building site.\nSite selection checks\nCheck soil strength, settlement risk, ground slope and stormwater drainage.\nCheck road access, plot shape, size, orientation and future expansion.\nCheck water supply, electricity, sewerage and nearby services.\nCheck surroundings, flood exposure, permitted use and building restrictions.\nCompare land cost with site preparation, foundation and utility connection costs.\n",
+      "externalReferences": []
+    },
+    "remote-short": {
+      "title": "Write a short note on remote sensing.",
+      "sections": [
+        {
+          "title": "Remote sensing",
+          "paragraphs": [
+            "Remote sensing collects information from a distance. A sensor on a satellite, aircraft or drone measures radiation reflected or emitted from a surface. Passive sensors use available radiation, such as reflected sunlight. Active sensors send out their own signal and measure the return. Mapping vegetation, water bodies and flooded areas are common applications."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Write a short note on remote sensing.\nRemote sensing\nRemote sensing collects information from a distance. A sensor on a satellite, aircraft or drone measures radiation reflected or emitted from a surface. Passive sensors use available radiation, such as reflected sunlight. Active sensors send out their own signal and measure the return. Mapping vegetation, water bodies and flooded areas are common applications.\n",
+      "externalReferences": []
+    },
+    "survey-aim": {
+      "title": "List the objectives of surveying.",
+      "sections": [
+        {
+          "title": "Why surveys are carried out",
+          "paragraphs": [],
+          "bullets": [
+            "Find the relative positions and heights of existing features.",
+            "Prepare maps and plans showing boundaries, roads, buildings and contours.",
+            "Collect measurements for design and route selection.",
+            "Set out points, lines and levels on site from a design drawing.",
+            "Calculate areas and earthwork quantities and check completed construction."
+          ]
+        }
+      ],
+      "text": "List the objectives of surveying.\nWhy surveys are carried out\nFind the relative positions and heights of existing features.\nPrepare maps and plans showing boundaries, roads, buildings and contours.\nCollect measurements for design and route selection.\nSet out points, lines and levels on site from a design drawing.\nCalculate areas and earthwork quantities and check completed construction.\n",
+      "externalReferences": []
+    },
+    "bearing23": {
+      "title": "Convert 56°30′, 136°, 328°30′ to RB and S 46° E, N 35° W to WCB.",
+      "sections": [
+        {
+          "title": "Conversion rule",
+          "paragraphs": [],
+          "bullets": [
+            "WCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west."
+          ],
+          "table": {
+            "headers": [
+              "Quadrant",
+              "For WCB θ, write RB as"
+            ],
+            "rows": [
+              [
+                "NE",
+                "N θ E"
+              ],
+              [
+                "SE",
+                "S (180° − θ) E"
+              ],
+              [
+                "SW",
+                "S (θ − 180°) W"
+              ],
+              [
+                "NW",
+                "N (360° − θ) W"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Conversions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Given",
+              "Working",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "56°30′",
+                "NE quadrant",
+                "N 56°30′ E"
+              ],
+              [
+                "136°",
+                "180° − 136°",
+                "S 44° E"
+              ],
+              [
+                "328°30′",
+                "360° − 328°30′",
+                "N 31°30′ W"
+              ],
+              [
+                "S 46° E",
+                "180° − 46°",
+                "134°"
+              ],
+              [
+                "N 35° W",
+                "360° − 35°",
+                "325°"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Convert 56°30′, 136°, 328°30′ to RB and S 46° E, N 35° W to WCB.\nConversion rule\nWCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west.\n{'headers': ['Quadrant', 'For WCB θ, write RB as'], 'rows': [['NE', 'N θ E'], ['SE', 'S (180° − θ) E'], ['SW', 'S (θ − 180°) W'], ['NW', 'N (360° − θ) W']]}\nConversions\n{'headers': ['Given', 'Working', 'Answer'], 'rows': [['56°30′', 'NE quadrant', 'N 56°30′ E'], ['136°', '180° − 136°', 'S 44° E'], ['328°30′', '360° − 328°30′', 'N 31°30′ W'], ['S 46° E', '180° − 46°', '134°'], ['N 35° W', '360° − 35°', '325°']]}",
+      "externalReferences": []
+    },
+    "rl": {
+      "title": "Find reduced levels from the consecutive dumpy-level readings and give an arithmetic check. BM RL is 500 m.",
+      "sections": [
+        {
+          "title": "Read the given data",
+          "paragraphs": [],
+          "bullets": [
+            "The first reading is cropped at the left. The visible ending is .515 m. The remaining readings are 2.325, 2.195, 1.710 and 1.525 m. Let the first reading be x m.",
+            "Assume a single instrument setup. Treat the benchmark reading as BS and the last as FS. The middle readings are IS."
+          ]
+        },
+        {
+          "title": "Height of instrument method",
+          "paragraphs": [],
+          "bullets": [
+            "HI = RL of BM + BS = 500 + x m. For each later point, RL = HI − staff reading."
+          ]
+        },
+        {
+          "title": "Level book",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Point",
+              "Reading type",
+              "Staff reading (m)",
+              "RL (m)",
+              "If x = 2.515 m"
+            ],
+            "rows": [
+              [
+                "BM",
+                "BS",
+                "x",
+                "500.000",
+                "500.000"
+              ],
+              [
+                "1",
+                "IS",
+                "2.325",
+                "497.675 + x",
+                "500.190"
+              ],
+              [
+                "2",
+                "IS",
+                "2.195",
+                "497.805 + x",
+                "500.320"
+              ],
+              [
+                "3",
+                "IS",
+                "1.710",
+                "498.290 + x",
+                "500.805"
+              ],
+              [
+                "4",
+                "FS",
+                "1.525",
+                "498.475 + x",
+                "500.990"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Check",
+          "paragraphs": [],
+          "bullets": [
+            "ΣBS − ΣFS = x − 1.525. Last RL − first RL = (498.475 + x) − 500 = x − 1.525 m. For x = 2.515, both sides equal 0.990 m."
+          ],
+          "result": true
+        }
+      ],
+      "text": "Find reduced levels from the consecutive dumpy-level readings and give an arithmetic check. BM RL is 500 m.\nRead the given data\nThe first reading is cropped at the left. The visible ending is .515 m. The remaining readings are 2.325, 2.195, 1.710 and 1.525 m. Let the first reading be x m.\nAssume a single instrument setup. Treat the benchmark reading as BS and the last as FS. The middle readings are IS.\n\nHeight of instrument method\nHI = RL of BM + BS = 500 + x m. For each later point, RL = HI − staff reading.\n\nLevel book\n{'headers': ['Point', 'Reading type', 'Staff reading (m)', 'RL (m)', 'If x = 2.515 m'], 'rows': [['BM', 'BS', 'x', '500.000', '500.000'], ['1', 'IS', '2.325', '497.675 + x', '500.190'], ['2', 'IS', '2.195', '497.805 + x', '500.320'], ['3', 'IS', '1.710', '498.290 + x', '500.805'], ['4', 'FS', '1.525', '498.475 + x', '500.990']]}\nCheck\nΣBS − ΣFS = x − 1.525. Last RL − first RL = (498.475 + x) − 500 = x − 1.525 m. For x = 2.515, both sides equal 0.990 m.\n",
+      "externalReferences": []
+    },
+    "site-split": {
+      "title": "Explain the points for selecting sites for residential and commercial buildings.",
+      "sections": [
+        {
+          "title": "Site selection checks",
+          "paragraphs": [],
+          "bullets": [
+            "Check soil strength, settlement risk, ground slope and stormwater drainage.",
+            "Check road access, plot shape, size, orientation and future expansion.",
+            "Check water supply, electricity, sewerage and nearby services.",
+            "Check surroundings, flood exposure, permitted use and building restrictions.",
+            "Compare land cost with site preparation, foundation and utility connection costs."
+          ]
+        },
+        {
+          "title": "Priorities by use",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Residential",
+              "Commercial"
+            ],
+            "rows": [
+              [
+                "Quiet, healthy surroundings and convenient access to schools and daily services.",
+                "Visibility, market access and convenient public transport."
+              ],
+              [
+                "Good daylight, air movement and privacy.",
+                "Adequate frontage, customer access, parking and loading space."
+              ],
+              [
+                "Safe walking routes and room for household needs.",
+                "Reliable services, access for deliveries and space for growth."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain the points for selecting sites for residential and commercial buildings.\nSite selection checks\nCheck soil strength, settlement risk, ground slope and stormwater drainage.\nCheck road access, plot shape, size, orientation and future expansion.\nCheck water supply, electricity, sewerage and nearby services.\nCheck surroundings, flood exposure, permitted use and building restrictions.\nCompare land cost with site preparation, foundation and utility connection costs.\n\nPriorities by use\n{'headers': ['Residential', 'Commercial'], 'rows': [['Quiet, healthy surroundings and convenient access to schools and daily services.', 'Visibility, market access and convenient public transport.'], ['Good daylight, air movement and privacy.', 'Adequate frontage, customer access, parking and loading space.'], ['Safe walking routes and room for household needs.', 'Reliable services, access for deliveries and space for growth.']]}",
+      "externalReferences": []
+    },
+    "bylaws": {
+      "title": "What are building bye-laws? Explain why they are needed.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Building bye-laws are local rules that control how buildings are planned, constructed and used. They give the approving authority a common basis for checking designs."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Why they matter",
+          "paragraphs": [],
+          "bullets": [
+            "Control height, ground coverage and setbacks so development fits the site and neighbourhood.",
+            "Provide light, ventilation and access for occupants.",
+            "Set minimum provisions for safe exits, fire access and essential services.",
+            "Help protect roads, public spaces and neighbouring properties.",
+            "Support orderly development by applying a common approval procedure."
+          ]
+        }
+      ],
+      "text": "What are building bye-laws? Explain why they are needed.\nMeaning\nBuilding bye-laws are local rules that control how buildings are planned, constructed and used. They give the approving authority a common basis for checking designs.\n\nWhy they matter\nControl height, ground coverage and setbacks so development fits the site and neighbourhood.\nProvide light, ventilation and access for occupants.\nSet minimum provisions for safe exits, fire access and essential services.\nHelp protect roads, public spaces and neighbouring properties.\nSupport orderly development by applying a common approval procedure.\n",
+      "externalReferences": []
+    },
+    "economy": {
+      "title": "Explain the importance of economy in building planning.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Economy means getting the required function and durability at a reasonable total cost. It includes building, running and maintaining the building."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Ways to achieve it",
+          "paragraphs": [],
+          "bullets": [
+            "Use a compact plan with sensible room sizes and short passages.",
+            "Keep spans and layouts regular where possible. This simplifies foundations, beams and roof construction.",
+            "Use suitable materials available locally and minimise waste by planning standard sizes.",
+            "Group kitchens and toilets to shorten plumbing runs and simplify maintenance.",
+            "Provide daylight and ventilation to reduce running costs. Choose durable finishes suited to use."
+          ]
+        }
+      ],
+      "text": "Explain the importance of economy in building planning.\nMeaning\nEconomy means getting the required function and durability at a reasonable total cost. It includes building, running and maintaining the building.\n\nWays to achieve it\nUse a compact plan with sensible room sizes and short passages.\nKeep spans and layouts regular where possible. This simplifies foundations, beams and roof construction.\nUse suitable materials available locally and minimise waste by planning standard sizes.\nGroup kitchens and toilets to shorten plumbing runs and simplify maintenance.\nProvide daylight and ventilation to reduce running costs. Choose durable finishes suited to use.\n",
+      "externalReferences": []
+    },
+    "remote-long": {
+      "title": "Write in detail about remote sensing.",
+      "sections": [
+        {
+          "title": "Principle",
+          "paragraphs": [
+            "Objects reflect, emit or scatter energy differently. A sensor measures this energy from a distance. Differences in measurements help identify features such as water, vegetation and bare soil."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Methods",
+          "paragraphs": [],
+          "bullets": [
+            "Passive sensors record natural radiation, such as reflected sunlight or emitted heat.",
+            "Active sensors send a signal and record its return. Radar measures returned radio waves, and LiDAR uses laser pulses."
+          ]
+        },
+        {
+          "title": "From measurement to map",
+          "paragraphs": [],
+          "bullets": [
+            "Collect data from a satellite, aircraft or drone. Correct geometry and combine useful bands. Interpret or classify the image and check important results against ground observations."
+          ]
+        },
+        {
+          "title": "Applications and limits",
+          "paragraphs": [],
+          "bullets": [
+            "Use it for land-use mapping, flood monitoring, watershed studies and surveying large areas.",
+            "Image resolution limits the size of detectable objects. Cloud can obscure optical imagery, and results may need field checks."
+          ]
+        }
+      ],
+      "text": "Write in detail about remote sensing.\nPrinciple\nObjects reflect, emit or scatter energy differently. A sensor measures this energy from a distance. Differences in measurements help identify features such as water, vegetation and bare soil.\n\nMethods\nPassive sensors record natural radiation, such as reflected sunlight or emitted heat.\nActive sensors send a signal and record its return. Radar measures returned radio waves, and LiDAR uses laser pulses.\n\nFrom measurement to map\nCollect data from a satellite, aircraft or drone. Correct geometry and combine useful bands. Interpret or classify the image and check important results against ground observations.\n\nApplications and limits\nUse it for land-use mapping, flood monitoring, watershed studies and surveying large areas.\nImage resolution limits the size of detectable objects. Cloud can obscure optical imagery, and results may need field checks.\n",
+      "externalReferences": []
+    },
+    "adjustments": {
+      "title": "Describe the temporary adjustments of a dumpy level.",
+      "sections": [
+        {
+          "title": "At each setup",
+          "paragraphs": [],
+          "bullets": [
+            "Set the tripod firmly. Attach the level and place its head approximately horizontal.",
+            "Level the instrument using foot screws. With the bubble parallel to two screws, turn them together to centre it. Rotate 90° and centre it with the third screw. Repeat and check.",
+            "Focus the eyepiece until the crosshairs appear sharp. Then focus the telescope on the staff.",
+            "Move your eye slightly. If the crosshairs appear to shift on the staff, refocus until there is no relative motion. This removes parallax.",
+            "Take the staff reading with the bubble centred and staff vertical."
+          ],
+          "ordered": true
+        }
+      ],
+      "text": "Describe the temporary adjustments of a dumpy level.\nAt each setup\nSet the tripod firmly. Attach the level and place its head approximately horizontal.\nLevel the instrument using foot screws. With the bubble parallel to two screws, turn them together to centre it. Rotate 90° and centre it with the third screw. Repeat and check.\nFocus the eyepiece until the crosshairs appear sharp. Then focus the telescope on the staff.\nMove your eye slightly. If the crosshairs appear to shift on the staff, refocus until there is no relative motion. This removes parallax.\nTake the staff reading with the bubble centred and staff vertical.\n",
+      "externalReferences": []
+    },
+    "bearing-end23": {
+      "title": "Convert 136°, 328°30′, 56°30′, 238°30′ and 325° from WCB to RB.",
+      "sections": [
+        {
+          "title": "Conversion rule",
+          "paragraphs": [],
+          "bullets": [
+            "WCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west."
+          ],
+          "table": {
+            "headers": [
+              "Quadrant",
+              "For WCB θ, write RB as"
+            ],
+            "rows": [
+              [
+                "NE",
+                "N θ E"
+              ],
+              [
+                "SE",
+                "S (180° − θ) E"
+              ],
+              [
+                "SW",
+                "S (θ − 180°) W"
+              ],
+              [
+                "NW",
+                "N (360° − θ) W"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Answers",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "WCB",
+              "Working",
+              "RB"
+            ],
+            "rows": [
+              [
+                "136°",
+                "180° − 136°",
+                "S 44° E"
+              ],
+              [
+                "328°30′",
+                "360° − 328°30′",
+                "N 31°30′ W"
+              ],
+              [
+                "56°30′",
+                "NE quadrant",
+                "N 56°30′ E"
+              ],
+              [
+                "238°30′",
+                "238°30′ − 180°",
+                "S 58°30′ W"
+              ],
+              [
+                "325°",
+                "360° − 325°",
+                "N 35° W"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Convert 136°, 328°30′, 56°30′, 238°30′ and 325° from WCB to RB.\nConversion rule\nWCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west.\n{'headers': ['Quadrant', 'For WCB θ, write RB as'], 'rows': [['NE', 'N θ E'], ['SE', 'S (180° − θ) E'], ['SW', 'S (θ − 180°) W'], ['NW', 'N (360° − θ) W']]}\nAnswers\n{'headers': ['WCB', 'Working', 'RB'], 'rows': [['136°', '180° − 136°', 'S 44° E'], ['328°30′', '360° − 328°30′', 'N 31°30′ W'], ['56°30′', 'NE quadrant', 'N 56°30′ E'], ['238°30′', '238°30′ − 180°', 'S 58°30′ W'], ['325°', '360° − 325°', 'N 35° W']]}",
+      "externalReferences": []
+    },
+    "stone": {
+      "title": "What are the properties of a good building stone?",
+      "sections": [
+        {
+          "title": "Properties for construction",
+          "paragraphs": [],
+          "bullets": [
+            "Strength to carry the expected compressive loads.",
+            "Hardness and resistance to wear for floors or paving.",
+            "Toughness to withstand impact where required.",
+            "Durability against rain, temperature changes and weathering.",
+            "Low water absorption and sound texture without major cracks or weak veins.",
+            "Good workability for cutting and dressing, and an appearance suited to the intended finish."
+          ]
+        }
+      ],
+      "text": "What are the properties of a good building stone?\nProperties for construction\nStrength to carry the expected compressive loads.\nHardness and resistance to wear for floors or paving.\nToughness to withstand impact where required.\nDurability against rain, temperature changes and weathering.\nLow water absorption and sound texture without major cracks or weak veins.\nGood workability for cutting and dressing, and an appearance suited to the intended finish.\n",
+      "externalReferences": []
+    },
+    "excavation": {
+      "title": "Explain equipment used for excavation.",
+      "sections": [
+        {
+          "title": "Select equipment by job",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Machine",
+              "Typical use"
+            ],
+            "rows": [
+              [
+                "Backhoe",
+                "Bucket digs towards the machine. Suits trenches and pits below ground level."
+              ],
+              [
+                "Front shovel",
+                "Bucket digs away and upward. Suits loading and cutting into a face above machine level."
+              ],
+              [
+                "Dragline",
+                "A suspended bucket is pulled towards the machine. Suits long-reach excavation below the working level."
+              ],
+              [
+                "Clamshell",
+                "Two jaws close around loose material. Suits deep, narrow pits and vertical lifting."
+              ],
+              [
+                "Bulldozer",
+                "Blade pushes loosened material over short distances and strips topsoil."
+              ],
+              [
+                "Trencher",
+                "Chain or wheel cuts a narrow continuous trench for utilities."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain equipment used for excavation.\nSelect equipment by job\n{'headers': ['Machine', 'Typical use'], 'rows': [['Backhoe', 'Bucket digs towards the machine. Suits trenches and pits below ground level.'], ['Front shovel', 'Bucket digs away and upward. Suits loading and cutting into a face above machine level.'], ['Dragline', 'A suspended bucket is pulled towards the machine. Suits long-reach excavation below the working level.'], ['Clamshell', 'Two jaws close around loose material. Suits deep, narrow pits and vertical lifting.'], ['Bulldozer', 'Blade pushes loosened material over short distances and strips topsoil.'], ['Trencher', 'Chain or wheel cuts a narrow continuous trench for utilities.']]}",
+      "externalReferences": []
+    },
+    "watershed": {
+      "title": "Write a brief note on watershed management.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "A watershed is an area that drains to one outlet. Watershed management treats land and water together to reduce erosion, improve water availability and control runoff."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Measures",
+          "paragraphs": [],
+          "bullets": [
+            "Map slopes, soils, drainage, water use and areas with erosion.",
+            "Slow runoff on slopes with contour bunds, terraces and vegetation.",
+            "Use check dams or other suitable gully treatments to trap sediment and slow water.",
+            "Store or recharge water with suitable ponds and recharge structures.",
+            "Involve local users in maintenance and monitor erosion, groundwater and crop or water supply outcomes."
+          ]
+        }
+      ],
+      "text": "Write a brief note on watershed management.\nMeaning\nA watershed is an area that drains to one outlet. Watershed management treats land and water together to reduce erosion, improve water availability and control runoff.\n\nMeasures\nMap slopes, soils, drainage, water use and areas with erosion.\nSlow runoff on slopes with contour bunds, terraces and vegetation.\nUse check dams or other suitable gully treatments to trap sediment and slow water.\nStore or recharge water with suitable ponds and recharge structures.\nInvolve local users in maintenance and monitor erosion, groundwater and crop or water supply outcomes.\n",
+      "externalReferences": []
+    },
+    "planning-three": {
+      "title": "What are principles of planning? Explain any three.",
+      "sections": [
+        {
+          "title": "Meaning",
+          "paragraphs": [
+            "Planning principles guide the arrangement of a building so that its rooms are comfortable, convenient and economical."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Three principles explained",
+          "paragraphs": [],
+          "bullets": [
+            "Aspect means choosing the position of rooms and openings for light, air and comfort. Place windows so they admit daylight and allow air to cross the room.",
+            "Privacy means shielding personal spaces from visitors and public view. Keep bedrooms away from the main entrance and avoid a direct view from the living room to a bathroom.",
+            "Grouping means placing related rooms together. Keep the kitchen near the dining room to shorten movement and make serving easier."
+          ]
+        }
+      ],
+      "text": "What are principles of planning? Explain any three.\nMeaning\nPlanning principles guide the arrangement of a building so that its rooms are comfortable, convenient and economical.\n\nThree principles explained\nAspect means choosing the position of rooms and openings for light, air and comfort. Place windows so they admit daylight and allow air to cross the room.\nPrivacy means shielding personal spaces from visitors and public view. Keep bedrooms away from the main entrance and avoid a direct view from the living room to a bathroom.\nGrouping means placing related rooms together. Keep the kitchen near the dining room to shorten movement and make serving easier.\n",
+      "externalReferences": []
+    },
+    "areas-three": {
+      "title": "Explain carpet area, floor space index (FSI) and built-up area.",
+      "sections": [
+        {
+          "title": "Three terms",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Carpet area",
+                "The net usable floor area inside the unit. It excludes outside wall thickness and common circulation. Use the prescribed method where a formal area statement is required."
+              ],
+              [
+                "FSI",
+                "Floor Space Index = total floor area counted for FSI ÷ plot area. If 600 m² counts on a 400 m² plot, FSI = 1.5."
+              ],
+              [
+                "Built-up area",
+                "The floor area measured to the outer faces of walls, including wall thickness. State whether the figure is for one floor or a sum across floors."
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Explain carpet area, floor space index (FSI) and built-up area.\nThree terms\n{'headers': ['Term', 'Meaning'], 'rows': [['Carpet area', 'The net usable floor area inside the unit. It excludes outside wall thickness and common circulation. Use the prescribed method where a formal area statement is required.'], ['FSI', 'Floor Space Index = total floor area counted for FSI ÷ plot area. If 600 m² counts on a 400 m² plot, FSI = 1.5.'], ['Built-up area', 'The floor area measured to the outer faces of walls, including wall thickness. State whether the figure is for one floor or a sum across floors.']]}",
+      "externalReferences": []
+    },
+    "loads": {
+      "title": "Explain any three types of loads on buildings.",
+      "sections": [
+        {
+          "title": "Three loads",
+          "paragraphs": [],
+          "bullets": [
+            "Dead load is permanent weight, such as the weight of slabs, walls and fixed finishes.",
+            "Live or imposed load comes from occupants, furniture and movable items. It can change with use.",
+            "Wind load is pressure or suction due to airflow. It can push walls sideways or lift part of a roof."
+          ]
+        }
+      ],
+      "text": "Explain any three types of loads on buildings.\nThree loads\nDead load is permanent weight, such as the weight of slabs, walls and fixed finishes.\nLive or imposed load comes from occupants, furniture and movable items. It can change with use.\nWind load is pressure or suction due to airflow. It can push walls sideways or lift part of a roof.\n",
+      "externalReferences": []
+    },
+    "structure-sketch": {
+      "title": "Explain load-bearing and framed structures with neat sketches.",
+      "sections": [
+        {
+          "title": "Compare the load paths",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Load bearing",
+              "Framed"
+            ],
+            "rows": [
+              [
+                "Main load carrier",
+                "Masonry walls",
+                "Beams and columns"
+              ],
+              [
+                "Load path",
+                "Slab → walls → continuous footing → ground",
+                "Slab → beams → columns → footings → ground"
+              ],
+              [
+                "Room layout",
+                "Openings and wall removal are limited by structural walls.",
+                "Partitions can often be rearranged if they are non-load-bearing."
+              ],
+              [
+                "Typical use",
+                "Low-rise buildings with relatively small spans",
+                "Buildings needing larger spans, more storeys or open layouts"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Label the load paths",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "loadpath"
+        }
+      ],
+      "text": "Explain load-bearing and framed structures with neat sketches.\nCompare the load paths\n{'headers': ['Feature', 'Load bearing', 'Framed'], 'rows': [['Main load carrier', 'Masonry walls', 'Beams and columns'], ['Load path', 'Slab → walls → continuous footing → ground', 'Slab → beams → columns → footings → ground'], ['Room layout', 'Openings and wall removal are limited by structural walls.', 'Partitions can often be rearranged if they are non-load-bearing.'], ['Typical use', 'Low-rise buildings with relatively small spans', 'Buildings needing larger spans, more storeys or open layouts']]}\nLabel the load paths\n",
+      "externalReferences": []
+    },
+    "masonry": {
+      "title": "Define important masonry terms with a diagram.",
+      "sections": [
+        {
+          "title": "Brickwork elevation",
+          "paragraphs": [],
+          "bullets": [],
+          "diagram": "masonry"
+        },
+        {
+          "title": "Terms",
+          "paragraphs": [],
+          "bullets": [
+            "Course is a horizontal row of bricks. Bed joint is the horizontal mortar joint between courses.",
+            "Stretcher shows the long face along the wall. Header shows the short end. A perpend is a vertical mortar joint.",
+            "Bond is the pattern that overlaps vertical joints so the wall acts together. Lap is the overlap between bricks in successive courses.",
+            "Quoin is the external corner. A closer is a cut brick used to maintain the bond, often near the corner."
+          ]
+        }
+      ],
+      "text": "Define important masonry terms with a diagram.\nBrickwork elevation\n\nTerms\nCourse is a horizontal row of bricks. Bed joint is the horizontal mortar joint between courses.\nStretcher shows the long face along the wall. Header shows the short end. A perpend is a vertical mortar joint.\nBond is the pattern that overlaps vertical joints so the wall acts together. Lap is the overlap between bricks in successive courses.\nQuoin is the external corner. A closer is a cut brick used to maintain the bond, often near the corner.\n",
+      "externalReferences": []
+    },
+    "pavement": {
+      "title": "Distinguish between rigid pavement and flexible pavement.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Flexible pavement",
+              "Rigid pavement"
+            ],
+            "rows": [
+              [
+                "Surface",
+                "Usually bituminous layers",
+                "Cement concrete slab"
+              ],
+              [
+                "Load distribution",
+                "Transfers load through successive layers",
+                "Slab bending spreads load over a wider area"
+              ],
+              [
+                "Joints",
+                "Usually laid continuously along the road",
+                "Often uses joints to control movements and cracks"
+              ],
+              [
+                "Maintenance",
+                "Resurfacing and patching are generally easier",
+                "Slab or joint repairs can be more involved"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Distinguish between rigid pavement and flexible pavement.\nComparison\n{'headers': ['Feature', 'Flexible pavement', 'Rigid pavement'], 'rows': [['Surface', 'Usually bituminous layers', 'Cement concrete slab'], ['Load distribution', 'Transfers load through successive layers', 'Slab bending spreads load over a wider area'], ['Joints', 'Usually laid continuously along the road', 'Often uses joints to control movements and cracks'], ['Maintenance', 'Resurfacing and patching are generally easier', 'Slab or joint repairs can be more involved']]}",
+      "externalReferences": []
+    },
+    "rs-gis": {
+      "title": "Explain remote sensing and GIS.",
+      "sections": [
+        {
+          "title": "Remote sensing",
+          "paragraphs": [
+            "Sensors observe the land from a distance. A satellite image can show a water body or forest without visiting every point."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Geographic information system",
+          "paragraphs": [
+            "GIS stores and analyses data with locations. It combines layers such as roads, buildings, elevation and land use. For a flood map, remote sensing can identify the wet area and GIS can overlay roads and settlements to find what is affected."
+          ],
+          "bullets": []
+        }
+      ],
+      "text": "Explain remote sensing and GIS.\nRemote sensing\nSensors observe the land from a distance. A satellite image can show a water body or forest without visiting every point.\n\nGeographic information system\nGIS stores and analyses data with locations. It combines layers such as roads, buildings, elevation and land use. For a flood map, remote sensing can identify the wet area and GIS can overlay roads and settlements to find what is affected.\n",
+      "externalReferences": []
+    },
+    "brick": {
+      "title": "Explain bricks, their classification and field tests.",
+      "sections": [
+        {
+          "title": "Meaning and classification",
+          "paragraphs": [
+            "A brick is a masonry unit. The usual classroom classification of burnt clay bricks is first class (well burnt and uniform), second class (less uniform, often plastered), third class (underburnt and suitable only for limited temporary work), and fourth class (overburnt, distorted and sometimes crushed for aggregate)."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Field checks",
+          "paragraphs": [],
+          "bullets": [
+            "Check that edges are reasonably square, faces are even and colour is uniform for the intended class.",
+            "Strike two bricks lightly. A clear ring suggests soundness. A nail should not easily scratch a hard brick.",
+            "Break a sample to inspect its texture and look for cracks, lime nodules and voids. Check for white salt deposits after wetting and drying.",
+            "These are quick checks. Use specified lab tests for compressive strength and water absorption where needed."
+          ]
+        }
+      ],
+      "text": "Explain bricks, their classification and field tests.\nMeaning and classification\nA brick is a masonry unit. The usual classroom classification of burnt clay bricks is first class (well burnt and uniform), second class (less uniform, often plastered), third class (underburnt and suitable only for limited temporary work), and fourth class (overburnt, distorted and sometimes crushed for aggregate).\n\nField checks\nCheck that edges are reasonably square, faces are even and colour is uniform for the intended class.\nStrike two bricks lightly. A clear ring suggests soundness. A nail should not easily scratch a hard brick.\nBreak a sample to inspect its texture and look for cracks, lime nodules and voids. Check for white salt deposits after wetting and drying.\nThese are quick checks. Use specified lab tests for compressive strength and water absorption where needed.\n",
+      "externalReferences": []
+    },
+    "bearing24": {
+      "title": "Convert 53°55′, 175°45′, 222°35′ and 305°55′ from WCB to QB/RB.",
+      "sections": [
+        {
+          "title": "Conversions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "WCB",
+              "Operation",
+              "QB/RB"
+            ],
+            "rows": [
+              [
+                "53°55′",
+                "NE stays the same",
+                "N 53°55′ E"
+              ],
+              [
+                "175°45′",
+                "180° − 175°45′",
+                "S 4°15′ E"
+              ],
+              [
+                "222°35′",
+                "222°35′ − 180°",
+                "S 42°35′ W"
+              ],
+              [
+                "305°55′",
+                "360° − 305°55′",
+                "N 54°05′ W"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Convert 53°55′, 175°45′, 222°35′ and 305°55′ from WCB to QB/RB.\nConversions\n{'headers': ['WCB', 'Operation', 'QB/RB'], 'rows': [['53°55′', 'NE stays the same', 'N 53°55′ E'], ['175°45′', '180° − 175°45′', 'S 4°15′ E'], ['222°35′', '222°35′ − 180°', 'S 42°35′ W'], ['305°55′', '360° − 305°55′', 'N 54°05′ W']]}",
+      "externalReferences": []
+    },
+    "reverse24": {
+      "title": "Convert N 15°35′ E, S 36°37′ E, S 44°43′ W and N 24°56′ W to WCB.",
+      "sections": [
+        {
+          "title": "Conversions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "QB/RB",
+              "Operation",
+              "WCB"
+            ],
+            "rows": [
+              [
+                "N 15°35′ E",
+                "θ",
+                "15°35′"
+              ],
+              [
+                "S 36°37′ E",
+                "180° − 36°37′",
+                "143°23′"
+              ],
+              [
+                "S 44°43′ W",
+                "180° + 44°43′",
+                "224°43′"
+              ],
+              [
+                "N 24°56′ W",
+                "360° − 24°56′",
+                "335°04′"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Convert N 15°35′ E, S 36°37′ E, S 44°43′ W and N 24°56′ W to WCB.\nConversions\n{'headers': ['QB/RB', 'Operation', 'WCB'], 'rows': [['N 15°35′ E', 'θ', '15°35′'], ['S 36°37′ E', '180° − 36°37′', '143°23′'], ['S 44°43′ W', '180° + 44°43′', '224°43′'], ['N 24°56′ W', '360° − 24°56′', '335°04′']]}",
+      "externalReferences": []
+    },
+    "bridge": {
+      "title": "Explain a bridge and its classification.",
+      "sections": [
+        {
+          "title": "Definition and parts",
+          "paragraphs": [
+            "A bridge carries traffic or another service over an obstacle. Its deck and supporting members form the superstructure. Abutments, intermediate piers and foundations carry loads to the ground."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Classification",
+          "paragraphs": [],
+          "bullets": [
+            "By use: road, rail, pedestrian or combined.",
+            "By structural action: beam or slab, arch, truss, suspension or cable-stayed.",
+            "By material: masonry, steel, reinforced or prestressed concrete, or a composite system."
+          ]
+        }
+      ],
+      "text": "Explain a bridge and its classification.\nDefinition and parts\nA bridge carries traffic or another service over an obstacle. Its deck and supporting members form the superstructure. Abutments, intermediate piers and foundations carry loads to the ground.\n\nClassification\nBy use: road, rail, pedestrian or combined.\nBy structural action: beam or slab, arch, truss, suspension or cable-stayed.\nBy material: masonry, steel, reinforced or prestressed concrete, or a composite system.\n",
+      "externalReferences": []
+    },
+    "foundation": {
+      "title": "Define foundation, explain its functions and describe one type with a sketch.",
+      "sections": [
+        {
+          "title": "Definition and functions",
+          "paragraphs": [
+            "A foundation is the lowest part of a structure. It transfers loads safely to soil or rock, limits total and uneven settlement, and helps keep the structure stable against sliding and overturning."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example: isolated footing",
+          "paragraphs": [],
+          "bullets": [
+            "A widened reinforced-concrete base supports one column. The column load spreads through the footing to a larger contact area.",
+            "Use it where shallow soil can carry the load and adjacent footings have enough space. Footing area limits soil pressure, while thickness and steel resist bending and shear."
+          ],
+          "diagram": "footing"
+        }
+      ],
+      "text": "Define foundation, explain its functions and describe one type with a sketch.\nDefinition and functions\nA foundation is the lowest part of a structure. It transfers loads safely to soil or rock, limits total and uneven settlement, and helps keep the structure stable against sliding and overturning.\n\nExample: isolated footing\nA widened reinforced-concrete base supports one column. The column load spreads through the footing to a larger contact area.\nUse it where shallow soil can carry the load and adjacent footings have enough space. Footing area limits soil pressure, while thickness and steel resist bending and shear.\n",
+      "externalReferences": []
+    },
+    "bonds": {
+      "title": "Distinguish between English bond and Flemish bond.",
+      "sections": [
+        {
+          "title": "Pattern and use",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "English bond",
+              "Flemish bond"
+            ],
+            "rows": [
+              [
+                "Arrangement",
+                "One full header course alternates with one full stretcher course.",
+                "Each course alternates headers and stretchers."
+              ],
+              [
+                "Position at next course",
+                "Alternate courses tie into the thickness through headers.",
+                "A header is centred above a stretcher in the course below."
+              ],
+              [
+                "Closers",
+                "A queen closer is normally set next to the quoin header in header courses.",
+                "A queen closer is normally set next to the quoin header in alternate courses."
+              ],
+              [
+                "Construction",
+                "Relatively simple to lay and gives strong bonding when well made.",
+                "Needs more skill and gives a regular decorative face."
+              ]
+            ]
+          },
+          "diagram": "brick-bond"
+        }
+      ],
+      "text": "Distinguish between English bond and Flemish bond.\nPattern and use\n{'headers': ['Feature', 'English bond', 'Flemish bond'], 'rows': [['Arrangement', 'One full header course alternates with one full stretcher course.', 'Each course alternates headers and stretchers.'], ['Position at next course', 'Alternate courses tie into the thickness through headers.', 'A header is centred above a stretcher in the course below.'], ['Closers', 'A queen closer is normally set next to the quoin header in header courses.', 'A queen closer is normally set next to the quoin header in alternate courses.'], ['Construction', 'Relatively simple to lay and gives strong bonding when well made.', 'Needs more skill and gives a regular decorative face.']]}",
+      "externalReferences": []
+    },
+    "structure-types": {
+      "title": "Explain various types of structures with neat sketches.",
+      "sections": [
+        {
+          "title": "Compare the load paths",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Feature",
+              "Load bearing",
+              "Framed"
+            ],
+            "rows": [
+              [
+                "Main load carrier",
+                "Masonry walls",
+                "Beams and columns"
+              ],
+              [
+                "Load path",
+                "Slab → walls → continuous footing → ground",
+                "Slab → beams → columns → footings → ground"
+              ],
+              [
+                "Room layout",
+                "Openings and wall removal are limited by structural walls.",
+                "Partitions can often be rearranged if they are non-load-bearing."
+              ],
+              [
+                "Typical use",
+                "Low-rise buildings with relatively small spans",
+                "Buildings needing larger spans, more storeys or open layouts"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Typical building forms",
+          "paragraphs": [],
+          "bullets": [
+            "Load-bearing: solid masonry walls carry floor and roof loads. Use it for suitable low-rise layouts.",
+            "Framed: beams and columns form a skeleton. Infill walls usually enclose spaces. Steel and RCC are common frame materials.",
+            "Composite layout: some walls carry loads while frames support wider spaces. Identify which elements carry each load before altering the layout."
+          ],
+          "diagram": "loadpath"
+        }
+      ],
+      "text": "Explain various types of structures with neat sketches.\nCompare the load paths\n{'headers': ['Feature', 'Load bearing', 'Framed'], 'rows': [['Main load carrier', 'Masonry walls', 'Beams and columns'], ['Load path', 'Slab → walls → continuous footing → ground', 'Slab → beams → columns → footings → ground'], ['Room layout', 'Openings and wall removal are limited by structural walls.', 'Partitions can often be rearranged if they are non-load-bearing.'], ['Typical use', 'Low-rise buildings with relatively small spans', 'Buildings needing larger spans, more storeys or open layouts']]}\nTypical building forms\nLoad-bearing: solid masonry walls carry floor and roof loads. Use it for suitable low-rise layouts.\nFramed: beams and columns form a skeleton. Infill walls usually enclose spaces. Steel and RCC are common frame materials.\nComposite layout: some walls carry loads while frames support wider spaces. Identify which elements carry each load before altering the layout.\n",
+      "externalReferences": []
+    },
+    "survey-principles": {
+      "title": "Explain the principles and types of surveying.",
+      "sections": [
+        {
+          "title": "Two principles",
+          "paragraphs": [],
+          "bullets": [
+            "Work from whole to part. Establish accurate control points first, then survey smaller details so local errors do not spread throughout the survey.",
+            "Fix a new point with at least two independent measurements from known references, such as distances from two stations or an angle and distance."
+          ]
+        },
+        {
+          "title": "Types",
+          "paragraphs": [],
+          "bullets": [
+            "Plane surveying treats the earth as flat for the area and accuracy required. Geodetic surveying accounts for curvature over large areas or at high precision.",
+            "By purpose: topographic, cadastral, engineering and route surveys. By equipment: chain or tape, compass, level, total station and GNSS surveys."
+          ]
+        }
+      ],
+      "text": "Explain the principles and types of surveying.\nTwo principles\nWork from whole to part. Establish accurate control points first, then survey smaller details so local errors do not spread throughout the survey.\nFix a new point with at least two independent measurements from known references, such as distances from two stations or an angle and distance.\n\nTypes\nPlane surveying treats the earth as flat for the area and accuracy required. Geodetic surveying accounts for curvature over large areas or at high precision.\nBy purpose: topographic, cadastral, engineering and route surveys. By equipment: chain or tape, compass, level, total station and GNSS surveys.\n",
+      "externalReferences": []
+    },
+    "modern-survey": {
+      "title": "Write detailed notes on any two modern survey instruments.",
+      "sections": [
+        {
+          "title": "1. Total station",
+          "paragraphs": [],
+          "bullets": [
+            "Combines an electronic theodolite, electronic distance meter and data recorder. It measures horizontal and vertical angles and slope distance to a prism or suitable target.",
+            "Set it over a known station and orient it using a known direction. It converts the measured values into coordinates and levels. Use it for detail surveys and setting out."
+          ]
+        },
+        {
+          "title": "2. GNSS with RTK",
+          "paragraphs": [],
+          "bullets": [
+            "A rover receives signals from satellites. A base or reference network sends corrections, allowing fast, precise positioning in suitable conditions.",
+            "Set the coordinate system and verify against a control point. Take readings with a clear sky view. Trees, buildings and reflected signals can reduce accuracy."
+          ]
+        }
+      ],
+      "text": "Write detailed notes on any two modern survey instruments.\n1. Total station\nCombines an electronic theodolite, electronic distance meter and data recorder. It measures horizontal and vertical angles and slope distance to a prism or suitable target.\nSet it over a known station and orient it using a known direction. It converts the measured values into coordinates and levels. Use it for detail surveys and setting out.\n\n2. GNSS with RTK\nA rover receives signals from satellites. A base or reference network sends corrections, allowing fast, precise positioning in suitable conditions.\nSet the coordinate system and verify against a control point. Take readings with a clear sky view. Trees, buildings and reflected signals can reduce accuracy.\n",
+      "externalReferences": []
+    },
+    "bearing25": {
+      "title": "Convert AB 45°30′, BC 125°45′, CD 222°15′ and DE 320°30′ from WCB to QB/RB.",
+      "sections": [
+        {
+          "title": "Conversion rule",
+          "paragraphs": [],
+          "bullets": [
+            "WCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west."
+          ],
+          "table": {
+            "headers": [
+              "Quadrant",
+              "For WCB θ, write RB as"
+            ],
+            "rows": [
+              [
+                "NE",
+                "N θ E"
+              ],
+              [
+                "SE",
+                "S (180° − θ) E"
+              ],
+              [
+                "SW",
+                "S (θ − 180°) W"
+              ],
+              [
+                "NW",
+                "N (360° − θ) W"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Line bearings",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Line",
+              "Working",
+              "QB/RB"
+            ],
+            "rows": [
+              [
+                "AB",
+                "45°30′ in NE",
+                "N 45°30′ E"
+              ],
+              [
+                "BC",
+                "180° − 125°45′",
+                "S 54°15′ E"
+              ],
+              [
+                "CD",
+                "222°15′ − 180°",
+                "S 42°15′ W"
+              ],
+              [
+                "DE",
+                "360° − 320°30′",
+                "N 39°30′ W"
+              ]
+            ]
+          }
+        }
+      ],
+      "text": "Convert AB 45°30′, BC 125°45′, CD 222°15′ and DE 320°30′ from WCB to QB/RB.\nConversion rule\nWCB is measured clockwise from north. RB starts at north or south and turns by an acute angle towards east or west.\n{'headers': ['Quadrant', 'For WCB θ, write RB as'], 'rows': [['NE', 'N θ E'], ['SE', 'S (180° − θ) E'], ['SW', 'S (θ − 180°) W'], ['NW', 'N (360° − θ) W']]}\nLine bearings\n{'headers': ['Line', 'Working', 'QB/RB'], 'rows': [['AB', '45°30′ in NE', 'N 45°30′ E'], ['BC', '180° − 125°45′', 'S 54°15′ E'], ['CD', '222°15′ − 180°', 'S 42°15′ W'], ['DE', '360° − 320°30′', 'N 39°30′ W']]}",
+      "externalReferences": []
+    },
+    "cement": {
+      "title": "Define cement. Explain its properties and field tests.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Cement is a fine binding material. Hydraulic cement reacts with water, sets and hardens, allowing it to bind aggregates in mortar or concrete."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Important properties",
+          "paragraphs": [],
+          "bullets": [
+            "Fineness affects the rate of reaction. Setting time gives time for mixing and placing.",
+            "Strength develops with hydration and curing. Soundness means the hardened cement does not expand excessively."
+          ]
+        },
+        {
+          "title": "Field checks",
+          "paragraphs": [],
+          "bullets": [
+            "Look for uniform colour and no hard lumps caused by moisture. Check bag condition and date.",
+            "Rub a little between the fingers. It should feel fine, with little gritty material.",
+            "Make a small paste pat and observe whether it sets without obvious cracking. Field checks help screen the material. Standard tests determine acceptance."
+          ]
+        }
+      ],
+      "text": "Define cement. Explain its properties and field tests.\nDefinition\nCement is a fine binding material. Hydraulic cement reacts with water, sets and hardens, allowing it to bind aggregates in mortar or concrete.\n\nImportant properties\nFineness affects the rate of reaction. Setting time gives time for mixing and placing.\nStrength develops with hydration and curing. Soundness means the hardened cement does not expand excessively.\n\nField checks\nLook for uniform colour and no hard lumps caused by moisture. Check bag condition and date.\nRub a little between the fingers. It should feel fine, with little gritty material.\nMake a small paste pat and observe whether it sets without obvious cracking. Field checks help screen the material. Standard tests determine acceptance.\n",
+      "externalReferences": []
+    },
+    "superelevation": {
+      "title": "Define superelevation, explain its objectives and state design considerations.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "Superelevation is the transverse slope made by raising the outer edge of a road on a horizontal curve. If the rise is h over width b, e = h/b."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Purpose",
+          "paragraphs": [],
+          "bullets": [
+            "The sloping surface supplies a component of normal force towards the centre of the curve. This reduces reliance on tyre friction, improves comfort and helps reduce skidding."
+          ]
+        },
+        {
+          "title": "Design considerations",
+          "paragraphs": [],
+          "bullets": [
+            "Higher speed or smaller radius increases the required combination of banking and side friction. In simple design, e + f ≈ v²/(gR), with v in m/s and R in m.",
+            "Respect the design limits for cross slope and side friction. Consider slow traffic, rainwater drainage and road conditions.",
+            "Introduce the slope gradually over an adequate transition length so vehicles do not experience a sudden tilt."
+          ]
+        }
+      ],
+      "text": "Define superelevation, explain its objectives and state design considerations.\nDefinition\nSuperelevation is the transverse slope made by raising the outer edge of a road on a horizontal curve. If the rise is h over width b, e = h/b.\n\nPurpose\nThe sloping surface supplies a component of normal force towards the centre of the curve. This reduces reliance on tyre friction, improves comfort and helps reduce skidding.\n\nDesign considerations\nHigher speed or smaller radius increases the required combination of banking and side friction. In simple design, e + f ≈ v²/(gR), with v in m/s and R in m.\nRespect the design limits for cross slope and side friction. Consider slow traffic, rainwater drainage and road conditions.\nIntroduce the slope gradually over an adequate transition length so vehicles do not experience a sudden tilt.\n",
+      "externalReferences": []
+    },
+    "dams": {
+      "title": "Explain classification of dams.",
+      "sections": [
+        {
+          "title": "Definition",
+          "paragraphs": [
+            "A dam is a barrier constructed across a watercourse to store, divert or control water. The same dam may be described under several classifications."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "By structural action",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Type",
+              "How it resists water pressure"
+            ],
+            "rows": [
+              [
+                "Gravity",
+                "A heavy masonry or concrete section resists pressure mainly by its own weight."
+              ],
+              [
+                "Arch",
+                "A curved wall passes much of the load into strong valley sides."
+              ],
+              [
+                "Buttress",
+                "A supported upstream face transfers forces through buttresses into the foundation."
+              ],
+              [
+                "Earthfill",
+                "Compacted soil in a wide embankment resists the load. A low-permeability zone controls seepage."
+              ],
+              [
+                "Rockfill",
+                "Rock provides strength while a core or facing limits seepage."
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Other bases",
+          "paragraphs": [],
+          "bullets": [
+            "By purpose: storage, diversion, flood detention or multipurpose.",
+            "By flow over the crest: overflow sections pass water in a controlled way. Non-overflow sections rely on a separate spillway or outlet."
+          ]
+        }
+      ],
+      "text": "Explain classification of dams.\nDefinition\nA dam is a barrier constructed across a watercourse to store, divert or control water. The same dam may be described under several classifications.\n\nBy structural action\n{'headers': ['Type', 'How it resists water pressure'], 'rows': [['Gravity', 'A heavy masonry or concrete section resists pressure mainly by its own weight.'], ['Arch', 'A curved wall passes much of the load into strong valley sides.'], ['Buttress', 'A supported upstream face transfers forces through buttresses into the foundation.'], ['Earthfill', 'Compacted soil in a wide embankment resists the load. A low-permeability zone controls seepage.'], ['Rockfill', 'Rock provides strength while a core or facing limits seepage.']]}\nOther bases\nBy purpose: storage, diversion, flood detention or multipurpose.\nBy flow over the crest: overflow sections pass water in a controlled way. Non-overflow sections rely on a separate spillway or outlet.\n",
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "loadpath": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 265\" role=\"img\" aria-label=\"The arrows show how vertical loads reach the ground.\"><defs><marker id=\"arrow-loadpath\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"265\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><text x=\"25\" y=\"28\" fill=\"#18364b\" stroke=\"none\">Load-bearing wall</text><text x=\"320\" y=\"28\" fill=\"#18364b\" stroke=\"none\">Beam–column frame</text><rect x=\"38\" y=\"60\" width=\"207\" height=\"20\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"46\" y=\"75.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"100\" y=\"80\" width=\"58\" height=\"109\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"108\" y=\"139.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"76\" y=\"189\" width=\"106\" height=\"24\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"206.0\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"162\" y=\"139\" fill=\"#18364b\" stroke=\"none\">Wall</text><rect x=\"328\" y=\"60\" width=\"232\" height=\"21\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"336\" y=\"75.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"350\" y=\"81\" width=\"19\" height=\"107\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"358\" y=\"139.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"522\" y=\"81\" width=\"19\" height=\"107\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"530\" y=\"139.5\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"330\" y=\"189\" width=\"60\" height=\"24\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"338\" y=\"206.0\" fill=\"#18364b\" stroke=\"none\"></text><rect x=\"502\" y=\"189\" width=\"60\" height=\"24\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"510\" y=\"206.0\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"380\" y=\"131\" fill=\"#18364b\" stroke=\"none\">Columns</text><polyline points=\"127,39 127,58\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><polyline points=\"127,89 127,175\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><polyline points=\"359,39 359,58\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><polyline points=\"359,89 359,175\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><polyline points=\"531,39 531,58\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><polyline points=\"531,89 531,175\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-loadpath)\"/><text x=\"22\" y=\"244\" fill=\"#18364b\" stroke=\"none\">Slab → wall → footing</text><text x=\"312\" y=\"244\" fill=\"#18364b\" stroke=\"none\">Slab → beam → column → footing</text><polyline points=\"24,215 576,215\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/></g></svg>",
+      "caption": "The arrows show how vertical loads reach the ground."
+    },
+    "masonry": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Brick faces and joints in elevation. One horizontal row is a course.\"><defs><marker id=\"arrow-masonry\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"250\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"34\" y=\"40\" width=\"105\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"42\" y=\"69.0\" fill=\"#18364b\" stroke=\"none\">Header</text><rect x=\"139\" y=\"40\" width=\"204\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"147\" y=\"69.0\" fill=\"#18364b\" stroke=\"none\">Stretcher</text><rect x=\"343\" y=\"40\" width=\"204\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"351\" y=\"69.0\" fill=\"#18364b\" stroke=\"none\">Stretcher</text><rect x=\"34\" y=\"97\" width=\"168\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"42\" y=\"126.0\" fill=\"#18364b\" stroke=\"none\">Stretcher</text><rect x=\"202\" y=\"97\" width=\"104\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"210\" y=\"126.0\" fill=\"#18364b\" stroke=\"none\">Header</text><rect x=\"306\" y=\"97\" width=\"205\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"314\" y=\"126.0\" fill=\"#18364b\" stroke=\"none\">Stretcher</text><rect x=\"511\" y=\"97\" width=\"36\" height=\"48\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"519\" y=\"126.0\" fill=\"#18364b\" stroke=\"none\"></text><text x=\"35\" y=\"179\" fill=\"#18364b\" stroke=\"none\">Bed joint between courses</text><polyline points=\"243,163 243,92\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-masonry)\"/><text x=\"312\" y=\"205\" fill=\"#18364b\" stroke=\"none\">Perpend (vertical joint)</text><polyline points=\"419,185 511,129\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-masonry)\"/><text x=\"32\" y=\"227\" fill=\"#18364b\" stroke=\"none\">Quoin is the corner of the wall.</text></g></svg>",
+      "caption": "Brick faces and joints in elevation. One horizontal row is a course."
+    },
+    "footing": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 270\" role=\"img\" aria-label=\"An isolated footing spreads one column load over a wider area of soil.\"><defs><marker id=\"arrow-footing\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"270\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"246\" y=\"45\" width=\"104\" height=\"96\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"254\" y=\"98.0\" fill=\"#18364b\" stroke=\"none\">Column</text><rect x=\"175\" y=\"141\" width=\"249\" height=\"52\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"183\" y=\"172.0\" fill=\"#18364b\" stroke=\"none\">RCC footing</text><rect x=\"150\" y=\"193\" width=\"300\" height=\"17\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"158\" y=\"206.5\" fill=\"#18364b\" stroke=\"none\"></text><polyline points=\"35,104 244,104\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><polyline points=\"351,104 567,104\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\"/><text x=\"41\" y=\"91\" fill=\"#18364b\" stroke=\"none\">Ground level</text><text x=\"454\" y=\"208\" fill=\"#18364b\" stroke=\"none\">Soil</text><polyline points=\"197,212 197,246\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-footing)\"/><polyline points=\"296,212 296,246\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-footing)\"/><polyline points=\"399,212 399,246\" fill=\"none\" stroke=\"#274d68\" stroke-width=\"2.5\" marker-end=\"url(#arrow-footing)\"/></g></svg>",
+      "caption": "An isolated footing spreads one column load over a wider area of soil."
+    },
+    "brick-bond": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 383\" role=\"img\" aria-label=\"Typical face patterns. The drawing shows course arrangement, with end pieces adjusted at wall returns.\"><defs><marker id=\"arrow-brick-bond\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"#274d68\"/></marker></defs><rect width=\"600\" height=\"383\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"17\"><rect x=\"112\" y=\"49\" width=\"386\" height=\"47\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"120\" y=\"77.5\" fill=\"#18364b\" stroke=\"none\">Alternating header and stretcher courses</text><text x=\"34\" y=\"35\" fill=\"#18364b\" stroke=\"none\">English bond, wall face</text><rect x=\"76\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"132\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"140\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"188\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"196\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"244\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"252\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"300\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"308\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"356\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"364\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"412\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"420\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"468\" y=\"106\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"476\" y=\"127.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"76\" y=\"140\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"161.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"188\" y=\"140\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"196\" y=\"161.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"300\" y=\"140\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"308\" y=\"161.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"412\" y=\"140\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"420\" y=\"161.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"76\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"132\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"140\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"188\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"196\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"244\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"252\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"300\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"308\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"356\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"364\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"412\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"420\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"468\" y=\"174\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"476\" y=\"195.0\" fill=\"#18364b\" stroke=\"none\">H</text><text x=\"34\" y=\"245\" fill=\"#18364b\" stroke=\"none\">Flemish bond, wall face</text><rect x=\"76\" y=\"261\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"132\" y=\"261\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"140\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"244\" y=\"261\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"252\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"300\" y=\"261\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"308\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"412\" y=\"261\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"420\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"468\" y=\"261\" width=\"56\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"476\" y=\"282.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"76\" y=\"295\" width=\"84\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"84\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"160\" y=\"295\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"168\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"216\" y=\"295\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"224\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"328\" y=\"295\" width=\"56\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"336\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">H</text><rect x=\"384\" y=\"295\" width=\"112\" height=\"32\" fill=\"#f8e5d9\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"392\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">S</text><rect x=\"496\" y=\"295\" width=\"28\" height=\"32\" fill=\"#e8f4fb\" stroke=\"#274d68\" stroke-width=\"2\"/><text x=\"504\" y=\"316.0\" fill=\"#18364b\" stroke=\"none\">H</text><text x=\"76\" y=\"359\" fill=\"#18364b\" stroke=\"none\">H = header (short face). S = stretcher (long face).</text></g></svg>",
+      "caption": "Typical face patterns. The drawing shows course arrangement, with end pieces adjusted at wall returns."
+    }
+  },
+  "sourceNote": "Based on the supplied first-year B.Tech. papers. All printed options are included. Marks marked with * are inferred from the paper."
+}

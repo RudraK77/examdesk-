@@ -1,0 +1,1420 @@
+{
+  "version": "2.0",
+  "subject": "Environmental Science",
+  "course": "CEVEC0010",
+  "academicYear": 2,
+  "uploadCount": 3,
+  "sourceNote": "Semester 4 papers from sem4ct1.pdf, sem4endsem (1).pdf, 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "env-s4-26ct1",
+      "name": "CT1 · March 2026",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CEVEC0010",
+      "semester": 4,
+      "date": null,
+      "year": 2026,
+      "marks": 10,
+      "sourcePages": [
+        3
+      ],
+      "sourceDocument": "sem4ct1.pdf",
+      "files": [
+        "env/s4-ct1-03.jpg"
+      ],
+      "note": "sem4ct1.pdf, page 3. The exact day and parts of the header are missing. The three prompts are readable.",
+      "instructions": "The scan shows an attempt instruction for two questions, with parts obscured by a torn header."
+    },
+    {
+      "id": "env-s4-25ct1",
+      "name": "CT1 · 2025-04-02",
+      "type": "CT1",
+      "printedExam": "CT1",
+      "printedCourse": "CEVEC0010",
+      "semester": 4,
+      "date": "2025-04-02",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        3
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "env/s4-mix-03.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 3.",
+      "instructions": "Attempt any two."
+    },
+    {
+      "id": "env-s4-25ct2",
+      "name": "CT2 · 2025-04-23",
+      "type": "CT2",
+      "printedExam": "CT2",
+      "printedCourse": "CEVEC0010",
+      "semester": 4,
+      "date": "2025-04-23",
+      "year": 2025,
+      "marks": 10,
+      "sourcePages": [
+        4
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "env/s4-mix-04.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 4.",
+      "instructions": "Choose one option in each of Q1 and Q2."
+    },
+    {
+      "id": "env-s4-25end",
+      "name": "End Semester · 2025-05-14",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CEVEC0010",
+      "semester": 4,
+      "date": "2025-05-14",
+      "year": 2025,
+      "marks": 30,
+      "sourcePages": [
+        14
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "env/s4-mix-14.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, page 14.",
+      "instructions": "Attempt any two options in each group."
+    },
+    {
+      "id": "env-s4-26end",
+      "name": "End Semester · 2026-06-09",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CEVEC0010",
+      "semester": 4,
+      "date": "2026-06-09",
+      "year": 2026,
+      "marks": 30,
+      "sourcePages": [
+        7
+      ],
+      "sourceDocument": "sem4endsem (1).pdf",
+      "files": [
+        "env/s4-end-07.jpg"
+      ],
+      "note": "sem4endsem (1).pdf, page 7.",
+      "instructions": "Attempt any two options in each group."
+    }
+  ],
+  "questions": [
+    {
+      "id": "env-s4-26ct1-q1",
+      "paper": "env-s4-26ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Explain the scope and importance of environmental studies.",
+      "original": "Explain the scope and importance of environmental studies.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26ct1-q1-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26ct1-q2",
+      "paper": "env-s4-26ct1",
+      "ref": "Q2",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Explain how the segments of the environment maintain its balance.",
+      "original": "Explain how the segments of the environment maintain its balance.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26ct1-q2-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26ct1-q3",
+      "paper": "env-s4-26ct1",
+      "ref": "Q3",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Classify natural resources with examples and explain why they need conservation.",
+      "original": "Classify natural resources with examples and explain why they need conservation.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26ct1-q3-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct1-q1a",
+      "paper": "env-s4-25ct1",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Describe the five layers of the atmosphere.",
+      "original": "Describe the five layers of the atmosphere.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct1-q1a-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct1-q1b",
+      "paper": "env-s4-25ct1",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Explain how the water cycle maintains the hydrosphere.",
+      "original": "Explain how the water cycle maintains the hydrosphere.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct1-q1b-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct1-q1c",
+      "paper": "env-s4-25ct1",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Environment and resources",
+      "title": "Explain the benefits of renewable energy over non-renewable sources.",
+      "original": "Explain the benefits of renewable energy over non-renewable sources.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct1-q1c-answer"
+      ],
+      "page": 3,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct2-q1a",
+      "paper": "env-s4-25ct2",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Biodiversity and pollution",
+      "title": "Explain five values of biodiversity.",
+      "original": "Explain five values of biodiversity.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct2-q1a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct2-q1b",
+      "paper": "env-s4-25ct2",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Biodiversity and pollution",
+      "title": "Explain major causes of biodiversity loss with examples.",
+      "original": "Explain major causes of biodiversity loss with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct2-q1b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct2-q2a",
+      "paper": "env-s4-25ct2",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Biodiversity and pollution",
+      "title": "Define thermal pollution and explain its effects.",
+      "original": "Define thermal pollution and explain its effects.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct2-q2a-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25ct2-q2b",
+      "paper": "env-s4-25ct2",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Biodiversity and pollution",
+      "title": "Explain sources and consequences of water pollution.",
+      "original": "Explain sources and consequences of water pollution.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25ct2-q2b-answer"
+      ],
+      "page": 4,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q1a",
+      "paper": "env-s4-25end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Define the environment and mention its key components.",
+      "original": "Define the environment and mention its key components.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q1a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q1b",
+      "paper": "env-s4-25end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain how producers, consumers and decomposers support an ecosystem.",
+      "original": "Explain how producers, consumers and decomposers support an ecosystem.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q1b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q1c",
+      "paper": "env-s4-25end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain causes and consequences of land degradation and desertification.",
+      "original": "Explain causes and consequences of land degradation and desertification.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q1c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q2a",
+      "paper": "env-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Define environmental pollution and list its main types.",
+      "original": "Define environmental pollution and list its main types.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q2a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q2b",
+      "paper": "env-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Suggest local biodiversity conservation strategies.",
+      "original": "Suggest local biodiversity conservation strategies.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q2b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q3a",
+      "paper": "env-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain how the Environment (Protection) Act, 1986 contributes to pollution control.",
+      "original": "Explain how the Environment (Protection) Act, 1986 contributes to pollution control.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q3a-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q3b",
+      "paper": "env-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Describe two Indian environmental movements and their impacts.",
+      "original": "Describe two Indian environmental movements and their impacts.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q3b-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q3c",
+      "paper": "env-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain causes, impacts and responses to climate change.",
+      "original": "Explain causes, impacts and responses to climate change.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q3c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-25end-q2c",
+      "paper": "env-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Ecosystems",
+      "title": "Find the energy available to secondary consumers if producers receive 17,000 J.",
+      "original": "Find the energy available to secondary consumers if producers receive 17,000 J.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-25end-q2c-answer"
+      ],
+      "page": 14,
+      "note": "",
+      "pending": "The paper does not specify whether the 17,000 J is energy stored by producers or incident light. The answer gives the result under the stated classroom assumption."
+    },
+    {
+      "id": "env-s4-26end-q1a",
+      "paper": "env-s4-26end",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Describe ecosystem services under the five requested categories.",
+      "original": "Describe ecosystem services under the five requested categories.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q1a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q1b",
+      "paper": "env-s4-26end",
+      "ref": "Q1(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain water use, overuse, water harvesting and energy resource types.",
+      "original": "Explain water use, overuse, water harvesting and energy resource types.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q1b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q1c",
+      "paper": "env-s4-26end",
+      "ref": "Q1(C)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain forest uses and effects of excessive exploitation.",
+      "original": "Explain forest uses and effects of excessive exploitation.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q1c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q2a",
+      "paper": "env-s4-26end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Define biodiversity, explain its levels and describe its values.",
+      "original": "Define biodiversity, explain its levels and describe its values.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q2a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q2b",
+      "paper": "env-s4-26end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Compare solid and liquid waste management and their importance.",
+      "original": "Compare solid and liquid waste management and their importance.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q2b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q2c",
+      "paper": "env-s4-26end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain endemism and biodiversity hotspots and their significance.",
+      "original": "Explain endemism and biodiversity hotspots and their significance.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q2c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q3a",
+      "paper": "env-s4-26end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain the salient features and importance of the Environment (Protection) Act, 1986.",
+      "original": "Explain the salient features and importance of the Environment (Protection) Act, 1986.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q3a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q3b",
+      "paper": "env-s4-26end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain the objectives and significance of Chipko and Silent Valley.",
+      "original": "Explain the objectives and significance of Chipko and Silent Valley.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q3b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "env-s4-26end-q3c",
+      "paper": "env-s4-26end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Environmental protection",
+      "title": "Explain the causes, effects and prevention of stratospheric ozone depletion.",
+      "original": "Explain the causes, effects and prevention of stratospheric ozone depletion.",
+      "wordingNormalized": true,
+      "answers": [
+        "env-s4-26end-q3c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "env-s4-26ct1-q1-answer": {
+      "title": "Explain the scope and importance of environmental studies.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "It studies natural systems and how human activity affects them. It combines ecology, resource management, pollution, public health, policy and sustainable development.",
+            "It helps us trace causes, measure effects and choose solutions. For example, water testing and a land-use survey can identify a contaminated catchment and guide treatment or prevention."
+          ]
+        }
+      ],
+      "text": "It studies natural systems and how human activity affects them. It combines ecology, resource management, pollution, public health, policy and sustainable development. It helps us trace causes, measure effects and choose solutions. For example, water testing and a land-use survey can identify a contaminated catchment and guide treatment or prevention.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        }
+      ]
+    },
+    "env-s4-26ct1-q2-answer": {
+      "title": "Explain how the segments of the environment maintain its balance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The atmosphere supplies gases, affects weather and helps regulate temperature. The hydrosphere includes water in lakes, rivers, oceans, ice and underground, and transports heat and materials.",
+            "The lithosphere provides minerals, land and soils. The biosphere includes living organisms that transfer energy and cycle nutrients.",
+            "Example: plants take water from soil and carbon dioxide from air. Decomposers return nutrients to soil, while evaporation and rainfall recycle water."
+          ]
+        }
+      ],
+      "text": "The atmosphere supplies gases, affects weather and helps regulate temperature. The hydrosphere includes water in lakes, rivers, oceans, ice and underground, and transports heat and materials. The lithosphere provides minerals, land and soils. The biosphere includes living organisms that transfer energy and cycle nutrients. Example: plants take water from soil and carbon dioxide from air. Decomposers return nutrients to soil, while evaporation and rainfall recycle water.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        }
+      ]
+    },
+    "env-s4-26ct1-q3-answer": {
+      "title": "Classify natural resources with examples and explain why they need conservation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Natural resources are materials or energy available from nature. Renewable resources include sunlight, wind and properly managed forests. Non-renewable resources include coal, oil and metal ores.",
+            "They may also be biotic, such as forests and fish, or abiotic, such as water and minerals.",
+            "Conservation reduces depletion, damage to ecosystems and unequal access. Examples include using water efficiently, restoring forests and recycling metals."
+          ]
+        }
+      ],
+      "text": "Natural resources are materials or energy available from nature. Renewable resources include sunlight, wind and properly managed forests. Non-renewable resources include coal, oil and metal ores. They may also be biotic, such as forests and fish, or abiotic, such as water and minerals. Conservation reduces depletion, damage to ecosystems and unequal access. Examples include using water efficiently, restoring forests and recycling metals.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        }
+      ]
+    },
+    "env-s4-25ct1-q1a-answer": {
+      "title": "Describe the five layers of the atmosphere.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Troposphere: lowest layer, most weather, temperature generally decreases with height. Stratosphere: ozone absorbs UV and temperature rises. Mesosphere: temperature falls and many meteors burn up.",
+            "Thermosphere: temperature increases as sparse gases absorb high-energy radiation. Exosphere: very thin outer region merging into space."
+          ]
+        }
+      ],
+      "text": "Troposphere: lowest layer, most weather, temperature generally decreases with height. Stratosphere: ozone absorbs UV and temperature rises. Mesosphere: temperature falls and many meteors burn up. Thermosphere: temperature increases as sparse gases absorb high-energy radiation. Exosphere: very thin outer region merging into space.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        }
+      ]
+    },
+    "env-s4-25ct1-q1b-answer": {
+      "title": "Explain how the water cycle maintains the hydrosphere.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Evaporation and transpiration carry water into the atmosphere. Condensation forms clouds and precipitation returns water to land and oceans. Infiltration recharges groundwater, and runoff supplies rivers and lakes.",
+            "These flows redistribute water, replenish stores and connect oceans, land and living systems. The amount at a particular location changes with climate and use."
+          ]
+        }
+      ],
+      "text": "Evaporation and transpiration carry water into the atmosphere. Condensation forms clouds and precipitation returns water to land and oceans. Infiltration recharges groundwater, and runoff supplies rivers and lakes. These flows redistribute water, replenish stores and connect oceans, land and living systems. The amount at a particular location changes with climate and use.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        }
+      ]
+    },
+    "env-s4-25ct1-q1c-answer": {
+      "title": "Explain the benefits of renewable energy over non-renewable sources.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Renewables are naturally replenished. Wind and solar generally have much lower operating air pollution and greenhouse gas emissions than burning fossil fuels. Local generation reduces fuel imports and improves supply diversity.",
+            "Output from wind and solar varies, so grids may need storage, transmission or other flexible supply."
+          ]
+        }
+      ],
+      "text": "Renewables are naturally replenished. Wind and solar generally have much lower operating air pollution and greenhouse gas emissions than burning fossil fuels. Local generation reduces fuel imports and improves supply diversity. Output from wind and solar varies, so grids may need storage, transmission or other flexible supply.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "USGS · Water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        }
+      ]
+    },
+    "env-s4-25ct2-q1a-answer": {
+      "title": "Explain five values of biodiversity.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ecological value: pollinators, soil organisms and predators support ecosystem processes. Economic value: food, materials, medicines and livelihoods. Social and cultural value: species and places can be important to traditions. Aesthetic and recreational value: forests and wildlife offer enjoyment. Option or scientific value: genetic traits and species may help future research, crop breeding or medicine."
+          ]
+        }
+      ],
+      "text": "Ecological value: pollinators, soil organisms and predators support ecosystem processes. Economic value: food, materials, medicines and livelihoods. Social and cultural value: species and places can be important to traditions. Aesthetic and recreational value: forests and wildlife offer enjoyment. Option or scientific value: genetic traits and species may help future research, crop breeding or medicine.",
+      "externalReferences": [
+        {
+          "title": "Convention on Biological Diversity · Convention text",
+          "url": "https://www.cbd.int/convention/text/"
+        },
+        {
+          "title": "US EPA · Municipal solid waste",
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling"
+        }
+      ]
+    },
+    "env-s4-25ct2-q1b-answer": {
+      "title": "Explain major causes of biodiversity loss with examples.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Habitat loss and fragmentation remove breeding and feeding areas, such as when forests become roads or farms. Overharvesting reduces populations faster than they recover.",
+            "Invasive species can outcompete natives. Pollution can kill sensitive organisms or cause oxygen loss. Climate change shifts suitable habitats and can cause coral bleaching."
+          ]
+        }
+      ],
+      "text": "Habitat loss and fragmentation remove breeding and feeding areas, such as when forests become roads or farms. Overharvesting reduces populations faster than they recover. Invasive species can outcompete natives. Pollution can kill sensitive organisms or cause oxygen loss. Climate change shifts suitable habitats and can cause coral bleaching.",
+      "externalReferences": [
+        {
+          "title": "Convention on Biological Diversity · Convention text",
+          "url": "https://www.cbd.int/convention/text/"
+        },
+        {
+          "title": "US EPA · Municipal solid waste",
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling"
+        }
+      ]
+    },
+    "env-s4-25ct2-q2a-answer": {
+      "title": "Define thermal pollution and explain its effects.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Thermal pollution is a harmful change in the temperature of a water body. An example is warm cooling water discharged from a power plant.",
+            "Warmer water holds less dissolved oxygen and can raise aquatic organisms’ oxygen demand. Sudden changes can cause thermal shock, alter breeding and favour tolerant or invasive species. Cooling towers and recirculating systems can reduce the discharge."
+          ]
+        }
+      ],
+      "text": "Thermal pollution is a harmful change in the temperature of a water body. An example is warm cooling water discharged from a power plant. Warmer water holds less dissolved oxygen and can raise aquatic organisms’ oxygen demand. Sudden changes can cause thermal shock, alter breeding and favour tolerant or invasive species. Cooling towers and recirculating systems can reduce the discharge.",
+      "externalReferences": [
+        {
+          "title": "Convention on Biological Diversity · Convention text",
+          "url": "https://www.cbd.int/convention/text/"
+        },
+        {
+          "title": "US EPA · Municipal solid waste",
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling"
+        }
+      ]
+    },
+    "env-s4-25ct2-q2b-answer": {
+      "title": "Explain sources and consequences of water pollution.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Sources include untreated sewage, industrial effluent, farm fertilisers and pesticides, oil and plastic litter.",
+            "Pathogens can spread disease. Excess nutrients cause algal blooms and oxygen depletion. Toxic chemicals can harm aquatic life, and some accumulate in food chains. Treatment, source controls and monitoring reduce these impacts."
+          ]
+        }
+      ],
+      "text": "Sources include untreated sewage, industrial effluent, farm fertilisers and pesticides, oil and plastic litter. Pathogens can spread disease. Excess nutrients cause algal blooms and oxygen depletion. Toxic chemicals can harm aquatic life, and some accumulate in food chains. Treatment, source controls and monitoring reduce these impacts.",
+      "externalReferences": [
+        {
+          "title": "Convention on Biological Diversity · Convention text",
+          "url": "https://www.cbd.int/convention/text/"
+        },
+        {
+          "title": "US EPA · Municipal solid waste",
+          "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling"
+        }
+      ]
+    },
+    "env-s4-25end-q1a-answer": {
+      "title": "Define the environment and mention its key components.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The environment is the surrounding conditions and interactions affecting living beings. Abiotic components include air, water, soil, sunlight and temperature. Biotic components are plants, animals and microorganisms. Human-built and social conditions also shape how people use and affect their surroundings."
+          ]
+        }
+      ],
+      "text": "The environment is the surrounding conditions and interactions affecting living beings. Abiotic components include air, water, soil, sunlight and temperature. Biotic components are plants, animals and microorganisms. Human-built and social conditions also shape how people use and affect their surroundings.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q1b-answer": {
+      "title": "Explain how producers, consumers and decomposers support an ecosystem.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Producers such as plants convert light into chemical energy. Consumers transfer energy by eating producers or other consumers. Decomposers such as fungi and bacteria break down dead matter and waste, returning usable nutrients.",
+            "Energy flows and is dissipated as heat, while nutrients circulate."
+          ]
+        }
+      ],
+      "text": "Producers such as plants convert light into chemical energy. Consumers transfer energy by eating producers or other consumers. Decomposers such as fungi and bacteria break down dead matter and waste, returning usable nutrients. Energy flows and is dissipated as heat, while nutrients circulate.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q1c-answer": {
+      "title": "Explain causes and consequences of land degradation and desertification.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Land degradation is reduced capacity of land to support life or production. Desertification is degradation in drylands. Overgrazing, vegetation removal, erosion, salinisation from poor irrigation and recurrent drought can contribute.",
+            "Effects include reduced soil fertility, lower yields, dust, biodiversity loss and livelihood insecurity. Protect vegetation, manage grazing and control erosion and salinity."
+          ]
+        }
+      ],
+      "text": "Land degradation is reduced capacity of land to support life or production. Desertification is degradation in drylands. Overgrazing, vegetation removal, erosion, salinisation from poor irrigation and recurrent drought can contribute. Effects include reduced soil fertility, lower yields, dust, biodiversity loss and livelihood insecurity. Protect vegetation, manage grazing and control erosion and salinity.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q2a-answer": {
+      "title": "Define environmental pollution and list its main types.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Pollution is the introduction of harmful substances or energy into the environment. Examples include air pollution from smoke, water pollution from sewage, soil contamination from chemicals, noise from traffic and thermal pollution from heated discharges. Light and radioactive pollution are other forms."
+          ]
+        }
+      ],
+      "text": "Pollution is the introduction of harmful substances or energy into the environment. Examples include air pollution from smoke, water pollution from sewage, soil contamination from chemicals, noise from traffic and thermal pollution from heated discharges. Light and radioactive pollution are other forms.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q2b-answer": {
+      "title": "Suggest local biodiversity conservation strategies.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Map important habitats and native species. Protect and restore wetlands, grasslands and forests, and reconnect fragmented habitat with corridors. Control invasive species, waste and destructive harvesting.",
+            "Use native plants, involve local communities, and monitor results. Seed banks and captive breeding can complement habitat protection for selected species."
+          ]
+        }
+      ],
+      "text": "Map important habitats and native species. Protect and restore wetlands, grasslands and forests, and reconnect fragmented habitat with corridors. Control invasive species, waste and destructive harvesting. Use native plants, involve local communities, and monitor results. Seed banks and captive breeding can complement habitat protection for selected species.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q3a-answer": {
+      "title": "Explain how the Environment (Protection) Act, 1986 contributes to pollution control.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The Act gives the Central Government broad powers to protect and improve the environment and coordinate action. It can set emission and discharge standards, regulate hazardous substances and restrict activities in specified areas.",
+            "Authorities can inspect premises, take samples and issue directions, including directions to regulate or close operations. Rules and notifications under the Act implement specific controls.",
+            "It provides a common legal basis for prevention and control across air, water and land. Its effectiveness depends on monitoring, compliance and enforcement."
+          ]
+        }
+      ],
+      "text": "The Act gives the Central Government broad powers to protect and improve the environment and coordinate action. It can set emission and discharge standards, regulate hazardous substances and restrict activities in specified areas. Authorities can inspect premises, take samples and issue directions, including directions to regulate or close operations. Rules and notifications under the Act implement specific controls. It provides a common legal basis for prevention and control across air, water and land. Its effectiveness depends on monitoring, compliance and enforcement.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q3b-answer": {
+      "title": "Describe two Indian environmental movements and their impacts.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Chipko: Himalayan villagers in the 1970s resisted commercial tree felling, including by embracing trees. Local people argued that forests protected soils, water and livelihoods. It increased public attention to community forest protection.",
+            "Silent Valley: scientists and citizens opposed a proposed hydroelectric project in Kerala’s tropical evergreen forest. The project was dropped and the area protected as a national park. The movement showed how ecological evidence and public advocacy can influence development decisions."
+          ]
+        }
+      ],
+      "text": "Chipko: Himalayan villagers in the 1970s resisted commercial tree felling, including by embracing trees. Local people argued that forests protected soils, water and livelihoods. It increased public attention to community forest protection. Silent Valley: scientists and citizens opposed a proposed hydroelectric project in Kerala’s tropical evergreen forest. The project was dropped and the area protected as a national park. The movement showed how ecological evidence and public advocacy can influence development decisions.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q3c-answer": {
+      "title": "Explain causes, impacts and responses to climate change.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Burning fossil fuels, land-use change and other activities raise greenhouse gas concentrations. This increases warming and contributes to heat extremes, changing rainfall, sea-level rise and risks to ecosystems, health and livelihoods.",
+            "Mitigation reduces emissions through clean energy, efficiency and methane cuts. Adaptation reduces harm through heat plans, resilient infrastructure and better water management."
+          ]
+        }
+      ],
+      "text": "Burning fossil fuels, land-use change and other activities raise greenhouse gas concentrations. This increases warming and contributes to heat extremes, changing rainfall, sea-level rise and risks to ecosystems, health and livelihoods. Mitigation reduces emissions through clean energy, efficiency and methane cuts. Adaptation reduces harm through heat plans, resilient infrastructure and better water management.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "IPCC · Climate change synthesis",
+          "url": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-25end-q2c-answer": {
+      "title": "Find the energy available to secondary consumers if producers receive 17,000 J.",
+      "sections": [
+        {
+          "title": "Using the classroom 10% rule",
+          "paragraphs": [],
+          "bullets": [
+            "Take 17,000 J as the energy available at the producer trophic level. At roughly 10% transfer per step, primary consumers receive 1,700 J and secondary consumers receive 170 J.",
+            "If “receive” means incoming sunlight, producer capture efficiency is also needed. The 10% transfer figure is a simplified estimate."
+          ]
+        }
+      ],
+      "text": "Take 17,000 J as the energy available at the producer trophic level. At roughly 10% transfer per step, primary consumers receive 1,700 J and secondary consumers receive 170 J. If “receive” means incoming sunlight, producer capture efficiency is also needed. The 10% transfer figure is a simplified estimate.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        }
+      ]
+    },
+    "env-s4-26end-q1a-answer": {
+      "title": "Describe ecosystem services under the five requested categories.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ecological: forests store carbon and wetlands filter water. Economic: ecosystems supply food, fish and timber. Social: access to nature supports health, traditions and community life.",
+            "Aesthetic: landscapes provide beauty and recreational experiences. Informational: natural systems support education, observation and scientific research. The categories can overlap."
+          ]
+        }
+      ],
+      "text": "Ecological: forests store carbon and wetlands filter water. Economic: ecosystems supply food, fish and timber. Social: access to nature supports health, traditions and community life. Aesthetic: landscapes provide beauty and recreational experiences. Informational: natural systems support education, observation and scientific research. The categories can overlap.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q1b-answer": {
+      "title": "Explain water use, overuse, water harvesting and energy resource types.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Water supports households, farming and industry. Overuse lowers groundwater, reduces stream flow, harms wetlands and may cause saltwater intrusion or land subsidence.",
+            "Water harvesting catches rainfall for storage or recharge. Examples include rooftop tanks and recharge pits in suitable locations.",
+            "Renewable energy includes solar, wind and managed hydropower. Coal, oil and gas are non-renewable because they form much more slowly than we use them."
+          ]
+        }
+      ],
+      "text": "Water supports households, farming and industry. Overuse lowers groundwater, reduces stream flow, harms wetlands and may cause saltwater intrusion or land subsidence. Water harvesting catches rainfall for storage or recharge. Examples include rooftop tanks and recharge pits in suitable locations. Renewable energy includes solar, wind and managed hydropower. Coal, oil and gas are non-renewable because they form much more slowly than we use them.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q1c-answer": {
+      "title": "Explain forest uses and effects of excessive exploitation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Forests supply wood, food and livelihoods, store carbon, protect watersheds and provide habitat.",
+            "Overharvesting can fragment habitat, reduce soil stability and disrupt water and carbon cycles. Depletion reduces long-term income and can harm people who depend on forest products or cultural sites."
+          ]
+        }
+      ],
+      "text": "Forests supply wood, food and livelihoods, store carbon, protect watersheds and provide habitat. Overharvesting can fragment habitat, reduce soil stability and disrupt water and carbon cycles. Depletion reduces long-term income and can harm people who depend on forest products or cultural sites.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q2a-answer": {
+      "title": "Define biodiversity, explain its levels and describe its values.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Biodiversity is variation among living organisms. Genetic diversity is variation within a species, species diversity concerns the kinds and relative abundance of species, and ecosystem diversity includes different habitats.",
+            "Ecological value: pollinators, soil organisms and predators support ecosystem processes. Economic value: food, materials, medicines and livelihoods. Social and cultural value: species and places can be important to traditions. Aesthetic and recreational value: forests and wildlife offer enjoyment. Option or scientific value: genetic traits and species may help future research, crop breeding or medicine."
+          ]
+        }
+      ],
+      "text": "Biodiversity is variation among living organisms. Genetic diversity is variation within a species, species diversity concerns the kinds and relative abundance of species, and ecosystem diversity includes different habitats. Ecological value: pollinators, soil organisms and predators support ecosystem processes. Economic value: food, materials, medicines and livelihoods. Social and cultural value: species and places can be important to traditions. Aesthetic and recreational value: forests and wildlife offer enjoyment. Option or scientific value: genetic traits and species may help future research, crop breeding or medicine.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q2b-answer": {
+      "title": "Compare solid and liquid waste management and their importance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Solid waste: reduce and segregate at source, reuse or recycle materials, compost suitable organic waste and safely dispose of residues.",
+            "Liquid waste: collect wastewater, remove solids in primary treatment, break down organic pollutants biologically in secondary treatment, and use further treatment and disinfection when required.",
+            "Both protect water and soil, reduce disease and can recover useful resources."
+          ]
+        }
+      ],
+      "text": "Solid waste: reduce and segregate at source, reuse or recycle materials, compost suitable organic waste and safely dispose of residues. Liquid waste: collect wastewater, remove solids in primary treatment, break down organic pollutants biologically in secondary treatment, and use further treatment and disinfection when required. Both protect water and soil, reduce disease and can recover useful resources.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q2c-answer": {
+      "title": "Explain endemism and biodiversity hotspots and their significance.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An endemic species is naturally restricted to a region. Such species may be highly vulnerable when their habitat is lost.",
+            "A widely used hotspot definition requires at least 1,500 endemic vascular plant species and loss of at least 70% of original natural vegetation. The Western Ghats and Sri Lanka region is an example.",
+            "Hotspots guide scarce conservation resources toward places where many unique species face severe habitat loss."
+          ]
+        }
+      ],
+      "text": "An endemic species is naturally restricted to a region. Such species may be highly vulnerable when their habitat is lost. A widely used hotspot definition requires at least 1,500 endemic vascular plant species and loss of at least 70% of original natural vegetation. The Western Ghats and Sri Lanka region is an example. Hotspots guide scarce conservation resources toward places where many unique species face severe habitat loss.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q3a-answer": {
+      "title": "Explain the salient features and importance of the Environment (Protection) Act, 1986.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The Act gives the Central Government broad powers to protect and improve the environment and coordinate action. It can set emission and discharge standards, regulate hazardous substances and restrict activities in specified areas.",
+            "Authorities can inspect premises, take samples and issue directions, including directions to regulate or close operations. Rules and notifications under the Act implement specific controls.",
+            "It provides a common legal basis for prevention and control across air, water and land. Its effectiveness depends on monitoring, compliance and enforcement."
+          ]
+        }
+      ],
+      "text": "The Act gives the Central Government broad powers to protect and improve the environment and coordinate action. It can set emission and discharge standards, regulate hazardous substances and restrict activities in specified areas. Authorities can inspect premises, take samples and issue directions, including directions to regulate or close operations. Rules and notifications under the Act implement specific controls. It provides a common legal basis for prevention and control across air, water and land. Its effectiveness depends on monitoring, compliance and enforcement.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q3b-answer": {
+      "title": "Explain the objectives and significance of Chipko and Silent Valley.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Chipko: Himalayan villagers in the 1970s resisted commercial tree felling, including by embracing trees. Local people argued that forests protected soils, water and livelihoods. It increased public attention to community forest protection.",
+            "Silent Valley: scientists and citizens opposed a proposed hydroelectric project in Kerala’s tropical evergreen forest. The project was dropped and the area protected as a national park. The movement showed how ecological evidence and public advocacy can influence development decisions."
+          ]
+        }
+      ],
+      "text": "Chipko: Himalayan villagers in the 1970s resisted commercial tree felling, including by embracing trees. Local people argued that forests protected soils, water and livelihoods. It increased public attention to community forest protection. Silent Valley: scientists and citizens opposed a proposed hydroelectric project in Kerala’s tropical evergreen forest. The project was dropped and the area protected as a national park. The movement showed how ecological evidence and public advocacy can influence development decisions.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    },
+    "env-s4-26end-q3c-answer": {
+      "title": "Explain the causes, effects and prevention of stratospheric ozone depletion.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Long-lived ozone-depleting substances, such as CFCs and halons, reach the stratosphere. UV light releases chlorine or bromine radicals that catalytically destroy ozone. Cold polar conditions can accelerate this process.",
+            "Less ozone means more UV-B, increasing risks to human health, crops and aquatic organisms.",
+            "The Montreal Protocol phases out major ozone-depleting substances. Recover refrigerants, fix leaks and use suitable replacement technologies."
+          ]
+        }
+      ],
+      "text": "Long-lived ozone-depleting substances, such as CFCs and halons, reach the stratosphere. UV light releases chlorine or bromine radicals that catalytically destroy ozone. Cold polar conditions can accelerate this process. Less ozone means more UV-B, increasing risks to human health, crops and aquatic organisms. The Montreal Protocol phases out major ozone-depleting substances. Recover refrigerants, fix leaks and use suitable replacement technologies.",
+      "externalReferences": [
+        {
+          "title": "OpenStax · Ecology and the biosphere",
+          "url": "https://openstax.org/books/biology-2e/pages/44-introduction"
+        },
+        {
+          "title": "Conservation International · Hotspot criteria",
+          "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity"
+        },
+        {
+          "title": "India Code · Environment (Protection) Act, 1986",
+          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1876?view_type=browse"
+        },
+        {
+          "title": "UNEP · Ozone Secretariat",
+          "url": "https://ozone.unep.org/"
+        },
+        {
+          "title": "Incredible India · Silent Valley National Park",
+          "url": "https://www.incredibleindia.gov.in/en/kerala/palakkad/silent-valley-national-park"
+        }
+      ]
+    }
+  },
+  "diagrams": {}
+}

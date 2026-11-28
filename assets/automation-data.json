@@ -1,0 +1,883 @@
+{
+  "version": "2.0",
+  "subject": "Industrial Automation",
+  "course": "ETMDM6003",
+  "academicYear": 2,
+  "uploadCount": 1,
+  "sourceNote": "Semester 4 papers from 5_6273994286472110164 (1).pdf.",
+  "papers": [
+    {
+      "id": "automation-s4-25end",
+      "name": "End Semester · 2025-05-21",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "ETMDM6003",
+      "semester": 4,
+      "date": "2025-05-21",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        17,
+        18
+      ],
+      "sourceDocument": "5_6273994286472110164 (1).pdf",
+      "files": [
+        "automation/s4-mix-17.jpg",
+        "automation/s4-mix-18.jpg"
+      ],
+      "note": "5_6273994286472110164 (1).pdf, pages 17–18. Seven 2-mark items total 14, although Q1(A) prints 15. The scan gives Q1(B) separately as 1 mark. Both printed values are shown.",
+      "instructions": "Q1(A) prints “Attempt any seven” and gives the group 15 marks, with 2 marks per item. Q1(B) prints “Attempt any one” for 1 mark. Q2–Q4 each print “Attempt any three.”"
+    }
+  ],
+  "questions": [
+    {
+      "id": "automation-s4-25end-q1a1",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(1)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "Define PLC and industrial automation.",
+      "original": "Define PLC and industrial automation.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a1-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a2",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(2)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "List types of PLCs.",
+      "original": "List types of PLCs.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a2-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a3",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(3)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "Give four features of a PLC.",
+      "original": "Give four features of a PLC.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a3-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a4",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(4)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "State the role of actuators.",
+      "original": "State the role of actuators.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a4-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a5",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(5)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "Explain the purpose of ladder logic.",
+      "original": "Explain the purpose of ladder logic.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a5-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a6",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(6)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "State factors for selecting a PLC.",
+      "original": "State factors for selecting a PLC.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a6-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a7",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(7)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "Compare PLC and microcontroller.",
+      "original": "Compare PLC and microcontroller.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a7-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1a8",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(A)(8)",
+      "marks": 2,
+      "topic": "Industrial automation",
+      "title": "List fundamental elements of an electromagnetic relay.",
+      "original": "List fundamental elements of an electromagnetic relay.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1a8-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1b1",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(B)(1)",
+      "marks": 1,
+      "topic": "Industrial automation",
+      "title": "Define a programmable logic controller.",
+      "original": "Define a programmable logic controller.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q1b1-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q1b2",
+      "paper": "automation-s4-25end",
+      "ref": "Q1(B)(2)",
+      "marks": 1,
+      "topic": "Industrial automation",
+      "title": "What is a Contractor?",
+      "original": "What is a Contractor?",
+      "wordingNormalized": true,
+      "answers": [],
+      "page": 17,
+      "note": "",
+      "pending": "The scan prints “Contractor”. In a relay and PLC question the similar term “contactor” would mean an electrically operated power switch. Please confirm the intended term."
+    },
+    {
+      "id": "automation-s4-25end-q2a",
+      "paper": "automation-s4-25end",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Draw DCS architecture and explain its blocks.",
+      "original": "Draw DCS architecture and explain its blocks.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q2a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q2b",
+      "paper": "automation-s4-25end",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Give applications of DAS, DCS and SCADA.",
+      "original": "Give applications of DAS, DCS and SCADA.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q2b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q2c",
+      "paper": "automation-s4-25end",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Compare PLC and DCS in five points.",
+      "original": "Compare PLC and DCS in five points.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q2c-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q2d",
+      "paper": "automation-s4-25end",
+      "ref": "Q2(D)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Draw the components of a data acquisition system.",
+      "original": "Draw the components of a data acquisition system.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q2d-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q3a",
+      "paper": "automation-s4-25end",
+      "ref": "Q3(A)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Explain fieldbus and show the wired HART telegram structure.",
+      "original": "Explain fieldbus and show the wired HART telegram structure.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q3a-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q3b",
+      "paper": "automation-s4-25end",
+      "ref": "Q3(B)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Summarise industrial protocols, HART benefits and an integrated solution.",
+      "original": "Summarise industrial protocols, HART benefits and an integrated solution.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q3b-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q3c",
+      "paper": "automation-s4-25end",
+      "ref": "Q3(C)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Compare Modbus and CAN in at least five points.",
+      "original": "Compare Modbus and CAN in at least five points.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q3c-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q3d",
+      "paper": "automation-s4-25end",
+      "ref": "Q3(D)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Give benefits of Modbus and industrial Ethernet and state where TCP is used.",
+      "original": "Give benefits of Modbus and industrial Ethernet and state where TCP is used.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q3d-answer"
+      ],
+      "page": 17,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q4a",
+      "paper": "automation-s4-25end",
+      "ref": "Q4(A)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Explain how IoT devices work, state their characteristics and list “command modes in IoT”.",
+      "original": "Explain how IoT devices work, state their characteristics and list “command modes in IoT”.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q4a-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": "The paper does not name a platform or framework for “command modes”. Please confirm the course term or share the relevant notes."
+    },
+    {
+      "id": "automation-s4-25end-q4b",
+      "paper": "automation-s4-25end",
+      "ref": "Q4(B)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Explain a neurocontroller, four applications, advantages and disadvantages.",
+      "original": "Explain a neurocontroller, four applications, advantages and disadvantages.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q4b-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q4c",
+      "paper": "automation-s4-25end",
+      "ref": "Q4(C)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Explain the role of HMI and the importance of safety.",
+      "original": "Explain the role of HMI and the importance of safety.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q4c-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "automation-s4-25end-q4d",
+      "paper": "automation-s4-25end",
+      "ref": "Q4(D)",
+      "marks": 5,
+      "topic": "Industrial automation",
+      "title": "Explain robot advantages and hydraulic energy transfer.",
+      "original": "Explain robot advantages and hydraulic energy transfer.",
+      "wordingNormalized": true,
+      "answers": [
+        "automation-s4-25end-q4d-answer"
+      ],
+      "page": 18,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "automation-s4-25end-q1a1-answer": {
+      "title": "Define PLC and industrial automation.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A programmable logic controller (PLC) is an industrial computer that reads inputs, runs programmed logic and drives outputs. Industrial automation uses sensors, controllers and actuators to operate a process with reduced manual intervention."
+          ]
+        }
+      ],
+      "text": "A programmable logic controller (PLC) is an industrial computer that reads inputs, runs programmed logic and drives outputs. Industrial automation uses sensors, controllers and actuators to operate a process with reduced manual intervention.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a2-answer": {
+      "title": "List types of PLCs.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Compact PLCs combine CPU, power supply and fixed I/O. Modular PLCs accept replaceable I/O and communication modules. Rack-based systems support larger modular installations and may offer redundancy."
+          ]
+        }
+      ],
+      "text": "Compact PLCs combine CPU, power supply and fixed I/O. Modular PLCs accept replaceable I/O and communication modules. Rack-based systems support larger modular installations and may offer redundancy.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a3-answer": {
+      "title": "Give four features of a PLC.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Programmable control logic, rugged construction, digital and analogue I/O, and diagnostic or communication support."
+          ]
+        }
+      ],
+      "text": "Programmable control logic, rugged construction, digital and analogue I/O, and diagnostic or communication support.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a4-answer": {
+      "title": "State the role of actuators.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An actuator turns a control signal into physical action. A motor moves a conveyor, a valve regulates fluid, and a pneumatic cylinder moves a workpiece."
+          ]
+        }
+      ],
+      "text": "An actuator turns a control signal into physical action. A motor moves a conveyor, a valve regulates fluid, and a pneumatic cylinder moves a workpiece.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a5-answer": {
+      "title": "Explain the purpose of ladder logic.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Ladder logic uses contact and coil symbols to represent conditions and outputs. It is useful for interlocks, timers, sequences and troubleshooting. A rung can energise a motor output only if start is active and safety conditions are satisfied."
+          ]
+        }
+      ],
+      "text": "Ladder logic uses contact and coil symbols to represent conditions and outputs. It is useful for interlocks, timers, sequences and troubleshooting. A rung can energise a motor output only if start is active and safety conditions are satisfied.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a6-answer": {
+      "title": "State factors for selecting a PLC.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Check I/O quantity and type, scan time, memory, network support, environment and safety needs. Allow for expansion and consider maintenance, software support and cost."
+          ]
+        }
+      ],
+      "text": "Check I/O quantity and type, scan time, memory, network support, environment and safety needs. Allow for expansion and consider maintenance, software support and cost.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a7-answer": {
+      "title": "Compare PLC and microcontroller.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A microcontroller is a chip containing a CPU, memory and peripherals. A PLC is an industrial controller with field I/O, rugged packaging and maintenance tools. A chip needs additional hardware and software to handle equivalent field signals."
+          ]
+        }
+      ],
+      "text": "A microcontroller is a chip containing a CPU, memory and peripherals. A PLC is an industrial controller with field I/O, rugged packaging and maintenance tools. A chip needs additional hardware and software to handle equivalent field signals.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1a8-answer": {
+      "title": "List fundamental elements of an electromagnetic relay.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A coil and magnetic core attract a movable armature. A spring restores it when power is removed. Contacts switch the load. Typical terminals are common, normally open and normally closed."
+          ]
+        }
+      ],
+      "text": "A coil and magnetic core attract a movable armature. A spring restores it when power is removed. Contacts switch the load. Typical terminals are common, normally open and normally closed.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q1b1-answer": {
+      "title": "Define a programmable logic controller.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A PLC reads sensors, executes stored control logic, and updates outputs such as relays and valves in a repeated scan cycle."
+          ]
+        }
+      ],
+      "text": "A PLC reads sensors, executes stored control logic, and updates outputs such as relays and valves in a repeated scan cycle.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q2a-answer": {
+      "title": "Draw DCS architecture and explain its blocks.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Field sensors and actuators connect through I/O to distributed controllers. Controllers run local loops. The control network links controllers to operator stations for monitoring and commands, engineering stations for configuration, and a historian for data logging. Distributing control reduces reliance on one controller."
+          ],
+          "diagram": "s4-dcs"
+        }
+      ],
+      "text": "Field sensors and actuators connect through I/O to distributed controllers. Controllers run local loops. The control network links controllers to operator stations for monitoring and commands, engineering stations for configuration, and a historian for data logging. Distributing control reduces reliance on one controller.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q2b-answer": {
+      "title": "Give applications of DAS, DCS and SCADA.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "DAS: laboratory measurements, endurance testing, machine vibration and environmental monitoring. DCS: refinery loops, chemical processing, power generation and pulp manufacture. SCADA: pipeline monitoring, power-grid supervision, water distribution and remote pump stations."
+          ]
+        }
+      ],
+      "text": "DAS: laboratory measurements, endurance testing, machine vibration and environmental monitoring. DCS: refinery loops, chemical processing, power generation and pulp manufacture. SCADA: pipeline monitoring, power-grid supervision, water distribution and remote pump stations.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q2c-answer": {
+      "title": "Compare PLC and DCS in five points.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Typical scope: a PLC often controls a machine, while a DCS coordinates units across a process plant. Logic: PLCs often handle fast discrete logic; a DCS typically emphasises continuous loops.",
+            "Architecture: a PLC may work alone, while a DCS integrates controllers and plant stations. Engineering: DCS tools commonly provide a shared plant database and operator graphics. Availability: DCS often includes integrated redundancy, also available on some PLC platforms."
+          ]
+        }
+      ],
+      "text": "Typical scope: a PLC often controls a machine, while a DCS coordinates units across a process plant. Logic: PLCs often handle fast discrete logic; a DCS typically emphasises continuous loops. Architecture: a PLC may work alone, while a DCS integrates controllers and plant stations. Engineering: DCS tools commonly provide a shared plant database and operator graphics. Availability: DCS often includes integrated redundancy, also available on some PLC platforms.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q2d-answer": {
+      "title": "Draw the components of a data acquisition system.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "The sensor converts a physical quantity into an electrical signal. Signal conditioning scales, filters or isolates it. A multiplexer can select channels. An ADC samples and quantises analogue values. A processor timestamps, stores or displays measured data."
+          ],
+          "diagram": "s4-das"
+        }
+      ],
+      "text": "The sensor converts a physical quantity into an electrical signal. Signal conditioning scales, filters or isolates it. A multiplexer can select channels. An ADC samples and quantises analogue values. A processor timestamps, stores or displays measured data.",
+      "externalReferences": [
+        {
+          "title": "National Instruments · Data acquisition hardware",
+          "url": "https://www.ni.com/en/shop/data-acquisition/how-to-choose-the-right-daq-hardware-for-your-measurement-system.html"
+        }
+      ]
+    },
+    "automation-s4-25end-q3a-answer": {
+      "title": "Explain fieldbus and show the wired HART telegram structure.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A fieldbus links field devices and control equipment over a shared communications channel. Wired HART superimposes a digital signal on a 4–20 mA analogue loop so the analogue process value and digital messages can coexist.",
+            "A typical request frame contains preamble, delimiter, address, command, byte count, data and check byte. Responses include status information. Exact address and optional fields depend on the frame type. Features include two-way configuration, device diagnostics and support for digital process variables."
+          ],
+          "diagram": "s4-hart"
+        }
+      ],
+      "text": "A fieldbus links field devices and control equipment over a shared communications channel. Wired HART superimposes a digital signal on a 4–20 mA analogue loop so the analogue process value and digital messages can coexist. A typical request frame contains preamble, delimiter, address, command, byte count, data and check byte. Responses include status information. Exact address and optional fields depend on the frame type. Features include two-way configuration, device diagnostics and support for digital process variables.",
+      "externalReferences": [
+        {
+          "title": "FieldComm Group · HART",
+          "url": "https://www.fieldcommgroup.org/technologies/hart"
+        }
+      ]
+    },
+    "automation-s4-25end-q3b-answer": {
+      "title": "Summarise industrial protocols, HART benefits and an integrated solution.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Modbus exchanges register or coil values, CAN carries prioritised frames, and industrial Ethernet can carry protocols such as Modbus TCP. HART adds diagnostics and setup commands to a compatible current loop.",
+            "Example: read the analogue pressure value at the control system, and use a HART-capable I/O module or gateway to send device status to an asset-management station over the plant network."
+          ]
+        }
+      ],
+      "text": "Modbus exchanges register or coil values, CAN carries prioritised frames, and industrial Ethernet can carry protocols such as Modbus TCP. HART adds diagnostics and setup commands to a compatible current loop. Example: read the analogue pressure value at the control system, and use a HART-capable I/O module or gateway to send device status to an asset-management station over the plant network.",
+      "externalReferences": [
+        {
+          "title": "FieldComm Group · HART",
+          "url": "https://www.fieldcommgroup.org/technologies/hart"
+        },
+        {
+          "title": "Modbus Organization · Protocol specifications",
+          "url": "https://www.modbus.org/modbus-specifications"
+        },
+        {
+          "title": "CAN in Automation · CAN technology",
+          "url": "https://www.can-cia.org/can-knowledge"
+        }
+      ]
+    },
+    "automation-s4-25end-q3c-answer": {
+      "title": "Compare Modbus and CAN in at least five points.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Modbus defines application messages that may travel over serial or TCP. CAN defines data-link communication on a shared bus, with higher layer protocols such as CANopen. Modbus typically uses client requests and server responses. CAN nodes can initiate frames when the bus is available.",
+            "Modbus addresses a device and its coils or registers. CAN identifiers identify messages and influence arbitration. Modbus RTU uses CRC on serial frames, while CAN also uses acknowledgement and automatic error handling at the data-link layer. Modbus is common in supervisory devices; CAN is common in vehicles and machine networks."
+          ]
+        }
+      ],
+      "text": "Modbus defines application messages that may travel over serial or TCP. CAN defines data-link communication on a shared bus, with higher layer protocols such as CANopen. Modbus typically uses client requests and server responses. CAN nodes can initiate frames when the bus is available. Modbus addresses a device and its coils or registers. CAN identifiers identify messages and influence arbitration. Modbus RTU uses CRC on serial frames, while CAN also uses acknowledgement and automatic error handling at the data-link layer. Modbus is common in supervisory devices; CAN is common in vehicles and machine networks.",
+      "externalReferences": [
+        {
+          "title": "Modbus Organization · Protocol specifications",
+          "url": "https://www.modbus.org/modbus-specifications"
+        },
+        {
+          "title": "CAN in Automation · CAN technology",
+          "url": "https://www.can-cia.org/can-knowledge"
+        }
+      ]
+    },
+    "automation-s4-25end-q3d-answer": {
+      "title": "Give benefits of Modbus and industrial Ethernet and state where TCP is used.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Modbus is simple, widely implemented, openly specified and suited to register-based devices. Industrial Ethernet supports high bandwidth, flexible switched layouts, common tools and integration with plant networks.",
+            "TCP provides reliable ordered delivery. Modbus TCP uses TCP on Ethernet networks. UDP or specialised real-time protocols may be preferable for different timing needs."
+          ]
+        }
+      ],
+      "text": "Modbus is simple, widely implemented, openly specified and suited to register-based devices. Industrial Ethernet supports high bandwidth, flexible switched layouts, common tools and integration with plant networks. TCP provides reliable ordered delivery. Modbus TCP uses TCP on Ethernet networks. UDP or specialised real-time protocols may be preferable for different timing needs.",
+      "externalReferences": [
+        {
+          "title": "Modbus Organization · Protocol specifications",
+          "url": "https://www.modbus.org/modbus-specifications"
+        }
+      ]
+    },
+    "automation-s4-25end-q4a-answer": {
+      "title": "Explain how IoT devices work, state their characteristics and list “command modes in IoT”.",
+      "sections": [
+        {
+          "title": "Device operation",
+          "paragraphs": [],
+          "bullets": [
+            "Sensors collect observations. An edge device processes them locally or sends them over a network to a service. Rules or an operator can produce commands, which a device may act on if authorised.",
+            "Typical characteristics are connectivity, device identification, sensing, remote monitoring and managed updates."
+          ]
+        }
+      ],
+      "text": "Sensors collect observations. An edge device processes them locally or sends them over a network to a service. Rules or an operator can produce commands, which a device may act on if authorised. Typical characteristics are connectivity, device identification, sensing, remote monitoring and managed updates.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q4b-answer": {
+      "title": "Explain a neurocontroller, four applications, advantages and disadvantages.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "A neurocontroller uses a neural model to map observed state or error to a control action, or to estimate the plant for a conventional controller. It is trained from data and evaluated against operating limits.",
+            "Examples include robot trajectory control, process temperature regulation, motor speed control and adaptive vehicle or mobile-robot steering. Advantages are learning nonlinear behaviour and adapting to variation. Limits include training data needs, harder interpretation and uncertain behaviour outside tested conditions. Use independent constraints and validation."
+          ]
+        }
+      ],
+      "text": "A neurocontroller uses a neural model to map observed state or error to a control action, or to estimate the plant for a conventional controller. It is trained from data and evaluated against operating limits. Examples include robot trajectory control, process temperature regulation, motor speed control and adaptive vehicle or mobile-robot steering. Advantages are learning nonlinear behaviour and adapting to variation. Limits include training data needs, harder interpretation and uncertain behaviour outside tested conditions. Use independent constraints and validation.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q4c-answer": {
+      "title": "Explain the role of HMI and the importance of safety.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "An HMI displays operating values, trends and alarms and allows authorised operators to issue commands. It helps diagnose faults and provides feedback on actions.",
+            "Use clear labels, relevant alarms and access control. Independent protective systems, reliable interlocks and planned safe responses protect workers and equipment. A screen or warning alone does not provide machine safety."
+          ]
+        }
+      ],
+      "text": "An HMI displays operating values, trends and alarms and allows authorised operators to issue commands. It helps diagnose faults and provides feedback on actions. Use clear labels, relevant alarms and access control. Independent protective systems, reliable interlocks and planned safe responses protect workers and equipment. A screen or warning alone does not provide machine safety.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    },
+    "automation-s4-25end-q4d-answer": {
+      "title": "Explain robot advantages and hydraulic energy transfer.",
+      "sections": [
+        {
+          "title": "Answer",
+          "paragraphs": [],
+          "bullets": [
+            "Robots improve repeatability and throughput and can handle dangerous or repetitive tasks. They also require appropriate guarding, integration and maintenance.",
+            "A motor drives a pump, which transfers mechanical input to hydraulic fluid as pressure and flow. Directional valves route the flow. A cylinder or motor converts fluid energy into force and motion. Some input is lost as heat from friction and throttling."
+          ]
+        }
+      ],
+      "text": "Robots improve repeatability and throughput and can handle dangerous or repetitive tasks. They also require appropriate guarding, integration and maintenance. A motor drives a pump, which transfers mechanical input to hydraulic fluid as pressure and flow. Directional valves route the flow. A cylinder or motor converts fluid energy into force and motion. Some input is lost as heat from friction and throttling.",
+      "externalReferences": [
+        {
+          "title": "NIST · Guide to operational technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+        },
+        {
+          "title": "Siemens · S7-1200 controller manual",
+          "url": "https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf"
+        }
+      ]
+    }
+  },
+  "diagrams": {
+    "s4-dcs": {
+      "caption": "Typical distributed-control signal path",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 567 110\" role=\"img\" aria-label=\"Typical distributed-control signal path\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"8\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"55\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Field devices</text><path d=\"M102 55h17m-5-4 5 4-5 4\"/><rect x=\"119\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"166\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">I/O modules</text><path d=\"M213 55h17m-5-4 5 4-5 4\"/><rect x=\"230\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"277\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Local control</text><path d=\"M324 55h17m-5-4 5 4-5 4\"/><rect x=\"341\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"388\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Plant network</text><path d=\"M435 55h17m-5-4 5 4-5 4\"/><rect x=\"452\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"499\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">HMI / historian</text></g></svg>"
+    },
+    "s4-das": {
+      "caption": "Data acquisition from sensor to computer",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 567 110\" role=\"img\" aria-label=\"Data acquisition from sensor to computer\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"8\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"55\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Sensor</text><path d=\"M102 55h17m-5-4 5 4-5 4\"/><rect x=\"119\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"166\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Conditioning</text><path d=\"M213 55h17m-5-4 5 4-5 4\"/><rect x=\"230\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"277\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Multiplexer</text><path d=\"M324 55h17m-5-4 5 4-5 4\"/><rect x=\"341\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"388\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">ADC</text><path d=\"M435 55h17m-5-4 5 4-5 4\"/><rect x=\"452\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"499\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Computer</text></g></svg>"
+    },
+    "s4-hart": {
+      "caption": "Common wired HART request frame. Response status follows the byte count.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 789 110\" role=\"img\" aria-label=\"Common wired HART request frame. Response status follows the byte count.\" style=\"background:white;color:#17283c\"><g stroke=\"#17283c\" stroke-width=\"2\" fill=\"none\"><rect x=\"8\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"55\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Preamble</text><path d=\"M102 55h17m-5-4 5 4-5 4\"/><rect x=\"119\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"166\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Delimiter</text><path d=\"M213 55h17m-5-4 5 4-5 4\"/><rect x=\"230\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"277\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Address</text><path d=\"M324 55h17m-5-4 5 4-5 4\"/><rect x=\"341\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"388\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Command</text><path d=\"M435 55h17m-5-4 5 4-5 4\"/><rect x=\"452\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"499\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Byte count</text><path d=\"M546 55h17m-5-4 5 4-5 4\"/><rect x=\"563\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"610\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Data</text><path d=\"M657 55h17m-5-4 5 4-5 4\"/><rect x=\"674\" y=\"31\" width=\"94\" height=\"48\"/><text x=\"721\" y=\"61\" stroke=\"none\" fill=\"#17283c\" font-size=\"12\" text-anchor=\"middle\">Check byte</text></g></svg>"
+    }
+  }
+}

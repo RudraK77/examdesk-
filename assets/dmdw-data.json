@@ -1,0 +1,1217 @@
+{
+  "version": "2.0",
+  "subject": "Data Mining and Data Warehousing",
+  "course": "CSPEC3001",
+  "academicYear": 3,
+  "uploadCount": 2,
+  "sourceNote": "Semester 5 scans from 5th sem PYQs.pdf and Sem 5 papers- cc mangeshhhh.pdf (duplicate copies). Prompts use light wording cleanup. The scans preserve the original layout.",
+  "papers": [
+    {
+      "id": "dmdw-s5-ct1",
+      "name": "Class Test I · 2024-09-03",
+      "type": "CT1",
+      "printedExam": "Class Test I",
+      "printedCourse": "CSPEC3001",
+      "semester": 5,
+      "date": "2024-09-03",
+      "year": 2024,
+      "marks": 15,
+      "sourcePages": [
+        7
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "dmdw/s5-pyq-07.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 7.",
+      "instructions": "Q1 is compulsory. Attempt any two in Q2."
+    },
+    {
+      "id": "dmdw-s5-ct2",
+      "name": "Class Test II · 2025-10-07",
+      "type": "CT2",
+      "printedExam": "Class Test II",
+      "printedCourse": "CSPEC3001",
+      "semester": 5,
+      "date": "2025-10-07",
+      "year": 2025,
+      "marks": 15,
+      "sourcePages": [
+        8
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "dmdw/s5-pyq-08.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, page 8.",
+      "instructions": "Q1 is compulsory. Attempt any two in Q2."
+    },
+    {
+      "id": "dmdw-s5-end",
+      "name": "End Semester · 2025-11-20",
+      "type": "End Semester",
+      "printedExam": "End Semester",
+      "printedCourse": "CSPEC3001",
+      "semester": 5,
+      "date": "2025-11-20",
+      "year": 2025,
+      "marks": 60,
+      "sourcePages": [
+        9,
+        10
+      ],
+      "sourceDocument": "5th sem PYQs.pdf",
+      "files": [
+        "dmdw/s5-pyq-09.jpg",
+        "dmdw/s5-pyq-10.jpg"
+      ],
+      "note": "5th sem PYQs.pdf, pages 9, 10. The session heading says December 2025 and the date stamp reads 20 November 2025.",
+      "instructions": "Attempt any two options from each of Q1–Q5. Each option carries 6 marks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "dmdw-s5-ct1-q1",
+      "paper": "dmdw-s5-ct1",
+      "ref": "Q1",
+      "marks": 5,
+      "topic": "Warehouse architecture",
+      "title": "Describe three-tier data warehouse architecture and discuss ETL.",
+      "original": "Describe three-tier data warehouse architecture and discuss ETL.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct1-q1-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct1-q2a",
+      "paper": "dmdw-s5-ct1",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Dimensional modeling",
+      "title": "Explain fact table, dimension table and star schema with an example.",
+      "original": "Explain fact table, dimension table and star schema with an example.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct1-q2a-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct1-q2b",
+      "paper": "dmdw-s5-ct1",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Preprocessing",
+      "title": "Min-max normalize 200, 300, 400, 600 and 1000 to the range [0,1].",
+      "original": "Min-max normalize 200, 300, 400, 600 and 1000 to the range [0,1].",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct1-q2b-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct1-q2c",
+      "paper": "dmdw-s5-ct1",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "OLAP",
+      "title": "Explain roll-up, drill-down, slice, dice and pivot with examples.",
+      "original": "Explain roll-up, drill-down, slice, dice and pivot with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct1-q2c-answer"
+      ],
+      "page": 7,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct2-q1a",
+      "paper": "dmdw-s5-ct2",
+      "ref": "Q1(A)",
+      "marks": 5,
+      "topic": "Pattern mining",
+      "title": "Describe the FP tree and construct it from the nine transactions in the paper.",
+      "original": "Construct an FP tree. Transactions are T1 {I1,I2,I5}; T2 {I2,I4}; T3 {I2,I3}; T4 {I1,I2,I4}; T5 {I1,I3}; T6 {I2,I3}; T7 {I1,I3}; T8 {I1,I2,I3,I5}; T9 {I1,I2,I3}.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct2-q1a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct2-q2a",
+      "paper": "dmdw-s5-ct2",
+      "ref": "Q2(A)",
+      "marks": 5,
+      "topic": "Classifier evaluation",
+      "title": "Explain the confusion matrix, sensitivity and specificity. For TP=80, FP=20, TN=50 and FN=10, calculate accuracy and sensitivity.",
+      "original": "Explain the confusion matrix, sensitivity and specificity. For TP=80, FP=20, TN=50 and FN=10, calculate accuracy and sensitivity.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct2-q2a-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct2-q2b",
+      "paper": "dmdw-s5-ct2",
+      "ref": "Q2(B)",
+      "marks": 5,
+      "topic": "Ensemble methods",
+      "title": "Discuss bagging and boosting.",
+      "original": "Discuss bagging and boosting.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct2-q2b-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-ct2-q2c",
+      "paper": "dmdw-s5-ct2",
+      "ref": "Q2(C)",
+      "marks": 5,
+      "topic": "Decision trees",
+      "title": "Describe decision-tree classification and one attribute selection measure.",
+      "original": "Describe decision-tree classification and one attribute selection measure.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-ct2-q2c-answer"
+      ],
+      "page": 8,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q1a",
+      "paper": "dmdw-s5-end",
+      "ref": "Q1(A)",
+      "marks": 6,
+      "topic": "Preprocessing",
+      "title": "Explain data cleaning and ways to handle missing and noisy data, with examples.",
+      "original": "Explain data cleaning and ways to handle missing and noisy data, with examples.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q1a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q1b",
+      "paper": "dmdw-s5-end",
+      "ref": "Q1(B)",
+      "marks": 6,
+      "topic": "Preprocessing",
+      "title": "Explain why discretization is used and list binning methods.",
+      "original": "Explain why discretization is used and list binning methods.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q1b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q1c",
+      "paper": "dmdw-s5-end",
+      "ref": "Q1(C)",
+      "marks": 6,
+      "topic": "Preprocessing",
+      "title": "Explain z-score normalization and transform income $73,600 with mean $54,000 and standard deviation $16,000.",
+      "original": "Explain z-score normalization and transform income $73,600 with mean $54,000 and standard deviation $16,000.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q1c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q2a",
+      "paper": "dmdw-s5-end",
+      "ref": "Q2(A)",
+      "marks": 6,
+      "topic": "OLAP",
+      "title": "Differentiate OLTP and OLAP.",
+      "original": "Differentiate OLTP and OLAP.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q2a-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q2b",
+      "paper": "dmdw-s5-end",
+      "ref": "Q2(B)",
+      "marks": 6,
+      "topic": "Dimensional modeling",
+      "title": "Describe hierarchies and the multidimensional data model.",
+      "original": "Describe hierarchies and the multidimensional data model.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q2b-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q2c",
+      "paper": "dmdw-s5-end",
+      "ref": "Q2(C)",
+      "marks": 6,
+      "topic": "Dimensional modeling",
+      "title": "Draw star and snowflake schemas for a university. Compare star, snowflake and fact constellation.",
+      "original": "Draw star and snowflake schemas for a university. Compare star, snowflake and fact constellation.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q2c-answer"
+      ],
+      "page": 9,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q3a",
+      "paper": "dmdw-s5-end",
+      "ref": "Q3(A)",
+      "marks": 6,
+      "topic": "Pattern mining",
+      "title": "Apply Apriori to MONKEY, DONKEY, MAKE, MUKEY and COOKIE at support 60% and confidence 80%. Explain efficiency improvements.",
+      "original": "Apply Apriori to MONKEY, DONKEY, MAKE, MUKEY and COOKIE at support 60% and confidence 80%. Explain efficiency improvements.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q3a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q3b",
+      "paper": "dmdw-s5-end",
+      "ref": "Q3(B)",
+      "marks": 6,
+      "topic": "Pattern mining",
+      "title": "Explain association rule mining and market basket analysis.",
+      "original": "Explain association rule mining and market basket analysis.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q3b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q3c",
+      "paper": "dmdw-s5-end",
+      "ref": "Q3(C)",
+      "marks": 6,
+      "topic": "Pattern mining",
+      "title": "Explain FP-growth with an example and compare it with Apriori.",
+      "original": "Explain FP-growth with an example and compare it with Apriori.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q3c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q4a",
+      "paper": "dmdw-s5-end",
+      "ref": "Q4(A)",
+      "marks": 6,
+      "topic": "Decision trees",
+      "title": "Explain decision-tree classification and the significance of pruning.",
+      "original": "Explain decision-tree classification and the significance of pruning.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q4a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q4b",
+      "paper": "dmdw-s5-end",
+      "ref": "Q4(B)",
+      "marks": 6,
+      "topic": "Classifier evaluation",
+      "title": "Define the confusion matrix, sensitivity, specificity, recall, precision and ROC.",
+      "original": "Define the confusion matrix, sensitivity, specificity, recall, precision and ROC.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q4b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q4c",
+      "paper": "dmdw-s5-end",
+      "ref": "Q4(C)",
+      "marks": 6,
+      "topic": "Classifier evaluation",
+      "title": "Illustrate random sampling, holdout and cross-validation.",
+      "original": "Illustrate random sampling, holdout and cross-validation.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q4c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q5a",
+      "paper": "dmdw-s5-end",
+      "ref": "Q5(A)",
+      "marks": 6,
+      "topic": "Clustering",
+      "title": "Compare agglomerative and divisive hierarchical clustering.",
+      "original": "Compare agglomerative and divisive hierarchical clustering.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q5a-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q5b",
+      "paper": "dmdw-s5-end",
+      "ref": "Q5(B)",
+      "marks": 6,
+      "topic": "Clustering",
+      "title": "Describe density-based clustering methods.",
+      "original": "Describe density-based clustering methods.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q5b-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    },
+    {
+      "id": "dmdw-s5-end-q5c",
+      "paper": "dmdw-s5-end",
+      "ref": "Q5(C)",
+      "marks": 6,
+      "topic": "Clustering",
+      "title": "Discuss complete linkage and single linkage.",
+      "original": "Discuss complete linkage and single linkage.",
+      "wordingNormalized": true,
+      "answers": [
+        "dmdw-s5-end-q5c-answer"
+      ],
+      "page": 10,
+      "note": "",
+      "pending": ""
+    }
+  ],
+  "answers": {
+    "dmdw-s5-ct1-q1-answer": {
+      "title": "Describe three-tier data warehouse architecture and discuss ETL.",
+      "text": "Extract reads full snapshots or changes from source systems. Transform standardizes formats and codes, removes duplicates, validates values and creates derived fields. Load writes cleaned facts and dimensions. Incremental loads reduce repeated work, and rejected rows can be reviewed. The bottom tier stores integrated history, the middle supports multidimensional queries, and the top exposes results to users. The three warehouse layers and the data loading pipeline.",
+      "sections": [
+        {
+          "title": "Three tiers and ETL",
+          "paragraphs": [],
+          "bullets": [
+            "Extract reads full snapshots or changes from source systems.",
+            "Transform standardizes formats and codes, removes duplicates, validates values and creates derived fields.",
+            "Load writes cleaned facts and dimensions. Incremental loads reduce repeated work, and rejected rows can be reviewed.",
+            "The bottom tier stores integrated history, the middle supports multidimensional queries, and the top exposes results to users."
+          ],
+          "diagram": "dmdw-s5-ct1-q1-diagram-1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Oracle · Data warehousing concepts",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/18/dwhsg/introduction-data-warehouse-concepts.html"
+        }
+      ]
+    },
+    "dmdw-s5-ct1-q2a-answer": {
+      "title": "Explain fact table, dimension table and star schema with an example.",
+      "text": "Fact table Sales contains one row per order line. Its keys point to Date, Product and Store. Measurements include Quantity and SalesAmount. Dimension tables describe the facts. Product can contain Name, Brand and Category. Date contains Day, Month and Year. A star schema links a central fact table directly to its dimensions. Dimension tables often store descriptive attributes together to simplify joins. Join Sales to Date and Product, group by Year and Category, and sum SalesAmount. The question determines the grain: one row per order line can support totals by product and by store.",
+      "sections": [
+        {
+          "title": "Sales example",
+          "paragraphs": [],
+          "bullets": [
+            "Fact table Sales contains one row per order line. Its keys point to Date, Product and Store. Measurements include Quantity and SalesAmount.",
+            "Dimension tables describe the facts. Product can contain Name, Brand and Category. Date contains Day, Month and Year.",
+            "A star schema links a central fact table directly to its dimensions. Dimension tables often store descriptive attributes together to simplify joins."
+          ]
+        },
+        {
+          "title": "Query",
+          "paragraphs": [
+            "Join Sales to Date and Product, group by Year and Category, and sum SalesAmount. The question determines the grain: one row per order line can support totals by product and by store."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-ct1-q2b-answer": {
+      "title": "Min-max normalize 200, 300, 400, 600 and 1000 to the range [0,1].",
+      "text": "Use x′=(x−min)/(max−min) for [0,1]. The input minimum is 200, maximum 1000 and range 800. For a general new interval [a,b], multiply x′ by (b−a) and add a. 200 0/800 0 300 100/800 0.125 400 200/800 0.25 600 400/800 0.50 1000 800/800 1",
+      "sections": [
+        {
+          "title": "Formula",
+          "paragraphs": [
+            "Use x′=(x−min)/(max−min) for [0,1]. The input minimum is 200, maximum 1000 and range 800. For a general new interval [a,b], multiply x′ by (b−a) and add a."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "x",
+              "Calculation",
+              "x′"
+            ],
+            "rows": [
+              [
+                "200",
+                "0/800",
+                "0"
+              ],
+              [
+                "300",
+                "100/800",
+                "0.125"
+              ],
+              [
+                "400",
+                "200/800",
+                "0.25"
+              ],
+              [
+                "600",
+                "400/800",
+                "0.50"
+              ],
+              [
+                "1000",
+                "800/800",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-ct1-q2c-answer": {
+      "title": "Explain roll-up, drill-down, slice, dice and pivot with examples.",
+      "text": "Roll-up Aggregate up a hierarchy Sum months into years Drill-down Move to a more detailed level Expand a region into cities Slice Fix one dimension value Show only sales in 2025 Dice Select a subcube with subsets on several dimensions Pick two cities, two categories and Q1–Q2 Pivot Rearrange the viewing axes Swap product rows and region columns",
+      "sections": [
+        {
+          "title": "Sales cube (Time × Product × Region)",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Operation",
+              "Meaning",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Roll-up",
+                "Aggregate up a hierarchy",
+                "Sum months into years"
+              ],
+              [
+                "Drill-down",
+                "Move to a more detailed level",
+                "Expand a region into cities"
+              ],
+              [
+                "Slice",
+                "Fix one dimension value",
+                "Show only sales in 2025"
+              ],
+              [
+                "Dice",
+                "Select a subcube with subsets on several dimensions",
+                "Pick two cities, two categories and Q1–Q2"
+              ],
+              [
+                "Pivot",
+                "Rearrange the viewing axes",
+                "Swap product rows and region columns"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-ct2-q1a-answer": {
+      "title": "Describe the FP tree and construct it from the nine transactions in the paper.",
+      "text": "T1 I1, I2, I5 T2 I2, I4 T3 I2, I3 T4 I1, I2, I4 T5 I1, I3 T6 I2, I3 T7 I1, I3 T8 I1, I2, I3, I5 T9 I1, I2, I3 Frequencies are I2=7, I1=6, I3=6, I4=2, I5=2. The paper gives no support cutoff. Keep every item and break ties by item index: I2, I1, I3, I4, I5. Insert each sorted transaction, increasing the count on shared prefixes. The header table links nodes with the same item. For example, T1 is inserted as I2 → I1 → I5. T8 shares I2 → I1 and adds the path I3 → I5. Root\n├── I2:7\n│   ├── I1:4\n│   │   ├── I5:1\n│   │   ├── I4:1\n│   │   └── I3:2\n│   │       └── I5:1\n│   ├── I4:1\n│   └── I3:2\n└── I1:2\n    └── I3:2",
+      "sections": [
+        {
+          "title": "Given transactions",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Transaction",
+              "Items"
+            ],
+            "rows": [
+              [
+                "T1",
+                "I1, I2, I5"
+              ],
+              [
+                "T2",
+                "I2, I4"
+              ],
+              [
+                "T3",
+                "I2, I3"
+              ],
+              [
+                "T4",
+                "I1, I2, I4"
+              ],
+              [
+                "T5",
+                "I1, I3"
+              ],
+              [
+                "T6",
+                "I2, I3"
+              ],
+              [
+                "T7",
+                "I1, I3"
+              ],
+              [
+                "T8",
+                "I1, I2, I3, I5"
+              ],
+              [
+                "T9",
+                "I1, I2, I3"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Count and sort",
+          "paragraphs": [
+            "Frequencies are I2=7, I1=6, I3=6, I4=2, I5=2. The paper gives no support cutoff. Keep every item and break ties by item index: I2, I1, I3, I4, I5. Insert each sorted transaction, increasing the count on shared prefixes. The header table links nodes with the same item."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Resulting FP tree",
+          "paragraphs": [
+            "For example, T1 is inserted as I2 → I1 → I5. T8 shares I2 → I1 and adds the path I3 → I5."
+          ],
+          "bullets": [],
+          "code": "Root\n├── I2:7\n│   ├── I1:4\n│   │   ├── I5:1\n│   │   ├── I4:1\n│   │   └── I3:2\n│   │       └── I5:1\n│   ├── I4:1\n│   └── I3:2\n└── I1:2\n    └── I3:2"
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-ct2-q2a-answer": {
+      "title": "Explain the confusion matrix, sensitivity and specificity. For TP=80, FP=20, TN=50 and FN=10, calculate accuracy and sensitivity.",
+      "text": "Positive TP=80 FN=10 Negative FP=20 TN=50 Accuracy = (TP+TN)/(TP+TN+FP+FN) = 130/160 = 81.25%. Sensitivity (recall) = TP/(TP+FN) = 80/90 = 88.89%. It measures the share of actual positives found. Specificity = TN/(TN+FP) = 50/70 = 71.43%. It measures the share of actual negatives correctly identified.",
+      "sections": [
+        {
+          "title": "Confusion matrix",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Actual class",
+              "Predicted positive",
+              "Predicted negative"
+            ],
+            "rows": [
+              [
+                "Positive",
+                "TP=80",
+                "FN=10"
+              ],
+              [
+                "Negative",
+                "FP=20",
+                "TN=50"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Calculation",
+          "paragraphs": [],
+          "bullets": [
+            "Accuracy = (TP+TN)/(TP+TN+FP+FN) = 130/160 = 81.25%.",
+            "Sensitivity (recall) = TP/(TP+FN) = 80/90 = 88.89%. It measures the share of actual positives found.",
+            "Specificity = TN/(TN+FP) = 50/70 = 71.43%. It measures the share of actual negatives correctly identified."
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Google · Classification metrics",
+          "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+        }
+      ]
+    },
+    "dmdw-s5-ct2-q2b-answer": {
+      "title": "Discuss bagging and boosting.",
+      "text": "Repeated data and tree variation help bagging. Boosting can be sensitive to noisy data and needs tuned depth, learning rate or stopping. Training Independent models on bootstrap samples Sequential models focus on earlier errors or residuals Combining Vote or average Weighted vote or additive prediction Main effect Reduces variance for unstable learners Often reduces bias and can improve accuracy Examples Bagged trees and random forest AdaBoost and gradient boosting",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "Repeated data and tree variation help bagging. Boosting can be sensitive to noisy data and needs tuned depth, learning rate or stopping."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Bagging",
+              "Boosting"
+            ],
+            "rows": [
+              [
+                "Training",
+                "Independent models on bootstrap samples",
+                "Sequential models focus on earlier errors or residuals"
+              ],
+              [
+                "Combining",
+                "Vote or average",
+                "Weighted vote or additive prediction"
+              ],
+              [
+                "Main effect",
+                "Reduces variance for unstable learners",
+                "Often reduces bias and can improve accuracy"
+              ],
+              [
+                "Examples",
+                "Bagged trees and random forest",
+                "AdaBoost and gradient boosting"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-ct2-q2c-answer": {
+      "title": "Describe decision-tree classification and one attribute selection measure.",
+      "text": "An internal node tests a feature, branches represent test outcomes, and a leaf predicts a class. Train by selecting a split, partitioning the data and repeating the process for each child until a stopping condition. Entropy H(S)=−Σ pᵢ log₂pᵢ measures class uncertainty. Information gain is parent entropy minus the sample-weighted mean child entropy. If a balanced binary node has H=1 and the split gives two pure children with H=0, gain is 1. Choose the split with the largest gain among candidates, subject to stopping or pruning.",
+      "sections": [
+        {
+          "title": "Tree",
+          "paragraphs": [
+            "An internal node tests a feature, branches represent test outcomes, and a leaf predicts a class. Train by selecting a split, partitioning the data and repeating the process for each child until a stopping condition."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Information gain",
+          "paragraphs": [
+            "Entropy H(S)=−Σ pᵢ log₂pᵢ measures class uncertainty. Information gain is parent entropy minus the sample-weighted mean child entropy. If a balanced binary node has H=1 and the split gives two pure children with H=0, gain is 1. Choose the split with the largest gain among candidates, subject to stopping or pruning."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q1a-answer": {
+      "title": "Explain data cleaning and ways to handle missing and noisy data, with examples.",
+      "text": "Cleaning reduces misleading patterns caused by errors, inconsistent formats and absent data. Inspect the amount and cause of the problem before choosing a treatment. Drop a row or field when loss is acceptable, after checking whether missingness is systematic. Impute with median, mode or a model. For example, use median income for a skewed column. Fit imputation on training data to avoid leakage. A missingness flag can preserve the fact that a value was absent. Range checks find impossible values like negative age. Confirm or correct from the source. Smooth noisy measurements using moving averages or bin medians. Validate possible outliers before removing them, because rare cases can be genuine.",
+      "sections": [
+        {
+          "title": "Importance",
+          "paragraphs": [
+            "Cleaning reduces misleading patterns caused by errors, inconsistent formats and absent data. Inspect the amount and cause of the problem before choosing a treatment."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Missing data",
+          "paragraphs": [],
+          "bullets": [
+            "Drop a row or field when loss is acceptable, after checking whether missingness is systematic.",
+            "Impute with median, mode or a model. For example, use median income for a skewed column. Fit imputation on training data to avoid leakage.",
+            "A missingness flag can preserve the fact that a value was absent."
+          ]
+        },
+        {
+          "title": "Noise",
+          "paragraphs": [],
+          "bullets": [
+            "Range checks find impossible values like negative age. Confirm or correct from the source.",
+            "Smooth noisy measurements using moving averages or bin medians. Validate possible outliers before removing them, because rare cases can be genuine."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q1b-answer": {
+      "title": "Explain why discretization is used and list binning methods.",
+      "text": "Discretization replaces a continuous measurement with a finite interval label, such as low, medium or high. It can simplify rules and summarize noisy values, with some information loss. Equal-width bins use uniform interval width (max−min)/k. Equal-frequency bins put approximately the same number of sorted observations in each bin. Ties may make intervals uneven. A domain-based scheme uses predefined cutoffs. A supervised scheme can find cutoffs based on class information, such as information gain. For 0–30 and k=3, equal-width bins are [0,10), [10,20) and [20,30]. Smoothing by bin mean, median or boundaries is a separate step after forming bins.",
+      "sections": [
+        {
+          "title": "Purpose",
+          "paragraphs": [
+            "Discretization replaces a continuous measurement with a finite interval label, such as low, medium or high. It can simplify rules and summarize noisy values, with some information loss."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Binning",
+          "paragraphs": [],
+          "bullets": [
+            "Equal-width bins use uniform interval width (max−min)/k.",
+            "Equal-frequency bins put approximately the same number of sorted observations in each bin. Ties may make intervals uneven.",
+            "A domain-based scheme uses predefined cutoffs. A supervised scheme can find cutoffs based on class information, such as information gain."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For 0–30 and k=3, equal-width bins are [0,10), [10,20) and [20,30]. Smoothing by bin mean, median or boundaries is a separate step after forming bins."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q1c-answer": {
+      "title": "Explain z-score normalization and transform income $73,600 with mean $54,000 and standard deviation $16,000.",
+      "text": "z=(x−μ)/σ. A z-score states how many standard deviations x lies above or below the mean. z=(73,600−54,000)/16,000=19,600/16,000=1.225. The income lies 1.225 standard deviations above the mean. The operation requires σ>0 and does not bound values to [0,1].",
+      "sections": [
+        {
+          "title": "Formula and calculation",
+          "paragraphs": [
+            "z=(x−μ)/σ. A z-score states how many standard deviations x lies above or below the mean. z=(73,600−54,000)/16,000=19,600/16,000=1.225. The income lies 1.225 standard deviations above the mean. The operation requires σ>0 and does not bound values to [0,1]."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q2a-answer": {
+      "title": "Differentiate OLTP and OLAP.",
+      "text": "OLTP commits the sale reliably. Data integration later brings transaction history into the warehouse used for OLAP. Goal Run day-to-day transactions Analyze trends and decisions Workload Many short inserts, updates, reads Fewer complex read-heavy queries Data Current, detailed operational records Integrated history with detail and aggregates Design Often normalized for data consistency Often dimensional for analytical queries Example Record a retail sale Compare monthly sales by region and category",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [
+            "OLTP commits the sale reliably. Data integration later brings transaction history into the warehouse used for OLAP."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "OLTP",
+              "OLAP"
+            ],
+            "rows": [
+              [
+                "Goal",
+                "Run day-to-day transactions",
+                "Analyze trends and decisions"
+              ],
+              [
+                "Workload",
+                "Many short inserts, updates, reads",
+                "Fewer complex read-heavy queries"
+              ],
+              [
+                "Data",
+                "Current, detailed operational records",
+                "Integrated history with detail and aggregates"
+              ],
+              [
+                "Design",
+                "Often normalized for data consistency",
+                "Often dimensional for analytical queries"
+              ],
+              [
+                "Example",
+                "Record a retail sale",
+                "Compare monthly sales by region and category"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q2b-answer": {
+      "title": "Describe hierarchies and the multidimensional data model.",
+      "text": "A cube has dimensions for analysis and measures to summarize. For example, SalesAmount is measured by Date, Store and Product. A cell can contain monthly sales for a category in one city. A dimension hierarchy orders levels of detail. Day→Month→Quarter→Year and Store→City→Region are examples. Roll-up groups along a hierarchy, while drill-down opens the detail. Document aggregation rules: sales value can usually be summed, but an average or a ratio should often be recalculated from its components.",
+      "sections": [
+        {
+          "title": "Model",
+          "paragraphs": [
+            "A cube has dimensions for analysis and measures to summarize. For example, SalesAmount is measured by Date, Store and Product. A cell can contain monthly sales for a category in one city."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Hierarchies",
+          "paragraphs": [
+            "A dimension hierarchy orders levels of detail. Day→Month→Quarter→Year and Store→City→Region are examples. Roll-up groups along a hierarchy, while drill-down opens the detail. Document aggregation rules: sales value can usually be summed, but an average or a ratio should often be recalculated from its components."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q2c-answer": {
+      "title": "Draw star and snowflake schemas for a university. Compare star, snowflake and fact constellation.",
+      "text": "> STAR:             Student     Course [with department]\n                      \\       /\n                       EnrollmentFact ── Term\n                       (count, credits, grade)\nSNOWFLAKE:       Student ── EnrollmentFact ── Course ── Department\n                                  │\n                                 Term Star A fact table links directly to descriptive dimensions Fewer joins, possible repeated dimension values Snowflake Dimension levels are normalized into related tables Less repeated dimension data, more joins Fact constellation Multiple facts share agreed dimensions EnrollmentFact and ExamFact can both use Student, Course and Term",
+      "sections": [
+        {
+          "title": "University schemas",
+          "paragraphs": [
+            ">"
+          ],
+          "bullets": [],
+          "code": "STAR:             Student     Course [with department]\n                      \\       /\n                       EnrollmentFact ── Term\n                       (count, credits, grade)\nSNOWFLAKE:       Student ── EnrollmentFact ── Course ── Department\n                                  │\n                                 Term"
+        },
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Schema",
+              "Design",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "Star",
+                "A fact table links directly to descriptive dimensions",
+                "Fewer joins, possible repeated dimension values"
+              ],
+              [
+                "Snowflake",
+                "Dimension levels are normalized into related tables",
+                "Less repeated dimension data, more joins"
+              ],
+              [
+                "Fact constellation",
+                "Multiple facts share agreed dimensions",
+                "EnrollmentFact and ExamFact can both use Student, Course and Term"
+              ]
+            ]
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Oracle · Star and snowflake schemas",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/dwhsg/data-warehouse-logical-design.html"
+        }
+      ]
+    },
+    "dmdw-s5-end-q3a-answer": {
+      "title": "Apply Apriori to MONKEY, DONKEY, MAKE, MUKEY and COOKIE at support 60% and confidence 80%. Explain efficiency improvements.",
+      "text": "Minimum count is 3 of 5. Treat each transaction as a set, so O occurs once in COOKIE. Count single items, join frequent (k−1)-sets to form k-candidates, then drop candidates with any infrequent subset before counting. 1 E:5, K:5, M:3, O:3, Y:3 2 EK:5, EM:3, EO:3, EY:3, KM:3, KO:3, KY:3 3 EKM:3, EKO:3, EKY:3 4+ None Confidence applies to rules, not to finding these itemsets. M→EK has confidence 3/3=100%, while EK→M has 3/5=60% and fails 80%. Use hash-based candidate counting, partitioning, or remove transactions that cannot extend any frequent set to reduce later scan work.",
+      "sections": [
+        {
+          "title": "Support count and output",
+          "paragraphs": [
+            "Minimum count is 3 of 5. Treat each transaction as a set, so O occurs once in COOKIE. Count single items, join frequent (k−1)-sets to form k-candidates, then drop candidates with any infrequent subset before counting."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Size",
+              "All frequent sets and support counts"
+            ],
+            "rows": [
+              [
+                "1",
+                "E:5, K:5, M:3, O:3, Y:3"
+              ],
+              [
+                "2",
+                "EK:5, EM:3, EO:3, EY:3, KM:3, KO:3, KY:3"
+              ],
+              [
+                "3",
+                "EKM:3, EKO:3, EKY:3"
+              ],
+              [
+                "4+",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Confidence and efficiency",
+          "paragraphs": [
+            "Confidence applies to rules, not to finding these itemsets. M→EK has confidence 3/3=100%, while EK→M has 3/5=60% and fails 80%. Use hash-based candidate counting, partitioning, or remove transactions that cannot extend any frequent set to reduce later scan work."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q3b-answer": {
+      "title": "Explain association rule mining and market basket analysis.",
+      "text": "Association rules X→Y describe co-occurrence between disjoint sets. Support is the fraction containing both X and Y. Confidence is support(X∪Y)/support(X). Lift is confidence/support(Y). If 20 of 100 baskets have bread, 30 have butter and 15 have both, bread→butter has 15% support, 75% confidence and lift 2.5. Retailers use rules for cross-selling, layouts and promotions. Check stability on later data and evaluate business impact, because co-occurrence alone does not establish causality.",
+      "sections": [
+        {
+          "title": "Concept",
+          "paragraphs": [
+            "Association rules X→Y describe co-occurrence between disjoint sets. Support is the fraction containing both X and Y. Confidence is support(X∪Y)/support(X). Lift is confidence/support(Y)."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and uses",
+          "paragraphs": [
+            "If 20 of 100 baskets have bread, 30 have butter and 15 have both, bread→butter has 15% support, 75% confidence and lift 2.5. Retailers use rules for cross-selling, layouts and promotions. Check stability on later data and evaluate business impact, because co-occurrence alone does not establish causality."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q3c-answer": {
+      "title": "Explain FP-growth with an example and compare it with Apriori.",
+      "text": "Count item support, discard infrequent items, sort the remaining items by global support and insert ordered baskets into an FP tree. For each suffix item, collect its prefix paths and counts as a conditional pattern base. Build a conditional tree and mine recursively. In {AB},{AB},{AC}, with minimum count 2, C is discarded. The tree has root→A:3→B:2. The B conditional base is A:2, giving AB:2. The frequent sets are A, B and AB. Apriori generates candidates by levels and may rescan the database for each size. FP-growth mines compressed prefix paths and avoids explicit candidate generation, though the tree can still be large.",
+      "sections": [
+        {
+          "title": "Method",
+          "paragraphs": [
+            "Count item support, discard infrequent items, sort the remaining items by global support and insert ordered baskets into an FP tree. For each suffix item, collect its prefix paths and counts as a conditional pattern base. Build a conditional tree and mine recursively."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Example and comparison",
+          "paragraphs": [
+            "In {AB},{AB},{AC}, with minimum count 2, C is discarded. The tree has root→A:3→B:2. The B conditional base is A:2, giving AB:2. The frequent sets are A, B and AB. Apriori generates candidates by levels and may rescan the database for each size. FP-growth mines compressed prefix paths and avoids explicit candidate generation, though the tree can still be large."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q4a-answer": {
+      "title": "Explain decision-tree classification and the significance of pruning.",
+      "text": "Train by selecting a split that reduces impurity (such as maximum information gain or minimum weighted Gini), then recursively split child nodes. To classify, follow feature tests from the root to a leaf and use its class or class proportions. Deep branches may fit noise in a small training sample, hurting predictions on unseen cases. Pre-pruning stops early using depth limits, minimum leaf size or minimum gain. Post-pruning grows a tree and removes weak branches using a validation or cost-complexity criterion. Example — replace a branch separating just two unusual transactions by the parent majority class when validation improves.",
+      "sections": [
+        {
+          "title": "Classification",
+          "paragraphs": [
+            "Train by selecting a split that reduces impurity (such as maximum information gain or minimum weighted Gini), then recursively split child nodes. To classify, follow feature tests from the root to a leaf and use its class or class proportions."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Pruning",
+          "paragraphs": [],
+          "bullets": [
+            "Deep branches may fit noise in a small training sample, hurting predictions on unseen cases.",
+            "Pre-pruning stops early using depth limits, minimum leaf size or minimum gain.",
+            "Post-pruning grows a tree and removes weak branches using a validation or cost-complexity criterion.",
+            "Example — replace a branch separating just two unusual transactions by the parent majority class when validation improves."
+          ]
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q4b-answer": {
+      "title": "Define the confusion matrix, sensitivity, specificity, recall, precision and ROC.",
+      "text": "A confusion matrix compares actual and predicted labels. TP and TN are correct decisions. FP is a false alarm and FN a missed positive. Sensitivity or recall = TP/(TP+FN). Specificity = TN/(TN+FP). Precision = TP/(TP+FP). It measures the share of predicted positives that are correct. The ROC curve plots sensitivity against 1−specificity as the prediction threshold varies. AUC summarizes how well positive examples tend to rank above negative examples. In screening, prioritize recall when missing a positive is costly. For expensive manual follow-up, inspect precision and the false positive rate. At class imbalance, consider a precision–recall curve alongside ROC.",
+      "sections": [
+        {
+          "title": "Metrics",
+          "paragraphs": [],
+          "bullets": [
+            "A confusion matrix compares actual and predicted labels. TP and TN are correct decisions. FP is a false alarm and FN a missed positive.",
+            "Sensitivity or recall = TP/(TP+FN). Specificity = TN/(TN+FP).",
+            "Precision = TP/(TP+FP). It measures the share of predicted positives that are correct.",
+            "The ROC curve plots sensitivity against 1−specificity as the prediction threshold varies. AUC summarizes how well positive examples tend to rank above negative examples."
+          ]
+        },
+        {
+          "title": "Example use",
+          "paragraphs": [
+            "In screening, prioritize recall when missing a positive is costly. For expensive manual follow-up, inspect precision and the false positive rate. At class imbalance, consider a precision–recall curve alongside ROC."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": [
+        {
+          "title": "Google · ROC and AUC",
+          "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc"
+        }
+      ]
+    },
+    "dmdw-s5-end-q4c-answer": {
+      "title": "Illustrate random sampling, holdout and cross-validation.",
+      "text": "Random sampling selects cases by chance to reduce systematic selection bias. Stratified sampling preserves important class proportions. Holdout uses disjoint training and test sets, for example 80/20. Keep a validation split or use training-only resampling for tuning. In k-fold cross-validation, divide data into k folds. For each fold train on the others, validate on the held-out fold and average the scores. For 100 records and five folds, each run fits 80 and validates on 20. One split is cheaper but can depend heavily on the random draw. Use grouped or chronological splits for related observations or time-ordered data, and fit preprocessing inside each training split.",
+      "sections": [
+        {
+          "title": "Methods",
+          "paragraphs": [],
+          "bullets": [
+            "Random sampling selects cases by chance to reduce systematic selection bias. Stratified sampling preserves important class proportions.",
+            "Holdout uses disjoint training and test sets, for example 80/20. Keep a validation split or use training-only resampling for tuning.",
+            "In k-fold cross-validation, divide data into k folds. For each fold train on the others, validate on the held-out fold and average the scores."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "For 100 records and five folds, each run fits 80 and validates on 20. One split is cheaper but can depend heavily on the random draw. Use grouped or chronological splits for related observations or time-ordered data, and fit preprocessing inside each training split."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q5a-answer": {
+      "title": "Compare agglomerative and divisive hierarchical clustering.",
+      "text": "Start One cluster per point All points in one cluster Step Merge the closest clusters using a linkage rule Split one cluster using a dissimilarity or partition criterion Direction Bottom-up Top-down Example Merge the closest pair first Split the largest heterogeneous group first Both produce a hierarchy that can be represented by a dendrogram. Cutting at a chosen level gives the desired partition. Early merge or split decisions generally remain fixed.",
+      "sections": [
+        {
+          "title": "Comparison",
+          "paragraphs": [],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Basis",
+              "Agglomerative",
+              "Divisive"
+            ],
+            "rows": [
+              [
+                "Start",
+                "One cluster per point",
+                "All points in one cluster"
+              ],
+              [
+                "Step",
+                "Merge the closest clusters using a linkage rule",
+                "Split one cluster using a dissimilarity or partition criterion"
+              ],
+              [
+                "Direction",
+                "Bottom-up",
+                "Top-down"
+              ],
+              [
+                "Example",
+                "Merge the closest pair first",
+                "Split the largest heterogeneous group first"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Result",
+          "paragraphs": [
+            "Both produce a hierarchy that can be represented by a dendrogram. Cutting at a chosen level gives the desired partition. Early merge or split decisions generally remain fixed."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q5b-answer": {
+      "title": "Describe density-based clustering methods.",
+      "text": "Choose radius ε and minimum points MinPts. A core point has at least MinPts points in its ε-neighbourhood, including itself. Grow a cluster by following connected core points. Border points belong to a cluster through a core point but do not expand it. Unassigned points are noise. DBSCAN finds irregular shapes and can flag outliers without a chosen cluster count. One global radius can struggle with differing densities or high dimensions. OPTICS orders points by reachability to inspect structure at several density levels.",
+      "sections": [
+        {
+          "title": "DBSCAN",
+          "paragraphs": [
+            "Choose radius ε and minimum points MinPts. A core point has at least MinPts points in its ε-neighbourhood, including itself. Grow a cluster by following connected core points. Border points belong to a cluster through a core point but do not expand it. Unassigned points are noise."
+          ],
+          "bullets": []
+        },
+        {
+          "title": "Use and limitations",
+          "paragraphs": [
+            "DBSCAN finds irregular shapes and can flag outliers without a chosen cluster count. One global radius can struggle with differing densities or high dimensions. OPTICS orders points by reachability to inspect structure at several density levels."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    },
+    "dmdw-s5-end-q5c-answer": {
+      "title": "Discuss complete linkage and single linkage.",
+      "text": "Single linkage uses the minimum distance between a point in each cluster. It can find elongated shapes, but a chain of near points may join groups. Complete linkage uses the maximum pair distance. It favours more compact groups and can be influenced by outliers. On a line, for A={0,2} and B={5,9}, pair distances are 5,9,3 and 7. Single linkage gives 3 and complete linkage gives 9. Agglomerative clustering merges the pair with the smallest selected linkage value.",
+      "sections": [
+        {
+          "title": "Cluster distance",
+          "paragraphs": [],
+          "bullets": [
+            "Single linkage uses the minimum distance between a point in each cluster. It can find elongated shapes, but a chain of near points may join groups.",
+            "Complete linkage uses the maximum pair distance. It favours more compact groups and can be influenced by outliers."
+          ]
+        },
+        {
+          "title": "Example",
+          "paragraphs": [
+            "On a line, for A={0,2} and B={5,9}, pair distances are 5,9,3 and 7. Single linkage gives 3 and complete linkage gives 9. Agglomerative clustering merges the pair with the smallest selected linkage value."
+          ],
+          "bullets": []
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "diagrams": {
+    "dmdw-s5-ct1-q1-diagram-1": {
+      "caption": "The three warehouse layers and the data loading pipeline.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"The three warehouse layers and the data loading pipeline.\" class=\"diagram-fit\" style=\"background:#fff\"><g font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"3\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Transaction systems and files</text><path d=\"M170.0 42v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"59\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">ETL: extract, transform and load</text><path d=\"M170.0 98v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"115\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Bottom tier: warehouse and data marts</text><path d=\"M170.0 154v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"171\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Middle tier: OLAP or semantic server</text><path d=\"M170.0 210v14m-4-4 4 4 4-4\" stroke=\"#234450\" fill=\"none\"/><rect x=\"2\" y=\"227\" width=\"336\" height=\"38\" rx=\"5\" fill=\"#eef6f2\" stroke=\"#234450\"/><text x=\"170.0\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#17283c\">Top tier: reports and dashboards</text></g></svg>"
+    }
+  }
+}

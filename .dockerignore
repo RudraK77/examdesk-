@@ -1,0 +1,16 @@
+.git
+.env
+*.sqlite3*
+*.apk
+*.zip
+*.p12
+*.jks
+*.keystore
+**/__pycache__
+.venv
+build
+.dart_tool
+android
+assets/papers
+assets/notes
+test-results

@@ -700,17 +700,8 @@
   "answers": {
     "os": {
       "title": "OS functions and services",
-      "text": "OS functions and services\nUnderstand the idea\nAn operating system is the main software that helps users and programs use computer hardware.\nFor example, it gives a program memory and helps it read a file.\n\n\nWhat is an OS?\nAn operating system (OS) manages computer hardware and provides services for programs and users.\n\n\nFunctions of an OS\nProcess management: It creates and ends processes, gives them CPU time and helps them share resources safely.\nMemory management: It allocates RAM, frees unused memory and stops one process from accessing another process’s private memory.\nFile management: It creates, reads, writes and deletes files. It also organizes folders and checks access permissions.\nDevice and storage management: It controls devices through drivers, manages disk space and handles input/output requests.\nOther services: It detects errors, protects the system and records resource use. For example, opening a file needs the OS to check permissions and read data from storage.\n\n",
+      "text": "OS functions and services\nWhat is an OS?\nAn operating system (OS) manages computer hardware and provides services for programs and users.\n\n\nFunctions of an OS\nProcess management: It creates and ends processes, gives them CPU time and helps them share resources safely.\nMemory management: It allocates RAM, frees unused memory and stops one process from accessing another process’s private memory.\nFile management: It creates, reads, writes and deletes files. It also organizes folders and checks access permissions.\nDevice and storage management: It controls devices through drivers, manages disk space and handles input/output requests.\nOther services: It detects errors, protects the system and records resource use. For example, opening a file needs the OS to check permissions and read data from storage.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "An operating system is the main software that helps users and programs use computer hardware.",
-            "For example, it gives a program memory and helps it read a file."
-          ],
-          "ordered": true
-        },
         {
           "title": "What is an OS?",
           "paragraphs": [],
@@ -736,10 +727,10 @@
     },
     "types": {
       "title": "Time sharing and multiprocessing",
-      "text": "Time sharing and multiprocessing\nUnderstand the idea\nTime sharing gives programs short turns on a CPU.\nMultiprocessing uses more than one CPU or core to do work at the same time.\n\n\nA. Time-sharing OS\nTime-sharing OS: The CPU gives each ready process a short turn called a time slice. Fast switching lets several users or programs work interactively.\nHow it works: A timer can interrupt the running process. The OS saves its state and runs another process. This gives quick responses but adds switching overhead.\n\n\nB. Multiprocessing OS\nTwo or more processors or cores run tasks at the same time.\nThis can improve speed and total work completed.\n\n\nTypes of multiprocessing\nSymmetric multiprocessing (SMP): All processors are peers. Each can run OS work and user programs, and they share main memory.\nAsymmetric multiprocessing (AMP): A main processor controls work, or different processors have fixed jobs. This is simpler to organize but can depend heavily on the main processor.\n\n\nKey difference\nTime sharing divides CPU time; multiprocessing uses multiple CPUs or cores. A modern computer can use both.\nMulticore means several cores on one chip; those cores can operate as an SMP system.\n\n",
+      "text": "Time sharing and multiprocessing\nMain idea\nTime sharing gives programs short turns on a CPU.\nMultiprocessing uses more than one CPU or core to do work at the same time.\n\n\nA. Time-sharing OS\nTime-sharing OS: The CPU gives each ready process a short turn called a time slice. Fast switching lets several users or programs work interactively.\nHow it works: A timer can interrupt the running process. The OS saves its state and runs another process. This gives quick responses but adds switching overhead.\n\n\nB. Multiprocessing OS\nTwo or more processors or cores run tasks at the same time.\nThis can improve speed and total work completed.\n\n\nTypes of multiprocessing\nSymmetric multiprocessing (SMP): All processors are peers. Each can run OS work and user programs, and they share main memory.\nAsymmetric multiprocessing (AMP): A main processor controls work, or different processors have fixed jobs. This is simpler to organize but can depend heavily on the main processor.\n\n\nKey difference\nTime sharing divides CPU time; multiprocessing uses multiple CPUs or cores. A modern computer can use both.\nMulticore means several cores on one chip; those cores can operate as an SMP system.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Time sharing gives programs short turns on a CPU.",
@@ -788,17 +779,8 @@
     },
     "process": {
       "title": "Process management",
-      "text": "Process management\nUnderstand the idea\nA process is a program that is running.\nThe OS keeps track of it, gives it CPU time and releases its resources when it finishes.\n\n\nWhat is process management?\nA process is a program that is currently running.\nProcess management is the OS work needed to control processes and their resources.\n\n\nTasks involved\nCreate and end processes: The OS assigns a process ID, gives the process resources and releases those resources when it ends.\nSchedule the CPU: It keeps lists of ready and waiting processes and chooses which ready process runs next.\nTrack and switch processes: The Process Control Block (PCB) stores the process state, registers and other details. During a context switch, the OS saves one process and restores another.\nSupport communication and synchronization: Processes exchange data through shared memory or messages. Locks and semaphores help protect shared data.\nHandle resource problems: The OS protects processes from one another and can use policies to prevent, avoid, detect or recover from deadlocks.\n\n",
+      "text": "Process management\nWhat is process management?\nA process is a program that is currently running.\nProcess management is the OS work needed to control processes and their resources.\n\n\nTasks involved\nCreate and end processes: The OS assigns a process ID, gives the process resources and releases those resources when it ends.\nSchedule the CPU: It keeps lists of ready and waiting processes and chooses which ready process runs next.\nTrack and switch processes: The Process Control Block (PCB) stores the process state, registers and other details. During a context switch, the OS saves one process and restores another.\nSupport communication and synchronization: Processes exchange data through shared memory or messages. Locks and semaphores help protect shared data.\nHandle resource problems: The OS protects processes from one another and can use policies to prevent, avoid, detect or recover from deadlocks.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "A process is a program that is running.",
-            "The OS keeps track of it, gives it CPU time and releases its resources when it finishes."
-          ],
-          "ordered": true
-        },
         {
           "title": "What is process management?",
           "paragraphs": [],
@@ -825,68 +807,45 @@
     },
     "ipc": {
       "title": "IPC and the process control block",
-      "text": "IPC and the process control block\nUnderstand the idea\nProcesses sometimes need to exchange data.\nInterprocess communication (IPC) provides ways to do this. A process control block (PCB) stores the information the OS needs to manage one process.\n\n\nWhat is IPC?\nInterprocess communication (IPC) allows processes to exchange data and coordinate their work.\nIts two main models are shared memory and message passing.\n\n\nModel 1: Shared memory\nShared memory: The OS creates a memory region that two or more processes can access. They exchange data by reading and writing this region.\nShared-memory example: A producer puts items in a shared buffer and a consumer removes them. A mutex or semaphore prevents unsafe access.\n\n\nModel 2: Message passing\nMessage passing: Processes communicate using send and receive operations. The OS manages the communication channel, such as a pipe or message queue.\nMessage-passing options: Messages may go directly to a process or through a mailbox. Sending and receiving can block until ready, or return without waiting.\n\n\nMain difference\nShared memory is efficient for large amounts of data but needs careful synchronization.\nMessage passing keeps processes more separate and can work across machines, but copying messages and OS calls may add overhead.\n\n",
+      "text": "IPC and the process control block\nMeaning\nInterprocess communication, or IPC, lets processes exchange information and coordinate their work. The two basic models are shared memory and message passing.\n\n\n1. Shared memory\nThe operating system maps the same region into the address spaces of the processes. They exchange data by reading and writing that region.\nExample: a producer writes items to a shared buffer and a consumer reads them. A mutex prevents both from changing the buffer at the same time.\n\n\n2. Message passing\nA process calls send and another calls receive. The operating system handles transfer through a channel such as a pipe or message queue.\nThe messages may go directly to a process or through a mailbox. A blocking receive waits if no message is ready.\n\n\nWhich model fits?\nFor frequent transfers of large data, shared memory avoids copying each message, but the processes must coordinate access. Message passing gives a clearer separation and can work between machines.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Processes sometimes need to exchange data.",
-            "Interprocess communication (IPC) provides ways to do this. A process control block (PCB) stores the information the OS needs to manage one process."
+          "title": "Meaning",
+          "paragraphs": [
+            "Interprocess communication, or IPC, lets processes exchange information and coordinate their work. The two basic models are shared memory and message passing."
           ],
-          "ordered": true
+          "bullets": []
         },
         {
-          "title": "What is IPC?",
+          "title": "1. Shared memory",
           "paragraphs": [],
           "bullets": [
-            "Interprocess communication (IPC) allows processes to exchange data and coordinate their work.",
-            "Its two main models are shared memory and message passing."
-          ],
-          "ordered": true
+            "The operating system maps the same region into the address spaces of the processes. They exchange data by reading and writing that region.",
+            "Example: a producer writes items to a shared buffer and a consumer reads them. A mutex prevents both from changing the buffer at the same time."
+          ]
         },
         {
-          "title": "Model 1: Shared memory",
+          "title": "2. Message passing",
           "paragraphs": [],
           "bullets": [
-            "Shared memory: The OS creates a memory region that two or more processes can access. They exchange data by reading and writing this region.",
-            "Shared-memory example: A producer puts items in a shared buffer and a consumer removes them. A mutex or semaphore prevents unsafe access."
+            "A process calls send and another calls receive. The operating system handles transfer through a channel such as a pipe or message queue.",
+            "The messages may go directly to a process or through a mailbox. A blocking receive waits if no message is ready."
           ],
-          "ordered": true
+          "diagram": "ipc"
         },
         {
-          "title": "Model 2: Message passing",
+          "title": "Which model fits?",
           "paragraphs": [],
           "bullets": [
-            "Message passing: Processes communicate using send and receive operations. The OS manages the communication channel, such as a pipe or message queue.",
-            "Message-passing options: Messages may go directly to a process or through a mailbox. Sending and receiving can block until ready, or return without waiting."
-          ],
-          "ordered": true
-        },
-        {
-          "title": "Main difference",
-          "paragraphs": [],
-          "bullets": [
-            "Shared memory is efficient for large amounts of data but needs careful synchronization.",
-            "Message passing keeps processes more separate and can work across machines, but copying messages and OS calls may add overhead."
-          ],
-          "diagram": "ipc",
-          "ordered": true
+            "For frequent transfers of large data, shared memory avoids copying each message, but the processes must coordinate access. Message passing gives a clearer separation and can work between machines."
+          ]
         }
       ]
     },
     "distributed": {
       "title": "Distributed operating systems",
-      "text": "Distributed operating systems\nUnderstand the idea\nA distributed system uses several connected computers to share work. A distributed operating system helps manage their resources together.\n\n\nMeaning\nA distributed OS coordinates several connected computers and tries to make their resources work like one system.\nEach computer has its own CPU and memory.\n\n\nUses\nIt supports shared storage, distributed computation and services spread across several machines.\n\n\nFeatures\nResource sharing: access devices, files and services on other computers.\nLoad sharing: distribute work between computers.\nTransparency: hide where a resource is located.\nCommunication: nodes coordinate through network messages.\n\n\nAdvantages\nGreater processing capacity and shared resources.\nCan grow by adding computers.\nRedundant services can continue after some failures.\n\n\nDisadvantages\nNetwork delays and partial failures.\nDifficult data consistency, security and coordination.\n\n",
+      "text": "Distributed operating systems\nMeaning\nA distributed OS coordinates several connected computers and tries to make their resources work like one system.\nEach computer has its own CPU and memory.\n\n\nUses\nIt supports shared storage, distributed computation and services spread across several machines.\n\n\nFeatures\nResource sharing: access devices, files and services on other computers.\nLoad sharing: distribute work between computers.\nTransparency: hide where a resource is located.\nCommunication: nodes coordinate through network messages.\n\n\nAdvantages\nGreater processing capacity and shared resources.\nCan grow by adding computers.\nRedundant services can continue after some failures.\n\n\nDisadvantages\nNetwork delays and partial failures.\nDifficult data consistency, security and coordination.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "A distributed system uses several connected computers to share work. A distributed operating system helps manage their resources together."
-          ],
-          "ordered": false
-        },
         {
           "title": "Meaning",
           "paragraphs": [],
@@ -939,17 +898,8 @@
     },
     "spool": {
       "title": "Spooling and buffering",
-      "text": "Spooling and buffering\nUnderstand the idea\nSpooling stores complete jobs in a waiting area, such as documents waiting for a printer.\nBuffering temporarily holds data while it moves between parts that work at different speeds.\n\n\nA. Spooling\nSpooling: Complete jobs wait in a queue, usually on disk, for a shared device or service.\nSpooling example: Several programs submit print jobs. The print spooler sends them to the printer one at a time.\n\n\nB. Buffering\nBuffering: Data is temporarily kept in a buffer while moving between a producer and a consumer. Buffers are usually held in RAM.\nWhy buffering is needed: Devices work at different speeds. A buffer lets a faster producer continue for a while without waiting for every slow transfer.\nBuffering example: A keyboard buffer holds typed characters until the program reads them. Double buffering lets one buffer fill while the other is processed.\n\n\nMain difference\nBuffering smooths a data transfer; spooling queues jobs.\nBoth let work overlap with slow I/O, but they need storage and queue management.\n\n",
+      "text": "Spooling and buffering\nA. Spooling\nSpooling: Complete jobs wait in a queue, usually on disk, for a shared device or service.\nSpooling example: Several programs submit print jobs. The print spooler sends them to the printer one at a time.\n\n\nB. Buffering\nBuffering: Data is temporarily kept in a buffer while moving between a producer and a consumer. Buffers are usually held in RAM.\nWhy buffering is needed: Devices work at different speeds. A buffer lets a faster producer continue for a while without waiting for every slow transfer.\nBuffering example: A keyboard buffer holds typed characters until the program reads them. Double buffering lets one buffer fill while the other is processed.\n\n\nMain difference\nBuffering smooths a data transfer; spooling queues jobs.\nBoth let work overlap with slow I/O, but they need storage and queue management.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Spooling stores complete jobs in a waiting area, such as documents waiting for a printer.",
-            "Buffering temporarily holds data while it moves between parts that work at different speeds."
-          ],
-          "ordered": true
-        },
         {
           "title": "A. Spooling",
           "paragraphs": [],
@@ -984,10 +934,10 @@
     },
     "terms": {
       "title": "Synchronization vocabulary",
-      "text": "Synchronization vocabulary\nUnderstand the idea\nWhen programs share data, their actions must be coordinated.\nOtherwise, two programs may change the same value in the wrong order.\n\n\nSemaphore\nA synchronization tool with an integer count.\nAtomic wait() takes a permit or blocks; signal() returns a permit and may wake a waiting process. A counting semaphore can manage several resource instances.\n\n\nMutual exclusion (only one process enters at a time)\nOnly one process at a time can enter a section of code that protects shared data.\n\n\nRace condition\nThe result changes depending on the order in which processes run. For example, two processes may both read counter = 5 and both write 6, losing one increment.\n\n\nCritical section\nThe part of a program that accesses shared data. Its structure is: entry section → critical section → exit section → remaining code.\n\n\nDeadlock\nProcesses wait forever for resources held by one another.\nExample: P1 holds A and waits for B, while P2 holds B and waits for A.\n\n",
+      "text": "Synchronization vocabulary\nMain idea\nWhen programs share data, their actions must be coordinated.\nOtherwise, two programs may change the same value in the wrong order.\n\n\nSemaphore\nA synchronization tool with an integer count.\nWait() as one indivisible operation takes a permit or blocks; signal() returns a permit and may wake a waiting process. A counting semaphore can manage several resource instances.\n\n\nMutual exclusion (only one process enters at a time)\nOnly one process at a time can enter a section of code that protects shared data.\n\n\nRace condition\nThe result changes depending on the order in which processes run. For example, two processes may both read counter = 5 and both write 6, losing one increment.\n\n\nCritical section\nThe part of a program that accesses shared data. Its structure is: entry section → critical section → exit section → remaining code.\n\n\nDeadlock\nProcesses wait forever for resources held by one another.\nExample: P1 holds A and waits for B, while P2 holds B and waits for A.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "When programs share data, their actions must be coordinated.",
@@ -1000,7 +950,7 @@
           "paragraphs": [],
           "bullets": [
             "A synchronization tool with an integer count.",
-            "Atomic wait() takes a permit or blocks; signal() returns a permit and may wake a waiting process. A counting semaphore can manage several resource instances."
+            "Wait() as one indivisible operation takes a permit or blocks; signal() returns a permit and may wake a waiting process. A counting semaphore can manage several resource instances."
           ],
           "ordered": true
         },
@@ -1042,25 +992,14 @@
     },
     "producer": {
       "title": "Producer–consumer with semaphores",
-      "text": "Producer–consumer with semaphores\nUnderstand the idea\nA producer puts items into a shared buffer. A consumer removes them.\nThe solution must stop overflow, stop removal from an empty buffer and protect the shared buffer.\n\n\nProblem\nA producer adds items to a buffer of N slots. A consumer removes items.\nThe producer must not add to a full buffer, and the consumer must not remove from an empty buffer.\n\n\nSemaphore setup\n\n{'headers': ['Semaphore', 'Initial value', 'Purpose'], 'rows': [['empty', 'N', 'Free slots'], ['full', '0', 'Filled slots'], ['mutex', '1', 'One buffer update at a time']]}\nProducer algorithm\nitem = produce()\nwait(empty)\nwait(mutex)\ninsert(item)\nsignal(mutex)\nsignal(full)\n\nConsumer algorithm\nwait(full)\nwait(mutex)\nitem = remove()\nsignal(mutex)\nsignal(empty)\nconsume(item)\n\nWhy the solution works\nWhy it works: empty prevents overflow, full prevents underflow, and mutex protects the buffer and its indexes. wait() and signal() must be atomic.\nImportant order: Wait for an item or free slot before taking mutex. Otherwise a process may sleep while holding the lock needed by the other process. Keep produce() and consume() outside the locked section.\n\n",
+      "text": "Producer–consumer with semaphores\nThe problem\nA producer adds items to an N-slot shared buffer and a consumer removes them. The producer waits when the buffer is full. The consumer waits when it is empty. Only one process may update the buffer and its indexes at a time.\n\n\nSemaphore setup\n\n{'headers': ['Semaphore', 'Initial value', 'Purpose'], 'rows': [['empty', 'N', 'Free slots'], ['full', '0', 'Filled slots'], ['mutex', '1', 'One buffer update at a time']]}\nProducer algorithm\nitem = produce()\nwait(empty)\nwait(mutex)\ninsert(item)\nsignal(mutex)\nsignal(full)\n\nConsumer algorithm\nwait(full)\nwait(mutex)\nitem = remove()\nsignal(mutex)\nsignal(empty)\nconsume(item)\n\nWhy the order matters\nWait on empty before a producer locks the buffer and on full before a consumer locks it. Otherwise a process can hold the lock while waiting for the other process to change the buffer.\nThe wait and signal operations are atomic. Produce and consume outside the locked section, so the lock is held only while updating the shared buffer.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "A producer puts items into a shared buffer. A consumer removes them.",
-            "The solution must stop overflow, stop removal from an empty buffer and protect the shared buffer."
+          "title": "The problem",
+          "paragraphs": [
+            "A producer adds items to an N-slot shared buffer and a consumer removes them. The producer waits when the buffer is full. The consumer waits when it is empty. Only one process may update the buffer and its indexes at a time."
           ],
-          "ordered": true
-        },
-        {
-          "title": "Problem",
-          "paragraphs": [],
-          "bullets": [
-            "A producer adds items to a buffer of N slots. A consumer removes items.",
-            "The producer must not add to a full buffer, and the consumer must not remove from an empty buffer."
-          ],
-          "ordered": true
+          "bullets": []
         },
         {
           "title": "Semaphore setup",
@@ -1089,45 +1028,38 @@
                 "One buffer update at a time"
               ]
             ]
-          }
+          },
+          "ordered": false
         },
         {
           "title": "Producer algorithm",
           "paragraphs": [],
           "bullets": [],
           "code": "item = produce()\nwait(empty)\nwait(mutex)\ninsert(item)\nsignal(mutex)\nsignal(full)",
-          "diagram": "producer"
+          "diagram": "producer",
+          "ordered": false
         },
         {
           "title": "Consumer algorithm",
           "paragraphs": [],
           "bullets": [],
-          "code": "wait(full)\nwait(mutex)\nitem = remove()\nsignal(mutex)\nsignal(empty)\nconsume(item)"
+          "code": "wait(full)\nwait(mutex)\nitem = remove()\nsignal(mutex)\nsignal(empty)\nconsume(item)",
+          "ordered": false
         },
         {
-          "title": "Why the solution works",
+          "title": "Why the order matters",
           "paragraphs": [],
           "bullets": [
-            "Why it works: empty prevents overflow, full prevents underflow, and mutex protects the buffer and its indexes. wait() and signal() must be atomic.",
-            "Important order: Wait for an item or free slot before taking mutex. Otherwise a process may sleep while holding the lock needed by the other process. Keep produce() and consume() outside the locked section."
-          ],
-          "ordered": true
+            "Wait on empty before a producer locks the buffer and on full before a consumer locks it. Otherwise a process can hold the lock while waiting for the other process to change the buffer.",
+            "The wait and signal operations are atomic. Produce and consume outside the locked section, so the lock is held only while updating the shared buffer."
+          ]
         }
       ]
     },
     "memory": {
       "title": "Need for memory management",
-      "text": "Need for memory management\nUnderstand the idea\nMemory management decides which program gets which part of RAM.\nIt also protects programs from changing one another’s memory.\n\n\nWhat is memory management?\nMemory management is the OS function that tracks and controls how main memory (RAM) is used.\n\n\nWhy it is needed\nKeep track of space: The OS records which memory areas are free and which belong to each process.\nAllocate and free memory: It gives memory to programs when needed and takes it back when they finish.\nProtect processes: It stops a program from reading or changing memory that it is not allowed to access.\nTranslate addresses and allow sharing: It maps a program’s logical addresses to physical RAM and allows controlled sharing of code or data.\nUse memory efficiently: It tries to reduce wasted space and manages problems such as fragmentation.\nSupport virtual memory: It can keep only the needed pages in RAM and load other pages later. This improves flexibility, but too many page faults make the system slow.\n\n",
+      "text": "Need for memory management\nWhat is memory management?\nMemory management is the OS function that tracks and controls how main memory (RAM) is used.\n\n\nWhy it is needed\nKeep track of space: The OS records which memory areas are free and which belong to each process.\nAllocate and free memory: It gives memory to programs when needed and takes it back when they finish.\nProtect processes: It stops a program from reading or changing memory that it is not allowed to access.\nTranslate addresses and allow sharing: It maps a program’s logical addresses to physical RAM and allows controlled sharing of code or data.\nUse memory efficiently: It tries to reduce wasted space and manages problems such as fragmentation.\nSupport virtual memory: It can keep only the needed pages in RAM and load other pages later. This improves flexibility, but too many page faults make the system slow.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Memory management decides which program gets which part of RAM.",
-            "It also protects programs from changing one another’s memory."
-          ],
-          "ordered": true
-        },
         {
           "title": "What is memory management?",
           "paragraphs": [],
@@ -1154,10 +1086,10 @@
     },
     "disk": {
       "title": "Disk structure and performance",
-      "text": "Disk structure and performance\nUnderstand the idea\nA magnetic disk stores data on rotating surfaces.\nReading a block takes time to move the head, wait for the block and transfer the data.\n\n\nA. Disk structure\nStructure: A hard disk has rotating platters. Each surface contains circular tracks, and each track is divided into sectors.\nHeads and cylinders: Read/write heads access the surfaces. A cylinder is the set of tracks at the same radius on all surfaces. An actuator moves the heads.\n\n\nB. Disk performance\nSeek time: Time needed to move the head to the correct track.\nRotational delay: Time spent waiting for the required sector to rotate under the head. On average, this is about half a rotation.\nTransfer time: Time taken to read or write the data after the head is in position. Access time ≈ seek time + rotational delay + transfer time, plus other overhead.\n\n\nExample: 7200 RPM\nAt 7200 RPM, one rotation takes 60/7200 = 8.33 ms. Average rotational delay is about 4.17 ms. This is an example, not a value given in the paper.\n\n\nPerformance factors\nSequential access usually needs less head movement than random access.\nCaching and scheduling can help. SSDs have no moving heads, so seek and rotation delays do not apply to them.\n\n",
+      "text": "Disk structure and performance\nMain idea\nA magnetic disk stores data on rotating surfaces.\nReading a block takes time to move the head, wait for the block and transfer the data.\n\n\nA. Disk structure\nStructure: A hard disk has rotating platters. Each surface contains circular tracks, and each track is divided into sectors.\nHeads and cylinders: Read/write heads access the surfaces. A cylinder is the set of tracks at the same radius on all surfaces. An actuator moves the heads.\n\n\nB. Disk performance\nSeek time: Time needed to move the head to the correct track.\nRotational delay: Time spent waiting for the required sector to rotate under the head. On average, this is about half a rotation.\nTransfer time: Time taken to read or write the data after the head is in position. Access time ≈ seek time + rotational delay + transfer time, plus other overhead.\n\n\nExample: 7200 RPM\nAt 7200 RPM, one rotation takes 60/7200 s = 8.33 ms. On average, the desired sector is half a rotation away, so average rotational latency is about 4.17 ms.\n\n\nPerformance factors\nSequential access usually needs less head movement than random access.\nCaching and scheduling can help. SSDs have no moving heads, so seek and rotation delays do not apply to them.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A magnetic disk stores data on rotating surfaces.",
@@ -1189,7 +1121,7 @@
           "title": "Example: 7200 RPM",
           "paragraphs": [],
           "bullets": [
-            "At 7200 RPM, one rotation takes 60/7200 = 8.33 ms. Average rotational delay is about 4.17 ms. This is an example, not a value given in the paper."
+            "At 7200 RPM, one rotation takes 60/7200 s = 8.33 ms. On average, the desired sector is half a rotation away, so average rotational latency is about 4.17 ms."
           ],
           "ordered": false
         },
@@ -1206,22 +1138,14 @@
     },
     "paging": {
       "title": "Paging and address translation",
-      "text": "Paging and address translation\nUnderstand the idea\nPaging divides a program’s memory into equal-sized pages and RAM into equal-sized frames. A page table tells us which frame holds each page.\n\n\nA. Concept of paging\nMeaning: Paging divides a process into fixed-size pages and RAM into equal-size frames. A page table tells us which frame contains each page.\nKey point: Paging allows a process to use non-adjacent frames. It avoids external fragmentation at frame level but may waste space inside the last page.\n\n\nB. Given data\nProcess: 8 bytes · page: 2 bytes · RAM: 16 bytes.\nThus, 4 pages and 8 frames.\n\n{'headers': ['Page', 'Frame'], 'rows': [[0, 1], [1, 3], [2, 5], [3, 7]]}\nAddress calculation\nPage number = floor(4 ÷ 2) = 2.\nOffset = 4 mod 2 = 0.\nPage 2 maps to frame 5.\nPhysical address = 5 × 2 + 0 = 10 bytes.\n\n",
+      "text": "Paging and address translation\nA. Concept of paging\nMeaning: Paging divides a process into fixed-size pages and RAM into equal-size frames. A page table tells us which frame contains each page.\nKey point: Paging allows a process to use separate frames. It avoids external fragmentation at frame level but may waste space inside the last page.\n\n\nB. Given data\nProcess: 8 bytes · page: 2 bytes · RAM: 16 bytes.\nThus, 4 pages and 8 frames.\n\n{'headers': ['Page', 'Frame'], 'rows': [[0, 1], [1, 3], [2, 5], [3, 7]]}\nAddress calculation\nPage number = floor(4 ÷ 2) = 2.\nOffset = 4 mod 2 = 0.\nPage 2 maps to frame 5.\nPhysical address = 5 × 2 + 0 = 10 bytes.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Paging divides a program’s memory into equal-sized pages and RAM into equal-sized frames. A page table tells us which frame holds each page."
-          ],
-          "ordered": false
-        },
         {
           "title": "A. Concept of paging",
           "paragraphs": [],
           "bullets": [
             "Meaning: Paging divides a process into fixed-size pages and RAM into equal-size frames. A page table tells us which frame contains each page.",
-            "Key point: Paging allows a process to use non-adjacent frames. It avoids external fragmentation at frame level but may waste space inside the last page."
+            "Key point: Paging allows a process to use separate frames. It avoids external fragmentation at frame level but may waste space inside the last page."
           ],
           "ordered": true
         },
@@ -1275,10 +1199,10 @@
     },
     "scan25": {
       "title": "SCAN: the 2025 numerical",
-      "text": "SCAN: the 2025 numerical\nUnderstand the idea\nFor a disk numerical, track the head’s path in order.\nAdd the distance of every movement.\nState the starting direction and disk boundary when SCAN needs them.\n\n\nA. SCAN algorithm\nMove in one direction, serve requests in order, reach the disk boundary, then reverse.\nReversing at the last request instead is LOOK.\n\n\nB. Given data\nRequests = 85, 176, 42, 140, 26, 17, 90. Head = 50. Direction = toward larger cylinder numbers.\n\n\nMissing assumption\nThe question does not give U, so one exact numerical result cannot be calculated from the paper alone.\n\n\nService order\n50 → 85 → 90 → 140 → 176 → U → 42 → 26 → 17. Here U is the highest cylinder number.\n\n\nTotal head movement\nFormula: Movement until the last request is served = (U − 50) + (U − 17) = 2U − 67 cylinders.\nIf cylinders are assumed to be 0–199: Movement = (199 − 50) + (199 − 17) = 149 + 182 = 331 cylinders. Write this assumption before your calculation.\n\n\nSCAN vs LOOK\nReversing at 176 gives 285 cylinders, which is LOOK.\nHead movement is in cylinders; calculating seek time needs a timing formula.\n\n",
+      "text": "SCAN: the 2025 numerical\nMain idea\nFor a disk numerical, track the head’s path in order.\nAdd the distance of every movement.\nState the starting direction and disk boundary when SCAN needs them.\n\n\nA. SCAN algorithm\nMove in one direction, serve requests in order, reach the disk boundary, then reverse.\nReversing at the last request instead is LOOK.\n\n\nB. Given data\nRequests = 85, 176, 42, 140, 26, 17, 90. Head = 50. Direction = toward larger cylinder numbers.\n\n\nMissing assumption\nThe question does not give U, so one exact numerical result cannot be calculated from the paper alone.\n\n\nService order\n50 → 85 → 90 → 140 → 176 → U → 42 → 26 → 17. Here U is the highest cylinder number.\n\n\nTotal head movement\nFormula: Movement until the last request is served = (U − 50) + (U − 17) = 2U − 67 cylinders.\nIf cylinders are assumed to be 0–199: Movement = (199 − 50) + (199 − 17) = 149 + 182 = 331 cylinders. Write this assumption before your calculation.\n\n\nSCAN vs LOOK\nReversing at 176 gives 285 cylinders, which is LOOK.\nHead movement is in cylinders; calculating seek time needs a timing formula.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "For a disk numerical, track the head’s path in order.",
@@ -1343,10 +1267,10 @@
     },
     "priority": {
       "title": "Nonpreemptive priority scheduling",
-      "text": "Nonpreemptive priority scheduling\nUnderstand the idea\nNonpreemptive priority scheduling selects the ready process with the highest priority.\nOnce selected, it keeps the CPU until it finishes its CPU burst.\n\n\nGiven data\nHigher number means higher priority.\n\n{'headers': ['Process', 'Arrival', 'Burst', 'Priority'], 'rows': [['P1', 0, 4, 2], ['P2', 1, 3, 3], ['P3', 2, 1, 4], ['P4', 3, 5, 5], ['P5', 4, 2, 5]]}\nScheduling rule\nNonpreemptive means a process keeps the CPU until its burst ends.\nFor equal priorities, assume FCFS: the earlier arrival runs first.\n\n\nGantt chart\nAt time 0, only P1 is ready.\nAt time 4, P4 and P5 have the same priority; the assumed FCFS tie rule selects P4.\n\n\nCalculate TAT and WT\nTAT = completion − arrival. WT = TAT − burst. All values below are in milliseconds.\n\n{'headers': ['Process', 'Completion', 'TAT', 'WT'], 'rows': [['P1', 4, 4, 0], ['P2', 15, 14, 11], ['P3', 12, 10, 9], ['P4', 9, 6, 1], ['P5', 11, 7, 5]]}\nFinal answer\nAverage TAT: (4 + 14 + 10 + 6 + 7) ÷ 5 = 8.2 ms.\nAverage WT: (0 + 11 + 9 + 1 + 5) ÷ 5 = 5.2 ms. These results use the stated FCFS tie rule.\n\n",
+      "text": "Nonpreemptive priority scheduling\nMain idea\nNonpreemptive priority scheduling selects the ready process with the highest priority.\nOnce selected, it keeps the CPU until it finishes its CPU burst.\n\n\nGiven data\nHigher number means higher priority.\n\n{'headers': ['Process', 'Arrival', 'Burst', 'Priority'], 'rows': [['P1', 0, 4, 2], ['P2', 1, 3, 3], ['P3', 2, 1, 4], ['P4', 3, 5, 5], ['P5', 4, 2, 5]]}\nScheduling rule\nNonpreemptive means a process keeps the CPU until its burst ends.\nFor equal priorities, assume FCFS: the earlier arrival runs first.\n\n\nGantt chart\nAt time 0, only P1 is ready.\nAt time 4, P4 and P5 have the same priority; the assumed FCFS tie rule selects P4.\n\n\nCalculate TAT and WT\nTAT = completion − arrival. WT = TAT − burst. Use the time unit given for the burst and arrival values.\n\n{'headers': ['Process', 'Completion', 'TAT', 'WT'], 'rows': [['P1', 4, 4, 0], ['P2', 15, 14, 11], ['P3', 12, 10, 9], ['P4', 9, 6, 1], ['P5', 11, 7, 5]]}\nFinal answer\nAverage TAT: (4 + 14 + 10 + 6 + 7) ÷ 5 = 8.2 time units.\nAverage WT: (0 + 11 + 9 + 1 + 5) ÷ 5 = 5.2 time units. These results use the stated FCFS tie rule.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Nonpreemptive priority scheduling selects the ready process with the highest priority.",
@@ -1425,7 +1349,7 @@
           "title": "Calculate TAT and WT",
           "paragraphs": [],
           "bullets": [
-            "TAT = completion − arrival. WT = TAT − burst. All values below are in milliseconds."
+            "TAT = completion − arrival. WT = TAT − burst. Use the time unit given for the burst and arrival values."
           ],
           "table": {
             "headers": [
@@ -1473,8 +1397,8 @@
           "title": "Final answer",
           "paragraphs": [],
           "bullets": [
-            "Average TAT: (4 + 14 + 10 + 6 + 7) ÷ 5 = 8.2 ms.",
-            "Average WT: (0 + 11 + 9 + 1 + 5) ÷ 5 = 5.2 ms. These results use the stated FCFS tie rule."
+            "Average TAT: (4 + 14 + 10 + 6 + 7) ÷ 5 = 8.2 time units.",
+            "Average WT: (0 + 11 + 9 + 1 + 5) ÷ 5 = 5.2 time units. These results use the stated FCFS tie rule."
           ],
           "result": true,
           "ordered": true
@@ -1483,10 +1407,10 @@
     },
     "short": {
       "title": "System calls, buffers and interfaces",
-      "text": "System calls, buffers and interfaces\nUnderstand the idea\nA system call is a program’s request for an OS service. A buffer holds data temporarily.\nAn interface provides a way for a user or program to interact with the system.\n\n\nSystem call\nA program’s request for an OS service.\nThe CPU enters kernel mode, the OS checks the request and returns a result.\nExamples: read(), write() and process creation.\n\n\nBuffering\nTemporarily store data during transfer to handle differences in speed.\nExample: a keyboard input buffer.\n\n\nSpooling\nQueue jobs for a shared device, often on disk.\nExample: print jobs waiting for a printer.\n\n\nUser interface\nThe way a user interacts with the computer.\nExamples include a command line, graphical windows and touch controls.\n\n\nCommand interpreter\nAlso called a shell.\nIt reads commands, understands their arguments and runs built-in commands or other programs.\nIt may support scripts, pipes and redirection.\n\n",
+      "text": "System calls, buffers and interfaces\nMain idea\nA system call is a program’s request for an OS service. A buffer holds data temporarily.\nAn interface provides a way for a user or program to interact with the system.\n\n\nSystem call\nA program’s request for an OS service.\nThe CPU enters kernel mode, the OS checks the request and returns a result.\nExamples: read(), write() and process creation.\n\n\nBuffering\nTemporarily store data during transfer to handle differences in speed.\nExample: a keyboard input buffer.\n\n\nSpooling\nQueue jobs for a shared device, often on disk.\nExample: print jobs waiting for a printer.\n\n\nUser interface\nThe way a user interacts with the computer.\nExamples include a command line, graphical windows and touch controls.\n\n\nCommand interpreter\nAlso called a shell.\nIt reads commands, understands their arguments and runs built-in commands or other programs.\nIt may support scripts, pipes and redirection.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A system call is a program’s request for an OS service. A buffer holds data temporarily.",
@@ -1546,10 +1470,10 @@
     },
     "partition": {
       "title": "Fixed/variable partitions and fragmentation",
-      "text": "Fixed/variable partitions and fragmentation\nUnderstand the idea\nPartitioning divides RAM into sections for processes.\nFixed partitions have set sizes; variable partitions are created according to the memory needed.\n\n\nA. Fixed vs variable partitioning\n\n{'headers': ['Aspect', 'Fixed', 'Variable'], 'rows': [['Size', 'Set in advance', 'Based on process size'], ['Allocation', 'One process per partition', 'Create a suitable region'], ['Main waste', 'Internal fragmentation', 'External fragmentation'], ['Management', 'Simple', 'Needs free-hole tracking']]}\nB. Internal fragmentation\nUnused space inside an allocated region.\nExample: a 10 KB process in a 16 KB partition wastes 6 KB.\n\n\nC. External fragmentation\nFree space is split into separate holes.\nTwo 6 KB holes cannot hold one process needing a continuous 10 KB area.\n\n\nHow to reduce fragmentation\nMerge adjacent free holes when possible.\nCompaction moves processes to combine separated holes, but costs time and needs relocation support.\nPaging avoids external fragmentation at frame level but can still waste part of the last page.\n\n",
+      "text": "Fixed/variable partitions and fragmentation\nMain idea\nPartitioning divides RAM into sections for processes.\nFixed partitions have set sizes; variable partitions are created according to the memory needed.\n\n\nA. Fixed vs variable partitioning\n\n{'headers': ['Aspect', 'Fixed', 'Variable'], 'rows': [['Size', 'Set in advance', 'Based on process size'], ['Allocation', 'One process per partition', 'Create a suitable region'], ['Main waste', 'Internal fragmentation', 'External fragmentation'], ['Management', 'Simple', 'Needs free-hole tracking']]}\nB. Internal fragmentation\nUnused space inside an allocated region.\nExample: a 10 KB process in a 16 KB partition wastes 6 KB.\n\n\nC. External fragmentation\nFree space is split into separate holes.\nTwo 6 KB holes cannot hold one process needing a continuous 10 KB area.\n\n\nHow to reduce fragmentation\nMerge adjacent free holes when possible.\nCompaction moves processes to combine separated holes, but costs time and needs relocation support.\nPaging avoids external fragmentation at frame level but can still waste part of the last page.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Partitioning divides RAM into sections for processes.",
@@ -1589,7 +1513,8 @@
                 "Needs free-hole tracking"
               ]
             ]
-          }
+          },
+          "ordered": false
         },
         {
           "title": "B. Internal fragmentation",
@@ -1624,10 +1549,10 @@
     },
     "lru": {
       "title": "Page replacement and LRU trace",
-      "text": "Page replacement and LRU trace\nUnderstand the idea\nPage replacement chooses a page to remove when memory is full. LRU removes the page that has not been used for the longest time.\n\n\nA. Steps in page replacement\nTrap to the OS and check that the address is valid.\nUse a free frame, or choose a victim page.\nWrite the victim back if it has changed.\nLoad the required page into the frame.\nUpdate the page table and restart the instruction.\n\n\nB. LRU rule and assumptions\nLRU rule: Replace the page that has not been used for the longest time. A page hit also updates its last-used position.\nAssumption: Use 3 at the start empty frames. “3 frames” is handwritten on the source; it is not part of the printed question.\n\n\nLRU trace\n\n{'headers': ['Page', 'F1', 'F2', 'F3', 'Result'], 'rows': [[6, 6, '—', '—', 'Fault'], [1, 6, 1, '—', 'Fault'], [1, 6, 1, '—', 'Hit'], [2, 6, 1, 2, 'Fault'], [0, 0, 1, 2, 'Fault'], [3, 0, 3, 2, 'Fault'], [4, 0, 3, 4, 'Fault'], [6, 6, 3, 4, 'Fault'], [0, 6, 0, 4, 'Fault'], [2, 6, 0, 2, 'Fault'], [1, 1, 0, 2, 'Fault'], [2, 1, 0, 2, 'Hit'], [3, 1, 3, 2, 'Fault'], [2, 1, 3, 2, 'Hit']]}\nFinal answer\n11 faults and 3 hits in 14 references.\n\n",
+      "text": "Page replacement and LRU trace\nMain idea\nPage replacement chooses a page to remove when memory is full. LRU removes the page that has not been used for the longest time.\n\n\nA. Steps in page replacement\nTrap to the OS and check that the address is valid.\nUse a free frame, or choose a victim page.\nWrite the victim back if it has changed.\nLoad the required page into the frame.\nUpdate the page table and restart the instruction.\n\n\nB. LRU rule and assumptions\nLRU removes the page that has not been used for the longest time. A page hit updates its last-used time.\nAssume three frames, all empty at the start. The source has a handwritten “3 frames” note; the printed question does not state it.\n\n\nLRU trace\n\n{'headers': ['Page', 'F1', 'F2', 'F3', 'Result'], 'rows': [[6, 6, '—', '—', 'Fault'], [1, 6, 1, '—', 'Fault'], [1, 6, 1, '—', 'Hit'], [2, 6, 1, 2, 'Fault'], [0, 0, 1, 2, 'Fault'], [3, 0, 3, 2, 'Fault'], [4, 0, 3, 4, 'Fault'], [6, 6, 3, 4, 'Fault'], [0, 6, 0, 4, 'Fault'], [2, 6, 0, 2, 'Fault'], [1, 1, 0, 2, 'Fault'], [2, 1, 0, 2, 'Hit'], [3, 1, 3, 2, 'Fault'], [2, 1, 3, 2, 'Hit']]}\nFinal answer\n11 faults and 3 hits in 14 references.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Page replacement chooses a page to remove when memory is full. LRU removes the page that has not been used for the longest time."
@@ -1651,8 +1576,8 @@
           "title": "B. LRU rule and assumptions",
           "paragraphs": [],
           "bullets": [
-            "LRU rule: Replace the page that has not been used for the longest time. A page hit also updates its last-used position.",
-            "Assumption: Use 3 at the start empty frames. “3 frames” is handwritten on the source; it is not part of the printed question."
+            "LRU removes the page that has not been used for the longest time. A page hit updates its last-used time.",
+            "Assume three frames, all empty at the start. The source has a handwritten “3 frames” note; the printed question does not state it."
           ],
           "ordered": true
         },
@@ -1768,7 +1693,8 @@
                 "Hit"
               ]
             ]
-          }
+          },
+          "ordered": false
         },
         {
           "title": "Final answer",
@@ -1783,10 +1709,10 @@
     },
     "schedule": {
       "title": "SSTF and SCAN comparison",
-      "text": "SSTF and SCAN comparison\nUnderstand the idea\nSSTF serves the nearest request first. SCAN serves requests along one direction of travel and then reverses at the disk boundary.\n\n\nA. SSTF\nSSTF meaning: Shortest Seek Time First chooses the pending request closest to the current head position.\nSSTF advantage: It often reduces average head movement compared with serving requests in arrival order.\nSSTF disadvantage: Far-away requests may wait a long time if nearby requests keep arriving. It does not always give the shortest total route.\n\n\nB. SCAN\nSCAN meaning: The head moves toward one disk boundary, serving requests in order, then reverses. It works like an elevator.\nSCAN advantage: It gives more predictable service than SSTF because requests are served on repeated sweeps.\nSCAN disadvantage: The head may travel to a boundary even when no request is there. A request just behind the head may wait for the return sweep.\n\n\nNumerical requirements\nState the starting head position, direction and cylinder limits. SCAN goes to a boundary; LOOK turns at the last pending request.\nHead movement and seek time are different quantities.\n\n",
+      "text": "SSTF and SCAN comparison\nMain idea\nSSTF serves the nearest request first. SCAN serves requests along one direction of travel and then reverses at the disk boundary.\n\n\nA. SSTF\nSSTF meaning: Shortest Seek Time First chooses the pending request closest to the current head position.\nSSTF advantage: It often reduces average head movement compared with serving requests in arrival order.\nSSTF disadvantage: Far-away requests may wait a long time if nearby requests keep arriving. It does not always give the shortest total route.\n\n\nB. SCAN\nSCAN meaning: The head moves toward one disk boundary, serving requests in order, then reverses. It works like an elevator.\nSCAN advantage: It gives more predictable service than SSTF because requests are served on repeated sweeps.\nSCAN disadvantage: The head may travel to a boundary even when no request is there. A request just behind the head may wait for the return sweep.\n\n\nNumerical requirements\nState the starting head position, direction and cylinder limits. SCAN goes to a boundary; LOOK turns at the last pending request.\nHead movement and seek time are different quantities.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "SSTF serves the nearest request first. SCAN serves requests along one direction of travel and then reverses at the disk boundary."
@@ -1827,10 +1753,10 @@
     },
     "virtual": {
       "title": "Disk management and virtual memory",
-      "text": "Disk management and virtual memory\nUnderstand the idea\nVirtual memory lets a program use an address space without keeping all of it in RAM at once.\nDisk management organizes the storage used by files and other data.\n\n\nA. Disk management\nDisk management: The OS organizes and maintains storage so that files can be saved and retrieved reliably.\nMain disk tasks: Create partitions, format a file system, track free blocks and allocate blocks to files. Device controllers may detect and remap damaged sectors.\n\n\nB. Virtual memory\nVirtual memory: A process uses virtual addresses that the OS and hardware map to physical RAM. Not every page needs to remain in RAM all the time.\nWorking: The page table records where pages are located and whether they are present. Accessing a valid but absent page causes a page fault.\nPage-fault handling: The OS obtains a frame, loads the page from backing storage, updates the mapping and retries the instruction. A changed victim page may need to be saved first.\nBenefits: Better memory use, process isolation and support for larger address spaces. Costs include page-table storage and slow page faults; too many faults can cause thrashing.\n\n",
+      "text": "Disk management and virtual memory\nMain idea\nVirtual memory lets a program use an address space without keeping all of it in RAM at once.\nDisk management organizes the storage used by files and other data.\n\n\nA. Disk management\nDisk management: The OS organizes and maintains storage so that files can be saved and retrieved reliably.\nMain disk tasks: Create partitions, format a file system, track free blocks and allocate blocks to files. Device controllers may detect and remap damaged sectors.\n\n\nB. Virtual memory\nVirtual memory: A process uses virtual addresses that the OS and hardware map to physical RAM. Not every page needs to remain in RAM all the time.\nWorking: The page table records where pages are located and whether they are present. Accessing a valid but absent page causes a page fault.\nPage-fault handling: The OS obtains a frame, loads the page from backing storage, updates the mapping and retries the instruction. A changed victim page may need to be saved first.\nBenefits: Better memory use, process isolation and support for larger address spaces. Costs include page-table storage and slow page faults; too many faults can cause thrashing.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Virtual memory lets a program use an address space without keeping all of it in RAM at once.",
@@ -1863,10 +1789,10 @@
     },
     "ostypes": {
       "title": "OS types and services",
-      "text": "OS types and services\nUnderstand the idea\nDifferent operating systems are designed for different needs, such as handling batches of work, giving quick responses or using several processors.\n\n\nA. Types of operating systems\nBatch OS: Runs collected jobs with little user interaction. Multiprogramming OS: keeps several jobs in memory so the CPU can work while another job waits for I/O.\nTime-sharing OS: Gives users or programs short CPU turns for quick responses. Multiprocessing OS: uses several CPUs or cores at once.\nOther types: A real-time OS works with timing limits. A network OS provides services across separate machines. A distributed OS tries to coordinate connected machines as one system. These categories can overlap.\n\n\nB. Services provided by an OS\nProgram and I/O services: The OS loads and runs programs and provides controlled access to input/output devices.\nFile and communication services: It manages files and directories and lets processes exchange data through shared memory or messages.\nResource services: It allocates CPU time, memory and devices. It also records resource use.\nProtection and errors: It checks permissions, isolates processes and detects faults. Programs request these services through system calls; for example, reading a file asks the OS to check access and retrieve data.\n\n",
+      "text": "OS types and services\nMain idea\nDifferent operating systems are designed for different needs, such as handling batches of work, giving quick responses or using several processors.\n\n\nA. Types of operating systems\nBatch OS: Runs collected jobs with little user interaction. Multiprogramming OS: keeps several jobs in memory so the CPU can work while another job waits for I/O.\nTime-sharing OS: Gives users or programs short CPU turns for quick responses. Multiprocessing OS: uses several CPUs or cores at once.\nOther types: A real-time OS works with timing limits. A network OS provides services across separate machines. A distributed OS tries to coordinate connected machines as one system. These categories can overlap.\n\n\nB. Services provided by an OS\nProgram and I/O services: The OS loads and runs programs and provides controlled access to input/output devices.\nFile and communication services: It manages files and directories and lets processes exchange data through shared memory or messages.\nResource services: It allocates CPU time, memory and devices. It also records resource use.\nProtection and errors: It checks permissions, isolates processes and detects faults. Programs request these services through system calls; for example, reading a file asks the OS to check access and retrieve data.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Different operating systems are designed for different needs, such as handling batches of work, giving quick responses or using several processors."
@@ -1899,10 +1825,10 @@
     },
     "deadlock": {
       "title": "Deadlock conditions and prevention",
-      "text": "Deadlock conditions and prevention\nUnderstand the idea\nDeadlock occurs when processes wait for resources held by one another, so none of them can continue.\n\n\nA. Why deadlock occurs\nDeadlock means processes wait forever for resources held by one another.\nIt can occur when all four conditions below hold.\nMutual exclusion (only one process enters at a time): a resource can be used by only one process at a time.\nHold and wait: a process keeps a resource while requesting another.\nNo preemption: a resource cannot be taken away forcibly.\nCircular wait: processes form a cycle, each waiting for the next.\n\n\nB. Prevention techniques\nBreak mutual exclusion (only one process enters at a time): Make a resource shareable where safe. This cannot be done for every resource, such as data that must be changed by only one process at a time.\nBreak hold and wait: Ask for all required resources together, or release held resources before asking for new ones. This can waste resources or delay work.\nBreak no preemption: Take a resource back when its state can be safely saved and restored. This is not suitable for every device or operation.\nBreak circular wait: Give resources a fixed order and need every process to request them in that order. This stops a cycle of waiting.\n\n",
+      "text": "Deadlock conditions and prevention\nMain idea\nDeadlock occurs when processes wait for resources held by one another, so none of them can continue.\n\n\nA. Why deadlock occurs\nDeadlock means processes wait forever for resources held by one another.\nIt can occur when all four conditions below hold.\nMutual exclusion (only one process enters at a time): a resource can be used by only one process at a time.\nHold and wait: a process keeps a resource while requesting another.\nNo preemption: a resource cannot be taken away forcibly.\nCircular wait: processes form a cycle, each waiting for the next.\n\n\nB. Prevention techniques\nBreak mutual exclusion (only one process enters at a time): Make a resource shareable where safe.\nThis cannot be done for every resource, such as data that must be changed by only one process at a time.\nBreak hold and wait: Ask for all required resources together, or release held resources before asking for new ones. This can waste resources or delay work.\nBreak no preemption: Take a resource back when its state can be safely saved and restored. This is not suitable for every device or operation.\nBreak circular wait: Give resources a fixed order and need every process to request them in that order. This stops a cycle of waiting.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Deadlock occurs when processes wait for resources held by one another, so none of them can continue."
@@ -1927,7 +1853,8 @@
           "title": "B. Prevention techniques",
           "paragraphs": [],
           "bullets": [
-            "Break mutual exclusion (only one process enters at a time): Make a resource shareable where safe. This cannot be done for every resource, such as data that must be changed by only one process at a time.",
+            "Break mutual exclusion (only one process enters at a time): Make a resource shareable where safe.",
+            "This cannot be done for every resource, such as data that must be changed by only one process at a time.",
             "Break hold and wait: Ask for all required resources together, or release held resources before asking for new ones. This can waste resources or delay work.",
             "Break no preemption: Take a resource back when its state can be safely saved and restored. This is not suitable for every device or operation.",
             "Break circular wait: Give resources a fixed order and need every process to request them in that order. This stops a cycle of waiting."
@@ -1938,10 +1865,10 @@
     },
     "critical": {
       "title": "Requirements of a critical-section solution",
-      "text": "Requirements of a critical-section solution\nUnderstand the idea\nA critical section is the part of a program that accesses shared data. A correct solution must control entry without making processes wait unfairly.\n\n\nCritical section\nA critical section is code that accesses shared data. A correct solution must protect this code when several processes run together.\n\n\nThree requirements\nMutual exclusion (only one process enters at a time): Only one process can be inside the protected critical section at a time.\nProgress: If the section is free and processes want to enter, choosing the next process must not be delayed forever. Processes doing unrelated work must not stop that choice.\nBounded waiting: After a process asks to enter, there must be a limit on how many times others can enter before it. This prevents starvation (waiting indefinitely while others are served).\n\n\nExample\nExample: Two processes read counter = 5 and both write 6. One increment is lost. Protect the full read–change–write operation with a suitable lock.\nProgram structure: Entry section → Critical section → Exit section → Remaining code. Example: lock(m); counter = counter + 1; unlock(m).\n\n\nImplementation note\nLock operations must be atomic. A lock’s fairness depends on its implementation; mutual exclusion (only one process enters at a time) alone does not guarantee bounded waiting.\n\n",
+      "text": "Requirements of a critical-section solution\nMain idea\nA critical section is the part of a program that accesses shared data. A correct solution must control entry without making processes wait unfairly.\n\n\nCritical section\nA critical section is code that accesses shared data. A correct solution must protect this code when several processes run together.\n\n\nThree requirements\nMutual exclusion (only one process enters at a time): Only one process can be inside the protected critical section at a time.\nProgress: If the section is free and processes want to enter, choosing the next process must not be delayed forever. Processes doing unrelated work must not stop that choice.\nBounded waiting: After a process asks to enter, there must be a limit on how many times others can enter before it. This prevents starvation (waiting indefinitely while others are served).\n\n\nExample\nExample: Two processes read counter = 5 and both write 6. One increment is lost. Protect the full read–change–write operation with a suitable lock.\nProgram structure: Entry section → Critical section → Exit section → Remaining code. Example: lock(m); counter = counter + 1; unlock(m).\n\n\nImplementation note\nLock operations must be atomic. A lock’s fairness depends on its implementation; mutual exclusion (only one process enters at a time) alone does not guarantee bounded waiting.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A critical section is the part of a program that accesses shared data. A correct solution must control entry without making processes wait unfairly."
@@ -1988,10 +1915,10 @@
     },
     "cpu": {
       "title": "FCFS and the ambiguous SJF numerical",
-      "text": "FCFS and the ambiguous SJF numerical\nUnderstand the idea\nA scheduling problem asks which process runs next and how long each process waits.\nWrite the execution order first, then calculate the requested times.\n\n\nGiven data\nTAT = completion time − arrival time.\n\n{'headers': ['Process', 'Arrival', 'Burst'], 'rows': [['P1', 3, 1], ['P2', 1, 4], ['P3', 4, 2], ['P4', 0, 6], ['P5', 2, 3]]}\nA. FCFS\nRun processes in arrival order.\nTAT for P1–P5: 11, 9, 12, 6, 11.\nAverage TAT = 49 ÷ 5 = 9.8 time units.\n\n\nB. SJF: wording is unclear\nThe paper says “SJF primitive”.\nIt is unclear whether preemptive SJF or nonpreemptive SJF is intended.\nState which interpretation you use.\n\n\nIf preemptive SJF (SRTF) is intended\nChoose the shortest remaining burst.\nKeep the running process on a tie; otherwise prefer the earlier arrival.\nCompletion for P1–P5: 4, 6, 8, 16, 11. TAT: 1, 5, 4, 16, 9.\nAverage TAT = 35 ÷ 5 = 7.0 time units.\n\n\nIf nonpreemptive SJF is intended\nOnce a process starts, let it finish its burst.\nTAT for P1–P5: 4, 15, 5, 6, 10.\nAverage TAT = 40 ÷ 5 = 8.0 time units.\n\n",
+      "text": "FCFS and the ambiguous SJF numerical\nMain idea\nA scheduling problem asks which process runs next and how long each process waits.\nWrite the execution order first, then calculate the requested times.\n\n\nGiven data\nTAT = completion time − arrival time.\n\n{'headers': ['Process', 'Arrival', 'Burst'], 'rows': [['P1', 3, 1], ['P2', 1, 4], ['P3', 4, 2], ['P4', 0, 6], ['P5', 2, 3]]}\nA. FCFS\nRun processes in arrival order.\nTAT for P1–P5: 11, 9, 12, 6, 11.\nAverage TAT = 49 ÷ 5 = 9.8 time units.\n\n{'headers': ['Process', 'Completion', 'Arrival', 'Turnaround'], 'rows': [['P1', 14, 3, 11], ['P2', 10, 1, 9], ['P3', 16, 4, 12], ['P4', 6, 0, 6], ['P5', 13, 2, 11]]}\nB. SJF: wording is unclear\nThe paper says “SJF primitive”.\nIt is unclear whether preemptive SJF or nonpreemptive SJF is intended.\nState which interpretation you use.\n\n\nIf preemptive SJF (SRTF) is intended\nChoose the shortest remaining burst.\nKeep the running process on a tie; otherwise prefer the earlier arrival.\nCompletion for P1–P5: 4, 6, 8, 16, 11. TAT: 1, 5, 4, 16, 9.\nAverage TAT = 35 ÷ 5 = 7.0 time units.\n\n\nIf nonpreemptive SJF is intended\nOnce a process starts, let it finish its burst.\nOrder is P4 (0–6), P1 (6–7), P3 (7–9), P5 (9–12), P2 (12–16). Compare only the bursts of processes that have arrived.\nTAT for P1–P5: 4, 15, 5, 6, 10.\nAverage TAT = 40 ÷ 5 = 8.0 time units.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A scheduling problem asks which process runs next and how long each process waits.",
@@ -2050,7 +1977,47 @@
             "Average TAT = 49 ÷ 5 = 9.8 time units."
           ],
           "diagram": "fcfs",
-          "ordered": true
+          "ordered": true,
+          "table": {
+            "headers": [
+              "Process",
+              "Completion",
+              "Arrival",
+              "Turnaround"
+            ],
+            "rows": [
+              [
+                "P1",
+                14,
+                3,
+                11
+              ],
+              [
+                "P2",
+                10,
+                1,
+                9
+              ],
+              [
+                "P3",
+                16,
+                4,
+                12
+              ],
+              [
+                "P4",
+                6,
+                0,
+                6
+              ],
+              [
+                "P5",
+                13,
+                2,
+                11
+              ]
+            ]
+          }
         },
         {
           "title": "B. SJF: wording is unclear",
@@ -2079,6 +2046,7 @@
           "paragraphs": [],
           "bullets": [
             "Once a process starts, let it finish its burst.",
+            "Order is P4 (0–6), P1 (6–7), P3 (7–9), P5 (9–12), P2 (12–16). Compare only the bursts of processes that have arrived.",
             "TAT for P1–P5: 4, 15, 5, 6, 10.",
             "Average TAT = 40 ÷ 5 = 8.0 time units."
           ],
@@ -2089,10 +2057,10 @@
     },
     "state": {
       "title": "Process states and context switching",
-      "text": "Process states and context switching\nUnderstand the idea\nA process changes state as it runs or waits. A context switch saves one process’s working information and loads another’s.\n\n\nA. Process states\n\n{'headers': ['State', 'Meaning'], 'rows': [['New', 'Being created'], ['Ready', 'Waiting for CPU'], ['Running', 'Using CPU'], ['Waiting', 'Blocked for I/O or an event'], ['Terminated', 'Finished']]}\nB. Context switch\nContext switch: The OS stops one process and gives the CPU to another. It saves the current process’s registers, program counter and related state, then restores the next process’s state.\nWhere state is kept: The PCB and related kernel structures hold the saved information needed to resume the process correctly.\nWhen switching happens: Examples include a timer interrupt, a blocking call or a higher-priority process becoming ready. Switching takes time and may disturb caches.\n\n\nMode switch vs context switch\nEntering kernel mode does not always change the running process.\nAlso, completing I/O normally makes a process Ready, not immediately Running.\n\n",
+      "text": "Process states and context switching\nMain idea\nA process changes state as it runs or waits. A context switch saves one process’s working information and loads another’s.\n\n\nA. Process states\n\n{'headers': ['State', 'Meaning'], 'rows': [['New', 'Being created'], ['Ready', 'Waiting for CPU'], ['Running', 'Using CPU'], ['Waiting', 'Blocked for I/O or an event'], ['Terminated', 'Finished']]}\nB. Context switch\nContext switch: The OS stops one process and gives the CPU to another. It saves the current process’s registers, program counter and related state, then restores the next process’s state.\nWhere state is kept: The PCB and related kernel structures hold the saved information needed to resume the process correctly.\nWhen switching happens: Examples include a timer interrupt, a blocking call or a higher-priority process becoming ready. Switching takes time and may disturb caches.\n\n\nMode switch vs context switch\nEntering kernel mode does not always change the running process.\nAlso, completing I/O normally makes a process Ready, not immediately Running.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A process changes state as it runs or waits. A context switch saves one process’s working information and loads another’s."
@@ -2131,7 +2099,8 @@
               ]
             ]
           },
-          "diagram": "states"
+          "diagram": "states",
+          "ordered": false
         },
         {
           "title": "B. Context switch",
@@ -2156,17 +2125,8 @@
     },
     "demand": {
       "title": "Demand paging and the page table",
-      "text": "Demand paging and the page table\nUnderstand the idea\nDemand paging loads a page into RAM only when it is needed.\nIf the required page is absent, a page fault tells the OS to bring it in.\n\n\nDemand paging\nDemand paging loads a page into RAM only when the process needs it.\nThe whole program does not have to be loaded at the start.\n\n\nPage-table entries\nEach entry identifies a frame and stores information such as present/absent, access rights and whether the page was changed.\n\n\nHow it works\nWhen the page is present: The CPU uses the frame number and the offset to form the physical address.\nWhen a valid page is absent: A page fault occurs. The OS finds a free frame or chooses a victim, saves the victim if necessary, loads the required page and updates the table.\nRestart: The OS retries the instruction that caused the fault. An invalid address is treated as an error, not as a page to load.\n\n\nExample page table\nPage 1 is valid but not present.\nAccessing it causes a page fault.\n\n{'headers': ['Page', 'Frame', 'Present'], 'rows': [[0, 4, 'Yes'], [1, '—', 'No'], [2, 7, 'Yes']]}\nBenefits and limitations\nLess initial loading and better RAM use, but page faults are slow.\nToo many faults can cause thrashing. A TLB miss alone does not mean a page fault.\n\n",
+      "text": "Demand paging and the page table\nDemand paging\nDemand paging loads a page into RAM only when the process needs it.\nThe whole program does not have to be loaded at the start.\n\n\nPage-table entries\nEach entry identifies a frame and stores information such as present/absent, access rights and whether the page was changed.\n\n\nHow it works\nWhen the page is present: The CPU uses the frame number and the offset to form the physical address.\nWhen a valid page is absent: A page fault occurs.\nThe OS finds a free frame or chooses a victim, saves the victim if necessary, loads the required page and updates the table.\nRestart: The OS retries the instruction that caused the fault. An invalid address is treated as an error, not as a page to load.\n\n\nExample page table\nPage 1 is valid but not present.\nAccessing it causes a page fault.\n\n{'headers': ['Page', 'Frame', 'Present'], 'rows': [[0, 4, 'Yes'], [1, '—', 'No'], [2, 7, 'Yes']]}\nBenefits and limitations\nLess initial loading and better RAM use, but page faults are slow.\nToo many faults can cause thrashing. A TLB miss alone does not mean a page fault.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Demand paging loads a page into RAM only when it is needed.",
-            "If the required page is absent, a page fault tells the OS to bring it in."
-          ],
-          "ordered": true
-        },
         {
           "title": "Demand paging",
           "paragraphs": [],
@@ -2189,7 +2149,8 @@
           "paragraphs": [],
           "bullets": [
             "When the page is present: The CPU uses the frame number and the offset to form the physical address.",
-            "When a valid page is absent: A page fault occurs. The OS finds a free frame or chooses a victim, saves the victim if necessary, loads the required page and updates the table.",
+            "When a valid page is absent: A page fault occurs.",
+            "The OS finds a free frame or chooses a victim, saves the victim if necessary, loads the required page and updates the table.",
             "Restart: The OS retries the instruction that caused the fault. An invalid address is treated as an error, not as a page to load."
           ],
           "diagram": "fault",
@@ -2241,10 +2202,10 @@
     },
     "fit": {
       "title": "Dynamic memory allocation algorithms",
-      "text": "Dynamic memory allocation algorithms\nUnderstand the idea\nMemory allocation chooses a free block for a request.\nFirst fit, best fit and worst fit differ in how they select that block.\n\n\nPurpose\nThese algorithms choose a free memory hole for a process that needs one continuous block.\nIf the hole is larger than required, the unused part remains free.\n\n\nFirst fit\nSelect the first hole large enough.\nIt is usually quick because searching stops early, but small holes may collect near the start.\n\n\nBest fit\nSelect the smallest hole large enough.\nIt leaves the smallest immediate remainder, but may create tiny holes and needs more searching.\n\n\nWorst fit\nSelect the largest hole.\nIt leaves a larger remainder, but uses up the biggest free regions and may need a full search.\n\n\nWorked example\nHoles: 100, 500, 200, 300, 600 KB.\nRequest: 212 KB.\nEach method starts with the original holes.\n\n{'headers': ['Method', 'Chosen hole', 'Space left'], 'rows': [['First fit', '500 KB', '288 KB'], ['Best fit', '300 KB', '88 KB'], ['Worst fit', '600 KB', '388 KB']]}\nLimitation\nAll three can cause external fragmentation.\nMerge adjacent holes when memory is freed; compaction can combine separated holes if relocation is supported.\n\n",
+      "text": "Dynamic memory allocation algorithms\nMain idea\nMemory allocation chooses a free block for a request.\nFirst fit, best fit and worst fit differ in how they select that block.\n\n\nPurpose\nThese algorithms choose a free memory hole for a process that needs one continuous block.\nIf the hole is larger than required, the unused part remains free.\n\n\nFirst fit\nSelect the first hole large enough.\nIt is usually quick because searching stops early, but small holes may collect near the start.\n\n\nBest fit\nSelect the smallest hole large enough.\nIt leaves the smallest immediate remainder, but may create tiny holes and needs more searching.\n\n\nWorst fit\nSelect the largest hole.\nIt leaves a larger remainder, but uses up the biggest free regions and may need a full search.\n\n\nWorked example\nHoles: 100, 500, 200, 300, 600 KB.\nRequest: 212 KB.\nEach method starts with the original holes.\n\n{'headers': ['Method', 'Chosen hole', 'Space left'], 'rows': [['First fit', '500 KB', '288 KB'], ['Best fit', '300 KB', '88 KB'], ['Worst fit', '600 KB', '388 KB']]}\nLimitation\nAll three can cause external fragmentation.\nMerge adjacent holes when memory is freed; compaction can combine separated holes if relocation is supported.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Memory allocation chooses a free block for a request.",
@@ -2335,10 +2296,10 @@
     },
     "reliability": {
       "title": "Disk reliability and stable storage",
-      "text": "Disk reliability and stable storage\nUnderstand the idea\nReliable storage aims to keep data available despite failures.\nBackups, extra copies and checks help reduce the risk of losing data.\n\n\nA. Disk reliability\nDisk reliability: The ability to store and retrieve correct data despite faults such as bad sectors, hardware failure or power loss.\nProtection methods: Error-detecting/correcting codes, bad-block remapping, device monitoring and backups help protect data.\nRedundancy: Mirroring keeps copies on different disks. Parity-based schemes can rebuild data after certain failures. Redundancy does not replace backups because deletion or corruption can affect live copies.\n\n\nB. Stable storage\nStable storage: An ideal model in which saved data survives failures. Real systems approximate it with independent copies and careful writing/recovery rules.\nExample write method: Write and confirm copy A first, then write and confirm copy B. After a crash, use checksums and version information to find a valid current copy and repair the other.\n\n\nRecovery and limits\nCrash recovery: A journal or write-ahead log records changes so the file system can recover a consistent state. Data must be flushed through caches when durability is required.\nLimitation: Guarantees depend on assumptions about failures and atomic writes. No finite system protects against every possible failure.\n\n",
+      "text": "Disk reliability and stable storage\nMain idea\nReliable storage aims to keep data available despite failures.\nBackups, extra copies and checks help reduce the risk of losing data.\n\n\nA. Disk reliability\nDisk reliability: The ability to store and retrieve correct data despite faults such as bad sectors, hardware failure or power loss.\nProtection methods: Error-detecting/correcting codes, bad-block remapping, device monitoring and backups help protect data.\nRedundancy: Mirroring keeps copies on different disks. Parity-based schemes can rebuild data after certain failures. Redundancy does not replace backups because deletion or corruption can affect live copies.\n\n\nB. Stable storage\nStable storage: An ideal model in which saved data survives failures. Real systems approximate it with independent copies and careful writing/recovery rules.\nExample write method: Write and confirm copy A first, then write and confirm copy B.\nAfter a crash, use checksums and version information to find a valid current copy and repair the other.\n\n\nRecovery and limits\nCrash recovery: A journal or write-ahead log records changes so the file system can recover a consistent state. Data must be flushed through caches when durability is required.\nLimitation: Guarantees depend on assumptions about failures and atomic writes. No finite system protects against every possible failure.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Reliable storage aims to keep data available despite failures.",
@@ -2361,7 +2322,8 @@
           "paragraphs": [],
           "bullets": [
             "Stable storage: An ideal model in which saved data survives failures. Real systems approximate it with independent copies and careful writing/recovery rules.",
-            "Example write method: Write and confirm copy A first, then write and confirm copy B. After a crash, use checksums and version information to find a valid current copy and repair the other."
+            "Example write method: Write and confirm copy A first, then write and confirm copy B.",
+            "After a crash, use checksums and version information to find a valid current copy and repair the other."
           ],
           "ordered": true
         },
@@ -2378,10 +2340,10 @@
     },
     "scan24": {
       "title": "SSTF and SCAN: the end-sem numerical",
-      "text": "SSTF and SCAN: the end-sem numerical\nUnderstand the idea\nSSTF chooses the closest waiting disk request. SCAN moves in one direction towards a boundary and then reverses.\nTheir paths can give different total distances.\n\n\nGiven data\nRequests = 98, 183, 37, 122, 14, 124, 65, 67. Starting head = 53.\n\n\nA. SSTF\nSSTF route: Choose the closest pending request each time. Route: 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.\nSSTF movement: 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders.\n\n\nB. SCAN: assumptions\nThe paper gives neither the initial direction nor the disk limits.\nAssume cylinders 0–199 and a downward initial direction.\n\n\nSCAN moving downward\n53 → 37 → 14 → 0 → 65 → 67 → 98 → 122 → 124 → 183. Movement until the last request = 53 + 183 = 236 cylinders.\n\n\nAlternative: SCAN moving upward\nRoute goes to 199 before returning to 37 and 14. Movement = (199 − 53) + (199 − 14) = 331 cylinders.\n\n\nUnits\nBoth SCAN totals depend on the stated assumptions.\nThe paper asks for seek time, but no timing model is supplied.\nReport head movement in cylinders, not milliseconds.\n\n",
+      "text": "SSTF and SCAN: the end-sem numerical\nMain idea\nSSTF chooses the closest waiting disk request. SCAN moves in one direction towards a boundary and then reverses.\nTheir paths can give different total distances.\n\n\nGiven data\nRequests = 98, 183, 37, 122, 14, 124, 65, 67. Starting head = 53.\n\n\nA. SSTF\nSSTF route: Choose the closest pending request each time. Route: 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.\nSSTF movement: 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders.\n\n\nB. SCAN: assumptions\nThe paper gives neither the initial direction nor the disk limits.\nAssume cylinders 0–199 and a downward initial direction.\n\n\nSCAN moving downward\n53 → 37 → 14 → 0 → 65 → 67 → 98 → 122 → 124 → 183. Movement until the last request = 53 + 183 = 236 cylinders.\n\n\nAlternative: SCAN moving upward\nRoute goes to 199 before returning to 37 and 14. Movement = (199 − 53) + (199 − 14) = 331 cylinders.\n\n\nUnits\nBoth SCAN totals depend on the stated assumptions.\nThe paper asks for seek time, but no timing model is supplied.\nReport head movement in cylinders, not milliseconds.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "SSTF chooses the closest waiting disk request. SCAN moves in one direction towards a boundary and then reverses.",
@@ -2447,10 +2409,10 @@
     },
     "access": {
       "title": "Three file access methods",
-      "text": "Three file access methods\nUnderstand the idea\nA file access method describes how a program reads or writes records: in order, at a chosen position, or through an index.\n\n\nSequential access\nSequential access: Read or write records in order, using a current position in the file. It suits text streams and logs.\nSequential tradeoff: It is simple for processing the whole file, but finding a later record may need reading or skipping earlier records.\n\n\nDirect access\nDirect access: Move to a chosen block or byte offset and read or write there. It suits databases and large binary files.\nDirect example: With fixed-size records, a record number can be converted into an offset. Variable-size records need extra information to locate them.\n\n\nIndexed access\nIndexed access: Use an index that maps a key or record number to its location. Example: look up a student’s roll number and then read that student’s record.\nIndexed tradeoff: Finding records is faster, and ordered indexes can help with ranges. However, the index needs space and must be updated when records change.\n\n",
+      "text": "Three file access methods\nMain idea\nA file access method describes how a program reads or writes records: in order, at a chosen position, or through an index.\n\n\nSequential access\nSequential access: Read or write records in order, using a current position in the file. It suits text streams and logs.\nSequential tradeoff: It is simple for processing the whole file, but finding a later record may need reading or skipping earlier records.\n\n\nDirect access\nDirect access: Move to a chosen block or byte offset and read or write there. It suits databases and large binary files.\nDirect example: With fixed-size records, a record number can be converted into an offset. Variable-size records need extra information to locate them.\n\n\nIndexed access\nIndexed access: Use an index that maps a key or record number to its location. Example: look up a student’s roll number and then read that student’s record.\nIndexed tradeoff: Finding records is faster, and ordered indexes can help with ranges. However, the index needs space and must be updated when records change.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A file access method describes how a program reads or writes records: in order, at a chosen position, or through an index."
@@ -2488,17 +2450,8 @@
     },
     "directory": {
       "title": "Three directory structures",
-      "text": "Three directory structures\nUnderstand the idea\nA directory stores file names and information needed to find files.\nDirectory structures organize files into simple lists or groups of folders.\n\n\nDirectory\nA directory connects file names to file information or identifiers.\nIt helps users find and organize files.\n\n\nSingle-level directory\nAll files are kept in one directory.\nIt is simple, but names can clash and large collections are difficult to organize.\n\n\nTwo-level directory\nTwo-level directory: A main directory contains a separate directory for each user. Different users can use the same file name.\nTwo-level limitation: A user still has limited grouping within one directory, and sharing between users needs extra support.\n\n\nTree-structured directory\nTree structure: Directories can contain files and subdirectories. A root directory is at the top. This supports clear grouping and larger collections.\nPaths: An absolute path starts from the root; a relative path starts from the current directory. For example, /students/notes/os.txt and /staff/notes/os.txt can both exist.\n\n",
+      "text": "Three directory structures\nDirectory\nA directory connects file names to file information or identifiers.\nIt helps users find and organize files.\n\n\nSingle-level directory\nAll files are kept in one directory.\nIt is simple, but names can clash and large collections are difficult to organize.\n\n\nTwo-level directory\nTwo-level directory: A main directory contains a separate directory for each user. Different users can use the same file name.\nTwo-level limitation: A user still has limited grouping within one directory, and sharing between users needs extra support.\n\n\nTree-structured directory\nTree structure: Directories can contain files and subdirectories. A root directory is at the top. This supports clear grouping and larger collections.\nPaths: An absolute path starts from the root; a relative path starts from the current directory. For example, /students/notes/os.txt and /staff/notes/os.txt can both exist.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "A directory stores file names and information needed to find files.",
-            "Directory structures organize files into simple lists or groups of folders."
-          ],
-          "ordered": true
-        },
         {
           "title": "Directory",
           "paragraphs": [],
@@ -2542,10 +2495,10 @@
     },
     "android": {
       "title": "Android file-system working",
-      "text": "Android file-system working\nUnderstand the idea\nAndroid uses file systems to store system files and app data.\nEach app normally has a private area, while shared storage follows access rules.\n\n\nFile-system structure\nBasic idea: Android uses the Linux kernel and a folder-based file system. The storage format can vary by device; ext4 and F2FS are examples.\nStorage areas: Some areas hold the system, some hold private app data and others hold shared user content.\n\n\nApp isolation and access\nApp protection: Apps normally have separate Linux user IDs. Permissions and security policies help stop one app from reading another app’s private files.\nPrivate and shared files: An app uses app-specific storage for its own data. Shared media and user-selected documents are accessed through suitable platform APIs, such as MediaStore or the Storage Access Framework.\nScoped storage: Modern Android limits broad access to shared storage. “External storage” is a logical storage category; it does not always mean a removable SD card.\n\n\nHow a file is written\nThe app requests a write through a file API.\nThe kernel checks access and passes the request through its file-system layer.\nThe underlying file system finds the storage blocks and writes the data.\n\n",
+      "text": "Android file-system working\nMain idea\nAndroid uses file systems to store system files and app data.\nEach app normally has a private area, while shared storage follows access rules.\n\n\nFile-system structure\nBasic idea: Android uses the Linux kernel and a folder-based file system. The storage format can vary by device; ext4 and F2FS are examples.\nStorage areas: Some areas hold the system, some hold private app data and others hold shared user content.\n\n\nApp isolation and access\nApp protection: Apps normally have separate Linux user IDs. Permissions and security policies help stop one app from reading another app’s private files.\nPrivate and shared files: An app uses app-specific storage for its own data. Shared media and user-selected documents are accessed through suitable platform APIs, such as MediaStore or the Storage Access Framework.\nScoped storage: Modern Android limits broad access to shared storage. “External storage” is a logical storage category; it does not always mean a removable SD card.\n\n\nHow a file is written\nThe app requests a write through a file API.\nThe kernel checks access and passes the request through its file-system layer.\nThe underlying file system finds the storage blocks and writes the data.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Android uses file systems to store system files and app data.",
@@ -2587,10 +2540,10 @@
     },
     "pcb_ipc": {
       "title": "PCB and interprocess communication",
-      "text": "PCB and interprocess communication\nUnderstand the idea\nProcesses sometimes need to exchange data.\nInterprocess communication (IPC) provides ways to do this. A process control block (PCB) stores the information the OS needs to manage one process.\n\n\nA. Process Control Block (PCB)\nThe Process Control Block (PCB) is the OS record for one process. It contains the information needed to manage and resume that process.\nPCB contents: Process ID, current state, program counter, CPU registers, priority, memory information, open files and accounting details.\nContext switching: The OS saves the running process’s CPU state and restores the next process’s state using its PCB and related structures. The PCB is not the whole program memory.\n\n\nB. Interprocess communication (IPC)\nIPC meaning: Interprocess communication lets processes exchange data and coordinate work.\nShared memory: Processes read and write a common region. It is efficient for large data, but locks or semaphores are needed to prevent races.\nMessage passing: Processes use send and receive operations through channels such as pipes or queues. It keeps data more separate and can work across machines, but may add copying overhead.\nExample: A producer and consumer can share a protected buffer, or send items through a message queue.\n\n",
+      "text": "PCB and interprocess communication\nMain idea\nProcesses sometimes need to exchange data.\nInterprocess communication (IPC) provides ways to do this. A process control block (PCB) stores the information the OS needs to manage one process.\n\n\nA. Process Control Block (PCB)\nThe Process Control Block (PCB) is the OS record for one process. It contains the information needed to manage and resume that process.\nPCB contents: Process ID, current state, program counter, CPU registers, priority, memory information, open files and accounting details.\nContext switching: The OS saves the running process’s CPU state and restores the next process’s state using its PCB and related structures. The PCB is not the whole program memory.\n\n\nB. Interprocess communication (IPC)\nIPC meaning: Interprocess communication lets processes exchange data and coordinate work.\nShared memory: Processes read and write a common region. It is efficient for large data, but locks or semaphores are needed to prevent races.\nMessage passing: Processes use send and receive operations through channels such as pipes or queues. It keeps data more separate and can work across machines, but may add copying overhead.\nExample: A producer and consumer can share a protected buffer, or send items through a message queue.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Processes sometimes need to exchange data.",
@@ -2624,17 +2577,8 @@
     },
     "multiprocessing": {
       "title": "Multiprocessing, SMP and multicore",
-      "text": "Multiprocessing, SMP and multicore\nUnderstand the idea\nTime sharing gives programs short turns on a CPU.\nMultiprocessing uses more than one CPU or core to do work at the same time.\n\n\nA. Multiprocessing OS\nMultiprocessing means using two or more processors or cores to run work at the same time. The OS schedules tasks across them.\nBenefits: More tasks can finish in a given time. Parallel programs may run faster, and sharing resources can reduce overall cost.\n\n\nB. Symmetric multiprocessing\nProcessors are peers, share main memory and can run OS tasks and user programs.\n\n\nC. Multicore system\nMulticore: A single processor chip contains several processing cores. Cores may share caches and main memory.\nRelationship: SMP describes how processors are organized; multicore describes the hardware. A multicore computer can use SMP.\n\n\nChallenges\nThe OS must balance work and protect shared data.\nShared memory or cache access can become a bottleneck.\n\n",
+      "text": "Multiprocessing, SMP and multicore\nA. Multiprocessing OS\nMultiprocessing means using two or more processors or cores to run work at the same time. The OS schedules tasks across them.\nBenefits: More tasks can finish in a given time. Parallel programs may run faster, and sharing resources can reduce overall cost.\n\n\nB. Symmetric multiprocessing\nProcessors are peers, share main memory and can run OS tasks and user programs.\n\n\nC. Multicore system\nMulticore: A single processor chip contains several processing cores. Cores may share caches and main memory.\nRelationship: SMP describes how processors are organized; multicore describes the hardware. A multicore computer can use SMP.\n\n\nChallenges\nThe OS must balance work and protect shared data.\nShared memory or cache access can become a bottleneck.\n\n",
       "sections": [
-        {
-          "title": "Understand the idea",
-          "paragraphs": [],
-          "bullets": [
-            "Time sharing gives programs short turns on a CPU.",
-            "Multiprocessing uses more than one CPU or core to do work at the same time."
-          ],
-          "ordered": true
-        },
         {
           "title": "A. Multiprocessing OS",
           "paragraphs": [],
@@ -2675,10 +2619,10 @@
     },
     "paging_hardware": {
       "title": "Paging hardware",
-      "text": "Paging hardware\nUnderstand the idea\nPaging divides a program’s memory into equal-sized pages and RAM into equal-sized frames. A page table tells us which frame holds each page.\n\n\nAddress format\npage number and offset.\nPages and physical memory frames have the same size.\n\n\nHardware components\nThe Memory Management Unit (MMU) translates this address. It uses the page number to find a frame number in the process’s page table.\nA page-table entry stores the frame number and control bits, such as presence and access rights. A page-table base register identifies where the table is stored.\nThe Translation Lookaside Buffer (TLB) is a small fast cache of recent translations. A hit supplies the frame quickly; a miss needs looking up the page table.\n\n\nAddress translation\nThe physical address is frame number × page size + offset.\nThe offset does not change during translation.\n\n\nPage fault vs TLB miss\nIf a legal page is absent, a page fault transfers control to the OS to load it.\nAn invalid access causes an error. A TLB miss alone is not a page fault.\n\n",
+      "text": "Paging hardware\nMain idea\nPaging divides a program’s memory into equal-sized pages and RAM into equal-sized frames. A page table tells us which frame holds each page.\n\n\nAddress format\nThe CPU generates a logical address with two parts: page number and offset.\nThe page number chooses the page-table entry. The offset gives the byte position within that page. Since a page and a frame have the same size, the offset stays unchanged.\n\n\nHardware components\nThe Memory Management Unit (MMU) translates this address. It uses the page number to find a frame number in the process’s page table.\nA page-table entry stores the frame number and control bits, such as presence and access rights. A page-table base register identifies where the table is stored.\nThe Translation Lookaside Buffer (TLB) is a small fast cache of recent translations. A hit supplies the frame quickly; a miss needs looking up the page table.\n\n\nAddress translation\nThe physical address is frame number × page size + offset.\nThe offset does not change during translation.\n\n\nPage fault vs TLB miss\nIf a legal page is absent, a page fault transfers control to the OS to load it.\nAn invalid access causes an error. A TLB miss alone is not a page fault.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "Paging divides a program’s memory into equal-sized pages and RAM into equal-sized frames. A page table tells us which frame holds each page."
@@ -2689,8 +2633,8 @@
           "title": "Address format",
           "paragraphs": [],
           "bullets": [
-            "page number and offset.",
-            "Pages and physical memory frames have the same size."
+            "The CPU generates a logical address with two parts: page number and offset.",
+            "The page number chooses the page-table entry. The offset gives the byte position within that page. Since a page and a frame have the same size, the offset stays unchanged."
           ],
           "ordered": true
         },
@@ -2727,10 +2671,10 @@
     },
     "distributed_spool": {
       "title": "Distributed OS and spooling",
-      "text": "Distributed OS and spooling\nUnderstand the idea\nA distributed system uses several connected computers to share work. A distributed operating system helps manage their resources together.\n\n\nDistributed OS\nDistributed OS: An OS that coordinates several networked computers and aims to offer a unified view of their resources.\nWorking: Each computer has its own CPU and memory. Computers exchange messages to share resources and distribute tasks.\nBenefits and limits: It can share work and grow by adding nodes, but network delays, partial failures and consistency make coordination difficult.\n\n\nSpooling\nSpooling: Keeping jobs in a queue, usually on disk, until a shared device or service can process them.\nExample: Programs submit print jobs to a queue. The spooler sends each job to the printer in turn.\nBenefit: The program can continue after submitting its job instead of waiting for the whole print operation. Spooling still needs storage and queue management.\n\n",
+      "text": "Distributed OS and spooling\nMain idea\nA distributed system uses several connected computers to share work. A distributed operating system helps manage their resources together.\n\n\nDistributed OS\nDistributed OS: An OS that coordinates several networked computers and aims to offer a unified view of their resources.\nWorking: Each computer has its own CPU and memory. Computers exchange messages to share resources and distribute tasks.\nBenefits and limits: It can share work and grow by adding nodes, but network delays, partial failures and consistency make coordination difficult.\n\n\nSpooling\nSpooling: Keeping jobs in a queue, usually on disk, until a shared device or service can process them.\nExample: Programs submit print jobs to a queue. The spooler sends each job to the printer in turn.\nBenefit: The program can continue after submitting its job instead of waiting for the whole print operation. Spooling still needs storage and queue management.\n\n",
       "sections": [
         {
-          "title": "Understand the idea",
+          "title": "Main idea",
           "paragraphs": [],
           "bullets": [
             "A distributed system uses several connected computers to share work. A distributed operating system helps manage their resources together."
